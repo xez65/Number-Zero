@@ -1,0 +1,616 @@
+{
+  "assets": [
+    {
+      "id": "panel-general",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "panel-dialogue",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "panel-name",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "panel-journal",
+      "slice": [
+        16,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "id": "panel-recipe",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "panel-modal",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "panel-toast",
+      "slice": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "panel-chapter",
+      "slice": [
+        18,
+        8,
+        18,
+        8
+      ]
+    },
+    {
+      "id": "button-primary-normal",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ]
+    },
+    {
+      "id": "button-primary-hover",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ]
+    },
+    {
+      "id": "button-primary-pressed",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ]
+    },
+    {
+      "id": "button-primary-selected",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ]
+    },
+    {
+      "id": "button-primary-disabled",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ]
+    },
+    {
+      "id": "button-secondary-normal",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "button-secondary-hover",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "button-secondary-pressed",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "button-secondary-selected",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "button-secondary-disabled",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "button-choice-normal",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ]
+    },
+    {
+      "id": "button-choice-hover",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ]
+    },
+    {
+      "id": "button-choice-pressed",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ]
+    },
+    {
+      "id": "button-choice-selected",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ]
+    },
+    {
+      "id": "button-choice-disabled",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ]
+    },
+    {
+      "id": "slider-track",
+      "slice": [
+        4,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "slider-thumb",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "scroll-track",
+      "slice": [
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "scroll-thumb",
+      "slice": [
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "checkbox-off",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "checkbox-on",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tab-normal",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "tab-selected",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "focus-ring",
+      "slice": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "progress-track",
+      "slice": [
+        5,
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "id": "progress-fill",
+      "slice": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "selection-marker",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-observe",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-talk",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-brew",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-journal",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-cabinet",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-backlog",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-settings",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-save",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-back",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-close",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-continue",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-confirm",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-volume",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-plus",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-minus",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "icon-lock",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "base-longjing",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "base-oolong",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "base-black",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "base-white",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "addon-osmanthus",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "addon-honey",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "addon-mint",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "addon-aged-peel",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "recipe-osmanthus-oolong",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "recipe-honey-black",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "recipe-mint-longjing",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "recipe-aged-white",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "recipe-osmanthus-white",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "scene-tearoom-neon-rain",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "menu-teapot-title",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "menu-title-flame",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "menu-title-steam",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

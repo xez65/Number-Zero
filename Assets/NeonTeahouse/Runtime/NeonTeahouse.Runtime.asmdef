@@ -1,0 +1,11 @@
+{
+  "name": "NeonTeahouse.Runtime",
+  "rootNamespace": "NeonTeahouse",
+  "references": [
+    "Live2D.Cubism",
+    "FengChuanXiangFrames.Runtime",
+    "PrimeTween.Runtime"
+  ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

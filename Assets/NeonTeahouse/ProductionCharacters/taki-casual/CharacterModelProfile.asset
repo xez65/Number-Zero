@@ -1,0 +1,269 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b07673ed8205f56448caed635bb5c2ee, type: 3}
+  m_Name: CharacterModelProfile
+  m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.CharacterModelProfile
+  characterId: taki
+  outfitId: casual
+  pixelPortraitOutfit: taki-bust-candidate
+  motionControlsExpression: 1
+  speaker: "\u690E\u540D\u7ACB\u5E0C"
+  customerId: 
+  modelPrefab: {fileID: 6650971116913274057, guid: 1cbe0694ab9e3f74f96f4e5b9ab74e93, type: 3}
+  model3Json: {fileID: 4900000, guid: e9a69805a225d434497d47b071c9630b, type: 3}
+  motions:
+  - tag: Behavior_angry
+    clip: {fileID: 7400000, guid: a656514507b2f6c42956a4708ebdbd4c, type: 2}
+    fade: {fileID: 11400000, guid: 658acc33dfe19214dbdc6de13dde8d38, type: 2}
+  - tag: Behavior_farewell
+    clip: {fileID: 7400000, guid: ade72add3039ece4ca4d756947428702, type: 2}
+    fade: {fileID: 11400000, guid: b3b3f591764cbca4b93ac7ccdc3452cc, type: 2}
+  - tag: Behavior_fatigued
+    clip: {fileID: 7400000, guid: 658a3c122ff4cf34da30a5f49c42a05d, type: 2}
+    fade: {fileID: 11400000, guid: 2f4d99de7539f4349b59b7c70f1031d1, type: 2}
+  - tag: Behavior_hesitate
+    clip: {fileID: 7400000, guid: 5e09707596d047644bc192e8159ee1d4, type: 2}
+    fade: {fileID: 11400000, guid: 9289666828d25444e88360f2205db5ae, type: 2}
+  - tag: Behavior_hurt
+    clip: {fileID: 7400000, guid: 00297777c8438de489c0763917790c99, type: 2}
+    fade: {fileID: 11400000, guid: ed62d87203d907f42820d0515c2f4942, type: 2}
+  - tag: Behavior_listen
+    clip: {fileID: 7400000, guid: af52cfc7062eba84a8ca90d978428621, type: 2}
+    fade: {fileID: 11400000, guid: 271815af9b505b2478eee3a2d0bbdc54, type: 2}
+  - tag: Behavior_resolve
+    clip: {fileID: 7400000, guid: 44b1a72bcaab4a64696e4333147a26ca, type: 2}
+    fade: {fileID: 11400000, guid: ee2d20f4bfcbda04fb5ab98735f525db, type: 2}
+  - tag: Behavior_sad
+    clip: {fileID: 7400000, guid: e2a87956fae108949a5393494eb7c018, type: 2}
+    fade: {fileID: 11400000, guid: 1ef10e75a3267b747882c51c4c869bd3, type: 2}
+  - tag: Behavior_smile
+    clip: {fileID: 7400000, guid: 71b33a93e68c6454abe68f354be13e30, type: 2}
+    fade: {fileID: 11400000, guid: 9e45496d47f40b947a390be0155a4c60, type: 2}
+  - tag: Behavior_surprised
+    clip: {fileID: 7400000, guid: 595f2332c68749749a0ddd56a1f30f71, type: 2}
+    fade: {fileID: 11400000, guid: 20aa34d37536c7f4d809659495bd0567, type: 2}
+  - tag: Behavior_tense
+    clip: {fileID: 7400000, guid: f8f80e1189aad3344a909354bbc046b4, type: 2}
+    fade: {fileID: 11400000, guid: 8c1425f755ddd5249b40ed728672901d, type: 2}
+  - tag: Behavior_think
+    clip: {fileID: 7400000, guid: 4bec4ca6c96707d4b8fbb9d09dc479f4, type: 2}
+    fade: {fileID: 11400000, guid: aed65ed5fe0cf264b88bd9b5e6580b3e, type: 2}
+  - tag: Behavior_warm
+    clip: {fileID: 7400000, guid: b62b6b970cfc9ab418bc27e65f0254ce, type: 2}
+    fade: {fileID: 11400000, guid: 3a6bc9a989107c443a55be3b646348e7, type: 2}
+  - tag: Gesture_agree
+    clip: {fileID: 7400000, guid: d2bdf047b77cfb048b88aa5a0bf8d052, type: 2}
+    fade: {fileID: 11400000, guid: 99f5131a1534c214d9ecc665442ad421, type: 2}
+  - tag: Gesture_deny
+    clip: {fileID: 7400000, guid: 09ac9775a4c6abd40a0f5cc076a7cd25, type: 2}
+    fade: {fileID: 11400000, guid: 115588c5dc9a2a24fa582d8ff6f022f0, type: 2}
+  - tag: Gesture_relief
+    clip: {fileID: 7400000, guid: a5cf1658cb241b14bbc1779b2b1f3ee8, type: 2}
+    fade: {fileID: 11400000, guid: 3a1ad6cb833f7164c906fc6d16e8b66b, type: 2}
+  - tag: Gesture_restrain_anger
+    clip: {fileID: 7400000, guid: f71702b55ca68a345adbf5b8112139b3, type: 2}
+    fade: {fileID: 11400000, guid: 595d78bf35a85b941984260b981338d7, type: 2}
+  - tag: Gesture_start_stop
+    clip: {fileID: 7400000, guid: 3d38ffe5922231848b6fbb32a0e5ff63, type: 2}
+    fade: {fileID: 11400000, guid: 9d5ee536d8a8c68408bc219d599e13e5, type: 2}
+  - tag: Gesture_startled
+    clip: {fileID: 7400000, guid: da0dedbce0e846a4c8aff2443d4acbee, type: 2}
+    fade: {fileID: 11400000, guid: 74a48383bc1f17b4f8b906277a2c12c1, type: 2}
+  - tag: Gesture_uncertain
+    clip: {fileID: 7400000, guid: 54f0cbb73e32bd3488a40aa738705487, type: 2}
+    fade: {fileID: 11400000, guid: d631b4f7b935a254481556158f92e25d, type: 2}
+  - tag: Gesture_withdraw_hurt
+    clip: {fileID: 7400000, guid: 5fc156434b877774a91040d054c43d9d, type: 2}
+    fade: {fileID: 11400000, guid: 2f7fb53f28ec1c248a0423f4ee90e56a, type: 2}
+  - tag: Idle
+    clip: {fileID: 7400000, guid: 84620fbdd44c34a4d946e3c3a14e2d99, type: 2}
+    fade: {fileID: 11400000, guid: 16900fcaee08ca24ca0d2598c8a67197, type: 2}
+  - tag: Script_bitter_taste
+    clip: {fileID: 7400000, guid: eb3a7dce4118ae947b2f53ed0fcaf805, type: 2}
+    fade: {fileID: 11400000, guid: 2e8a378587f60ca469f8b7f5e841c448, type: 2}
+  - tag: Script_breath_catch
+    clip: {fileID: 7400000, guid: 71553a2433a19514d98f6b2084365726, type: 2}
+    fade: {fileID: 11400000, guid: 99461b5c8aa623942b138f8a2fed6011, type: 2}
+  - tag: Script_cup_hold
+    clip: {fileID: 7400000, guid: df5252d7280ebc841be8512609887902, type: 2}
+    fade: {fileID: 11400000, guid: 32e4662bafff3cd4aade6f49cfbc46ee, type: 2}
+  - tag: Script_cup_tremble
+    clip: {fileID: 7400000, guid: 7af463237ce725440af97da38cb3ee54, type: 2}
+    fade: {fileID: 11400000, guid: f3ea7372972b3684b97fac3d3cdb3332, type: 2}
+  - tag: Script_embarrassed
+    clip: {fileID: 7400000, guid: eb594df4003ac6d4184ed091f0afd149, type: 2}
+    fade: {fileID: 11400000, guid: 0429e1e6e38337c43b93709313e07ff0, type: 2}
+  - tag: Script_focus_lost
+    clip: {fileID: 7400000, guid: a7e6f542746981047b29548e5212c537, type: 2}
+    fade: {fileID: 11400000, guid: b8f54d162316f5e4a821a46c025fb837, type: 2}
+  - tag: Script_focus_return
+    clip: {fileID: 7400000, guid: 21c941d6aa048de409e5191a8218aa6b, type: 2}
+    fade: {fileID: 11400000, guid: 9ce1ca7faada1d44aa2aea263e3ca302, type: 2}
+  - tag: Script_freeze
+    clip: {fileID: 7400000, guid: e4fdb077619255d449b6098d7200a545, type: 2}
+    fade: {fileID: 11400000, guid: 95f8fa630ab86cb42b5c09395314aecc, type: 2}
+  - tag: Script_guilt
+    clip: {fileID: 7400000, guid: 8287c36f796a03c43959cb007c7b5f02, type: 2}
+    fade: {fileID: 11400000, guid: e97b80da4dba4ee429d1a3f93899b8dd, type: 2}
+  - tag: Script_hand_tremble
+    clip: {fileID: 7400000, guid: f7be7d10b8a2c3f4eaac145cf96596c9, type: 2}
+    fade: {fileID: 11400000, guid: da3c4c07d6f185644a314f12e20dbbc6, type: 2}
+  - tag: Script_inhale_aroma
+    clip: {fileID: 7400000, guid: eb8f9190ba798f9439c0043515447320, type: 2}
+    fade: {fileID: 11400000, guid: 11713706b7df49348bb8518ff5ea092a, type: 2}
+  - tag: Script_look_back
+    clip: {fileID: 7400000, guid: 29b31384fc28a2648918e5fb909ac331, type: 2}
+    fade: {fileID: 11400000, guid: 1b61aef6fddc17e4f8bb9d2fc1d3e954, type: 2}
+  - tag: Script_pain_restraint
+    clip: {fileID: 7400000, guid: daf7bdc81941c6946ad70320885e42da, type: 2}
+    fade: {fileID: 11400000, guid: 0e1d0813b1488544e97003588232584f, type: 2}
+  - tag: Script_recover_tears
+    clip: {fileID: 7400000, guid: 898a58efc4f261c4887e1e7bf61df916, type: 2}
+    fade: {fileID: 11400000, guid: b6d9bc0a442fd3a4da00985f853b3031, type: 2}
+  - tag: Script_tears_fall
+    clip: {fileID: 7400000, guid: 777c030f53b115d4ea5aa18ae822a012, type: 2}
+    fade: {fileID: 11400000, guid: 28061cdb649f75b44be849c2ad7b98fd, type: 2}
+  - tag: Script_tired_smile
+    clip: {fileID: 7400000, guid: 9e40f668a25093d4bad0826bf1c87988, type: 2}
+    fade: {fileID: 11400000, guid: ac272bab3c9e478479f6e7b3785a7b73, type: 2}
+  - tag: Script_wry_smile
+    clip: {fileID: 7400000, guid: b44994967be62294e9a3ab4083a0fed4, type: 2}
+    fade: {fileID: 11400000, guid: e20cc711ac12c1d4c962284a311ab919, type: 2}
+  expressions:
+  - tag: angry
+    expression: {fileID: 11400000, guid: 2bc91ef97f5e17c4bac3565b9c0cff38, type: 2}
+  - tag: farewell
+    expression: {fileID: 11400000, guid: c792f0fdade2d2546b3d71774a7f2e66, type: 2}
+  - tag: fatigued
+    expression: {fileID: 11400000, guid: 2eb120250cae3f64a9b7a391ea6b7a76, type: 2}
+  - tag: hesitate
+    expression: {fileID: 11400000, guid: 30b0d7005a3ec364e9262217ca8dd290, type: 2}
+  - tag: hurt
+    expression: {fileID: 11400000, guid: f1c6b6cc7fc44804bbece43f24214f17, type: 2}
+  - tag: listen
+    expression: {fileID: 11400000, guid: 2a697fd3ef13d5b4ab5c4bda007f893d, type: 2}
+  - tag: neutral
+    expression: {fileID: 11400000, guid: 0b085d6523e49594db6a0c3e2ed83220, type: 2}
+  - tag: resolve
+    expression: {fileID: 11400000, guid: 81bf03fb673bde649a7e4ceb2dbb8860, type: 2}
+  - tag: sad
+    expression: {fileID: 11400000, guid: 79835780d6169da47b5a198b01cc2246, type: 2}
+  - tag: script_focus_lost
+    expression: {fileID: 11400000, guid: 9e5c99c27e8539e4788f1571ed3e6ef8, type: 2}
+  - tag: script_focus_return
+    expression: {fileID: 11400000, guid: d7a1bb96cd8c6924a89da49f8a804d60, type: 2}
+  - tag: smile
+    expression: {fileID: 11400000, guid: fb257e10e134d30469a0dc22c074bce0, type: 2}
+  - tag: surprised
+    expression: {fileID: 11400000, guid: 4ce4bebadea808b41b943484821b975c, type: 2}
+  - tag: tense
+    expression: {fileID: 11400000, guid: 9e46518b91310e74b87edf076d5c0a3e, type: 2}
+  - tag: think
+    expression: {fileID: 11400000, guid: 4eec4b41338150747a101ba0dcd9aeaf, type: 2}
+  - tag: warm
+    expression: {fileID: 11400000, guid: 547f20dea0c57aa43985620a55588c53, type: 2}
+  behaviors:
+  - tag: idle
+    motionTag: Idle
+    expressionTag: 
+  - tag: listen
+    motionTag: Behavior_listen
+    expressionTag: 
+  - tag: think
+    motionTag: Behavior_think
+    expressionTag: 
+  - tag: hesitate
+    motionTag: Behavior_hesitate
+    expressionTag: 
+  - tag: tense
+    motionTag: Behavior_tense
+    expressionTag: 
+  - tag: resolve
+    motionTag: Behavior_resolve
+    expressionTag: 
+  - tag: warm
+    motionTag: Behavior_warm
+    expressionTag: 
+  - tag: sad
+    motionTag: Behavior_sad
+    expressionTag: 
+  - tag: surprised
+    motionTag: Behavior_surprised
+    expressionTag: 
+  - tag: farewell
+    motionTag: Behavior_farewell
+    expressionTag: 
+  - tag: freeze
+    motionTag: Script_freeze
+    expressionTag: 
+  - tag: breath_catch
+    motionTag: Script_breath_catch
+    expressionTag: 
+  - tag: pain_restraint
+    motionTag: Script_pain_restraint
+    expressionTag: 
+  - tag: embarrassed
+    motionTag: Script_embarrassed
+    expressionTag: 
+  - tag: wry_smile
+    motionTag: Script_wry_smile
+    expressionTag: 
+  - tag: tired_smile
+    motionTag: Script_tired_smile
+    expressionTag: 
+  - tag: hand_tremble
+    motionTag: Script_hand_tremble
+    expressionTag: 
+  - tag: tears_fall
+    motionTag: Script_tears_fall
+    expressionTag: 
+  - tag: recover_tears
+    motionTag: Script_recover_tears
+    expressionTag: 
+  - tag: inhale_aroma
+    motionTag: Script_inhale_aroma
+    expressionTag: 
+  - tag: bitter_taste
+    motionTag: Script_bitter_taste
+    expressionTag: 
+  - tag: look_back
+    motionTag: Script_look_back
+    expressionTag: 
+  - tag: guilt
+    motionTag: Script_guilt
+    expressionTag: 
+  - tag: cup_hold
+    motionTag: Script_cup_hold
+    expressionTag: 
+  - tag: cup_tremble
+    motionTag: Script_cup_tremble
+    expressionTag: 
+  - tag: focus_lost
+    motionTag: Script_focus_lost
+    expressionTag: 
+  - tag: focus_return
+    motionTag: Script_focus_return
+    expressionTag: 
+  idleTag: Idle
+  listenTag: Behavior_listen
+  pressureTag: Behavior_tense
+  resolveTag: Behavior_resolve
+  concernedTag: hurt
+  relievedTag: smile
+  neutralExpression: {fileID: 11400000, guid: 4c34af1fecc67774abcc8e40afbd469d, type: 2}
+  expressionHoldSeconds: 2
+  fallbackSprite: {fileID: 21300000, guid: 991bc53de6758124bbcdfe4e1aa5c483, type: 3}
+  businessPosition: {x: -0.08772996, y: -0.5060066, z: 0}
+  dialoguePosition: {x: -4.68773, y: -0.5060066, z: 0}
+  modelScale: {x: 4.3926287, y: 4.3926287, z: 4.3926287}
+  fallbackScaleRatio: 0.09765625
+  fallbackOriginOffset: {x: 0, y: 0, z: 0}

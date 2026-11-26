@@ -1,0 +1,189 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3caf9f6941cfdc4280dcc7ee0414d87, type: 3}
+  m_Name: ProductionAudioCueCatalog
+  m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.Audio.AudioCueCatalog
+  mixer: {fileID: 24100000, guid: fc3b98fdd24a95448aae5cda257847de, type: 2}
+  musicGroup: {fileID: -8772639054358493298, guid: fc3b98fdd24a95448aae5cda257847de, type: 2}
+  ambienceGroup: {fileID: -8544554762500783916, guid: fc3b98fdd24a95448aae5cda257847de, type: 2}
+  sfxGroup: {fileID: -6575405819035611069, guid: fc3b98fdd24a95448aae5cda257847de, type: 2}
+  voiceGroup: {fileID: -2261726448450427940, guid: fc3b98fdd24a95448aae5cda257847de, type: 2}
+  masterParameter: 
+  musicParameter: Music
+  ambienceParameter: LobbyMusic
+  sfxParameter: Sfx
+  voiceParameter: Voice
+  musicCrossfadeSeconds: 1.6
+  pauseBackgroundForMovies: 1
+  clips:
+  - id: music.warm
+    clip: {fileID: 8300000, guid: c31be4fae375fd24e8eb45d0c177f3e6, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.undertow
+    clip: {fileID: 8300000, guid: be538d4ec6f11114eb3a382dd72f14f5, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.backroom
+    clip: {fileID: 8300000, guid: 765a80ca1646c1f4a99ad0f082bf9537, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.memory
+    clip: {fileID: 8300000, guid: 6acf2f27c815a18469c44879d0fadb14, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.revelation
+    clip: {fileID: 8300000, guid: c9654910c5adfdf48bab06c98159b378, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.fire
+    clip: {fileID: 8300000, guid: e93bd0a2c66c1e541982544dcc3a8531, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.aftermath
+    clip: {fileID: 8300000, guid: 263e52db48e1ada46be9bb9f2a9a4205, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.aftermath-sheltered
+    clip: {fileID: 8300000, guid: ada4bca4aaf776e4698d85f74843fdd2, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.aftermath-fox
+    clip: {fileID: 8300000, guid: cbe29d5446205874e91dec74538d1d9d, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.aftermath-ashes
+    clip: {fileID: 8300000, guid: 6f989dd7c2e7c2343b2ab5024e359e39, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.cup-set
+    clip: {fileID: 8300000, guid: 51a45cc99170dda4586ca19ed8d17fb9, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.drawer
+    clip: {fileID: 8300000, guid: 6b71a4e8532a4254ea6a3495a711addf, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.paper
+    clip: {fileID: 8300000, guid: fec2e0782811a2646b0187fb3b25e81f, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.pour-water
+    clip: {fileID: 8300000, guid: 92d87348d9b9be2429e16a3ea18bbee5, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 1
+    minimumInterval: 0.09
+  - id: sfx.knock
+    clip: {fileID: 8300000, guid: d0c557e0b90f03c459bb40ba9171b9ec, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.pencil
+    clip: {fileID: 8300000, guid: d6a75e2ce675d2d4797b59cba44750fc, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: ambience.room
+    clip: {fileID: 8300000, guid: bddf375159206ae4c8f38027463214c3, type: 3}
+    gain: 0.7
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: ambience.rain
+    clip: {fileID: 8300000, guid: be496f860d2282a40805b07eb6d0f064, type: 3}
+    gain: 0.7
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: ambience.fire
+    clip: {fileID: 8300000, guid: 56cb095831f6f014fa4a861f99d16cbe, type: 3}
+    gain: 0.7
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.door-open
+    clip: {fileID: 8300000, guid: 3a2d02da406f2aa46ac406776408e21f, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.door-close
+    clip: {fileID: 8300000, guid: 6eced739ec6fb6d499a2bdfdb5c1a1ff, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.tea-leaf
+    clip: {fileID: 8300000, guid: e373ab8482170ab409d1f3ef16f04b66, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.lid
+    clip: {fileID: 8300000, guid: 0c499d69325033d41b171a9516337401, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.pour-out
+    clip: {fileID: 8300000, guid: 7df9f8cdff2641741a42ef1110208335, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 1
+    minimumInterval: 0.09
+  - id: sfx.phone
+    clip: {fileID: 8300000, guid: edb4f483bd567254ea766f94fd3c1f10, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.confirm
+    clip: {fileID: 8300000, guid: e26d600dfcb9f0c45b9315357d20e3a7, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: sfx.error
+    clip: {fileID: 8300000, guid: 4e42524b12d0556468abcf880ff30469, type: 3}
+    gain: 0.55
+    loop: 0
+    maximumVoices: 2
+    minimumInterval: 0.25

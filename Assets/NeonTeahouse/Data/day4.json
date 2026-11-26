@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "storyVersion": 2,
+  "saveSchemaVersion": 2,
+  "prologue": [],
+  "customer": {
+    "id": "sakiko",
+    "name": "丰川祥子",
+    "role": "前丹凤门权限调律师",
+    "portrait": "assets/character/sakiko.png",
+    "portraitAlt": "丰川祥子携带虎首权限器的全身立绘",
+    "initial": {
+      "trust": 8,
+      "stress": 88,
+      "nostalgia": 72
+    },
+    "moods": [
+      "她反复校正旧茶盏的角度，腰间虎首权限器锁得很紧。",
+      "她不再用被控制的事实遮盖自己清醒后的退缩。",
+      "她带走日志副本，仍会继续寻找没有归档的证据。"
+    ]
+  },
+  "title": "第四夜 · 复城诏书之外",
+  "subtitle": "收复一座城，不等于归还每个人失去的一切。",
+  "location": "龙首原大明宫—丹凤门未来权限节点 / 长安南郊香积寺历史对照",
+  "clock": "OPEN 22:30",
+  "description": "丰川祥子带来 757 年收复长安的展陈抄件、丹凤门未来权限日志，以及千早爱音留下的旧茶盏。",
+  "art": {
+    "background": "assets/background/day4-danfeng-memory.png",
+    "backgroundAlt": "雨夜丹凤门未来权限节点记忆场景",
+    "evidence": "assets/evidence/day4-evidence.png",
+    "evidenceAlt": "权限日志、旧茶盏与虎首权限器物证组",
+    "journal": "assets/journal/day4.png",
+    "journalAlt": "第四夜复城诏书之外手账页",
+    "transition": "assets/transition/day4.png",
+    "transitionAlt": "第四夜丹凤门章节画面"
+  },
+  "historicalAnchor": {
+    "title": "香积寺附近战斗、收复长安与大明宫丹凤门",
+    "facts": [
+      "大明宫位于长安东北龙首原，丹凤门是其正南门。",
+      "757 年，唐军与回纥军在长安南郊香积寺附近击败叛军，随后收复长安。",
+      "古代朱雀大街通向皇城朱雀门，并不通向丹凤门。"
+    ],
+    "boundary": "香积寺战斗不发生在丹凤门；古代朱雀大街不通丹凤门，常辉“朱雀权限轴”是后世覆盖网络；权限日志、茶盏信件与伏击均为未来虚构。"
+  },
+  "introLines": [
+    {
+      "speaker": "旁白",
+      "text": "757 年收复长安前的关键战斗发生在城南香积寺附近，不在丹凤门。大明宫位于东北龙首原，拥有自己的宫城轴线。"
+    },
+    {
+      "speaker": "丰川祥子",
+      "text": "古代朱雀大街通向皇城朱雀门。常辉后来把全城身份网络命名为“朱雀权限轴”，再接入大明宫中枢。那是后世覆盖，不是古城原貌。"
+    },
+    {
+      "speaker": "旁白",
+      "text": "她把三件东西摆上桌：复城展陈抄件、丹凤门未来权限日志、千早爱音留下的旧茶盏。"
+    },
+    {
+      "speaker": "丰川祥子",
+      "text": "门不是我主动打开的。门打开以后，我却醒着站在那里。这两件事都是真的。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "我不会只凭你的话决定哪一件是真的。"
+    }
+  ],
+  "clue": "控制与清醒后的退缩都留下证据；先把事实、责任和原谅分开。",
+  "observation": {
+    "clue": "权限指令早于自主神经反馈；恢复意识后，她仍有三到四秒行动窗口。",
+    "text": "历史展陈只记录都城重新进入唐军控制，不记录每个居民失去的人。丹凤门日志证明身份遭后门调用；护卫记忆也证明丰川祥子清醒后低头退缩。",
+    "interpretation": "控制是真的，不作为也是真的。查明事实、判断责任与情感原谅必须分开。",
+    "facts": [
+      "fact_sakiko_controlled",
+      "fact_sakiko_failed_to_act",
+      "fact_recovery_not_restoration"
+    ],
+    "stressDelta": -1,
+    "nostalgiaDelta": 14
+  },
+  "conversation": {
+    "prompt": "你要以什么顺序面对控制痕迹与她清醒后的退缩？",
+    "previewLines": [
+      {
+        "speaker": "椎名立希",
+        "text": "一份日志不能洗清你，一段记忆也不能解释芯片。"
+      },
+      {
+        "speaker": "丰川祥子",
+        "text": "请核对日志、护卫诊断和我的口述。它们会证明我被控制，也会证明我醒来后没有反抗。"
+      },
+      {
+        "speaker": "丰川祥子",
+        "text": "你可以停止误判事实，仍然不原谅我。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "triangulate_evidence",
+        "label": "核对日志、护卫诊断和你的口述",
+        "response": "丰川祥子：三方互证不会让我无罪，只会让责任落在真正发生过的地方。",
+        "understandingGain": 3,
+        "facts": [
+          "fact_sakiko_truth_triangulated"
+        ],
+        "flags": {
+          "sakiko_evidence_stance": "triangulate"
+        }
+      },
+      {
+        "id": "harm_before_control",
+        "label": "先承认我看见的退缩，再核对控制痕迹",
+        "response": "丰川祥子：可以。先相信伤害已经发生，再确认伤害如何开始。",
+        "understandingGain": 2,
+        "facts": [
+          "fact_sakiko_truth_triangulated"
+        ],
+        "flags": {
+          "sakiko_evidence_stance": "harm_first"
+        }
+      }
+    ],
+    "postTeaPrompt": "事实已经查到这里。关系要停在哪里？",
+    "postTeaChoices": [
+      {
+        "id": "not_yet_forgiven",
+        "label": "承认事实，暂时不原谅",
+        "response": "丰川祥子：好。证据仍属于你，原谅不必成为今天必须完成的手续。",
+        "flags": {
+          "sakiko_stance": "not_yet"
+        },
+        "understandingGain": 0,
+        "facts": []
+      },
+      {
+        "id": "try_to_forgive",
+        "label": "愿意尝试原谅，但你仍要继续取证",
+        "response": "丰川祥子：我会继续。原谅不能替代行动，也不能撤销我当时没有抬头。",
+        "flags": {
+          "sakiko_stance": "trying"
+        },
+        "understandingGain": 0,
+        "facts": []
+      }
+    ]
+  },
+  "teaProfile": {
+    "preferredRecipe": "osmanthus_oolong",
+    "ideal": {
+      "base": "oolong",
+      "addon": "osmanthus",
+      "temperature": [
+        78,
+        86
+      ],
+      "steep": [
+        55,
+        75
+      ]
+    },
+    "targetAttributes": {
+      "balance": 45,
+      "warm": 40,
+      "memory": 45,
+      "bitter": 10
+    },
+    "grading": {
+      "cRules": [
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "sweet",
+              "value": 30
+            }
+          ],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "bitter",
+              "value": 28
+            }
+          ],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "focus",
+              "value": 60
+            }
+          ],
+          "maxAttributes": []
+        }
+      ],
+      "bRules": [
+        {
+          "bases": [
+            "white"
+          ],
+          "addons": [
+            "osmanthus"
+          ],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [],
+          "maxAttributes": []
+        },
+        {
+          "bases": [
+            "oolong"
+          ],
+          "addons": [
+            "osmanthus",
+            "aged_peel"
+          ],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "balance",
+              "value": 30
+            },
+            {
+              "id": "memory",
+              "value": 20
+            }
+          ],
+          "maxAttributes": [
+            {
+              "id": "sweet",
+              "value": 29
+            },
+            {
+              "id": "bitter",
+              "value": 27
+            },
+            {
+              "id": "focus",
+              "value": 59
+            }
+          ]
+        }
+      ]
+    },
+    "hint": "旧香必须容纳新的判断。不要用甜味洗白，也不要让苦味压过证据。",
+    "feedbackVariants": [
+      {
+        "when": {
+          "flag": "sakiko_evidence_stance",
+          "equals": "triangulate"
+        },
+        "speaker": "证据顺序",
+        "text": "日志、诊断和口述被并列互证：先确认控制发生，再确认丰川祥子恢复意识后的退缩。"
+      },
+      {
+        "when": {
+          "flag": "sakiko_evidence_stance",
+          "equals": "harm_first"
+        },
+        "speaker": "证据顺序",
+        "text": "先记录身体记忆造成的伤害，再附上日志解释控制来源；修正误判不抹去已经发生的伤害。"
+      }
+    ],
+    "gradeFeedback": {
+      "A": {
+        "title": "旧香容纳了新的判断",
+        "text": "{{base}}与{{addon}}让三方证据终于落在同一张桌上。椎名立希清晰看见千早爱音在大明宫中枢被推入数据空间裂隙，也看见丰川祥子恢复意识后低头不动。",
+        "quote": "“控制是真的。我的退缩也是真的。”",
+        "memoryGain": 30,
+        "understandingGain": 2,
+        "facts": [
+          "fact_anon_fell_into_rift",
+          "fact_rikki_is_lamp_bearer"
+        ]
+      },
+      "B": {
+        "title": "门打开了，原因仍需归档",
+        "text": "茶香让控制与不作为的证据彼此对齐。裂隙画面只剩声音和一只伸出的手，但椎名立希确认千早爱音被带入大明宫中枢。",
+        "quote": "“停止误判，不等于恢复信任。”",
+        "memoryGain": 22,
+        "understandingGain": 1,
+        "facts": [
+          "fact_anon_fell_into_rift",
+          "fact_rikki_is_lamp_bearer"
+        ]
+      },
+      "C": {
+        "title": "苦味压过了画面",
+        "text": "茶味太尖锐，椎名立希无法完整观看伏击，却仍由日志确认芯片控制，也由自己的记忆确认丰川祥子清醒后的退缩。",
+        "quote": "“我不知道她是否还在。我只知道门确实在那一夜打开。”",
+        "memoryGain": 14,
+        "understandingGain": 0,
+        "facts": [
+          "fact_anon_fell_into_rift",
+          "fact_rikki_is_lamp_bearer"
+        ]
+      }
+    }
+  },
+  "departureLines": [
+    {
+      "speaker": "丰川祥子",
+      "text": "我会继续复制权限日志，寻找没有归档的歌谣。你是否接过旧灯，由你决定。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "千早爱音的信不能证明她还活着，也不能替我选择明天。"
+    }
+  ],
+  "backroom": {
+    "journalPrompt": "一座城可以被收复。一个人失去的记忆、爱与选择，要怎样才算归还？",
+    "recapTitle": "复城诏书之外",
+    "recap": "香积寺附近的胜利与丹凤门未来伏击被分开归档；证据确认丰川祥子遭控制又在清醒后退缩，千早爱音坠入裂隙。",
+    "clue": "复城记录、丹凤门日志、没有抬起的眼睛，以及“令百花重新绽放之人”的托付。",
+    "unlockedRecipe": "osmanthus_oolong",
+    "recipeNote": "未来茶饮，并非唐代茶法复原。"
+  },
+  "supportingBeatLines": [
+    {
+      "when": {
+        "flag": "day1_preservation",
+        "equals": "variants"
+      },
+      "speaker": "长崎素世",
+      "text": "我把展陈、权限日志和口述分层并置，不再把差异标成偏差。"
+    },
+    {
+      "when": {
+        "flag": "day1_preservation",
+        "equals": "consent"
+      },
+      "speaker": "长崎素世",
+      "text": "我为每份证据标了提供者与允许的使用边界，再决定它们能否并置。"
+    },
+    {
+      "speaker": "长崎素世",
+      "text": "不是手替我记得。今天是我想把第二只杯子放在这里。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "那就让它留在你选择的位置。"
+    }
+  ],
+  "postConversationLines": [
+    {
+      "when": {
+        "flag": "sakiko_evidence_stance",
+        "equals": "triangulate"
+      },
+      "speaker": "丰川祥子",
+      "text": "三方证据互相校验：门由我的身份打开，却不是由我的自主意识下令。醒来后的退缩仍然属于我。"
+    },
+    {
+      "when": {
+        "flag": "sakiko_evidence_stance",
+        "equals": "harm_first"
+      },
+      "speaker": "丰川祥子",
+      "text": "先承认伤害已经发生，再核对控制如何开始。这个顺序不会抹去证据，也不会要求你原谅。"
+    }
+  ],
+  "departureVariants": [
+    {
+      "when": {
+        "flag": "letter_status",
+        "equals": "kept"
+      },
+      "lines": [
+        {
+          "speaker": "丰川祥子",
+          "text": "我看见离线保管格了。未送达的信仍由收件人决定何时打开，我不会触碰。"
+        }
+      ]
+    },
+    {
+      "when": {
+        "flag": "letter_status",
+        "equals": "waiting"
+      },
+      "lines": [
+        {
+          "speaker": "丰川祥子",
+          "text": "我替绘里补写一张可撤回暂存签。信仍在灯下等待，所有权没有改变。"
+        }
+      ]
+    },
+    {
+      "when": {
+        "flag": "sakiko_stance",
+        "equals": "not_yet"
+      },
+      "lines": [
+        {
+          "speaker": "椎名立希",
+          "text": "我承认你被控制，也承认你醒来后退缩。今天我还不能原谅。"
+        },
+        {
+          "speaker": "丰川祥子",
+          "text": "我接受。证据会留下，我也会继续取证；原谅不是你必须完成的手续。"
+        }
+      ]
+    },
+    {
+      "when": {
+        "flag": "sakiko_stance",
+        "equals": "trying"
+      },
+      "lines": [
+        {
+          "speaker": "椎名立希",
+          "text": "我愿意尝试原谅，但这不会撤销你当时没有抬头，也不能替代行动。"
+        },
+        {
+          "speaker": "丰川祥子",
+          "text": "我会继续寻找权限证据和散落的歌谣，不把你的尝试当作赦免。"
+        }
+      ]
+    }
+  ],
+  "identityRevealLines": [
+    {
+      "speaker": "丰川祥子",
+      "text": "信里说，要把旧灯交给“令百花重新于长安绽放之人”。我找了数年，以为那会是另一个人。"
+    },
+    {
+      "speaker": "丰川祥子",
+      "text": "现在我明白，它指的是仍会在黑暗里问别人要不要一起活下去的椎名立希。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "这不是命令，也不能证明千早爱音仍然活着。是否接过旧灯，只能由现在的我决定。"
+    }
+  ],
+  "gate": {
+    "title": "第四日：复城诏书之外",
+    "description": "一份公共复城记录、一次私人伏击和一封无法证明失踪者生死的信，在旧灯下相遇。",
+    "next": "互证权限日志、护卫诊断与丰川祥子的口述，随后由椎名立希决定如何面对旧灯"
+  }
+}

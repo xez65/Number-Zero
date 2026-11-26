@@ -1,0 +1,532 @@
+{
+  "Version": 3,
+  "Meta": {
+    "PhysicsSettingCount": 6,
+    "TotalInputCount": 19,
+    "TotalOutputCount": 6,
+    "TotalVertexCount": 12,
+    "VertexCount": 12,
+    "EffectiveForces": {
+      "Gravity": {
+        "X": 0.0,
+        "Y": -1.0
+      },
+      "Wind": {
+        "X": 0.0,
+        "Y": 0.0
+      }
+    },
+    "Fps": 30,
+    "PhysicsDictionary": [
+      {
+        "Id": "PhysicsSetting1",
+        "Name": "clothes_a"
+      },
+      {
+        "Id": "PhysicsSetting2",
+        "Name": "clothes_b"
+      },
+      {
+        "Id": "PhysicsSetting3",
+        "Name": "clothes_c"
+      },
+      {
+        "Id": "PhysicsSetting4",
+        "Name": "clothes_d"
+      },
+      {
+        "Id": "PhysicsSetting5",
+        "Name": "clothes_e"
+      },
+      {
+        "Id": "PhysicsSetting6",
+        "Name": "clothes_f"
+      }
+    ]
+  },
+  "PhysicsSettings": [
+    {
+      "Id": "PhysicsSetting1",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_Z"
+          },
+          "Weight": 50.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_X"
+          },
+          "Weight": 50.0,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_ANGLE_Z"
+          },
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_ANGLE_X"
+          },
+          "Weight": 100.0,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "PARAM_CLOTHES_A"
+          },
+          "VertexIndex": 1,
+          "Scale": 1.145916,
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0
+          },
+          "Mobility": 1.0,
+          "Delay": 1.0,
+          "Acceleration": 1.0,
+          "Radius": 0.0
+        },
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 20.663265
+          },
+          "Mobility": 0.901852,
+          "Delay": 1.0,
+          "Acceleration": 1.5,
+          "Radius": 20.663265
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13.77551,
+          "Default": 0.0,
+          "Maximum": 13.77551
+        },
+        "Angle": {
+          "Minimum": -10.0,
+          "Default": 0.0,
+          "Maximum": 10.0
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSetting2",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_Z"
+          },
+          "Weight": 50.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_X"
+          },
+          "Weight": 50.0,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_ANGLE_Z"
+          },
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_ANGLE_X"
+          },
+          "Weight": 100.0,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "PARAM_CLOTHES_B"
+          },
+          "VertexIndex": 1,
+          "Scale": 0.859437,
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0
+          },
+          "Mobility": 1.0,
+          "Delay": 1.0,
+          "Acceleration": 1.0,
+          "Radius": 0.0
+        },
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 22.040816
+          },
+          "Mobility": 0.907407,
+          "Delay": 1.0,
+          "Acceleration": 1.5,
+          "Radius": 22.040816
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13.77551,
+          "Default": 0.0,
+          "Maximum": 13.77551
+        },
+        "Angle": {
+          "Minimum": -10.0,
+          "Default": 0.0,
+          "Maximum": 10.0
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSetting3",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_Z"
+          },
+          "Weight": 50.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_X"
+          },
+          "Weight": 50.0,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_ANGLE_Z"
+          },
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_ANGLE_X"
+          },
+          "Weight": 100.0,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "PARAM_CLOTHES_C"
+          },
+          "VertexIndex": 1,
+          "Scale": 1.145916,
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0
+          },
+          "Mobility": 1.0,
+          "Delay": 1.0,
+          "Acceleration": 1.0,
+          "Radius": 0.0
+        },
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 19.285714
+          },
+          "Mobility": 0.913725,
+          "Delay": 1.0,
+          "Acceleration": 1.5,
+          "Radius": 19.285714
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -13.77551,
+          "Default": 0.0,
+          "Maximum": 13.77551
+        },
+        "Angle": {
+          "Minimum": -16.0,
+          "Default": 0.0,
+          "Maximum": 16.0
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSetting4",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_Z"
+          },
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_Y"
+          },
+          "Weight": 100.0,
+          "Type": "X",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_X"
+          },
+          "Weight": 100.0,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "PARAM_CLOTHES_D"
+          },
+          "VertexIndex": 1,
+          "Scale": 2.864789,
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0
+          },
+          "Mobility": 1.0,
+          "Delay": 1.0,
+          "Acceleration": 1.0,
+          "Radius": 0.0
+        },
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 27.55102
+          },
+          "Mobility": 0.937778,
+          "Delay": 1.0,
+          "Acceleration": 1.5,
+          "Radius": 27.55102
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -4.591837,
+          "Default": 0.0,
+          "Maximum": 4.591837
+        },
+        "Angle": {
+          "Minimum": -8.0,
+          "Default": 0.0,
+          "Maximum": 8.0
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSetting5",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_Z"
+          },
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_X"
+          },
+          "Weight": 100.0,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "PARAM_CLOTHES_E"
+          },
+          "VertexIndex": 1,
+          "Scale": 2.463719,
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0
+          },
+          "Mobility": 1.0,
+          "Delay": 1.0,
+          "Acceleration": 1.0,
+          "Radius": 0.0
+        },
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 30.306122
+          },
+          "Mobility": 0.910256,
+          "Delay": 1.0,
+          "Acceleration": 1.5,
+          "Radius": 30.306122
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -6.887755,
+          "Default": 0.0,
+          "Maximum": 6.887755
+        },
+        "Angle": {
+          "Minimum": -8.0,
+          "Default": 0.0,
+          "Maximum": 8.0
+        }
+      }
+    },
+    {
+      "Id": "PhysicsSetting6",
+      "Input": [
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_Z"
+          },
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        },
+        {
+          "Source": {
+            "Target": "Parameter",
+            "Id": "PARAM_BODY_ANGLE_X"
+          },
+          "Weight": 100.0,
+          "Type": "X",
+          "Reflect": true
+        }
+      ],
+      "Output": [
+        {
+          "Destination": {
+            "Target": "Parameter",
+            "Id": "PARAM_CLOTHES_F"
+          },
+          "VertexIndex": 1,
+          "Scale": 2.864789,
+          "Weight": 100.0,
+          "Type": "Angle",
+          "Reflect": true
+        }
+      ],
+      "Vertices": [
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0
+          },
+          "Mobility": 1.0,
+          "Delay": 1.0,
+          "Acceleration": 1.0,
+          "Radius": 0.0
+        },
+        {
+          "Position": {
+            "X": 0.0,
+            "Y": 35.816327
+          },
+          "Mobility": 0.901852,
+          "Delay": 1.0,
+          "Acceleration": 1.5,
+          "Radius": 35.816327
+        }
+      ],
+      "Normalization": {
+        "Position": {
+          "Minimum": -6.887755,
+          "Default": 0.0,
+          "Maximum": 6.887755
+        },
+        "Angle": {
+          "Minimum": -8.0,
+          "Default": 0.0,
+          "Maximum": 8.0
+        }
+      }
+    }
+  ]
+}

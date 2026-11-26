@@ -1,0 +1,474 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamFanPose",
+			"GroupId": "",
+			"Name": "手抬到嘴边"
+		},
+		{
+			"Id": "ParamFan",
+			"GroupId": "",
+			"Name": "烫口扇风"
+		},
+		{
+			"Id": "ParamEyeHighlight",
+			"GroupId": "",
+			"Name": "眼睛高光"
+		},
+		{
+			"Id": "ParamTongue",
+			"GroupId": "",
+			"Name": "烫口小舌"
+		},
+		{
+			"Id": "ParamEmbarrassedBlush",
+			"GroupId": "",
+			"Name": "羞涩面颊泛红"
+		},
+		{
+			"Id": "ParamTearFallR",
+			"GroupId": "",
+			"Name": "落泪进度_R"
+		},
+		{
+			"Id": "ParamTearFallL",
+			"GroupId": "",
+			"Name": "落泪进度_L"
+		},
+		{
+			"Id": "ParamCupSway",
+			"GroupId": "",
+			"Name": "持杯轻颤"
+		},
+		{
+			"Id": "ParamCupLift",
+			"GroupId": "",
+			"Name": "持杯轻抬"
+		},
+		{
+			"Id": "ParamCupPose",
+			"GroupId": "",
+			"Name": "双手持杯姿势"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "独立眉角_R"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "独立眉角_L"
+		},
+		{
+			"Id": "ParamArmGestureR",
+			"GroupId": "",
+			"Name": "对白手臂轻摆_R"
+		},
+		{
+			"Id": "ParamArmGestureL",
+			"GroupId": "",
+			"Name": "对白手臂轻摆_L"
+		},
+		{
+			"Id": "ParamCornerTearSway",
+			"GroupId": "",
+			"Name": "眼角泪珠轻晃"
+		},
+		{
+			"Id": "ParamCornerTear",
+			"GroupId": "",
+			"Name": "眼角挂泪"
+		},
+		{
+			"Id": "ParamTearShimmer",
+			"GroupId": "",
+			"Name": "泪光闪动"
+		},
+		{
+			"Id": "ParamLipPress",
+			"GroupId": "",
+			"Name": "抿唇与说话停顿"
+		},
+		{
+			"Id": "ParamEmotionHurt",
+			"GroupId": "",
+			"Name": "委屈"
+		},
+		{
+			"Id": "ParamEmotionTension",
+			"GroupId": "",
+			"Name": "克制的余怒"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "ParamGroupFace",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "ParamGroupFace",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "ParamGroupFace",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "ParamGroupEyes",
+			"Name": "左眼开合"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "ParamGroupEyes",
+			"Name": "右眼开合"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "ParamGroupEyes",
+			"Name": "眼球 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "ParamGroupEyes",
+			"Name": "眼球 Y"
+		},
+		{
+			"Id": "ParamEyeBallForm",
+			"GroupId": "ParamGroupEyes",
+			"Name": "果冻眼"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "ParamGroupBrows",
+			"Name": "左眉 Y"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "ParamGroupBrows",
+			"Name": "右眉 Y"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "ParamGroupMouth",
+			"Name": "嘴型"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "ParamGroupMouth",
+			"Name": "嘴巴开合"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "ParamGroupBody",
+			"Name": "身体角度 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "ParamGroupBody",
+			"Name": "身体角度 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "ParamGroupBody",
+			"Name": "身体角度 Z"
+		},
+		{
+			"Id": "ParamBodyLean",
+			"GroupId": "ParamGroupBody",
+			"Name": "身体前后倾"
+		},
+		{
+			"Id": "ParamProportion",
+			"GroupId": "ParamGroupBody",
+			"Name": "大小变（头身比）"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "ParamGroupBody",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "ParamGroupPhysics",
+			"Name": "前发摆动"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "ParamGroupPhysics",
+			"Name": "后发摆动"
+		},
+		{
+			"Id": "ParamEyeMoisture",
+			"GroupId": "ParamGroupCustom",
+			"Name": "ParamEyeMoisture"
+		},
+		{
+			"Id": "ParamEyeRedness",
+			"GroupId": "ParamGroupCustom",
+			"Name": "ParamEyeRedness"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroupFace",
+			"GroupId": "",
+			"Name": "面部"
+		},
+		{
+			"Id": "ParamGroupEyes",
+			"GroupId": "",
+			"Name": "眼睛"
+		},
+		{
+			"Id": "ParamGroupBrows",
+			"GroupId": "",
+			"Name": "眉毛"
+		},
+		{
+			"Id": "ParamGroupMouth",
+			"GroupId": "",
+			"Name": "嘴巴"
+		},
+		{
+			"Id": "ParamGroupBody",
+			"GroupId": "",
+			"Name": "身体"
+		},
+		{
+			"Id": "ParamGroupPhysics",
+			"GroupId": "",
+			"Name": "物理"
+		},
+		{
+			"Id": "ParamGroupCustom",
+			"GroupId": "",
+			"Name": "自定义参数"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "PartHead",
+			"Name": "头部"
+		},
+		{
+			"Id": "PartHairBack",
+			"Name": "后发"
+		},
+		{
+			"Id": "PartFace",
+			"Name": "面部"
+		},
+		{
+			"Id": "PartHairFront",
+			"Name": "前发"
+		},
+		{
+			"Id": "PartHeadAccessories",
+			"Name": "头部附件"
+		},
+		{
+			"Id": "PartExtra",
+			"Name": "附加物"
+		},
+		{
+			"Id": "PartBody",
+			"Name": "身体"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"ParamAngleX",
+			"ParamAngleY"
+		],
+		[
+			"ParamBodyAngleX",
+			"ParamBodyAngleY"
+		],
+		[
+			"ParamEyeBallX",
+			"ParamEyeBallY"
+		]
+	],
+	"Drawables": [
+		{
+			"Id": "ArtMeshFaceDetail",
+			"Name": "moist lower eyelid"
+		},
+		{
+			"Id": "ArtMeshFaceDetail2",
+			"Name": "eye corner redness"
+		},
+		{
+			"Id": "ArtMeshEyeCloseL",
+			"Name": "eye close L"
+		},
+		{
+			"Id": "ArtMeshEyeCloseR",
+			"Name": "eye close R"
+		},
+		{
+			"Id": "ArtMeshHeadwear",
+			"Name": "headwear"
+		},
+		{
+			"Id": "ArtMeshFrontHair",
+			"Name": "front hair"
+		},
+		{
+			"Id": "ArtMeshHeadwear2",
+			"Name": "headwear"
+		},
+		{
+			"Id": "ArtMeshEyebrowL",
+			"Name": "eyebrow L"
+		},
+		{
+			"Id": "ArtMeshEyebrowR",
+			"Name": "eyebrow R"
+		},
+		{
+			"Id": "ArtMeshEyelashL",
+			"Name": "eyelash L"
+		},
+		{
+			"Id": "ArtMeshEyelashR",
+			"Name": "eyelash R"
+		},
+		{
+			"Id": "ArtMeshIridesL",
+			"Name": "irides L"
+		},
+		{
+			"Id": "ArtMeshIridesR",
+			"Name": "irides R"
+		},
+		{
+			"Id": "ArtMeshEyewhiteL",
+			"Name": "eyewhite L"
+		},
+		{
+			"Id": "ArtMeshEyewhiteR",
+			"Name": "eyewhite R"
+		},
+		{
+			"Id": "ArtMeshMouthOpen",
+			"Name": "mouth open"
+		},
+		{
+			"Id": "ArtMeshMouthClose",
+			"Name": "mouth"
+		},
+		{
+			"Id": "ArtMeshFace",
+			"Name": "face"
+		},
+		{
+			"Id": "ArtMeshNeckwear",
+			"Name": "collar"
+		},
+		{
+			"Id": "ArtMeshEarsL",
+			"Name": "ears L"
+		},
+		{
+			"Id": "ArtMeshEarsR",
+			"Name": "ears R"
+		},
+		{
+			"Id": "ArtMeshTopwear",
+			"Name": "topwear"
+		},
+		{
+			"Id": "ArtMeshNeck",
+			"Name": "neck"
+		},
+		{
+			"Id": "ArtMeshHandwearL",
+			"Name": "handwear L"
+		},
+		{
+			"Id": "ArtMeshHandwearR",
+			"Name": "handwear R"
+		},
+		{
+			"Id": "ArtMeshLegwearL",
+			"Name": "legwear L"
+		},
+		{
+			"Id": "ArtMeshLegwearR",
+			"Name": "legwear R"
+		},
+		{
+			"Id": "ArtMeshBackHair",
+			"Name": "back hair"
+		},
+		{
+			"Id": "ArtMeshFootwearL",
+			"Name": "footwear L"
+		},
+		{
+			"Id": "ArtMeshFootwearR",
+			"Name": "footwear R"
+		},
+		{
+			"Id": "ArtMeshImage",
+			"Name": "眼瞳泪光_R"
+		},
+		{
+			"Id": "ArtMeshImage_2",
+			"Name": "眼角挂泪_R_body"
+		},
+		{
+			"Id": "ArtMeshImage_3",
+			"Name": "眼角挂泪_R_glint"
+		},
+		{
+			"Id": "ArtMeshImage_4",
+			"Name": "眼瞳泪光_L"
+		},
+		{
+			"Id": "ArtMeshImage_5",
+			"Name": "眼角挂泪_L_body"
+		},
+		{
+			"Id": "ArtMeshImage_6",
+			"Name": "眼角挂泪_L_glint"
+		},
+		{
+			"Id": "ArtMeshImage_7",
+			"Name": "剧情_双手持杯"
+		},
+		{
+			"Id": "ArtMeshImage_8",
+			"Name": "剧情_羞涩面颊泛红"
+		},
+		{
+			"Id": "ArtMeshImage_9",
+			"Name": "剧情_烫口小舌"
+		},
+		{
+			"Id": "ArtMeshImage_10",
+			"Name": "剧情_眼睛高光_R"
+		},
+		{
+			"Id": "ArtMeshImage_11",
+			"Name": "剧情_眼睛高光_L"
+		},
+		{
+			"Id": "ArtMeshImage_12",
+			"Name": "失焦无高光虹膜_R"
+		},
+		{
+			"Id": "ArtMeshImage_13",
+			"Name": "失焦无高光虹膜_L"
+		},
+		{
+			"Id": "ArtMeshImage_14",
+			"Name": "烫口_嘴边扇风完整单臂"
+		}
+	]
+}

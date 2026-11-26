@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "day": 3,
+  "cues": [
+    { "lineKey": "3.supportingBeat.0", "expressionTag": "smile" },
+    { "lineKey": "3.supportingBeat.1", "expressionTag": "sad" },
+    { "lineKey": "3.intro.2", "expressionTag": "sad" },
+    { "lineKey": "3.intro.4", "gestureTag": "Behavior_listen" },
+    { "lineKey": "3.postConversation.0", "gestureTag": "Behavior_listen" },
+    { "lineKey": "3.postConversation.1", "gestureTag": "Behavior_listen" },
+    { "lineKey": "3.departure.1", "expressionTag": "sad" }
+  ]
+}

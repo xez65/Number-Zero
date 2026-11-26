@@ -1,0 +1,1466 @@
+{
+  "homepages": [],
+  "source_base_path": "/Users/miki/Documents/SquidBeat/SB_Unity/Packages/MacacaViewSystem/.docfx_project",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.BreakPointViewElementTransform.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.BreakPointViewElementTransform.html",
+          "hash": "hNO3LslusPC01AVSZKOEAw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ComponentTreeView._OnItemClick.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ComponentTreeView._OnItemClick.html",
+          "hash": "gwu5rkcFOc1Jg2g2sjxISg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ComponentTreeView.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ComponentTreeView.html",
+          "hash": "mh1EzC7ZIwadv01MQuDLHQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.FullPageChanger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.FullPageChanger.html",
+          "hash": "kBjQBV136O3NDwyfXTFwKQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.FullPageChangerExtension.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.FullPageChangerExtension.html",
+          "hash": "GhBi4vA6whpdqPrea0IPBA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.IViewController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.IViewController.html",
+          "hash": "TNNp3Wz1clS4L8Qo/G+xvQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.IViewElementInjectable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.IViewElementInjectable.html",
+          "hash": "j7nFrgzs0vsGD3ebwNOoXw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.IViewElementLifeCycle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.IViewElementLifeCycle.html",
+          "hash": "rMd5icNBuRwGrUiPOZDVoA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.LayoutDropdownWindow.LayoutMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.LayoutDropdownWindow.LayoutMode.html",
+          "hash": "7w5EnnZSHIaY0MIMcVMGuQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.LayoutDropdownWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.LayoutDropdownWindow.html",
+          "hash": "i5d6VM3rRXJzkqCzGiKLjQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.MicroCoroutine.Coroutine.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.MicroCoroutine.Coroutine.html",
+          "hash": "Jw7QhHDjENAhkPZz0swuMQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.MicroCoroutine.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.MicroCoroutine.html",
+          "hash": "TmJ2lrQMhm691DbO2uYvVA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.NestedViewElement.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.NestedViewElement.html",
+          "hash": "gWSpPNQTFESxZq3GWYJrhA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.NestedViewElementEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.NestedViewElementEditor.html",
+          "hash": "Ts7sj2JIPdOQLT6fpwQL6g=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.OverlayPageChanger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.OverlayPageChanger.html",
+          "hash": "roEZYfkWnZ3ubzBFaRooww=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.OverlayPageChangerExtension.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.OverlayPageChangerExtension.html",
+          "hash": "slp84lrRE+uqTmVAvjpBRA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.OverridePropertyDrawer.OverridePopup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.OverridePropertyDrawer.OverridePopup.html",
+          "hash": "U/GcKpwaStTm36hE4MUKhQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.OverridePropertyDrawer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.OverridePropertyDrawer.html",
+          "hash": "kGLz/f0E8bovueJuV9vm+Q=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.PageChanger.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.PageChanger.html",
+          "hash": "rCfe+C48bHWU3zly/Fes+w=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.PageChangerExtension.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.PageChangerExtension.html",
+          "hash": "BZL8KWiJmZaQc7nPL/r44A=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.PropertyOverride.S_Type.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.PropertyOverride.S_Type.html",
+          "hash": "1zG3PbZIWe5dM1rbMDHxzg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.PropertyOverride.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.PropertyOverride.html",
+          "hash": "zLY+9kCWUNPlVI2O6lbrcQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.QueueExtension.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.QueueExtension.html",
+          "hash": "9mXIK7BHh8lHNMTv/RqJXw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ReadOnlyAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ReadOnlyAttribute.html",
+          "hash": "DatFPhLHKB0II+cPzrwyGA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.SafePadding.EdgeEvaluationMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.SafePadding.EdgeEvaluationMode.html",
+          "hash": "pETEgMDqwrFfJ+GPgsFB8g=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.SafePadding.PerEdgeValues.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.SafePadding.PerEdgeValues.html",
+          "hash": "8eDaP6OxnQuL4dLiWHa7XQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.SafePadding.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.SafePadding.html",
+          "hash": "9FOeRi9VL8TaGj8dCIdO7Q=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VS_EditorUtility.ViewPageItemDetailPopup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VS_EditorUtility.ViewPageItemDetailPopup.html",
+          "hash": "twEqCv7fzxE/dTJRX1OIvA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VS_EditorUtility.ViewPageItemsBreakPointPopup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VS_EditorUtility.ViewPageItemsBreakPointPopup.html",
+          "hash": "Hogf/o5vIK93l8zIz0CtOg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VS_EditorUtility.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VS_EditorUtility.html",
+          "hash": "hWZyhCX0xFFaqcvRySzScw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VectorConvert.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VectorConvert.html",
+          "hash": "8+Z/NluIVdsFTgjg8Og2fg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.View.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.View.html",
+          "hash": "JmsmJofbUXS3DClhsd+0NA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewController.html",
+          "hash": "NaTJiFW45sl3/841PXGHwA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewControllerBase.ViewPageEventArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewControllerBase.ViewPageEventArgs.html",
+          "hash": "/PrfTdBqzsIoUO+DQaSBWA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewControllerBase.ViewPageTrisitionEventArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewControllerBase.ViewPageTrisitionEventArgs.html",
+          "hash": "xwzQaHnvbZ1nmcJrcCwwOQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewControllerBase.ViewStateEventArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewControllerBase.ViewStateEventArgs.html",
+          "hash": "9gSPzr5Ap2H78kekFQuV8g=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewControllerBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewControllerBase.html",
+          "hash": "Rm64X7FCunUXckrMB45Vxw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewControllerEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewControllerEditor.html",
+          "hash": "YyoZ6J33VxL/wvzvGY+CvA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElemenOverride.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElemenOverride.html",
+          "hash": "uPymZfCTcQMCHVXEOw8f0Q=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElement.AnimatorTransitionType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElement.AnimatorTransitionType.html",
+          "hash": "qLpCTTyOC2cyXDguqLnydA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElement.RectTransformFlag.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElement.RectTransformFlag.html",
+          "hash": "BUfA9EGZa5dmXFJn8Suv9w=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElement.TransitionType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElement.TransitionType.html",
+          "hash": "R4QnTHqJnLOwPqd4W8lZvA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElement.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElement.html",
+          "hash": "PFj0D6aFGl5miTXcFF9xNw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementEditor.html",
+          "hash": "+ppTWrP//ApuzGKGsB6RwQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementEventData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementEventData.html",
+          "hash": "TrUc0esqW2Rb5i8eYH4QrQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementGroup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementGroup.html",
+          "hash": "cDAou7opg0NH7iTWFkL2KA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementLifeCycle.BoolEvent.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementLifeCycle.BoolEvent.html",
+          "hash": "zyfVqs6GRcgIR3xzQJ5ubA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementLifeCycle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementLifeCycle.html",
+          "hash": "FuKQnvPufyrMJCIjqK1wqA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementNavigationData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementNavigationData.html",
+          "hash": "LPWr0bzAIkpfrUNZm1D1rw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementNavigationDataViewState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementNavigationDataViewState.html",
+          "hash": "w083JT7Uke1YlvZ6tGP5eQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementNavigationTarget.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementNavigationTarget.html",
+          "hash": "kSuKl3jhzdZJ/S4mU4nSOw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementOverrideAsset.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementOverrideAsset.html",
+          "hash": "kKHyzj8AB5J+/gCOB9GjuQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementOverrideHelper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementOverrideHelper.html",
+          "hash": "caebUjV8aGNJRsVECSQAUA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementPropertyOverrideData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementPropertyOverrideData.html",
+          "hash": "c4tjRKV+9d9lPU9td2/UkQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementRequestedPool.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementRequestedPool.html",
+          "hash": "wf3WDqoS1VthaHa7FwPeYA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementRuntimePool.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementRuntimePool.html",
+          "hash": "krrHeG+LLINg+pgnZmf6qw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementRuntimePoolEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementRuntimePoolEditor.html",
+          "hash": "QIpcEvFGnYhER/2rtcEOPA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewElementTransform.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewElementTransform.html",
+          "hash": "7FTgCC/VDuZFyoeyRZ98QQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewEventGroup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewEventGroup.html",
+          "hash": "fo0tW4liPFl9eihd8y1PRw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewMarginFixer.Margin.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewMarginFixer.Margin.html",
+          "hash": "2GFGH14Ckg0ujw3XXTVl1Q=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewMarginFixer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewMarginFixer.html",
+          "hash": "jI32465ESPeuNL1536e9nw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewMarginFixerEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewMarginFixerEditor.html",
+          "hash": "Z76SFlMfTEaeQuHU3pmvhw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewPage.ViewPageTransitionTimingType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewPage.ViewPageTransitionTimingType.html",
+          "hash": "o30Ib1Dy9ElGarniu2MpGA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewPage.ViewPageType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewPage.ViewPageType.html",
+          "hash": "zTWqGWrCfTaWhteRczvG3A=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewPage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewPage.html",
+          "hash": "i5Mq5QGZje7Db9pMR6FksA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewPageItem.PlatformOption.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewPageItem.PlatformOption.html",
+          "hash": "Z7iWxE470nUngHofFsBjrw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewPageItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewPageItem.html",
+          "hash": "MMB1aNf/Lv/wdGNjqwvx4Q=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewRuntimeOverride.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewRuntimeOverride.html",
+          "hash": "maFzbWwp7BqDST3x479ZLg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewState.html",
+          "hash": "6cqSSvC+f+3sJb6sb3HmBg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemComponentData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemComponentData.html",
+          "hash": "lkn/QG5fA5KCtuWa++Iqbw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemEventAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemEventAttribute.html",
+          "hash": "cMXZHm+Aw9LeMufbuILSxQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemLayoutRebuilder.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemLayoutRebuilder.html",
+          "hash": "Fu3jo35dQr+5OCEl4vho5g=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemNodeConsole.ConsoleMsg.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemNodeConsole.ConsoleMsg.html",
+          "hash": "kIRylxyqkjy9rUq+s46ebQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemNodeConsole.MessageType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemNodeConsole.MessageType.html",
+          "hash": "xwD8eQSoPgHbN09LeZUNQA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemNodeConsole.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemNodeConsole.html",
+          "hash": "QPHt9asqxPuDu37o/0Hkyg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemRectTransformData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemRectTransformData.html",
+          "hash": "EzL+BRAEEBD79jjcwUWEvA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemSaveData.ViewPageSaveData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemSaveData.ViewPageSaveData.html",
+          "hash": "hEXCfUHhGZT07Z2v7JQ7qA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemSaveData.ViewStateSaveData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemSaveData.ViewStateSaveData.html",
+          "hash": "2ZfmHlN8hkGvLF2Y6xP01w=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemSaveData.ViewSystemBaseSetting.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemSaveData.ViewSystemBaseSetting.html",
+          "hash": "ZlXdHJ3WY3R2OJyoZeOpxA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemSaveData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemSaveData.html",
+          "hash": "hPBr4Blu/yqFkCvqk1F5MA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemScriptBaker.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemScriptBaker.html",
+          "hash": "i8YOwr/Z/8719ueYxMSbeg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemUtilitys.OverlayPageStatus.Transition.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemUtilitys.OverlayPageStatus.Transition.html",
+          "hash": "FK+dGj3TO9pjEPBhDKZfFg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemUtilitys.OverlayPageStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemUtilitys.OverlayPageStatus.html",
+          "hash": "7i6RtUHrc/cH2ym7vTXeZA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemUtilitys.PageRootWrapper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemUtilitys.PageRootWrapper.html",
+          "hash": "Jtu6euyWLhkUQUSdUvvdWg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.ViewSystemUtilitys.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.ViewSystemUtilitys.html",
+          "hash": "iIgG8Pnh2QKoWd0B0lP8tA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ComponentFixerWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ComponentFixerWindow.html",
+          "hash": "1OOLwF4IWYXHtSBeWIJp/Q=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.EditorPopupSetting.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.EditorPopupSetting.html",
+          "hash": "qE04Trqii27hYZobgMHLXw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.EventFixerWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.EventFixerWindow.html",
+          "hash": "BSPtN8kq/WJQHRZgWm8nLw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.FixerWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.FixerWindow.html",
+          "hash": "ZyZ+EQ1gW2Tvp7ofRtLlHA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.GameObjectFixerWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.GameObjectFixerWindow.html",
+          "hash": "UJXU+psRbid80ULm7pstmw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.OverridePopupWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.OverridePopupWindow.html",
+          "hash": "RLbjfSf4prpsGrNpSDvcZw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.PropertyFixerWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.PropertyFixerWindow.html",
+          "hash": "XAOQ0vTHTYGSyTert9axPg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewBreakpointWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewBreakpointWindow.html",
+          "hash": "v4MOYhKqnQJ+yNdSqzJHIQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewElementOverridesImporterWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewElementOverridesImporterWindow.html",
+          "hash": "urrw6A1KYqDgzvbfLDPudQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewPageNavigationWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewPageNavigationWindow.html",
+          "hash": "EK542Tb6vg5n+sLicU0plQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewPageNode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewPageNode.html",
+          "hash": "uRUYu31NfAikRgzwcRyB6g=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewPageOrderWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewPageOrderWindow.html",
+          "hash": "KMUcuoXtbvmEgambqp2bfA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewStateNode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewStateNode.html",
+          "hash": "hVSjHc3OLysoImBoaP/Dmw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemDataReaderV2.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemDataReaderV2.html",
+          "hash": "UDRowuckkLco5Upu0UfjCQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemGlobalSettingWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemGlobalSettingWindow.html",
+          "hash": "e/7vzYOnSN6jNlo3wcZRZQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNode.NodeType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNode.NodeType.html",
+          "hash": "rB9PKq+JfufrNmtVAXK55g=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNode.html",
+          "hash": "chEKRFSUkOAVFeMsHrRGeQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNodeInspector.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNodeInspector.html",
+          "hash": "1LXuslPXzsjeV/utSQD6TA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNodeWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemNodeWindow.html",
+          "hash": "9UsthopL3QeqrFgwhNLIUw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemRectTransformEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemRectTransformEditor.html",
+          "hash": "mBzRhLrYv4RYMfzxPE/8KQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVerifier.VerifyTarget.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVerifier.VerifyTarget.html",
+          "hash": "vmwq+2wEFqQx0LTxU5kPpg=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVerifier.ViewSystemGameObjectMissingData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVerifier.ViewSystemGameObjectMissingData.html",
+          "hash": "fJ0uRntJgS7myvv9NifBRQ=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVerifier.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVerifier.html",
+          "hash": "tIWQtYaybnkGCSMSmR+K6Q=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVisualEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.ViewSystemVisualEditor.html",
+          "hash": "XbwpXgmMtmdZW9he7zTfag=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.VisualEditor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.VisualEditor.html",
+          "hash": "ASQz3HHZrVemb3yXWBipDA=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../Documentation~/api/MacacaGames.ViewSystem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MacacaGames.ViewSystem.html",
+          "hash": "w+d8wqYnJ3nA1Ex0sxGA5w=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "../Documentation~/api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html",
+          "hash": "NBKCB+zr+V9k+0FtSZaD/A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "api/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "api/index.html",
+          "hash": "L61VXB2WB/RSKspiDUsTlw=="
+        }
+      },
+      "is_incremental": true,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "favicon.ico",
+      "output": {
+        "resource": {
+          "relative_path": "favicon.ico"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "log_codes": [
+        "InvalidFileLink"
+      ],
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html",
+          "hash": "TPK/mFw8J2aANDD51DSOuA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "logo.svg",
+      "output": {
+        "resource": {
+          "relative_path": "logo.svg"
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html",
+          "hash": "am/S9vBmE9qrVa4lJLnXaw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    }
+  ],
+  "incremental_info": [
+    {
+      "status": {
+        "can_incremental": true,
+        "incrementalPhase": "build",
+        "total_file_count": 0,
+        "skipped_file_count": 0
+      },
+      "processors": {
+        "ConceptualDocumentProcessor": {
+          "can_incremental": true,
+          "incrementalPhase": "build",
+          "total_file_count": 2,
+          "skipped_file_count": 1
+        },
+        "ManagedReferenceDocumentProcessor": {
+          "can_incremental": true,
+          "incrementalPhase": "build",
+          "total_file_count": 111,
+          "skipped_file_count": 111
+        },
+        "ResourceDocumentProcessor": {
+          "can_incremental": false,
+          "details": "Processor ResourceDocumentProcessor cannot support incremental build because the processor doesn't implement ISupportIncrementalDocumentProcessor interface.",
+          "incrementalPhase": "build",
+          "total_file_count": 0,
+          "skipped_file_count": 0
+        },
+        "TocDocumentProcessor": {
+          "can_incremental": false,
+          "details": "Processor TocDocumentProcessor cannot support incremental build because the processor doesn't implement ISupportIncrementalDocumentProcessor interface.",
+          "incrementalPhase": "build",
+          "total_file_count": 0,
+          "skipped_file_count": 0
+        }
+      }
+    },
+    {
+      "status": {
+        "can_incremental": true,
+        "details": "Can support incremental post processing.",
+        "incrementalPhase": "postProcessing",
+        "total_file_count": 0,
+        "skipped_file_count": 0
+      },
+      "processors": {}
+    }
+  ],
+  "version_info": {},
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

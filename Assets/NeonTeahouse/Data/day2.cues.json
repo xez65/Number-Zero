@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "day": 2,
+  "cues": [
+    { "lineKey": "2.supportingBeat.0", "gestureTag": "Behavior_listen" },
+    { "lineKey": "2.supportingBeat.1", "gestureTag": "Behavior_listen" },
+    { "lineKey": "2.intro.2", "gestureTag": "Behavior_listen" },
+    { "lineKey": "2.intro.4", "gestureTag": "Behavior_listen", "expressionTag": "smile" },
+    { "lineKey": "2.departureVariant.0.0", "gestureTag": "Behavior_listen" },
+    { "lineKey": "2.departureVariant.0.1", "gestureTag": "Idle", "expressionTag": "smile" },
+    { "lineKey": "2.departureVariant.1.0", "gestureTag": "Behavior_listen" },
+    { "lineKey": "2.departureVariant.1.1", "gestureTag": "Idle", "expressionTag": "smile" },
+    { "lineKey": "2.departure.0", "gestureTag": "Behavior_listen" },
+    { "lineKey": "2.departure.1", "gestureTag": "Idle", "expressionTag": "smile" }
+  ]
+}

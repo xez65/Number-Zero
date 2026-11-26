@@ -1,0 +1,48 @@
+{
+  "taki": {
+    "voice-d1-taki-tomorrow": "我明天还喝。",
+    "voice-d2-taki-choice": "我护你，不再是因为命令。",
+    "voice-d3-taki-recipe": "龙井……桂花……",
+    "voice-d3-taki-numbers": "七十度。三十秒。",
+    "voice-d3-taki-fear": "我一松，就什么都没了。我不敢。",
+    "voice-d4-taki-anon": "爱音！",
+    "voice-d4-taki-correct": "开门那一段，我改。",
+    "voice-d4-taki-keep": "你低头那一段，我留着。",
+    "voice-rescued-taki-taste": "先尝。",
+    "voice-rescued-taki-request": "你自己要的。",
+    "voice-ending-taki-keep": "我还要找。这里也不能空着。",
+    "voice-ending-taki-aroma": "这些先收好。我得先把今天过完。",
+    "voice-ending-taki-quiet": "明天的事，我现在说不准。门先留着。"
+  },
+  "anon": {
+    "voice-d1-anon-wait": "你先别看。等我念。",
+    "voice-d1-anon-less-frown": "那明天你少皱一点眉。",
+    "voice-d2-anon-willing": "我问你愿不愿意。",
+    "voice-d2-anon-no": "那以后我问你喝不喝新茶，你可以说不喜欢。",
+    "voice-d2-anon-rely": "你也可以靠我一下。",
+    "voice-d3-anon-before-door": "下次关门前，先跟我说。",
+    "voice-d3-anon-angry": "我还是生气。",
+    "voice-d4-anon-left": "往左！",
+    "voice-d4-anon-hold": "起来。我能撑。"
+  },
+  "suyo": {
+    "voice-missing-suyo-thread": "她还拉过一次。",
+    "voice-suyo-lamp": "灯我看着。你回来敲门。"
+  },
+  "eri": {
+    "voice-eri-write": "找到什么，先写下来。你要是又忘了，我好有东西跟你对。",
+    "voice-eri-return": "得去买点糖。我娘还等着。"
+  },
+  "tomori": {
+    "voice-d3-tomori-buckle": "我可以把它解开，放远一点。",
+    "voice-epilogue-tomori-door": "我来开门。愿意走的，门外有接应。",
+    "voice-epilogue-tomori-cloth": "可以抱着那块布走。",
+    "voice-epilogue-tomori-go": "去那里。不要回来找我。",
+    "voice-rescued-tomori-light": "这个淡了。",
+    "voice-missing-tomori-next": "还有……茶馆那边，下一杯能不能少放一点陈皮？"
+  },
+  "sakiko": {
+    "voice-sakiko-account": "我知道。我害怕。我不敢动，也不敢让你看见我在害怕。",
+    "voice-sakiko-choice": "是你。可接不接这盏灯，还是得等你自己说。"
+  }
+}

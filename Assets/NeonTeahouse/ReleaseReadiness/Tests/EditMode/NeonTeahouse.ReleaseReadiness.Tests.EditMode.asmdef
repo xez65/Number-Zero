@@ -1,0 +1,8 @@
+{
+  "name": "NeonTeahouse.ReleaseReadiness.Tests.EditMode",
+  "rootNamespace": "NeonTeahouse.ReleaseReadiness.Tests",
+  "references": ["NeonTeahouse.ReleaseReadiness", "NeonTeahouse.Runtime", "UnityEngine.UI"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

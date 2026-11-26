@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>霓虹茶舍／灯火长安 — Number-Zero</title>
+  <style>
+    :root {
+      --bg: #0f131b;
+      --card: #171d29;
+      --border: #2a3447;
+      --text: #e6ecf5;
+      --muted: #9aa7bd;
+      --accent: #d9a05b;
+      --teal: #6cc4c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+    header {
+      border: 1px solid var(--border);
+      background: linear-gradient(135deg, #161c28, #1d2534);
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 28px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; color: var(--accent); }
+    .subtitle { margin: 0 0 20px; color: var(--muted); }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: #202838;
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #16120c;
+      border-color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      image-rendering: pixelated;
+      background: #080a0f;
+    }
+    .card .cap {
+      padding: 12px 14px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .card .cap strong { color: var(--teal); display: block; margin-bottom: 2px; }
+    section { margin-top: 32px; }
+    h2 { font-size: 1.25rem; border-left: 3px solid var(--accent); padding-left: 10px; }
+    ul { color: var(--muted); padding-left: 20px; }
+    code { background: #202838; padding: 2px 6px; border-radius: 4px; color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>霓虹茶舍／灯火长安 (Number-Zero)</h1>
+      <p class="subtitle">Unity 6000.5.8f1 四日像素互动叙事工程与 Windows x64 独立发布版本（640×360 整数缩放像素 UI · Scheme B）。</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/xez65/Number-Zero/releases/tag/v2026.11.23">下载 Windows x64 Release (v2026.11.23)</a>
+        <a class="btn" href="https://github.com/xez65/Number-Zero">查看 GitHub 源码与 Unity 工程</a>
+        <a class="btn" href="https://github.com/xez65/Number-Zero/blob/main/THIRD_PARTY_NOTICES.md">第三方许可声明</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>实机像素 UI 截图（PlayMode 验收采样）</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="assets/0000-startup-menu.png" alt="启动主菜单">
+          <div class="cap"><strong>主菜单</strong>640×360 整数倍渲染与中文像素点阵排版。</div>
+        </div>
+        <div class="card">
+          <img src="assets/0004-scene.png" alt="前堂叙事对白">
+          <div class="cap"><strong>前堂叙事</strong>正式胸像与对话文本框排版。</div>
+        </div>
+        <div class="card">
+          <img src="assets/0015-brewing.png" alt="调茶台工作区">
+          <div class="cap"><strong>调茶交互</strong>茶底、辅料与火候浸泡实时交互面板。</div>
+        </div>
+        <div class="card">
+          <img src="assets/0016-tea-feedback.png" alt="茶后反馈">
+          <div class="cap"><strong>茶后反馈</strong>饮茶品评与人物动作响应。</div>
+        </div>
+        <div class="card">
+          <img src="assets/0025-backroom.png" alt="独立后室">
+          <div class="cap"><strong>独立后室</strong>手账、茶柜、手机论坛、回顾与设置入口。</div>
+        </div>
+        <div class="card">
+          <img src="assets/0130-complete-keep-light.png" alt="四日结局汇总">
+          <div class="cap"><strong>结局汇总</strong>四尾声与三去向最终判定及数值揭晓。</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>本地复现说明</h2>
+      <ul>
+        <li>需安装 Git LFS 并执行 <code>git lfs pull</code>，随后使用 <strong>Unity 6000.5.8f1</strong> 打开根目录。</li>
+        <li>正式入口场景为 <code>Assets/NeonTeahouse/Scenes/Day1VerticalSlice.unity</code>；Window 可玩版解压即可双击 <code>NeonTeahouse.exe</code> 运行（保留同目录数据文件夹与 DLL）。</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+    "name": "AIToUGUI.Lite.Runtime",
+    "rootNamespace": "AIToUGUI.Lite",
+    "references": [
+        "Newtonsoft.Json"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

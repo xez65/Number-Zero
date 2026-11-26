@@ -1,0 +1,878 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "model.moc3",
+    "Textures": [
+      "model.4096/texture_00.png"
+    ],
+    "Physics": "model.physics3.json",
+    "DisplayInfo": "model.cdi3.json",
+    "Motions": {
+      "Idle": [
+        {
+          "File": "reference.idle.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Blink": [
+        {
+          "File": "model.blink.motion3.json"
+        }
+      ],
+      "Nod": [
+        {
+          "File": "model.nod.motion3.json"
+        }
+      ],
+      "Shake": [
+        {
+          "File": "model.shake.motion3.json"
+        }
+      ],
+      "DialogueBody_listen": [
+        {
+          "File": "model.dialogueBodyListen.motion3.json"
+        }
+      ],
+      "DialogueBody_think": [
+        {
+          "File": "model.dialogueBodyThink.motion3.json"
+        }
+      ],
+      "DialogueBody_hesitate": [
+        {
+          "File": "model.dialogueBodyHesitate.motion3.json"
+        }
+      ],
+      "DialogueBody_tense": [
+        {
+          "File": "model.dialogueBodyTense.motion3.json"
+        }
+      ],
+      "DialogueBody_resolve": [
+        {
+          "File": "model.dialogueBodyResolve.motion3.json"
+        }
+      ],
+      "DialogueBody_warm": [
+        {
+          "File": "model.dialogueBodyWarm.motion3.json"
+        }
+      ],
+      "DialogueBody_sad": [
+        {
+          "File": "model.dialogueBodySad.motion3.json"
+        }
+      ],
+      "DialogueBody_surprised": [
+        {
+          "File": "model.dialogueBodySurprised.motion3.json"
+        }
+      ],
+      "DialogueBody_farewell": [
+        {
+          "File": "model.dialogueBodyFarewell.motion3.json"
+        }
+      ],
+      "DialogueBody_hurt": [
+        {
+          "File": "model.dialogueBodyHurt.motion3.json"
+        }
+      ],
+      "DialogueBody_angry": [
+        {
+          "File": "model.dialogueBodyAngry.motion3.json"
+        }
+      ],
+      "DialogueBody_smile": [
+        {
+          "File": "model.dialogueBodySmile.motion3.json"
+        }
+      ],
+      "DialogueBody_fatigued": [
+        {
+          "File": "model.dialogueBodyFatigued.motion3.json"
+        }
+      ],
+      "Natural_agree": [
+        {
+          "File": "model.naturalAgree.motion3.json"
+        }
+      ],
+      "Natural_deny": [
+        {
+          "File": "model.naturalDeny.motion3.json"
+        }
+      ],
+      "Natural_uncertain": [
+        {
+          "File": "model.naturalUncertain.motion3.json"
+        }
+      ],
+      "Natural_startled": [
+        {
+          "File": "model.naturalStartled.motion3.json"
+        }
+      ],
+      "Natural_restrain_anger": [
+        {
+          "File": "model.naturalRestrainAnger.motion3.json"
+        }
+      ],
+      "Natural_withdraw_hurt": [
+        {
+          "File": "model.naturalWithdrawHurt.motion3.json"
+        }
+      ],
+      "Natural_relief": [
+        {
+          "File": "model.naturalRelief.motion3.json"
+        }
+      ],
+      "Natural_start_stop": [
+        {
+          "File": "model.naturalStartStop.motion3.json"
+        }
+      ],
+      "参考演出_listen": [
+        {
+          "File": "model.listen.motion3.json"
+        }
+      ],
+      "参考演出_think": [
+        {
+          "File": "model.think.motion3.json"
+        }
+      ],
+      "参考演出_hesitate": [
+        {
+          "File": "model.hesitate.motion3.json"
+        }
+      ],
+      "参考演出_tense": [
+        {
+          "File": "model.tense.motion3.json"
+        }
+      ],
+      "参考演出_resolve": [
+        {
+          "File": "model.resolve.motion3.json"
+        }
+      ],
+      "参考演出_warm": [
+        {
+          "File": "model.warm.motion3.json"
+        }
+      ],
+      "参考演出_sad": [
+        {
+          "File": "model.sad.motion3.json"
+        }
+      ],
+      "参考演出_surprised": [
+        {
+          "File": "model.surprised.motion3.json"
+        }
+      ],
+      "参考演出_farewell": [
+        {
+          "File": "model.farewell.motion3.json"
+        }
+      ],
+      "参考演出_hurt": [
+        {
+          "File": "model.hurt.motion3.json"
+        }
+      ],
+      "参考演出_angry": [
+        {
+          "File": "model.angry.motion3.json"
+        }
+      ],
+      "参考演出_smile": [
+        {
+          "File": "model.smile.motion3.json"
+        }
+      ],
+      "参考演出_fatigued": [
+        {
+          "File": "model.fatigued.motion3.json"
+        }
+      ],
+      "参考演出_agree": [
+        {
+          "File": "model.agree.motion3.json"
+        }
+      ],
+      "参考演出_deny": [
+        {
+          "File": "model.deny.motion3.json"
+        }
+      ],
+      "参考演出_uncertain": [
+        {
+          "File": "model.uncertain.motion3.json"
+        }
+      ],
+      "参考演出_startled": [
+        {
+          "File": "model.startled.motion3.json"
+        }
+      ],
+      "参考演出_restrain_anger": [
+        {
+          "File": "model.restrainAnger.motion3.json"
+        }
+      ],
+      "参考演出_withdraw_hurt": [
+        {
+          "File": "model.withdrawHurt.motion3.json"
+        }
+      ],
+      "参考演出_relief": [
+        {
+          "File": "model.relief.motion3.json"
+        }
+      ],
+      "参考演出_start_stop": [
+        {
+          "File": "model.startStop.motion3.json"
+        }
+      ],
+      "reference.gestures.motion3.json": [
+        {
+          "File": "model.referenceGesturesMotion3Json.motion3.json"
+        }
+      ],
+      "reference.performance.motion3.json": [
+        {
+          "File": "model.referencePerformanceMotion3Json.motion3.json"
+        }
+      ],
+      "reference.story.motion3.json": [
+        {
+          "File": "model.referenceStoryMotion3Json.motion3.json"
+        }
+      ],
+      "受惊僵住": [
+        {
+          "File": "model.motion2.motion3.json"
+        }
+      ],
+      "呼吸一滞": [
+        {
+          "File": "model.motion3.motion3.json"
+        }
+      ],
+      "强忍疼痛": [
+        {
+          "File": "model.motion4.motion3.json"
+        }
+      ],
+      "羞赧回避": [
+        {
+          "File": "model.motion5.motion3.json"
+        }
+      ],
+      "勉强微笑": [
+        {
+          "File": "model.motion6.motion3.json"
+        }
+      ],
+      "疲惫浅笑": [
+        {
+          "File": "model.motion7.motion3.json"
+        }
+      ],
+      "双手轻颤": [
+        {
+          "File": "model.motion8.motion3.json"
+        }
+      ],
+      "落泪": [
+        {
+          "File": "model.motion9.motion3.json"
+        }
+      ],
+      "忍泪收住": [
+        {
+          "File": "model.motion10.motion3.json"
+        }
+      ],
+      "靠近闻茶香": [
+        {
+          "File": "model.motion11.motion3.json"
+        }
+      ],
+      "苦味与烫口反应": [
+        {
+          "File": "model.motion12.motion3.json"
+        }
+      ],
+      "回头确认": [
+        {
+          "File": "model.motion13.motion3.json"
+        }
+      ],
+      "愧疚低头": [
+        {
+          "File": "model.motion14.motion3.json"
+        }
+      ],
+      "双手捧杯": [
+        {
+          "File": "model.motion15.motion3.json"
+        }
+      ],
+      "捧杯迟疑": [
+        {
+          "File": "model.motion16.motion3.json"
+        }
+      ],
+      "失焦（保持）": [
+        {
+          "File": "model.motion17.motion3.json"
+        }
+      ],
+      "回神（恢复高光）": [
+        {
+          "File": "model.motion18.motion3.json"
+        }
+      ],
+      "失焦后回神": [
+        {
+          "File": "model.motion.motion3.json"
+        }
+      ],
+      "Behavior_listen": [
+        {
+          "File": "reference.listen.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_think": [
+        {
+          "File": "reference.think.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_hesitate": [
+        {
+          "File": "reference.hesitate.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_tense": [
+        {
+          "File": "reference.tense.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_resolve": [
+        {
+          "File": "reference.resolve.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_warm": [
+        {
+          "File": "reference.warm.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_sad": [
+        {
+          "File": "reference.sad.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_surprised": [
+        {
+          "File": "reference.surprised.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_farewell": [
+        {
+          "File": "reference.farewell.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_hurt": [
+        {
+          "File": "reference.hurt.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_angry": [
+        {
+          "File": "reference.angry.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_smile": [
+        {
+          "File": "reference.smile.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Behavior_fatigued": [
+        {
+          "File": "reference.fatigued.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Archive_Idle": [
+        {
+          "File": "model.idle.motion3.json"
+        },
+        {
+          "File": "model.portraitPerformance.motion3.json"
+        },
+        {
+          "File": "model.portraitListen.motion3.json"
+        },
+        {
+          "File": "model.portraitHurt.motion3.json"
+        },
+        {
+          "File": "model.portraitAngry.motion3.json"
+        },
+        {
+          "File": "model.portraitWarm.motion3.json"
+        },
+        {
+          "File": "model.portraitResolve.motion3.json"
+        }
+      ],
+      "Archive_Blink": [
+        {
+          "File": "model.blink.motion3.json"
+        }
+      ],
+      "Archive_Nod": [
+        {
+          "File": "model.nod.motion3.json"
+        }
+      ],
+      "Archive_Shake": [
+        {
+          "File": "model.shake.motion3.json"
+        }
+      ],
+      "Archive_Story_Dialogue": [
+        {
+          "File": "model.storyDialogue.motion3.json"
+        }
+      ],
+      "Review_Performance": [
+        {
+          "File": "dialogue.performance.motion3.json"
+        }
+      ],
+      "Review_Story": [
+        {
+          "File": "dialogue.story.motion3.json"
+        }
+      ],
+      "Gesture_agree": [
+        {
+          "File": "reference.agree.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Gesture_deny": [
+        {
+          "File": "reference.deny.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Gesture_uncertain": [
+        {
+          "File": "reference.uncertain.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Gesture_startled": [
+        {
+          "File": "reference.startled.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Gesture_restrain_anger": [
+        {
+          "File": "reference.restrain_anger.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Gesture_withdraw_hurt": [
+        {
+          "File": "reference.withdraw_hurt.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Gesture_relief": [
+        {
+          "File": "reference.relief.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Gesture_start_stop": [
+        {
+          "File": "reference.start_stop.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_idle": [
+        {
+          "File": "reference.idle.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_listen": [
+        {
+          "File": "reference.listen.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_think": [
+        {
+          "File": "reference.think.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_hesitate": [
+        {
+          "File": "reference.hesitate.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_tense": [
+        {
+          "File": "reference.tense.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_resolve": [
+        {
+          "File": "reference.resolve.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_warm": [
+        {
+          "File": "reference.warm.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_sad": [
+        {
+          "File": "reference.sad.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_surprised": [
+        {
+          "File": "reference.surprised.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_farewell": [
+        {
+          "File": "reference.farewell.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_hurt": [
+        {
+          "File": "reference.hurt.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_angry": [
+        {
+          "File": "reference.angry.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_smile": [
+        {
+          "File": "reference.smile.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Reference_fatigued": [
+        {
+          "File": "reference.fatigued.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "ReferenceGestures": [
+        {
+          "File": "reference.gestures.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "ReferencePerformance": [
+        {
+          "File": "reference.performance.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "ReferenceStory": [
+        {
+          "File": "reference.story.motion3.json",
+          "FadeInTime": 0.45,
+          "FadeOutTime": 0.6
+        }
+      ],
+      "Script_freeze": [
+        {
+          "File": "script.freeze.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_breath_catch": [
+        {
+          "File": "script.breath_catch.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_pain_restraint": [
+        {
+          "File": "script.pain_restraint.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_embarrassed": [
+        {
+          "File": "script.embarrassed.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_wry_smile": [
+        {
+          "File": "script.wry_smile.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_tired_smile": [
+        {
+          "File": "script.tired_smile.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_hand_tremble": [
+        {
+          "File": "script.hand_tremble.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_tears_fall": [
+        {
+          "File": "script.tears_fall.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_recover_tears": [
+        {
+          "File": "script.recover_tears.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_inhale_aroma": [
+        {
+          "File": "script.inhale_aroma.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_bitter_taste": [
+        {
+          "File": "script.bitter_taste.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_look_back": [
+        {
+          "File": "script.look_back.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_guilt": [
+        {
+          "File": "script.guilt.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_cup_hold": [
+        {
+          "File": "script.cup_hold.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_cup_tremble": [
+        {
+          "File": "script.cup_tremble.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_focus_lost": [
+        {
+          "File": "script.focus_lost.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0
+        }
+      ],
+      "Script_focus_return": [
+        {
+          "File": "script.focus_return.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0.35
+        }
+      ],
+      "Script_dissociate": [
+        {
+          "File": "script.focus_lost.motion3.json",
+          "FadeInTime": 0.25,
+          "FadeOutTime": 0
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "neutral",
+        "File": "expressions/neutral.exp3.json"
+      },
+      {
+        "Name": "listen",
+        "File": "expressions/listen.exp3.json"
+      },
+      {
+        "Name": "think",
+        "File": "expressions/think.exp3.json"
+      },
+      {
+        "Name": "hesitate",
+        "File": "expressions/hesitate.exp3.json"
+      },
+      {
+        "Name": "tense",
+        "File": "expressions/tense.exp3.json"
+      },
+      {
+        "Name": "angry",
+        "File": "expressions/angry.exp3.json"
+      },
+      {
+        "Name": "hurt",
+        "File": "expressions/hurt.exp3.json"
+      },
+      {
+        "Name": "sad",
+        "File": "expressions/sad.exp3.json"
+      },
+      {
+        "Name": "warm",
+        "File": "expressions/warm.exp3.json"
+      },
+      {
+        "Name": "smile",
+        "File": "expressions/smile.exp3.json"
+      },
+      {
+        "Name": "farewell",
+        "File": "expressions/farewell.exp3.json"
+      },
+      {
+        "Name": "resolve",
+        "File": "expressions/resolve.exp3.json"
+      },
+      {
+        "Name": "surprised",
+        "File": "expressions/surprised.exp3.json"
+      },
+      {
+        "Name": "fatigued",
+        "File": "expressions/fatigued.exp3.json"
+      },
+      {
+        "Name": "script_focus_lost",
+        "File": "expressions/script_focus_lost.exp3.json"
+      },
+      {
+        "Name": "script_focus_return",
+        "File": "expressions/script_focus_return.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

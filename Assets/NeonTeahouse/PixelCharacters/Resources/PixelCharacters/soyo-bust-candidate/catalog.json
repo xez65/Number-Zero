@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "character": "长崎素世 · 正面胸像候选 V2",
+  "characterId": "suyo",
+  "clips": [
+    {
+      "view": "front",
+      "action": "Idle",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Idle/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_listen/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_think/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_hesitate/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_warm/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_farewell/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_resolve/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_surprised",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_surprised/clip"
+    },
+    {
+      "view": "front",
+      "action": "PickCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/PickCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "HoldCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "PutCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/PutCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_cup_hold",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_cup_hold/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_inhale_aroma",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_inhale_aroma/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_cup_tremble",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_cup_tremble/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_hand_tremble",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_hand_tremble/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_wry_smile",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_wry_smile/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_freeze",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_freeze/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_sad/clip"
+    },
+    {
+      "view": "front",
+      "action": "LowerGaze",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/LowerGaze/clip"
+    },
+    {
+      "view": "front",
+      "action": "Recover",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Recover/clip"
+    },
+    {
+      "view": "front",
+      "action": "TableCupIdle",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/TableCupIdle/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_tense/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_relax",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_relax/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_HoldCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_listen_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_HoldCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_think_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_HoldCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_farewell_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_focus_lost",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_focus_lost/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_focus_return",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Script_focus_return/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_TableCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_listen_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_TableCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_think_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_TableCup",
+      "resource": "PixelCharacters/soyo-bust-candidate/front/Behavior_farewell_TableCup/clip"
+    }
+  ],
+  "contextActions": [
+    {
+      "context": "HoldCup",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_think",
+      "target": "Behavior_think_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_HoldCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_think",
+      "target": "Behavior_think_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_TableCup"
+    }
+  ],
+  "expressions": [
+    {
+      "tag": "angry",
+      "state": "angry",
+      "focus": ""
+    },
+    {
+      "tag": "farewell",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "fatigued",
+      "state": "tired",
+      "focus": ""
+    },
+    {
+      "tag": "hesitate",
+      "state": "look_away",
+      "focus": ""
+    },
+    {
+      "tag": "hurt",
+      "state": "sad",
+      "focus": ""
+    },
+    {
+      "tag": "listen",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "neutral",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "resolve",
+      "state": "tense",
+      "focus": ""
+    },
+    {
+      "tag": "sad",
+      "state": "sad",
+      "focus": ""
+    },
+    {
+      "tag": "script_focus_lost",
+      "state": "neutral",
+      "focus": "defocused"
+    },
+    {
+      "tag": "script_focus_return",
+      "state": "neutral",
+      "focus": "focused"
+    },
+    {
+      "tag": "smile",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "surprised",
+      "state": "surprised",
+      "focus": ""
+    },
+    {
+      "tag": "tense",
+      "state": "tense",
+      "focus": ""
+    },
+    {
+      "tag": "think",
+      "state": "thinking",
+      "focus": ""
+    },
+    {
+      "tag": "warm",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "wry_smile",
+      "state": "wry",
+      "focus": ""
+    }
+  ]
+}

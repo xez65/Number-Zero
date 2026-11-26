@@ -1,0 +1,900 @@
+{
+  "assets": [
+    {
+      "id": "panel-general",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "size": [
+        160,
+        96
+      ],
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "id": "panel-dialogue",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "size": [
+        320,
+        72
+      ],
+      "sha256": "3c2ca35417051d948f200c3d46dd23541d0f6be632de0b8b31a4c308f903ab5a"
+    },
+    {
+      "id": "panel-name",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        96,
+        24
+      ],
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "id": "panel-journal",
+      "slice": [
+        16,
+        12,
+        12,
+        12
+      ],
+      "size": [
+        160,
+        120
+      ],
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "id": "panel-recipe",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "size": [
+        80,
+        96
+      ],
+      "sha256": "c9819ac89b84cef7c83628b7f3f2265f27c24f3cc83eae08e99d6b49069d51f5"
+    },
+    {
+      "id": "panel-modal",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "size": [
+        192,
+        112
+      ],
+      "sha256": "767d1899ddacbb76702d580bfb1da10c1e0c767f269eb4054f613e907d1e36b5"
+    },
+    {
+      "id": "panel-toast",
+      "slice": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "size": [
+        160,
+        28
+      ],
+      "sha256": "c751d3dfc2e1a16584b009a1bd988fd9e2001d10d05df707c294473e97286916"
+    },
+    {
+      "id": "panel-chapter",
+      "slice": [
+        18,
+        8,
+        18,
+        8
+      ],
+      "size": [
+        160,
+        40
+      ],
+      "sha256": "528841a363c22517c1cf5b2a9e1736ea46bdfc0182fbf69ada68c62898c69134"
+    },
+    {
+      "id": "button-primary-normal",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "size": [
+        96,
+        24
+      ],
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "id": "button-primary-hover",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "size": [
+        96,
+        24
+      ],
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "id": "button-primary-pressed",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "size": [
+        96,
+        24
+      ],
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "id": "button-primary-selected",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "size": [
+        96,
+        24
+      ],
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "id": "button-primary-disabled",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "size": [
+        96,
+        24
+      ],
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    },
+    {
+      "id": "button-secondary-normal",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        80,
+        24
+      ],
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "id": "button-secondary-hover",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        80,
+        24
+      ],
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "id": "button-secondary-pressed",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        80,
+        24
+      ],
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "id": "button-secondary-selected",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        80,
+        24
+      ],
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "id": "button-secondary-disabled",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        80,
+        24
+      ],
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "id": "button-choice-normal",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "size": [
+        240,
+        32
+      ],
+      "sha256": "ee90360592b5d5e752cccc794608bc916bac6b3b2ab34935f366a623e63423e3"
+    },
+    {
+      "id": "button-choice-hover",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "size": [
+        240,
+        32
+      ],
+      "sha256": "5aa15e95a27070a12bd188f42cd934813b354e6003de2a1258aa5fb591c615bb"
+    },
+    {
+      "id": "button-choice-pressed",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "size": [
+        240,
+        32
+      ],
+      "sha256": "4420d22913e716c28f819c614f9739c50fb48c3d89cbdbbb225e805c97938391"
+    },
+    {
+      "id": "button-choice-selected",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "size": [
+        240,
+        32
+      ],
+      "sha256": "d2ae7062de985e23e9d56d36f9ee659a7cbebb13c4b199270e21d4ec7b3764be"
+    },
+    {
+      "id": "button-choice-disabled",
+      "slice": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "size": [
+        240,
+        32
+      ],
+      "sha256": "ce0df6d843b33ba90b9b51416bb9eb093b55d7eb9f9bad58777eb3c7de606f62"
+    },
+    {
+      "id": "slider-track",
+      "slice": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "size": [
+        80,
+        8
+      ],
+      "sha256": "9f093764fe33256cb6be13b8bb3eddee4555781bf3bbcaea599b0842b59ef12d"
+    },
+    {
+      "id": "slider-thumb",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        12,
+        16
+      ],
+      "sha256": "64a945b1f7ec186b7873747bad1fd6d8a1622180e36cae50b3ff5318f1a28302"
+    },
+    {
+      "id": "scroll-track",
+      "slice": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "size": [
+        8,
+        64
+      ],
+      "sha256": "4f7d22c21f18833fab6ee7ba83f8a8f7ec3a6c7433ac9371886ef10ba404c273"
+    },
+    {
+      "id": "scroll-thumb",
+      "slice": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "size": [
+        8,
+        24
+      ],
+      "sha256": "cd7fa91b9c6c6601c7e05a1f39bf282ab7c9792eabcabd8df650e83397c4e7ae"
+    },
+    {
+      "id": "checkbox-off",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "sha256": "f02eac9f6e2e0e913c38286f82e611cfcb3d4837b5b88a08ccf3a6668b447baf"
+    },
+    {
+      "id": "checkbox-on",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "sha256": "e3ca7d250e3382d2dd24a5439bbe34e8b3d1ab01d5292a6adf0b35be0cd066d4"
+    },
+    {
+      "id": "tab-normal",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        56,
+        24
+      ],
+      "sha256": "3637c67cf676f341e40a27c3dc2abc4aff8218588520fe1c9ba9052f46c59911"
+    },
+    {
+      "id": "tab-selected",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "size": [
+        56,
+        24
+      ],
+      "sha256": "3e19af249b86ea3f5346824635cb2177f872b6542c1fff2cf68fb299f65f2490"
+    },
+    {
+      "id": "focus-ring",
+      "slice": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "6201242c11e69f0fbda532c72705546b7e2090ac1b5cfb1d24d8b6d412c9ecd4"
+    },
+    {
+      "id": "progress-track",
+      "slice": [
+        5,
+        4,
+        5,
+        4
+      ],
+      "size": [
+        80,
+        12
+      ],
+      "sha256": "efd8d1c60b6a8a27b2e6a7feba28173dfa9c496e9a9ee011e566974104415d42"
+    },
+    {
+      "id": "progress-fill",
+      "slice": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": [
+        72,
+        6
+      ],
+      "sha256": "a012db5c5f1f90faa60b96266f90bbc1c44c6b623e15e551af1ddb8b9451d66a"
+    },
+    {
+      "id": "selection-marker",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        12,
+        12
+      ],
+      "sha256": "b0bae6326668f66b1bb016115e2e3f55f686fd781243c253faef46e8393c819c"
+    },
+    {
+      "id": "icon-observe",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "5255e339808c5d91027beecce461efbf223929f216b25c67dc1a11c5120e81e2"
+    },
+    {
+      "id": "icon-talk",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "144cf4f7fbcaa2adf5cc723d1de88e774e7e0e1af67482d66867a9932ccdc2be"
+    },
+    {
+      "id": "icon-brew",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "f5895b17c58a59c0c791933279539f63dadbd34963e7ace9e723783321f1ce5c"
+    },
+    {
+      "id": "icon-journal",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15"
+    },
+    {
+      "id": "icon-cabinet",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "0f069daebc429475411a013e06882d9970842faefd641cdba3029c7630da6365"
+    },
+    {
+      "id": "icon-backlog",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "a5acb87c10b55ce3fd573d8ad569ac3e12091337418dc9271d587dae30a9ef05"
+    },
+    {
+      "id": "icon-settings",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "986abdb6c2031ad7bcedebb46db837101ea2c80fc7320bf295761c7f9608a8db"
+    },
+    {
+      "id": "icon-save",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "0ffafabc75f673189c81976fffcad5295f854871718e1ff958e506915385330e"
+    },
+    {
+      "id": "icon-back",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "19dcf2e8edcf4b56e9bc62beb6262a316fb9a2ac1024c404594ff357f8253173"
+    },
+    {
+      "id": "icon-close",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "e5a42d639c77a0a95c2cb52c11a3d38800dc4e5303de268fd10c080e0b5a697c"
+    },
+    {
+      "id": "icon-continue",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "de57bd750643b94a55de287e0ed0377d885ea0d575eb95cd69c2927c4a0c1ebd"
+    },
+    {
+      "id": "icon-confirm",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "b72b88f130ac7a6a01e7a4373adb9ce6bdd485392784ce1cf1bd938de60ddfdb"
+    },
+    {
+      "id": "icon-volume",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "e73a9e4eb3aca3468d04b406d782337225836df86a55017cca048f9cfb0a56a5"
+    },
+    {
+      "id": "icon-plus",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "0d7fe0861e49ea6828d655e8d97cf742f758c5018a41010efbaf67745daf588f"
+    },
+    {
+      "id": "icon-minus",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "a0d9b4dc5fa0efd84e89a8cafdbe6044385d0e59b1a1c73d4f74e73bcaa6bdb6"
+    },
+    {
+      "id": "icon-lock",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "eb9ea0176260d784ca5775ee67cb91c4a8dac3c390d74c85c3569e50689d727d"
+    },
+    {
+      "id": "base-longjing",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "4753b5795e3f8dbcb7b5a67a745c7858fe8c0b57a1edc63fdc2fd6257f939f22"
+    },
+    {
+      "id": "base-oolong",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "91ab8d500b75d39b523b8043b6d133d9fd49427174752bd1e3462908859ffbae"
+    },
+    {
+      "id": "base-black",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "f1ecd5020d7066a13323a0fd06766bb5aaf7227351f84b418ab4b1d8937dc58a"
+    },
+    {
+      "id": "base-white",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "6d9ada7790f14a34c0070f869deb50130855bd2c58db299b74ca6825a637d22c"
+    },
+    {
+      "id": "addon-osmanthus",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "5059497da33d6e80889d117c9d74d0c141674b81dcbd9fabe04436334638dddf"
+    },
+    {
+      "id": "addon-honey",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "91b4e65381bc9f7cebdd78551c7a77ae91eb8084bad108fe5f427974123ca0be"
+    },
+    {
+      "id": "addon-mint",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "adc655e19af621c22e289ece85071bd318ac454272760235b2a9b8196066f563"
+    },
+    {
+      "id": "addon-aged-peel",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "48ee3c6b3336cab4c4488dc230fb04181049f7e3747dffb07fbf03c2ae54fe71"
+    },
+    {
+      "id": "recipe-osmanthus-oolong",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693"
+    },
+    {
+      "id": "recipe-honey-black",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f"
+    },
+    {
+      "id": "recipe-mint-longjing",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef"
+    },
+    {
+      "id": "recipe-aged-white",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc"
+    },
+    {
+      "id": "recipe-osmanthus-white",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    }
+  ]
+}

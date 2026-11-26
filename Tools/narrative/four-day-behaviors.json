@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "note": "表现指令不改变剧情、数值或既定事实。失联不等于死亡。乐奈内部编号沿用 eri。",
+  "sequences": {
+    "day1.opening": "hesitate",
+    "day1.observation": "think",
+    "day1.conversation": "listen",
+    "day1.pre-brew": "think",
+    "day1.post-tea": "listen",
+    "day1.departure": "farewell",
+    "day1.before-journal": "think",
+    "day1.after-journal": "resolve",
+    "day2.opening": "listen",
+    "day2.observation": "think",
+    "day2.conversation": "think",
+    "day2.pre-brew": "listen",
+    "day2.post-tea": "listen",
+    "day2.departure": "farewell",
+    "day2.before-journal": "think",
+    "day2.after-journal": "resolve",
+    "day3.opening": "hesitate",
+    "day3.observation": "think",
+    "day3.conversation": "tense",
+    "day3.pre-brew": "hesitate",
+    "day3.post-tea": "listen",
+    "day3.departure": "farewell",
+    "day3.before-journal": "think",
+    "day3.after-journal": "resolve",
+    "day4.opening": "tense",
+    "day4.observation": "think",
+    "day4.conversation": "tense",
+    "day4.pre-brew": "hesitate",
+    "day4.post-tea": "listen",
+    "day4.departure": "farewell",
+    "day4.before-journal": "think",
+    "day4.after-journal": "resolve",
+    "epilogue.common": "resolve",
+    "epilogue.rescued": "hesitate",
+    "epilogue.missing": "sad",
+    "decision.keep-light": "resolve",
+    "decision.old-aroma": "resolve",
+    "decision.quiet-light": "resolve",
+    "ending.keep-light": "warm",
+    "ending.old-aroma": "think",
+    "ending.quiet-light": "listen"
+  },
+  "scenes": {
+    "day1.opening::第一场 她点的总是那种茶": "listen",
+    "day1.post-tea::第五场 两次都没泡好的茶": "warm",
+    "day1.post-tea::第六场 能修的地方": "think",
+    "day2.post-tea::第五场 窄檐下不用报时": "hesitate",
+    "day2.post-tea::第六场 这封信写给谁": "listen",
+    "day3.conversation::第四场 关门以后还要说话": "tense",
+    "day3.post-tea::第六场 没有把名字交出去": "tense",
+    "day3.post-tea::第七场 下一杯不拿来证明什么": "hesitate",
+    "day4.post-tea::第六场 她伸手时还想回来": "tense",
+    "day4.post-tea::第七场 信还封着": "hesitate"
+  },
+  "nodes": {
+    "day1.post-tea.92960c558335.1": "hesitate",
+    "day1.post-tea.e5d2e74e14b3.1": "warm",
+    "day1.post-tea.1a0acd8bde9d.1": "hesitate",
+    "day2.post-tea.cfdb4742ce25.1": "resolve",
+    "day2.post-tea.eb728e40be2b.1": "think",
+    "day3.conversation.e5ba5edfef45.1": "hesitate",
+    "day3.conversation.a5ab1abe6ef9.1": "resolve",
+    "day3.conversation.a3691576c249.1": "warm",
+    "day3.conversation.31775075fab3.1": "warm",
+    "day3.conversation.32e8ed0e365d.1": "listen",
+    "day4.post-tea.b86cc8b98f08.1": "warm",
+    "day4.post-tea.d4fbae1d9c48.1": "warm",
+    "day4.post-tea.e2e4464303e0.1": "warm",
+    "day4.post-tea.307e4af8f13b.1": "surprised",
+    "day4.post-tea.a823b2394bb0.1": "resolve",
+    "day4.post-tea.304eead0df87.1": "sad",
+    "epilogue.rescued.a18c394e8f3f.1": "resolve",
+    "epilogue.rescued.cdcb5a21006a.1": "warm",
+    "epilogue.rescued.710c340cb7af.1": "warm",
+    "epilogue.missing.909c329d6d14.1": "hesitate",
+    "epilogue.missing.a5353fc78351.1": "resolve"
+  },
+  "choices": {
+    "day1.opening.choice-1": {
+      "a": {
+        "targetId": "taki",
+        "tag": "hesitate"
+      },
+      "b": {
+        "targetId": "taki",
+        "tag": "think"
+      }
+    },
+    "prologue.cup": {
+      "a": {
+        "targetId": "taki",
+        "tag": "sad"
+      },
+      "b": {
+        "targetId": "taki",
+        "tag": "hesitate"
+      }
+    },
+    "day1.conversation.choice-3": {
+      "preserve_variants": {
+        "targetId": "suyo",
+        "tag": "think"
+      },
+      "ask_witnesses": {
+        "targetId": "suyo",
+        "tag": "listen"
+      }
+    },
+    "day2.post-tea.choice-4": {
+      "keep_without_signing": {
+        "targetId": "eri",
+        "tag": "listen"
+      },
+      "wait_under_lamp": {
+        "targetId": "eri",
+        "tag": "think"
+      }
+    },
+    "day3.conversation.choice-5": {
+      "separate_fact_inference": {
+        "targetId": "tomori",
+        "tag": "tense"
+      },
+      "ask_for_consent": {
+        "targetId": "tomori",
+        "tag": "hesitate"
+      }
+    },
+    "day4.conversation.choice-6": {
+      "triangulate_evidence": {
+        "targetId": "sakiko",
+        "tag": "think"
+      },
+      "harm_before_control": {
+        "targetId": "sakiko",
+        "tag": "hesitate"
+      }
+    },
+    "day4.post-tea.choice-7": {
+      "not_yet_forgiven": {
+        "targetId": "sakiko",
+        "tag": "listen"
+      },
+      "try_to_forgive": {
+        "targetId": "sakiko",
+        "tag": "listen"
+      }
+    }
+  },
+  "guests": {
+    "day1.conversation::桌边交谈": "suyo",
+    "day3.conversation::桌边交谈": "tomori",
+    "day4.post-tea::第七场 信还封着": "sakiko"
+  },
+  "directions": {
+    "day1.post-tea.3ccd62ed8058.1": {
+      "targetId": "taki",
+      "tag": "warm"
+    },
+    "day2.post-tea.ca8055f8b505.1": {
+      "targetId": "taki",
+      "tag": "hesitate"
+    },
+    "day3.conversation.dcfb1f06b913.1": {
+      "targetId": "taki",
+      "tag": "tense"
+    },
+    "day3.post-tea.ce5716f1b359.1": {
+      "targetId": "taki",
+      "tag": "tense"
+    },
+    "day4.post-tea.64b06d297136.1": {
+      "targetId": "taki",
+      "tag": "warm"
+    }
+  }
+}

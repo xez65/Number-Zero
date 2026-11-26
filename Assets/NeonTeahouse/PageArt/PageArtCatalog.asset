@@ -1,0 +1,1308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f48588fc9139c9a4e93e766432678e4d, type: 3}
+  m_Name: PageArtCatalog
+  m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.PageArtCatalog
+  entries:
+  - page: operating
+    name: addon-aged-peel
+    sprite: {fileID: 21300000, guid: e2907b388703aaa43bae17b02fca107d, type: 3}
+  - page: operating
+    name: addon-honey
+    sprite: {fileID: 21300000, guid: 8642d0cfbfc03f349bdccc7022a4985c, type: 3}
+  - page: operating
+    name: addon-mint
+    sprite: {fileID: 21300000, guid: d4e58155f7954654393b5c3f0e65d870, type: 3}
+  - page: operating
+    name: addon-osmanthus
+    sprite: {fileID: 21300000, guid: 04701bdbd82ad4846b0fbc7e3fb87f16, type: 3}
+  - page: operating
+    name: base-black
+    sprite: {fileID: 21300000, guid: 404f66d9538123843abe03e6c8bfbe60, type: 3}
+  - page: operating
+    name: base-longjing
+    sprite: {fileID: 21300000, guid: 230d6e1d29f943d46b49468e84fdb1bf, type: 3}
+  - page: operating
+    name: base-oolong
+    sprite: {fileID: 21300000, guid: fa1519e1a49539c468af6831a899d1ff, type: 3}
+  - page: operating
+    name: base-white
+    sprite: {fileID: 21300000, guid: 9862174e696e66b488d7d136d58ae14d, type: 3}
+  - page: operating
+    name: button-choice-disabled
+    sprite: {fileID: 21300000, guid: 6701941d982655746adef8f6a0fc45c8, type: 3}
+  - page: operating
+    name: button-choice-hover
+    sprite: {fileID: 21300000, guid: b922140500b93524fa6e867bca10cc1d, type: 3}
+  - page: operating
+    name: button-choice-normal
+    sprite: {fileID: 21300000, guid: 2c7912b8acd6edd4e9c6ac9365c9581d, type: 3}
+  - page: operating
+    name: button-choice-pressed
+    sprite: {fileID: 21300000, guid: 65f6c51e32d776149b053cbf4699474b, type: 3}
+  - page: operating
+    name: button-choice-selected
+    sprite: {fileID: 21300000, guid: 53aad8a54e0666b4c9ac72b0c97c6876, type: 3}
+  - page: operating
+    name: button-primary-disabled
+    sprite: {fileID: 21300000, guid: 6c8f5b2b78e6f9e4a985d8a5538bbe28, type: 3}
+  - page: operating
+    name: button-primary-hover
+    sprite: {fileID: 21300000, guid: a0c7bf854432cab4bb4bbb1d64ffd72f, type: 3}
+  - page: operating
+    name: button-primary-normal
+    sprite: {fileID: 21300000, guid: 02be196e7aa28d040a0eb99ba5b4f03f, type: 3}
+  - page: operating
+    name: button-primary-pressed
+    sprite: {fileID: 21300000, guid: 929a137c39f72d748bceb81841185559, type: 3}
+  - page: operating
+    name: button-primary-selected
+    sprite: {fileID: 21300000, guid: 2033f0ddb4ff9e34599bdf8ef3df47bd, type: 3}
+  - page: operating
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: operating
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: operating
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: operating
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: operating
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: operating
+    name: canvas-background
+    sprite: {fileID: 21300000, guid: 0e708e04dce58da4fb9534181b991842, type: 3}
+  - page: operating
+    name: checkbox-off
+    sprite: {fileID: 21300000, guid: a824e4413ee76b94b837eac7860fd42b, type: 3}
+  - page: operating
+    name: checkbox-on
+    sprite: {fileID: 21300000, guid: 6d6b6754bb05f6b4e98cdd8c74484e82, type: 3}
+  - page: operating
+    name: focus-ring
+    sprite: {fileID: 21300000, guid: 3addb8c9a88a64d42b031181662bf82d, type: 3}
+  - page: operating
+    name: icon-back
+    sprite: {fileID: 21300000, guid: 0943b4a23bffdfa43b63749e454cb70b, type: 3}
+  - page: operating
+    name: icon-backlog
+    sprite: {fileID: 21300000, guid: 5e75d0e46e351254da2df4a1a75138e0, type: 3}
+  - page: operating
+    name: icon-brew
+    sprite: {fileID: 21300000, guid: 9dc60ece7c4c4204faa97d9009afe218, type: 3}
+  - page: operating
+    name: icon-cabinet
+    sprite: {fileID: 21300000, guid: 775ca75be6a70c64d8b3e816076cb536, type: 3}
+  - page: operating
+    name: icon-close
+    sprite: {fileID: 21300000, guid: a5942ecad21852249b24c559027f4c8f, type: 3}
+  - page: operating
+    name: icon-confirm
+    sprite: {fileID: 21300000, guid: 271fd98b37ff5e041b45bd3b85bd50db, type: 3}
+  - page: operating
+    name: icon-continue
+    sprite: {fileID: 21300000, guid: 20313f0e50ba5534ba03c776fccabb60, type: 3}
+  - page: operating
+    name: icon-journal
+    sprite: {fileID: 21300000, guid: 02af7d99d9d23f443a5fe2ce8edf61fc, type: 3}
+  - page: operating
+    name: icon-lock
+    sprite: {fileID: 21300000, guid: 0f1893a0610eb6f4a951f71dcd9470f2, type: 3}
+  - page: operating
+    name: icon-minus
+    sprite: {fileID: 21300000, guid: 9f983bc4359871b4396562a2d110f145, type: 3}
+  - page: operating
+    name: icon-observe
+    sprite: {fileID: 21300000, guid: 4e26bbaf4b3f83a42a89d793d180876e, type: 3}
+  - page: operating
+    name: icon-plus
+    sprite: {fileID: 21300000, guid: a47e91825b52e5747b4767053226c7e9, type: 3}
+  - page: operating
+    name: icon-save
+    sprite: {fileID: 21300000, guid: 8d42bd93e27e9b141857c71549d8a756, type: 3}
+  - page: operating
+    name: icon-settings
+    sprite: {fileID: 21300000, guid: caad150ed59700e48a5262f4208dbe8b, type: 3}
+  - page: operating
+    name: icon-talk
+    sprite: {fileID: 21300000, guid: 887f1b1cc1fbea7478cdf4b4870bb677, type: 3}
+  - page: operating
+    name: icon-volume
+    sprite: {fileID: 21300000, guid: 140ae20ecb9b4824895bb976af318c31, type: 3}
+  - page: operating
+    name: panel-chapter
+    sprite: {fileID: 21300000, guid: 4297e716700ed5b49a28b1cf13ae72ae, type: 3}
+  - page: operating
+    name: panel-dialogue
+    sprite: {fileID: 21300000, guid: d7dc34a43acf8734890a51cc901b6a9a, type: 3}
+  - page: operating
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: operating
+    name: panel-journal
+    sprite: {fileID: 21300000, guid: 4d8f811b89803d5498d86071254c171a, type: 3}
+  - page: operating
+    name: panel-modal
+    sprite: {fileID: 21300000, guid: f3062e6fe34764e4e9c31ff0f2fae364, type: 3}
+  - page: operating
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: operating
+    name: panel-recipe
+    sprite: {fileID: 21300000, guid: 9292243cc6679c44ab0771ce05ff7da7, type: 3}
+  - page: operating
+    name: panel-toast
+    sprite: {fileID: 21300000, guid: 578b0f1b117097c44bef360efe61573b, type: 3}
+  - page: operating
+    name: progress-fill
+    sprite: {fileID: 21300000, guid: fa71afb132b23b34eac338bcc33b8c95, type: 3}
+  - page: operating
+    name: progress-track
+    sprite: {fileID: 21300000, guid: 82f2e780d2628534ebc3522108abf5a5, type: 3}
+  - page: operating
+    name: recipe-aged-white
+    sprite: {fileID: 21300000, guid: af3c37a47b258d144a70a2c13f2b0cbb, type: 3}
+  - page: operating
+    name: recipe-honey-black
+    sprite: {fileID: 21300000, guid: 47149e55f9a4ba94d9718e362d2483ad, type: 3}
+  - page: operating
+    name: recipe-mint-longjing
+    sprite: {fileID: 21300000, guid: be997011a1cf1ee43a1b0dad51e00605, type: 3}
+  - page: operating
+    name: recipe-osmanthus-oolong
+    sprite: {fileID: 21300000, guid: 6d9455a4ae8c1b04cbd5579ff21e0d87, type: 3}
+  - page: operating
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: operating
+    name: scroll-thumb
+    sprite: {fileID: 21300000, guid: 82649a7211d061440bbe5ecb1c17d0df, type: 3}
+  - page: operating
+    name: scroll-track
+    sprite: {fileID: 21300000, guid: f7cb893d3d5493d4c85697fab418ea7c, type: 3}
+  - page: operating
+    name: selection-marker
+    sprite: {fileID: 21300000, guid: b16246b1b17c2124892918eb726e4b73, type: 3}
+  - page: operating
+    name: slider-thumb
+    sprite: {fileID: 21300000, guid: b50726415078b034295076eb93c9523f, type: 3}
+  - page: operating
+    name: slider-track
+    sprite: {fileID: 21300000, guid: c563f47b65eb98344afd34863087688c, type: 3}
+  - page: operating
+    name: tab-normal
+    sprite: {fileID: 21300000, guid: f25a8b0f79082fb43b68795fea9f23bd, type: 3}
+  - page: operating
+    name: tab-selected
+    sprite: {fileID: 21300000, guid: 768c2887b2615884fbd0b48eb7a9cef1, type: 3}
+  - page: operating
+    name: tearoom-mask
+    sprite: {fileID: 21300000, guid: b1fc41b88b8dd4a4d883fe8e0df80324, type: 3}
+  - page: operating
+    name: tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  - page: brewing
+    name: recipe-mint-longjing
+    sprite: {fileID: 21300000, guid: be997011a1cf1ee43a1b0dad51e00605, type: 3}
+  - page: brewing
+    name: panel-chapter
+    sprite: {fileID: 21300000, guid: 4297e716700ed5b49a28b1cf13ae72ae, type: 3}
+  - page: brewing
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: brewing
+    name: panel-journal
+    sprite: {fileID: 21300000, guid: 4d8f811b89803d5498d86071254c171a, type: 3}
+  - page: brewing
+    name: recipe-aged-white
+    sprite: {fileID: 21300000, guid: af3c37a47b258d144a70a2c13f2b0cbb, type: 3}
+  - page: brewing
+    name: button-primary-normal
+    sprite: {fileID: 21300000, guid: 02be196e7aa28d040a0eb99ba5b4f03f, type: 3}
+  - page: brewing
+    name: panel-toast
+    sprite: {fileID: 21300000, guid: 578b0f1b117097c44bef360efe61573b, type: 3}
+  - page: brewing
+    name: checkbox-on
+    sprite: {fileID: 21300000, guid: 6d6b6754bb05f6b4e98cdd8c74484e82, type: 3}
+  - page: brewing
+    name: button-primary-hover
+    sprite: {fileID: 21300000, guid: a0c7bf854432cab4bb4bbb1d64ffd72f, type: 3}
+  - page: brewing
+    name: addon-mint
+    sprite: {fileID: 21300000, guid: d4e58155f7954654393b5c3f0e65d870, type: 3}
+  - page: brewing
+    name: tab-normal
+    sprite: {fileID: 21300000, guid: f25a8b0f79082fb43b68795fea9f23bd, type: 3}
+  - page: brewing
+    name: icon-talk
+    sprite: {fileID: 21300000, guid: 887f1b1cc1fbea7478cdf4b4870bb677, type: 3}
+  - page: brewing
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: brewing
+    name: panel-modal
+    sprite: {fileID: 21300000, guid: f3062e6fe34764e4e9c31ff0f2fae364, type: 3}
+  - page: brewing
+    name: slider-track
+    sprite: {fileID: 21300000, guid: c563f47b65eb98344afd34863087688c, type: 3}
+  - page: brewing
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: brewing
+    name: icon-backlog
+    sprite: {fileID: 21300000, guid: 5e75d0e46e351254da2df4a1a75138e0, type: 3}
+  - page: brewing
+    name: button-primary-disabled
+    sprite: {fileID: 21300000, guid: 6c8f5b2b78e6f9e4a985d8a5538bbe28, type: 3}
+  - page: brewing
+    name: icon-cabinet
+    sprite: {fileID: 21300000, guid: 775ca75be6a70c64d8b3e816076cb536, type: 3}
+  - page: brewing
+    name: base-oolong
+    sprite: {fileID: 21300000, guid: 29e3a6a041f95e646b7721bd3ea841f7, type: 3}
+  - page: brewing
+    name: progress-track
+    sprite: {fileID: 21300000, guid: 82f2e780d2628534ebc3522108abf5a5, type: 3}
+  - page: brewing
+    name: icon-journal
+    sprite: {fileID: 21300000, guid: 02af7d99d9d23f443a5fe2ce8edf61fc, type: 3}
+  - page: brewing
+    name: scroll-thumb
+    sprite: {fileID: 21300000, guid: 82649a7211d061440bbe5ecb1c17d0df, type: 3}
+  - page: brewing
+    name: icon-save
+    sprite: {fileID: 21300000, guid: 8d42bd93e27e9b141857c71549d8a756, type: 3}
+  - page: brewing
+    name: base-white
+    sprite: {fileID: 21300000, guid: 3f33e873c3e0e97498e45877c33f112f, type: 3}
+  - page: brewing
+    name: addon-honey
+    sprite: {fileID: 21300000, guid: 8642d0cfbfc03f349bdccc7022a4985c, type: 3}
+  - page: brewing
+    name: base-longjing
+    sprite: {fileID: 21300000, guid: f503b41d76238f446bf494aecbae9b2f, type: 3}
+  - page: brewing
+    name: scroll-track
+    sprite: {fileID: 21300000, guid: f7cb893d3d5493d4c85697fab418ea7c, type: 3}
+  - page: brewing
+    name: base-black
+    sprite: {fileID: 21300000, guid: f51793aad9ee2e243b50adb690eef0d2, type: 3}
+  - page: brewing
+    name: button-primary-pressed
+    sprite: {fileID: 21300000, guid: 929a137c39f72d748bceb81841185559, type: 3}
+  - page: brewing
+    name: recipe-osmanthus-oolong
+    sprite: {fileID: 21300000, guid: 6d9455a4ae8c1b04cbd5579ff21e0d87, type: 3}
+  - page: brewing
+    name: icon-confirm
+    sprite: {fileID: 21300000, guid: 271fd98b37ff5e041b45bd3b85bd50db, type: 3}
+  - page: brewing
+    name: icon-close
+    sprite: {fileID: 21300000, guid: a5942ecad21852249b24c559027f4c8f, type: 3}
+  - page: brewing
+    name: recipe-honey-black
+    sprite: {fileID: 21300000, guid: 47149e55f9a4ba94d9718e362d2483ad, type: 3}
+  - page: brewing
+    name: button-choice-selected
+    sprite: {fileID: 21300000, guid: 53aad8a54e0666b4c9ac72b0c97c6876, type: 3}
+  - page: brewing
+    name: icon-continue
+    sprite: {fileID: 21300000, guid: 20313f0e50ba5534ba03c776fccabb60, type: 3}
+  - page: brewing
+    name: button-choice-disabled
+    sprite: {fileID: 21300000, guid: 6701941d982655746adef8f6a0fc45c8, type: 3}
+  - page: brewing
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: brewing
+    name: icon-settings
+    sprite: {fileID: 21300000, guid: caad150ed59700e48a5262f4208dbe8b, type: 3}
+  - page: brewing
+    name: selection-marker
+    sprite: {fileID: 21300000, guid: b16246b1b17c2124892918eb726e4b73, type: 3}
+  - page: brewing
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: brewing
+    name: panel-recipe
+    sprite: {fileID: 21300000, guid: 9292243cc6679c44ab0771ce05ff7da7, type: 3}
+  - page: brewing
+    name: focus-ring
+    sprite: {fileID: 21300000, guid: 3addb8c9a88a64d42b031181662bf82d, type: 3}
+  - page: brewing
+    name: panel-dialogue
+    sprite: {fileID: 21300000, guid: d7dc34a43acf8734890a51cc901b6a9a, type: 3}
+  - page: brewing
+    name: icon-plus
+    sprite: {fileID: 21300000, guid: a47e91825b52e5747b4767053226c7e9, type: 3}
+  - page: brewing
+    name: addon-aged-peel
+    sprite: {fileID: 21300000, guid: e2907b388703aaa43bae17b02fca107d, type: 3}
+  - page: brewing
+    name: icon-lock
+    sprite: {fileID: 21300000, guid: 0f1893a0610eb6f4a951f71dcd9470f2, type: 3}
+  - page: brewing
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: brewing
+    name: scene-tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  - page: brewing
+    name: progress-fill
+    sprite: {fileID: 21300000, guid: fa71afb132b23b34eac338bcc33b8c95, type: 3}
+  - page: brewing
+    name: tab-selected
+    sprite: {fileID: 21300000, guid: 768c2887b2615884fbd0b48eb7a9cef1, type: 3}
+  - page: brewing
+    name: icon-minus
+    sprite: {fileID: 21300000, guid: 9f983bc4359871b4396562a2d110f145, type: 3}
+  - page: brewing
+    name: icon-back
+    sprite: {fileID: 21300000, guid: 0943b4a23bffdfa43b63749e454cb70b, type: 3}
+  - page: brewing
+    name: slider-thumb
+    sprite: {fileID: 21300000, guid: b50726415078b034295076eb93c9523f, type: 3}
+  - page: brewing
+    name: icon-brew
+    sprite: {fileID: 21300000, guid: 9dc60ece7c4c4204faa97d9009afe218, type: 3}
+  - page: brewing
+    name: button-choice-normal
+    sprite: {fileID: 21300000, guid: 2c7912b8acd6edd4e9c6ac9365c9581d, type: 3}
+  - page: brewing
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: brewing
+    name: button-primary-selected
+    sprite: {fileID: 21300000, guid: 2033f0ddb4ff9e34599bdf8ef3df47bd, type: 3}
+  - page: brewing
+    name: icon-volume
+    sprite: {fileID: 21300000, guid: 140ae20ecb9b4824895bb976af318c31, type: 3}
+  - page: brewing
+    name: button-choice-hover
+    sprite: {fileID: 21300000, guid: b922140500b93524fa6e867bca10cc1d, type: 3}
+  - page: brewing
+    name: checkbox-off
+    sprite: {fileID: 21300000, guid: a824e4413ee76b94b837eac7860fd42b, type: 3}
+  - page: brewing
+    name: addon-osmanthus
+    sprite: {fileID: 21300000, guid: 04701bdbd82ad4846b0fbc7e3fb87f16, type: 3}
+  - page: brewing
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: brewing
+    name: button-choice-pressed
+    sprite: {fileID: 21300000, guid: 65f6c51e32d776149b053cbf4699474b, type: 3}
+  - page: brewing
+    name: icon-observe
+    sprite: {fileID: 21300000, guid: 4e26bbaf4b3f83a42a89d793d180876e, type: 3}
+  - page: journal
+    name: recipe-mint-longjing
+    sprite: {fileID: 21300000, guid: be997011a1cf1ee43a1b0dad51e00605, type: 3}
+  - page: journal
+    name: panel-chapter
+    sprite: {fileID: 21300000, guid: 4297e716700ed5b49a28b1cf13ae72ae, type: 3}
+  - page: journal
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: journal
+    name: panel-journal
+    sprite: {fileID: 21300000, guid: 4d8f811b89803d5498d86071254c171a, type: 3}
+  - page: journal
+    name: recipe-aged-white
+    sprite: {fileID: 21300000, guid: af3c37a47b258d144a70a2c13f2b0cbb, type: 3}
+  - page: journal
+    name: button-primary-normal
+    sprite: {fileID: 21300000, guid: 02be196e7aa28d040a0eb99ba5b4f03f, type: 3}
+  - page: journal
+    name: panel-toast
+    sprite: {fileID: 21300000, guid: 578b0f1b117097c44bef360efe61573b, type: 3}
+  - page: journal
+    name: checkbox-on
+    sprite: {fileID: 21300000, guid: 6d6b6754bb05f6b4e98cdd8c74484e82, type: 3}
+  - page: journal
+    name: button-primary-hover
+    sprite: {fileID: 21300000, guid: a0c7bf854432cab4bb4bbb1d64ffd72f, type: 3}
+  - page: journal
+    name: addon-mint
+    sprite: {fileID: 21300000, guid: d4e58155f7954654393b5c3f0e65d870, type: 3}
+  - page: journal
+    name: tab-normal
+    sprite: {fileID: 21300000, guid: f25a8b0f79082fb43b68795fea9f23bd, type: 3}
+  - page: journal
+    name: icon-talk
+    sprite: {fileID: 21300000, guid: 887f1b1cc1fbea7478cdf4b4870bb677, type: 3}
+  - page: journal
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: journal
+    name: panel-modal
+    sprite: {fileID: 21300000, guid: f3062e6fe34764e4e9c31ff0f2fae364, type: 3}
+  - page: journal
+    name: slider-track
+    sprite: {fileID: 21300000, guid: c563f47b65eb98344afd34863087688c, type: 3}
+  - page: journal
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: journal
+    name: icon-backlog
+    sprite: {fileID: 21300000, guid: 5e75d0e46e351254da2df4a1a75138e0, type: 3}
+  - page: journal
+    name: button-primary-disabled
+    sprite: {fileID: 21300000, guid: 6c8f5b2b78e6f9e4a985d8a5538bbe28, type: 3}
+  - page: journal
+    name: icon-cabinet
+    sprite: {fileID: 21300000, guid: 775ca75be6a70c64d8b3e816076cb536, type: 3}
+  - page: journal
+    name: base-oolong
+    sprite: {fileID: 21300000, guid: 29e3a6a041f95e646b7721bd3ea841f7, type: 3}
+  - page: journal
+    name: progress-track
+    sprite: {fileID: 21300000, guid: 82f2e780d2628534ebc3522108abf5a5, type: 3}
+  - page: journal
+    name: icon-journal
+    sprite: {fileID: 21300000, guid: 02af7d99d9d23f443a5fe2ce8edf61fc, type: 3}
+  - page: journal
+    name: scroll-thumb
+    sprite: {fileID: 21300000, guid: 82649a7211d061440bbe5ecb1c17d0df, type: 3}
+  - page: journal
+    name: icon-save
+    sprite: {fileID: 21300000, guid: 8d42bd93e27e9b141857c71549d8a756, type: 3}
+  - page: journal
+    name: base-white
+    sprite: {fileID: 21300000, guid: 3f33e873c3e0e97498e45877c33f112f, type: 3}
+  - page: journal
+    name: addon-honey
+    sprite: {fileID: 21300000, guid: 8642d0cfbfc03f349bdccc7022a4985c, type: 3}
+  - page: journal
+    name: base-longjing
+    sprite: {fileID: 21300000, guid: f503b41d76238f446bf494aecbae9b2f, type: 3}
+  - page: journal
+    name: scroll-track
+    sprite: {fileID: 21300000, guid: f7cb893d3d5493d4c85697fab418ea7c, type: 3}
+  - page: journal
+    name: base-black
+    sprite: {fileID: 21300000, guid: f51793aad9ee2e243b50adb690eef0d2, type: 3}
+  - page: journal
+    name: button-primary-pressed
+    sprite: {fileID: 21300000, guid: 929a137c39f72d748bceb81841185559, type: 3}
+  - page: journal
+    name: recipe-osmanthus-oolong
+    sprite: {fileID: 21300000, guid: 6d9455a4ae8c1b04cbd5579ff21e0d87, type: 3}
+  - page: journal
+    name: icon-confirm
+    sprite: {fileID: 21300000, guid: 271fd98b37ff5e041b45bd3b85bd50db, type: 3}
+  - page: journal
+    name: icon-close
+    sprite: {fileID: 21300000, guid: a5942ecad21852249b24c559027f4c8f, type: 3}
+  - page: journal
+    name: recipe-honey-black
+    sprite: {fileID: 21300000, guid: 47149e55f9a4ba94d9718e362d2483ad, type: 3}
+  - page: journal
+    name: button-choice-selected
+    sprite: {fileID: 21300000, guid: 53aad8a54e0666b4c9ac72b0c97c6876, type: 3}
+  - page: journal
+    name: icon-continue
+    sprite: {fileID: 21300000, guid: 20313f0e50ba5534ba03c776fccabb60, type: 3}
+  - page: journal
+    name: button-choice-disabled
+    sprite: {fileID: 21300000, guid: 6701941d982655746adef8f6a0fc45c8, type: 3}
+  - page: journal
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: journal
+    name: icon-settings
+    sprite: {fileID: 21300000, guid: caad150ed59700e48a5262f4208dbe8b, type: 3}
+  - page: journal
+    name: selection-marker
+    sprite: {fileID: 21300000, guid: b16246b1b17c2124892918eb726e4b73, type: 3}
+  - page: journal
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: journal
+    name: panel-recipe
+    sprite: {fileID: 21300000, guid: 9292243cc6679c44ab0771ce05ff7da7, type: 3}
+  - page: journal
+    name: focus-ring
+    sprite: {fileID: 21300000, guid: 3addb8c9a88a64d42b031181662bf82d, type: 3}
+  - page: journal
+    name: panel-dialogue
+    sprite: {fileID: 21300000, guid: d7dc34a43acf8734890a51cc901b6a9a, type: 3}
+  - page: journal
+    name: icon-plus
+    sprite: {fileID: 21300000, guid: a47e91825b52e5747b4767053226c7e9, type: 3}
+  - page: journal
+    name: addon-aged-peel
+    sprite: {fileID: 21300000, guid: e2907b388703aaa43bae17b02fca107d, type: 3}
+  - page: journal
+    name: icon-lock
+    sprite: {fileID: 21300000, guid: 0f1893a0610eb6f4a951f71dcd9470f2, type: 3}
+  - page: journal
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: journal
+    name: scene-tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  - page: journal
+    name: progress-fill
+    sprite: {fileID: 21300000, guid: fa71afb132b23b34eac338bcc33b8c95, type: 3}
+  - page: journal
+    name: tab-selected
+    sprite: {fileID: 21300000, guid: 768c2887b2615884fbd0b48eb7a9cef1, type: 3}
+  - page: journal
+    name: icon-minus
+    sprite: {fileID: 21300000, guid: 9f983bc4359871b4396562a2d110f145, type: 3}
+  - page: journal
+    name: icon-back
+    sprite: {fileID: 21300000, guid: 0943b4a23bffdfa43b63749e454cb70b, type: 3}
+  - page: journal
+    name: slider-thumb
+    sprite: {fileID: 21300000, guid: b50726415078b034295076eb93c9523f, type: 3}
+  - page: journal
+    name: icon-brew
+    sprite: {fileID: 21300000, guid: 9dc60ece7c4c4204faa97d9009afe218, type: 3}
+  - page: journal
+    name: button-choice-normal
+    sprite: {fileID: 21300000, guid: 2c7912b8acd6edd4e9c6ac9365c9581d, type: 3}
+  - page: journal
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: journal
+    name: button-primary-selected
+    sprite: {fileID: 21300000, guid: 2033f0ddb4ff9e34599bdf8ef3df47bd, type: 3}
+  - page: journal
+    name: icon-volume
+    sprite: {fileID: 21300000, guid: 140ae20ecb9b4824895bb976af318c31, type: 3}
+  - page: journal
+    name: button-choice-hover
+    sprite: {fileID: 21300000, guid: b922140500b93524fa6e867bca10cc1d, type: 3}
+  - page: journal
+    name: checkbox-off
+    sprite: {fileID: 21300000, guid: a824e4413ee76b94b837eac7860fd42b, type: 3}
+  - page: journal
+    name: addon-osmanthus
+    sprite: {fileID: 21300000, guid: 04701bdbd82ad4846b0fbc7e3fb87f16, type: 3}
+  - page: journal
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: journal
+    name: button-choice-pressed
+    sprite: {fileID: 21300000, guid: 65f6c51e32d776149b053cbf4699474b, type: 3}
+  - page: journal
+    name: icon-observe
+    sprite: {fileID: 21300000, guid: 4e26bbaf4b3f83a42a89d793d180876e, type: 3}
+  - page: backlog
+    name: recipe-mint-longjing
+    sprite: {fileID: 21300000, guid: be997011a1cf1ee43a1b0dad51e00605, type: 3}
+  - page: backlog
+    name: panel-chapter
+    sprite: {fileID: 21300000, guid: 4297e716700ed5b49a28b1cf13ae72ae, type: 3}
+  - page: backlog
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: backlog
+    name: panel-journal
+    sprite: {fileID: 21300000, guid: 4d8f811b89803d5498d86071254c171a, type: 3}
+  - page: backlog
+    name: recipe-aged-white
+    sprite: {fileID: 21300000, guid: af3c37a47b258d144a70a2c13f2b0cbb, type: 3}
+  - page: backlog
+    name: button-primary-normal
+    sprite: {fileID: 21300000, guid: 02be196e7aa28d040a0eb99ba5b4f03f, type: 3}
+  - page: backlog
+    name: panel-toast
+    sprite: {fileID: 21300000, guid: 578b0f1b117097c44bef360efe61573b, type: 3}
+  - page: backlog
+    name: checkbox-on
+    sprite: {fileID: 21300000, guid: 6d6b6754bb05f6b4e98cdd8c74484e82, type: 3}
+  - page: backlog
+    name: button-primary-hover
+    sprite: {fileID: 21300000, guid: a0c7bf854432cab4bb4bbb1d64ffd72f, type: 3}
+  - page: backlog
+    name: addon-mint
+    sprite: {fileID: 21300000, guid: d4e58155f7954654393b5c3f0e65d870, type: 3}
+  - page: backlog
+    name: tab-normal
+    sprite: {fileID: 21300000, guid: f25a8b0f79082fb43b68795fea9f23bd, type: 3}
+  - page: backlog
+    name: icon-talk
+    sprite: {fileID: 21300000, guid: 887f1b1cc1fbea7478cdf4b4870bb677, type: 3}
+  - page: backlog
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: backlog
+    name: panel-modal
+    sprite: {fileID: 21300000, guid: f3062e6fe34764e4e9c31ff0f2fae364, type: 3}
+  - page: backlog
+    name: slider-track
+    sprite: {fileID: 21300000, guid: c563f47b65eb98344afd34863087688c, type: 3}
+  - page: backlog
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: backlog
+    name: icon-backlog
+    sprite: {fileID: 21300000, guid: 5e75d0e46e351254da2df4a1a75138e0, type: 3}
+  - page: backlog
+    name: button-primary-disabled
+    sprite: {fileID: 21300000, guid: 6c8f5b2b78e6f9e4a985d8a5538bbe28, type: 3}
+  - page: backlog
+    name: icon-cabinet
+    sprite: {fileID: 21300000, guid: 775ca75be6a70c64d8b3e816076cb536, type: 3}
+  - page: backlog
+    name: base-oolong
+    sprite: {fileID: 21300000, guid: 29e3a6a041f95e646b7721bd3ea841f7, type: 3}
+  - page: backlog
+    name: progress-track
+    sprite: {fileID: 21300000, guid: 82f2e780d2628534ebc3522108abf5a5, type: 3}
+  - page: backlog
+    name: icon-journal
+    sprite: {fileID: 21300000, guid: 02af7d99d9d23f443a5fe2ce8edf61fc, type: 3}
+  - page: backlog
+    name: scroll-thumb
+    sprite: {fileID: 21300000, guid: 82649a7211d061440bbe5ecb1c17d0df, type: 3}
+  - page: backlog
+    name: icon-save
+    sprite: {fileID: 21300000, guid: 8d42bd93e27e9b141857c71549d8a756, type: 3}
+  - page: backlog
+    name: base-white
+    sprite: {fileID: 21300000, guid: 3f33e873c3e0e97498e45877c33f112f, type: 3}
+  - page: backlog
+    name: addon-honey
+    sprite: {fileID: 21300000, guid: 8642d0cfbfc03f349bdccc7022a4985c, type: 3}
+  - page: backlog
+    name: base-longjing
+    sprite: {fileID: 21300000, guid: f503b41d76238f446bf494aecbae9b2f, type: 3}
+  - page: backlog
+    name: scroll-track
+    sprite: {fileID: 21300000, guid: f7cb893d3d5493d4c85697fab418ea7c, type: 3}
+  - page: backlog
+    name: base-black
+    sprite: {fileID: 21300000, guid: f51793aad9ee2e243b50adb690eef0d2, type: 3}
+  - page: backlog
+    name: button-primary-pressed
+    sprite: {fileID: 21300000, guid: 929a137c39f72d748bceb81841185559, type: 3}
+  - page: backlog
+    name: recipe-osmanthus-oolong
+    sprite: {fileID: 21300000, guid: 6d9455a4ae8c1b04cbd5579ff21e0d87, type: 3}
+  - page: backlog
+    name: icon-confirm
+    sprite: {fileID: 21300000, guid: 271fd98b37ff5e041b45bd3b85bd50db, type: 3}
+  - page: backlog
+    name: icon-close
+    sprite: {fileID: 21300000, guid: a5942ecad21852249b24c559027f4c8f, type: 3}
+  - page: backlog
+    name: recipe-honey-black
+    sprite: {fileID: 21300000, guid: 47149e55f9a4ba94d9718e362d2483ad, type: 3}
+  - page: backlog
+    name: button-choice-selected
+    sprite: {fileID: 21300000, guid: 53aad8a54e0666b4c9ac72b0c97c6876, type: 3}
+  - page: backlog
+    name: icon-continue
+    sprite: {fileID: 21300000, guid: 20313f0e50ba5534ba03c776fccabb60, type: 3}
+  - page: backlog
+    name: button-choice-disabled
+    sprite: {fileID: 21300000, guid: 6701941d982655746adef8f6a0fc45c8, type: 3}
+  - page: backlog
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: backlog
+    name: icon-settings
+    sprite: {fileID: 21300000, guid: caad150ed59700e48a5262f4208dbe8b, type: 3}
+  - page: backlog
+    name: selection-marker
+    sprite: {fileID: 21300000, guid: b16246b1b17c2124892918eb726e4b73, type: 3}
+  - page: backlog
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: backlog
+    name: panel-recipe
+    sprite: {fileID: 21300000, guid: 9292243cc6679c44ab0771ce05ff7da7, type: 3}
+  - page: backlog
+    name: focus-ring
+    sprite: {fileID: 21300000, guid: 3addb8c9a88a64d42b031181662bf82d, type: 3}
+  - page: backlog
+    name: panel-dialogue
+    sprite: {fileID: 21300000, guid: d7dc34a43acf8734890a51cc901b6a9a, type: 3}
+  - page: backlog
+    name: icon-plus
+    sprite: {fileID: 21300000, guid: a47e91825b52e5747b4767053226c7e9, type: 3}
+  - page: backlog
+    name: addon-aged-peel
+    sprite: {fileID: 21300000, guid: e2907b388703aaa43bae17b02fca107d, type: 3}
+  - page: backlog
+    name: icon-lock
+    sprite: {fileID: 21300000, guid: 0f1893a0610eb6f4a951f71dcd9470f2, type: 3}
+  - page: backlog
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: backlog
+    name: scene-tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  - page: backlog
+    name: progress-fill
+    sprite: {fileID: 21300000, guid: fa71afb132b23b34eac338bcc33b8c95, type: 3}
+  - page: backlog
+    name: tab-selected
+    sprite: {fileID: 21300000, guid: 768c2887b2615884fbd0b48eb7a9cef1, type: 3}
+  - page: backlog
+    name: icon-minus
+    sprite: {fileID: 21300000, guid: 9f983bc4359871b4396562a2d110f145, type: 3}
+  - page: backlog
+    name: icon-back
+    sprite: {fileID: 21300000, guid: 0943b4a23bffdfa43b63749e454cb70b, type: 3}
+  - page: backlog
+    name: slider-thumb
+    sprite: {fileID: 21300000, guid: b50726415078b034295076eb93c9523f, type: 3}
+  - page: backlog
+    name: icon-brew
+    sprite: {fileID: 21300000, guid: 9dc60ece7c4c4204faa97d9009afe218, type: 3}
+  - page: backlog
+    name: button-choice-normal
+    sprite: {fileID: 21300000, guid: 2c7912b8acd6edd4e9c6ac9365c9581d, type: 3}
+  - page: backlog
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: backlog
+    name: button-primary-selected
+    sprite: {fileID: 21300000, guid: 2033f0ddb4ff9e34599bdf8ef3df47bd, type: 3}
+  - page: backlog
+    name: icon-volume
+    sprite: {fileID: 21300000, guid: 140ae20ecb9b4824895bb976af318c31, type: 3}
+  - page: backlog
+    name: button-choice-hover
+    sprite: {fileID: 21300000, guid: b922140500b93524fa6e867bca10cc1d, type: 3}
+  - page: backlog
+    name: checkbox-off
+    sprite: {fileID: 21300000, guid: a824e4413ee76b94b837eac7860fd42b, type: 3}
+  - page: backlog
+    name: addon-osmanthus
+    sprite: {fileID: 21300000, guid: 04701bdbd82ad4846b0fbc7e3fb87f16, type: 3}
+  - page: backlog
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: backlog
+    name: button-choice-pressed
+    sprite: {fileID: 21300000, guid: 65f6c51e32d776149b053cbf4699474b, type: 3}
+  - page: backlog
+    name: icon-observe
+    sprite: {fileID: 21300000, guid: 4e26bbaf4b3f83a42a89d793d180876e, type: 3}
+  - page: feedback
+    name: button-primary-disabled
+    sprite: {fileID: 21300000, guid: 6c8f5b2b78e6f9e4a985d8a5538bbe28, type: 3}
+  - page: feedback
+    name: button-primary-hover
+    sprite: {fileID: 21300000, guid: a0c7bf854432cab4bb4bbb1d64ffd72f, type: 3}
+  - page: feedback
+    name: button-primary-normal
+    sprite: {fileID: 21300000, guid: 02be196e7aa28d040a0eb99ba5b4f03f, type: 3}
+  - page: feedback
+    name: button-primary-pressed
+    sprite: {fileID: 21300000, guid: 929a137c39f72d748bceb81841185559, type: 3}
+  - page: feedback
+    name: button-primary-selected
+    sprite: {fileID: 21300000, guid: 2033f0ddb4ff9e34599bdf8ef3df47bd, type: 3}
+  - page: feedback
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: feedback
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: feedback
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: feedback
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: feedback
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: feedback
+    name: feedback-scene-shade
+    sprite: {fileID: 21300000, guid: 4a7e1112481b90448aea521202caf6bc, type: 3}
+  - page: feedback
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: feedback
+    name: panel-journal
+    sprite: {fileID: 21300000, guid: 4d8f811b89803d5498d86071254c171a, type: 3}
+  - page: feedback
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: feedback
+    name: recipe-aged-white
+    sprite: {fileID: 21300000, guid: af3c37a47b258d144a70a2c13f2b0cbb, type: 3}
+  - page: feedback
+    name: recipe-honey-black
+    sprite: {fileID: 21300000, guid: 47149e55f9a4ba94d9718e362d2483ad, type: 3}
+  - page: feedback
+    name: recipe-mint-longjing
+    sprite: {fileID: 21300000, guid: be997011a1cf1ee43a1b0dad51e00605, type: 3}
+  - page: feedback
+    name: recipe-osmanthus-oolong
+    sprite: {fileID: 21300000, guid: 6d9455a4ae8c1b04cbd5579ff21e0d87, type: 3}
+  - page: feedback
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: feedback
+    name: scene-tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  - page: menu
+    name: background-fade
+    sprite: {fileID: 21300000, guid: 2ec872fb3b65cdc48a2096cbc43f9136, type: 3}
+  - page: menu
+    name: lantern-glow
+    sprite: {fileID: 21300000, guid: f01a6e19ecc92174ba96926875abfd5a, type: 3}
+  - page: menu
+    name: menu-teapot-title
+    sprite: {fileID: 21300000, guid: 89f2d960b05ab3849ba236fe1dd26923, type: 3}
+  - page: menu
+    name: menu-title-flame
+    sprite: {fileID: 21300000, guid: ab7f3ba6141ad7b45ba7ccf8fc3d7744, type: 3}
+  - page: menu
+    name: menu-title-steam
+    sprite: {fileID: 21300000, guid: a24d594f6cb962a4988ce1114bc9640b, type: 3}
+  - page: menu
+    name: scene-tearoom-neon-rain
+    sprite: {fileID: 21300000, guid: a20053d872f628041837d4dcd541388f, type: 3}
+  - page: settings
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: settings
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: settings
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: settings
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: settings
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: settings
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: settings
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: settings
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: settings
+    name: scene-tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  - page: settings
+    name: settings-shade
+    sprite: {fileID: 21300000, guid: df870bb53db3aaa41ae30ec1e45c312a, type: 3}
+  - page: cabinet
+    name: recipe-mint-longjing
+    sprite: {fileID: 21300000, guid: be997011a1cf1ee43a1b0dad51e00605, type: 3}
+  - page: cabinet
+    name: panel-chapter
+    sprite: {fileID: 21300000, guid: 4297e716700ed5b49a28b1cf13ae72ae, type: 3}
+  - page: cabinet
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: cabinet
+    name: panel-journal
+    sprite: {fileID: 21300000, guid: 4d8f811b89803d5498d86071254c171a, type: 3}
+  - page: cabinet
+    name: recipe-aged-white
+    sprite: {fileID: 21300000, guid: af3c37a47b258d144a70a2c13f2b0cbb, type: 3}
+  - page: cabinet
+    name: button-primary-normal
+    sprite: {fileID: 21300000, guid: 02be196e7aa28d040a0eb99ba5b4f03f, type: 3}
+  - page: cabinet
+    name: panel-toast
+    sprite: {fileID: 21300000, guid: 578b0f1b117097c44bef360efe61573b, type: 3}
+  - page: cabinet
+    name: checkbox-on
+    sprite: {fileID: 21300000, guid: 6d6b6754bb05f6b4e98cdd8c74484e82, type: 3}
+  - page: cabinet
+    name: button-primary-hover
+    sprite: {fileID: 21300000, guid: a0c7bf854432cab4bb4bbb1d64ffd72f, type: 3}
+  - page: cabinet
+    name: addon-mint
+    sprite: {fileID: 21300000, guid: d4e58155f7954654393b5c3f0e65d870, type: 3}
+  - page: cabinet
+    name: tab-normal
+    sprite: {fileID: 21300000, guid: f25a8b0f79082fb43b68795fea9f23bd, type: 3}
+  - page: cabinet
+    name: icon-talk
+    sprite: {fileID: 21300000, guid: 887f1b1cc1fbea7478cdf4b4870bb677, type: 3}
+  - page: cabinet
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: cabinet
+    name: panel-modal
+    sprite: {fileID: 21300000, guid: f3062e6fe34764e4e9c31ff0f2fae364, type: 3}
+  - page: cabinet
+    name: slider-track
+    sprite: {fileID: 21300000, guid: c563f47b65eb98344afd34863087688c, type: 3}
+  - page: cabinet
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: cabinet
+    name: icon-backlog
+    sprite: {fileID: 21300000, guid: 5e75d0e46e351254da2df4a1a75138e0, type: 3}
+  - page: cabinet
+    name: button-primary-disabled
+    sprite: {fileID: 21300000, guid: 6c8f5b2b78e6f9e4a985d8a5538bbe28, type: 3}
+  - page: cabinet
+    name: icon-cabinet
+    sprite: {fileID: 21300000, guid: 775ca75be6a70c64d8b3e816076cb536, type: 3}
+  - page: cabinet
+    name: base-oolong
+    sprite: {fileID: 21300000, guid: 29e3a6a041f95e646b7721bd3ea841f7, type: 3}
+  - page: cabinet
+    name: progress-track
+    sprite: {fileID: 21300000, guid: 82f2e780d2628534ebc3522108abf5a5, type: 3}
+  - page: cabinet
+    name: icon-journal
+    sprite: {fileID: 21300000, guid: 02af7d99d9d23f443a5fe2ce8edf61fc, type: 3}
+  - page: cabinet
+    name: scroll-thumb
+    sprite: {fileID: 21300000, guid: 82649a7211d061440bbe5ecb1c17d0df, type: 3}
+  - page: cabinet
+    name: icon-save
+    sprite: {fileID: 21300000, guid: 8d42bd93e27e9b141857c71549d8a756, type: 3}
+  - page: cabinet
+    name: base-white
+    sprite: {fileID: 21300000, guid: 3f33e873c3e0e97498e45877c33f112f, type: 3}
+  - page: cabinet
+    name: addon-honey
+    sprite: {fileID: 21300000, guid: 8642d0cfbfc03f349bdccc7022a4985c, type: 3}
+  - page: cabinet
+    name: base-longjing
+    sprite: {fileID: 21300000, guid: f503b41d76238f446bf494aecbae9b2f, type: 3}
+  - page: cabinet
+    name: scroll-track
+    sprite: {fileID: 21300000, guid: f7cb893d3d5493d4c85697fab418ea7c, type: 3}
+  - page: cabinet
+    name: base-black
+    sprite: {fileID: 21300000, guid: f51793aad9ee2e243b50adb690eef0d2, type: 3}
+  - page: cabinet
+    name: button-primary-pressed
+    sprite: {fileID: 21300000, guid: 929a137c39f72d748bceb81841185559, type: 3}
+  - page: cabinet
+    name: recipe-osmanthus-oolong
+    sprite: {fileID: 21300000, guid: 6d9455a4ae8c1b04cbd5579ff21e0d87, type: 3}
+  - page: cabinet
+    name: icon-confirm
+    sprite: {fileID: 21300000, guid: 271fd98b37ff5e041b45bd3b85bd50db, type: 3}
+  - page: cabinet
+    name: icon-close
+    sprite: {fileID: 21300000, guid: a5942ecad21852249b24c559027f4c8f, type: 3}
+  - page: cabinet
+    name: recipe-honey-black
+    sprite: {fileID: 21300000, guid: 47149e55f9a4ba94d9718e362d2483ad, type: 3}
+  - page: cabinet
+    name: button-choice-selected
+    sprite: {fileID: 21300000, guid: 53aad8a54e0666b4c9ac72b0c97c6876, type: 3}
+  - page: cabinet
+    name: icon-continue
+    sprite: {fileID: 21300000, guid: 20313f0e50ba5534ba03c776fccabb60, type: 3}
+  - page: cabinet
+    name: button-choice-disabled
+    sprite: {fileID: 21300000, guid: 6701941d982655746adef8f6a0fc45c8, type: 3}
+  - page: cabinet
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: cabinet
+    name: icon-settings
+    sprite: {fileID: 21300000, guid: caad150ed59700e48a5262f4208dbe8b, type: 3}
+  - page: cabinet
+    name: selection-marker
+    sprite: {fileID: 21300000, guid: b16246b1b17c2124892918eb726e4b73, type: 3}
+  - page: cabinet
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: cabinet
+    name: panel-recipe
+    sprite: {fileID: 21300000, guid: 9292243cc6679c44ab0771ce05ff7da7, type: 3}
+  - page: cabinet
+    name: focus-ring
+    sprite: {fileID: 21300000, guid: 3addb8c9a88a64d42b031181662bf82d, type: 3}
+  - page: cabinet
+    name: panel-dialogue
+    sprite: {fileID: 21300000, guid: d7dc34a43acf8734890a51cc901b6a9a, type: 3}
+  - page: cabinet
+    name: icon-plus
+    sprite: {fileID: 21300000, guid: a47e91825b52e5747b4767053226c7e9, type: 3}
+  - page: cabinet
+    name: addon-aged-peel
+    sprite: {fileID: 21300000, guid: e2907b388703aaa43bae17b02fca107d, type: 3}
+  - page: cabinet
+    name: icon-lock
+    sprite: {fileID: 21300000, guid: 0f1893a0610eb6f4a951f71dcd9470f2, type: 3}
+  - page: cabinet
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: cabinet
+    name: scene-tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  - page: cabinet
+    name: progress-fill
+    sprite: {fileID: 21300000, guid: fa71afb132b23b34eac338bcc33b8c95, type: 3}
+  - page: cabinet
+    name: tab-selected
+    sprite: {fileID: 21300000, guid: 768c2887b2615884fbd0b48eb7a9cef1, type: 3}
+  - page: cabinet
+    name: icon-minus
+    sprite: {fileID: 21300000, guid: 9f983bc4359871b4396562a2d110f145, type: 3}
+  - page: cabinet
+    name: icon-back
+    sprite: {fileID: 21300000, guid: 0943b4a23bffdfa43b63749e454cb70b, type: 3}
+  - page: cabinet
+    name: slider-thumb
+    sprite: {fileID: 21300000, guid: b50726415078b034295076eb93c9523f, type: 3}
+  - page: cabinet
+    name: icon-brew
+    sprite: {fileID: 21300000, guid: 9dc60ece7c4c4204faa97d9009afe218, type: 3}
+  - page: cabinet
+    name: button-choice-normal
+    sprite: {fileID: 21300000, guid: 2c7912b8acd6edd4e9c6ac9365c9581d, type: 3}
+  - page: cabinet
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: cabinet
+    name: button-primary-selected
+    sprite: {fileID: 21300000, guid: 2033f0ddb4ff9e34599bdf8ef3df47bd, type: 3}
+  - page: cabinet
+    name: icon-volume
+    sprite: {fileID: 21300000, guid: 140ae20ecb9b4824895bb976af318c31, type: 3}
+  - page: cabinet
+    name: button-choice-hover
+    sprite: {fileID: 21300000, guid: b922140500b93524fa6e867bca10cc1d, type: 3}
+  - page: cabinet
+    name: checkbox-off
+    sprite: {fileID: 21300000, guid: a824e4413ee76b94b837eac7860fd42b, type: 3}
+  - page: cabinet
+    name: addon-osmanthus
+    sprite: {fileID: 21300000, guid: 04701bdbd82ad4846b0fbc7e3fb87f16, type: 3}
+  - page: cabinet
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: cabinet
+    name: button-choice-pressed
+    sprite: {fileID: 21300000, guid: 65f6c51e32d776149b053cbf4699474b, type: 3}
+  - page: cabinet
+    name: icon-observe
+    sprite: {fileID: 21300000, guid: 4e26bbaf4b3f83a42a89d793d180876e, type: 3}
+  - page: backroom
+    name: addon-aged-peel
+    sprite: {fileID: 21300000, guid: e2907b388703aaa43bae17b02fca107d, type: 3}
+  - page: backroom
+    name: addon-honey
+    sprite: {fileID: 21300000, guid: 8642d0cfbfc03f349bdccc7022a4985c, type: 3}
+  - page: backroom
+    name: addon-mint
+    sprite: {fileID: 21300000, guid: d4e58155f7954654393b5c3f0e65d870, type: 3}
+  - page: backroom
+    name: addon-osmanthus
+    sprite: {fileID: 21300000, guid: 04701bdbd82ad4846b0fbc7e3fb87f16, type: 3}
+  - page: backroom
+    name: base-black
+    sprite: {fileID: 21300000, guid: f51793aad9ee2e243b50adb690eef0d2, type: 3}
+  - page: backroom
+    name: base-longjing
+    sprite: {fileID: 21300000, guid: f503b41d76238f446bf494aecbae9b2f, type: 3}
+  - page: backroom
+    name: base-oolong
+    sprite: {fileID: 21300000, guid: 29e3a6a041f95e646b7721bd3ea841f7, type: 3}
+  - page: backroom
+    name: base-white
+    sprite: {fileID: 21300000, guid: 3f33e873c3e0e97498e45877c33f112f, type: 3}
+  - page: backroom
+    name: button-choice-disabled
+    sprite: {fileID: 21300000, guid: 6701941d982655746adef8f6a0fc45c8, type: 3}
+  - page: backroom
+    name: button-choice-hover
+    sprite: {fileID: 21300000, guid: b922140500b93524fa6e867bca10cc1d, type: 3}
+  - page: backroom
+    name: button-choice-normal
+    sprite: {fileID: 21300000, guid: 2c7912b8acd6edd4e9c6ac9365c9581d, type: 3}
+  - page: backroom
+    name: button-choice-pressed
+    sprite: {fileID: 21300000, guid: 65f6c51e32d776149b053cbf4699474b, type: 3}
+  - page: backroom
+    name: button-choice-selected
+    sprite: {fileID: 21300000, guid: 53aad8a54e0666b4c9ac72b0c97c6876, type: 3}
+  - page: backroom
+    name: button-primary-disabled
+    sprite: {fileID: 21300000, guid: 6c8f5b2b78e6f9e4a985d8a5538bbe28, type: 3}
+  - page: backroom
+    name: button-primary-hover
+    sprite: {fileID: 21300000, guid: a0c7bf854432cab4bb4bbb1d64ffd72f, type: 3}
+  - page: backroom
+    name: button-primary-normal
+    sprite: {fileID: 21300000, guid: 02be196e7aa28d040a0eb99ba5b4f03f, type: 3}
+  - page: backroom
+    name: button-primary-pressed
+    sprite: {fileID: 21300000, guid: 929a137c39f72d748bceb81841185559, type: 3}
+  - page: backroom
+    name: button-primary-selected
+    sprite: {fileID: 21300000, guid: 2033f0ddb4ff9e34599bdf8ef3df47bd, type: 3}
+  - page: backroom
+    name: button-secondary-disabled
+    sprite: {fileID: 21300000, guid: a9354a2da80223a48b8dc1e91a54f860, type: 3}
+  - page: backroom
+    name: button-secondary-hover
+    sprite: {fileID: 21300000, guid: 7cec70b98a6c8204f87590af680c882c, type: 3}
+  - page: backroom
+    name: button-secondary-normal
+    sprite: {fileID: 21300000, guid: 062edfe641d04d94e8651912279f85f8, type: 3}
+  - page: backroom
+    name: button-secondary-pressed
+    sprite: {fileID: 21300000, guid: e604155d77970634dab7941ece4d3ba4, type: 3}
+  - page: backroom
+    name: button-secondary-selected
+    sprite: {fileID: 21300000, guid: 7b8220307e2f1a646a5e2f86d9eb0612, type: 3}
+  - page: backroom
+    name: canvas-background
+    sprite: {fileID: 21300000, guid: 0e708e04dce58da4fb9534181b991842, type: 3}
+  - page: backroom
+    name: checkbox-off
+    sprite: {fileID: 21300000, guid: a824e4413ee76b94b837eac7860fd42b, type: 3}
+  - page: backroom
+    name: checkbox-on
+    sprite: {fileID: 21300000, guid: 6d6b6754bb05f6b4e98cdd8c74484e82, type: 3}
+  - page: backroom
+    name: focus-ring
+    sprite: {fileID: 21300000, guid: 3addb8c9a88a64d42b031181662bf82d, type: 3}
+  - page: backroom
+    name: icon-back
+    sprite: {fileID: 21300000, guid: 0943b4a23bffdfa43b63749e454cb70b, type: 3}
+  - page: backroom
+    name: icon-backlog
+    sprite: {fileID: 21300000, guid: 5e75d0e46e351254da2df4a1a75138e0, type: 3}
+  - page: backroom
+    name: icon-brew
+    sprite: {fileID: 21300000, guid: 9dc60ece7c4c4204faa97d9009afe218, type: 3}
+  - page: backroom
+    name: icon-cabinet
+    sprite: {fileID: 21300000, guid: 775ca75be6a70c64d8b3e816076cb536, type: 3}
+  - page: backroom
+    name: icon-close
+    sprite: {fileID: 21300000, guid: a5942ecad21852249b24c559027f4c8f, type: 3}
+  - page: backroom
+    name: icon-confirm
+    sprite: {fileID: 21300000, guid: 271fd98b37ff5e041b45bd3b85bd50db, type: 3}
+  - page: backroom
+    name: icon-continue
+    sprite: {fileID: 21300000, guid: 20313f0e50ba5534ba03c776fccabb60, type: 3}
+  - page: backroom
+    name: icon-journal
+    sprite: {fileID: 21300000, guid: 02af7d99d9d23f443a5fe2ce8edf61fc, type: 3}
+  - page: backroom
+    name: icon-lock
+    sprite: {fileID: 21300000, guid: 0f1893a0610eb6f4a951f71dcd9470f2, type: 3}
+  - page: backroom
+    name: icon-minus
+    sprite: {fileID: 21300000, guid: 9f983bc4359871b4396562a2d110f145, type: 3}
+  - page: backroom
+    name: icon-observe
+    sprite: {fileID: 21300000, guid: 4e26bbaf4b3f83a42a89d793d180876e, type: 3}
+  - page: backroom
+    name: icon-plus
+    sprite: {fileID: 21300000, guid: a47e91825b52e5747b4767053226c7e9, type: 3}
+  - page: backroom
+    name: icon-save
+    sprite: {fileID: 21300000, guid: 8d42bd93e27e9b141857c71549d8a756, type: 3}
+  - page: backroom
+    name: icon-settings
+    sprite: {fileID: 21300000, guid: caad150ed59700e48a5262f4208dbe8b, type: 3}
+  - page: backroom
+    name: icon-talk
+    sprite: {fileID: 21300000, guid: 887f1b1cc1fbea7478cdf4b4870bb677, type: 3}
+  - page: backroom
+    name: icon-volume
+    sprite: {fileID: 21300000, guid: 140ae20ecb9b4824895bb976af318c31, type: 3}
+  - page: backroom
+    name: panel-chapter
+    sprite: {fileID: 21300000, guid: 4297e716700ed5b49a28b1cf13ae72ae, type: 3}
+  - page: backroom
+    name: panel-dialogue
+    sprite: {fileID: 21300000, guid: d7dc34a43acf8734890a51cc901b6a9a, type: 3}
+  - page: backroom
+    name: panel-general
+    sprite: {fileID: 21300000, guid: beb06a2d1a08b1f439cc053aa0dc42ad, type: 3}
+  - page: backroom
+    name: panel-journal
+    sprite: {fileID: 21300000, guid: 4d8f811b89803d5498d86071254c171a, type: 3}
+  - page: backroom
+    name: panel-modal
+    sprite: {fileID: 21300000, guid: f3062e6fe34764e4e9c31ff0f2fae364, type: 3}
+  - page: backroom
+    name: panel-name
+    sprite: {fileID: 21300000, guid: 624bc42fddadfea4582e8343b1631ca1, type: 3}
+  - page: backroom
+    name: panel-recipe
+    sprite: {fileID: 21300000, guid: 9292243cc6679c44ab0771ce05ff7da7, type: 3}
+  - page: backroom
+    name: panel-toast
+    sprite: {fileID: 21300000, guid: 578b0f1b117097c44bef360efe61573b, type: 3}
+  - page: backroom
+    name: progress-fill
+    sprite: {fileID: 21300000, guid: fa71afb132b23b34eac338bcc33b8c95, type: 3}
+  - page: backroom
+    name: progress-track
+    sprite: {fileID: 21300000, guid: 82f2e780d2628534ebc3522108abf5a5, type: 3}
+  - page: backroom
+    name: recipe-aged-white
+    sprite: {fileID: 21300000, guid: af3c37a47b258d144a70a2c13f2b0cbb, type: 3}
+  - page: backroom
+    name: recipe-honey-black
+    sprite: {fileID: 21300000, guid: 47149e55f9a4ba94d9718e362d2483ad, type: 3}
+  - page: backroom
+    name: recipe-mint-longjing
+    sprite: {fileID: 21300000, guid: be997011a1cf1ee43a1b0dad51e00605, type: 3}
+  - page: backroom
+    name: recipe-osmanthus-oolong
+    sprite: {fileID: 21300000, guid: 6d9455a4ae8c1b04cbd5579ff21e0d87, type: 3}
+  - page: backroom
+    name: recipe-osmanthus-white
+    sprite: {fileID: 21300000, guid: 9a554bcddbbce234eb458d7fa4f5d13e, type: 3}
+  - page: backroom
+    name: scroll-thumb
+    sprite: {fileID: 21300000, guid: 82649a7211d061440bbe5ecb1c17d0df, type: 3}
+  - page: backroom
+    name: scroll-track
+    sprite: {fileID: 21300000, guid: f7cb893d3d5493d4c85697fab418ea7c, type: 3}
+  - page: backroom
+    name: selection-marker
+    sprite: {fileID: 21300000, guid: b16246b1b17c2124892918eb726e4b73, type: 3}
+  - page: backroom
+    name: slider-thumb
+    sprite: {fileID: 21300000, guid: b50726415078b034295076eb93c9523f, type: 3}
+  - page: backroom
+    name: slider-track
+    sprite: {fileID: 21300000, guid: c563f47b65eb98344afd34863087688c, type: 3}
+  - page: backroom
+    name: tab-normal
+    sprite: {fileID: 21300000, guid: f25a8b0f79082fb43b68795fea9f23bd, type: 3}
+  - page: backroom
+    name: tab-selected
+    sprite: {fileID: 21300000, guid: 768c2887b2615884fbd0b48eb7a9cef1, type: 3}
+  - page: backroom
+    name: tearoom-mask
+    sprite: {fileID: 21300000, guid: b1fc41b88b8dd4a4d883fe8e0df80324, type: 3}
+  - page: backroom
+    name: tearoom
+    sprite: {fileID: 21300000, guid: 2d723efec2dbe224da1876e5b5967f19, type: 3}
+  backroomLayout: {fileID: 4900000, guid: 55f140144fd3edb4ea84f71575a65d0d, type: 3}
+  streetForum: {fileID: 4900000, guid: 0aa6d1fa7f2df464b8ec4f1f2b519e01, type: 3}
+  cinematics: {fileID: 11400000, guid: 3c2e470f2fd3caa459076e97ea3a18cc, type: 2}

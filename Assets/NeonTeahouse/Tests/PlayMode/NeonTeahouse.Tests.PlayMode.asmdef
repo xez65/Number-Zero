@@ -1,0 +1,21 @@
+{
+  "name": "NeonTeahouse.Tests.PlayMode",
+  "rootNamespace": "NeonTeahouse.Tests",
+  "references": [
+    "NeonTeahouse.Runtime",
+    "Live2D.Cubism",
+    "FengChuanXiangFrames.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

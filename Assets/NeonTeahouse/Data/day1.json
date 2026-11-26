@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "storyVersion": 2,
+  "saveSchemaVersion": 2,
+  "prologue": [
+    {
+      "speaker": "旁白",
+      "text": "长安城的暮鼓同步协议已经结束，城南坊门依次转入夜间权限。"
+    },
+    {
+      "speaker": "旁白",
+      "text": "终南山北麓，失忆的椎名立希沿一条废弃维护支线醒来。她记得名字、武艺和泡茶，却不记得自己为何来到这里。"
+    },
+    {
+      "speaker": "旁白",
+      "text": "子午道旧支线旁，一盏不读取坊籍的灯照出一间茶馆。空茶柜与案头压痕说明，这里曾经保存过许多东西。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "如果有人真的需要这里，我不能让她在门外等。"
+    }
+  ],
+  "customer": {
+    "id": "suyo",
+    "name": "长崎素世",
+    "role": "尚忆阁文物修复人员",
+    "portrait": "assets/character/suyo.png",
+    "portraitAlt": "长崎素世携带修复册页的全身立绘",
+    "initial": {
+      "trust": 18,
+      "stress": 82,
+      "nostalgia": 58
+    },
+    "moods": [
+      "她把数份异稿压在掌下，手指却在无意识地模仿不同人的书写姿势。",
+      "她允许几份互不相同的记载并排留在桌上。",
+      "她离开时说，明天会带一件只像自己的东西来。"
+    ]
+  },
+  "title": "第一夜 · 慈恩寺的异稿",
+  "subtitle": "同一座塔，可以被诚实地记成不同的样子。",
+  "location": "终南山茶馆 / 大慈恩寺—大雁塔离线保全区",
+  "clock": "OPEN 19:40",
+  "description": "长崎素世从大慈恩寺的离线维护路而来，带着同一次登塔留下的数份异稿，以及一片熟悉的手账纸纤维。",
+  "art": {
+    "background": "assets/background/day1-ciensi-memory.png",
+    "backgroundAlt": "雨夜中的慈恩寺与大雁塔记忆场景",
+    "evidence": "assets/evidence/day1-evidence.png",
+    "evidenceAlt": "慈恩寺异稿、旧纸与修复工具物证组",
+    "journal": "assets/journal/day1.png",
+    "journalAlt": "第一夜慈恩寺异稿手账页",
+    "transition": "assets/transition/day1.png",
+    "transitionAlt": "第一夜慈恩寺章节画面"
+  },
+  "historicalAnchor": {
+    "title": "大慈恩寺、大雁塔与天宝年间登塔唱和",
+    "facts": [
+      "大慈恩寺建于唐贞观二十二年（648），玄奘曾在此主持译经。",
+      "大雁塔始建于唐永徽三年（652）。",
+      "天宝年间，杜甫、高适、岑参等文人曾同登慈恩寺塔并留下唱和作品。"
+    ],
+    "boundary": "真实历史只提供公共坐标，不属于常辉阴谋；精确日期、完整同行名单与本作中的修复册页不作史实断言，尚忆阁和记忆回溯均为未来虚构。"
+  },
+  "introLines": [
+    {
+      "speaker": "旁白",
+      "text": "大慈恩寺始建于 648 年，大雁塔始建于 652 年。未来的离线保全区借用了这里译写与藏本的历史，却不是唐代机构的原样复原。"
+    },
+    {
+      "speaker": "旁白",
+      "text": "门铃响起。长崎素世站在雨里，怀中压着数份天宝年间慈恩寺塔唱和的异稿影印层。"
+    },
+    {
+      "speaker": "长崎素世",
+      "text": "我可以进来吗？我看得见灯，但我不确定这里是否接受带着太多别人记忆的人。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "你已经找到门了。进来吧。茶馆不替你决定应该留下哪一个自己。"
+    },
+    {
+      "speaker": "长崎素世",
+      "text": "那请给我一杯甜一点、温暖一点、香气不要太重的茶。"
+    }
+  ],
+  "clue": "不同记载未必互相否定；先观察异稿、手势与旧纸针脚。",
+  "observation": {
+    "clue": "异稿对同一次登塔写下不同云色、风向与次序；差异本身不是伪造证据。",
+    "text": "长崎素世每读一份异稿，手势和语气都会短暂变成另一个人。夹在册页间的旧纸纤维，其针脚走向与空茶馆案头的压痕吻合。",
+    "interpretation": "修复裂口不等于抹平笔迹。诚实见证者也可能留下不同记忆。",
+    "facts": [
+      "fact_tower_variants"
+    ],
+    "stressDelta": -5,
+    "nostalgiaDelta": 8
+  },
+  "conversation": {
+    "prompt": "当不同记载都可能出自诚实见证者，应保存哪一份？",
+    "previewLines": [
+      {
+        "speaker": "椎名立希",
+        "text": "这些异稿互不相同。尚忆阁会留下哪一份？"
+      },
+      {
+        "speaker": "长崎素世",
+        "text": "以前的我会选最完整的一份。现在我开始怀疑，“完整”只是机构最容易管理的样子。"
+      },
+      {
+        "speaker": "长崎素世",
+        "text": "如果是你，会把差异一起留下，还是先问写下它们的人？"
+      }
+    ],
+    "choices": [
+      {
+        "id": "preserve_variants",
+        "label": "把差异一起保存",
+        "response": "椎名立希：修复裂口，不等于把每个人的笔迹磨成同一种。",
+        "understandingGain": 2,
+        "facts": [
+          "fact_preservation_not_uniformity"
+        ],
+        "flags": {
+          "day1_preservation": "variants"
+        }
+      },
+      {
+        "id": "ask_witnesses",
+        "label": "先问写下它们的人想留下什么",
+        "response": "椎名立希：保存也需要边界。能问到本人时，不该让机构替她回答。",
+        "understandingGain": 2,
+        "facts": [
+          "fact_preservation_not_uniformity"
+        ],
+        "flags": {
+          "day1_preservation": "consent"
+        }
+      }
+    ]
+  },
+  "teaProfile": {
+    "preferredRecipe": "osmanthus_white",
+    "ideal": {
+      "base": "white",
+      "addon": "osmanthus",
+      "temperature": [
+        70,
+        82
+      ],
+      "steep": [
+        30,
+        55
+      ]
+    },
+    "targetAttributes": {
+      "warm": 55,
+      "calm": 40,
+      "memory": 45,
+      "bitter": 0
+    },
+    "grading": {
+      "cRules": [
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": 83,
+          "minSteep": -1,
+          "minAttributes": [],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": 76,
+          "minAttributes": [],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "focus",
+              "value": 60
+            }
+          ],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "bitter",
+              "value": 25
+            }
+          ],
+          "maxAttributes": []
+        }
+      ],
+      "bRules": [
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "warm",
+              "value": 30
+            }
+          ],
+          "maxAttributes": [
+            {
+              "id": "focus",
+              "value": 59
+            },
+            {
+              "id": "bitter",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "calm",
+              "value": 20
+            }
+          ],
+          "maxAttributes": [
+            {
+              "id": "focus",
+              "value": 59
+            },
+            {
+              "id": "bitter",
+              "value": 24
+            }
+          ]
+        }
+      ]
+    },
+    "hint": "她需要温暖与安静，但太强的旧香会让别人的人生盖过她。",
+    "gradeFeedback": {
+      "A": {
+        "title": "异稿没有互相覆盖",
+        "text": "{{base}}托住{{addon}}的轻香。长崎素世用自己的语气说：“我现在想留下差异。”她确认旧纸纤维来自自己为千早爱音装订的手账。记忆里，千早爱音把手账推来：“坏了可以修，别替我们改成更好看的故事。”她同时指出空茶柜并非普通失窃，手账如今在何处仍不可确认。",
+        "quote": "“不同，不等于其中一份必须消失。”",
+        "memoryGain": 20,
+        "understandingGain": 2,
+        "facts": [
+          "fact_anon_journal_made_by_suyo",
+          "fact_empty_cabinet_not_theft"
+        ]
+      },
+      "B": {
+        "title": "她只认出了针脚",
+        "text": "{{addon}}的香气稍重，却仍让她辨认出装帧针脚。她不能确认最后一次修复时间。椎名立希只看见千早爱音的手与一杯{{base}}。她也确认空茶柜并非普通失窃，但手账现址仍不明。",
+        "quote": "“我能证明材料，不能替记忆证明全部。”",
+        "memoryGain": 14,
+        "understandingGain": 1,
+        "facts": [
+          "fact_anon_journal_made_by_suyo",
+          "fact_empty_cabinet_not_theft"
+        ]
+      },
+      "C": {
+        "title": "别人的声音太响",
+        "text": "茶味让回溯残响变得拥挤。长崎素世短暂用陌生人的语气描述塔上风声，随后主动停下。椎名立希只恢复一句身体记忆：“不要替她决定。”即使回溯中断，她仍确认旧纸针脚来自自己做过的原始手账，空茶柜也不是普通失窃；手账现址未知。",
+        "quote": "“今天先停在这里，是我自己的选择。”",
+        "memoryGain": 8,
+        "understandingGain": 0,
+        "facts": [
+          "fact_anon_journal_made_by_suyo",
+          "fact_empty_cabinet_not_theft"
+        ]
+      }
+    }
+  },
+  "departureLines": [
+    {
+      "speaker": "长崎素世",
+      "text": "我明天会带一只杯托来。它没有模仿任何古物，也许会有一点歪。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "像不像别人，由你决定。"
+    }
+  ],
+  "backroom": {
+    "journalPrompt": "同一座塔，可以被几个人记成不同的样子。今天的我想留下什么？",
+    "recapTitle": "慈恩寺的异稿",
+    "recap": "慈恩寺塔唱和留下不同而诚实的记载；长崎素世认出千早爱音原始手账的针脚，却不知道手账现在何处。",
+    "clue": "异稿、旧纸针脚，以及第一次被说出的“千早爱音”。",
+    "unlockedRecipe": "osmanthus_white",
+    "recipeNote": "未来茶饮，并非唐代茶法复原。"
+  }
+}

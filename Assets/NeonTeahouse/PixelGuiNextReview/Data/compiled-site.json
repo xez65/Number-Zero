@@ -1,0 +1,1614 @@
+{
+  "schemaVersion": "1.0",
+  "site": {
+    "siteId": "changan-pixel-gui-next-menu",
+    "displayName": "主菜单 · 茶馆开门",
+    "designWidth": 1920,
+    "designHeight": 1080
+  },
+  "theme": {
+    "themeId": "ink-celadon-gold",
+    "pageBackground": "#171c27",
+    "textPrimary": "#e9dec3",
+    "accentColor": "#66b9b5",
+    "outlineColor": "transparent"
+  },
+  "pages": [
+    {
+      "pageId": "menu",
+      "runtimePageId": "menu",
+      "displayName": "主菜单 · 茶馆开门",
+      "prefabName": "PixelGuiNext_menu",
+      "targetLayer": "Normal",
+      "logicalPath": "UI/PixelGuiNextReview/menu",
+      "root": {
+        "name": "PixelGuiNext_menu",
+        "controlType": "Div",
+        "visual": {
+          "backgroundColor": "#171c27"
+        },
+        "layout": {
+          "width": "1920px",
+          "height": "1080px"
+        },
+        "children": [
+          {
+            "name": "night",
+            "elementId": "menu.night",
+            "controlType": "Image",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiNextReview/Sprites/scene-tearoom-neon-rain.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "茶馆霓虹雨夜"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "scene-tearoom-neon-rain"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "0px",
+              "top": "0px",
+              "width": "1136px",
+              "height": "1080px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "steam",
+            "elementId": "menu.steam",
+            "controlType": "Image",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiNextReview/Sprites/menu-title-steam.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "题名茶烟"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "menu-title-steam"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "96px",
+              "top": "0px",
+              "width": "840px",
+              "height": "110px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "titlePlate",
+            "elementId": "menu.titlePlate",
+            "controlType": "Image",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiNextReview/Sprites/menu-teapot-title.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "古铜茶壶题名框"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "menu-teapot-title"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "96px",
+              "top": "110px",
+              "width": "840px",
+              "height": "260px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "flame",
+            "elementId": "menu.flame",
+            "controlType": "Image",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiNextReview/Sprites/menu-title-flame.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "托举题名的火焰"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "menu-title-flame"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "96px",
+              "top": "342.5px",
+              "width": "840px",
+              "height": "80px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "codename",
+            "elementId": "menu.codename",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "代号青铃",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "代号题签"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "256px",
+              "top": "182.5px",
+              "width": "512.5px",
+              "height": "30px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#d4b477",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "title",
+            "elementId": "menu.title",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "长安茶忆录",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "游戏题名"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "256px",
+              "top": "225px",
+              "width": "512.5px",
+              "height": "60px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "60px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "motto",
+            "elementId": "menu.motto",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "灯亮着，就还有回来的人。",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "主题短句"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "102px",
+              "top": "470px",
+              "width": "920px",
+              "height": "54px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "menuPanel",
+            "elementId": "menu.menuPanel",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-general.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "10,10,10,10"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "木铜菜单"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-general"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1116px",
+              "top": "42px",
+              "width": "752px",
+              "height": "996px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "menuHeading",
+            "elementId": "menu.menuHeading",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "今夜 / 茶馆开门",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "开门题签"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1178px",
+              "top": "96px",
+              "width": "630px",
+              "height": "44px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#d4b477",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "menuNote",
+            "elementId": "menu.menuNote",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "私人的见证，始于一盏茶。",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "菜单引言"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1178px",
+              "top": "150px",
+              "width": "630px",
+              "height": "38px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#b4aa97",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "start",
+            "elementId": "menu.start",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "开始新游戏",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.StartNewGame"
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "12,6,12,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "primary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "StartNewGameButton"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-primary-normal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1182px",
+              "top": "220px",
+              "width": "624px",
+              "height": "104px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "36px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "continue",
+            "elementId": "menu.continue",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "继续游戏",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.ContinueGame"
+              },
+              {
+                "name": "data-preview-target",
+                "value": "dialogue"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "ContinueGameButton"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": "no-save"
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1182px",
+              "top": "350px",
+              "width": "624px",
+              "height": "104px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "36px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "cabinet",
+            "elementId": "menu.cabinet",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "茶柜",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.OpenCabinet"
+              },
+              {
+                "name": "data-preview-target",
+                "value": "cabinet"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "TeaCabinetButton"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1182px",
+              "top": "520px",
+              "width": "624px",
+              "height": "104px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "backlog",
+            "elementId": "menu.backlog",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "章节回顾",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.OpenRecap"
+              },
+              {
+                "name": "data-preview-target",
+                "value": "backlog"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "ChapterRecapButton"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1182px",
+              "top": "664px",
+              "width": "624px",
+              "height": "104px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "settings",
+            "elementId": "menu.settings",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "设置",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.OpenSettings"
+              },
+              {
+                "name": "data-preview-target",
+                "value": "settings"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "SettingsButton"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1182px",
+              "top": "808px",
+              "width": "624px",
+              "height": "104px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "confirmShade",
+            "elementId": "menu.confirmShade",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "true"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "确认遮罩"
+              },
+              {
+                "name": "data-visible-when",
+                "value": "new-game-confirm"
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "0px",
+              "top": "0px",
+              "width": "1920px",
+              "height": "1080px"
+            },
+            "visual": {
+              "enableFill": true,
+              "backgroundColor": "rgba(16,21,30,0.87)"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "confirmPanel",
+            "elementId": "menu.confirmPanel",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-modal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "10,10,10,10"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "true"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "开始确认面板"
+              },
+              {
+                "name": "data-visible-when",
+                "value": "new-game-confirm"
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-modal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "420px",
+              "top": "250px",
+              "width": "1080px",
+              "height": "580px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "confirmTitle",
+            "elementId": "menu.confirmTitle",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "重新点亮这盏灯？",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "true"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "开始确认标题"
+              },
+              {
+                "name": "data-visible-when",
+                "value": "new-game-confirm"
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "502px",
+              "top": "324px",
+              "width": "916px",
+              "height": "70px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "48px",
+              "color": "#d4b477",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "confirmBody",
+            "elementId": "menu.confirmBody",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "从第一夜重新开始。\n当前故事进度将被替换。",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "true"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "开始确认正文"
+              },
+              {
+                "name": "data-visible-when",
+                "value": "new-game-confirm"
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": "从第一夜的茶馆接待开始。\n今夜的故事，等你写下第一笔。"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "516px",
+              "top": "450px",
+              "width": "888px",
+              "height": "120px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "36px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "confirmCancel",
+            "elementId": "menu.confirmCancel",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "再想想",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.CancelNewGame"
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "true"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "CancelNewGameButton"
+              },
+              {
+                "name": "data-visible-when",
+                "value": "new-game-confirm"
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "522px",
+              "top": "660px",
+              "width": "408px",
+              "height": "92px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "confirmAccept",
+            "elementId": "menu.confirmAccept",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "开始第一夜",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.ConfirmNewGame"
+              },
+              {
+                "name": "data-preview-target",
+                "value": "dialogue"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "12,6,12,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "primary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "true"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "ConfirmNewGameButton"
+              },
+              {
+                "name": "data-visible-when",
+                "value": "new-game-confirm"
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-primary-normal"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "990px",
+              "top": "660px",
+              "width": "408px",
+              "height": "92px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          }
+        ]
+      }
+    }
+  ]
+}

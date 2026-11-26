@@ -1,0 +1,21 @@
+{
+  "name": "NeonTeahouse.Tests.EditMode",
+  "rootNamespace": "NeonTeahouse.Tests",
+  "references": [
+    "NeonTeahouse.Runtime",
+    "NeonTeahouse.Editor",
+    "FengChuanXiangFrames.Runtime",
+    "Live2D.Cubism"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll"
+  ],
+  "autoReferenced": false
+}

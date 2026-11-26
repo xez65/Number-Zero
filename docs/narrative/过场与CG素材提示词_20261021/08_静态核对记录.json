@@ -1,0 +1,34 @@
+{
+  "status": "prompts_only_no_inference",
+  "narrativeRevision": "rana-four-days-20261019-v1",
+  "narrativeSha256": "9d14c15d1ae7ca6b029a9dffe2e5f3da7689e6a0c858954c50acb6fab4dfe6fa",
+  "counts": {
+    "cgCompositions": 8,
+    "cgMainExports": 9,
+    "characterReferences": 6,
+    "scenePrompts": 8,
+    "propGroups": 6,
+    "cinematics": 4,
+    "shots": 16,
+    "soundPromptGroups": 10,
+    "fictionalVoices": 6,
+    "dialogueClips": 34
+  },
+  "validation": {
+    "allDialogueHasExactSourceText": true,
+    "uniquePrimarySourceNodes": 34,
+    "noAudioOrImagesGenerated": true,
+    "modelInferencePerformed": false,
+    "auditionPerformed": false
+  },
+  "files": {
+    "00_使用说明.md": "80791ba2102b832a21867a4b979639e09ef98ac9f12ef1fd56f8e9da113e6afc",
+    "01_CG人物场景与道具提示词.md": "c12ff83a3a73f8dfdf46f334ac3e6103d1a525f9424860a56653caa6ccd1814a",
+    "02_过场动画逐镜提示词.md": "c436b9ce55e90a7f6174f91d495ae786a62e93148e3ed1d3168f8ce194e304ee",
+    "03_环境音效与音乐提示词.md": "332542d62e128d9d7b8fa6451ba9ae3ac0ca842d01bcf3bca63f0471c56cb169",
+    "04_虚构声线与配音提示词.md": "929b73406b1666560423979f97ffe3f454682b45fe3c8af71d070d5c0ccc8123",
+    "05_配音台词与表演提示.jsonl": "90375748820b6e5287e9fd034977bd936b52816314448cd7bd357af68908c9dc",
+    "06_按角色分组的纯台词.json": "e3c8fa0789ace75f6217cd26e6222f49a124737be59a3554c9ed8ede29994c50",
+    "07_虚构声线设计.json": "0fdde1fa94ab2015b32a9debf1c1e5d0749019499b3ef48cb241f726905db194"
+  }
+}

@@ -1,0 +1,1425 @@
+{
+  "schemaVersion": "1.0",
+  "site": {
+    "siteId": "neon-teahouse-journal",
+    "displayName": "手账 · 灯下记录",
+    "designWidth": 1920,
+    "designHeight": 1080
+  },
+  "theme": {
+    "themeId": "ink-celadon-gold-journal",
+    "pageBackground": "#171c27",
+    "textPrimary": "#e9dec3",
+    "accentColor": "#66b9b5",
+    "outlineColor": "transparent"
+  },
+  "pages": [
+    {
+      "pageId": "journal",
+      "runtimePageId": "journal",
+      "displayName": "手账 · 灯下记录",
+      "prefabName": "JournalPage",
+      "targetLayer": "Normal",
+      "logicalPath": "UI/PixelGuiJournalReview/journal",
+      "root": {
+        "name": "JournalPage",
+        "controlType": "Div",
+        "visual": {
+          "backgroundColor": "#171c27"
+        },
+        "layout": {
+          "width": "1920px",
+          "height": "1080px"
+        },
+        "children": [
+          {
+            "name": "background",
+            "elementId": "journal.background",
+            "controlType": "Image",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/scene-tearoom.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "灯下茶室"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "scene-tearoom"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "0px",
+              "top": "0px",
+              "width": "1920px",
+              "height": "1080px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "shade",
+            "elementId": "journal.shade",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "墨夜遮罩"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "0px",
+              "top": "0px",
+              "width": "1920px",
+              "height": "1080px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "frame",
+            "elementId": "journal.frame",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/panel-general.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "10,10,10,10"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "木铜书案"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-general"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "72px",
+              "top": "56px",
+              "width": "1776px",
+              "height": "968px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "icon",
+            "elementId": "journal.icon",
+            "controlType": "Image",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/icon-journal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "手账图标"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "icon-journal"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "126px",
+              "top": "112px",
+              "width": "72px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "heading",
+            "elementId": "journal.heading",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "灯下手账",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "手账页标题"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "218px",
+              "top": "108px",
+              "width": "390px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "48px",
+              "color": "#d4b477",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "eyebrow",
+            "elementId": "journal.eyebrow",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "第一夜 / 收灯之前",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "夜次题签"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "128px",
+              "top": "224px",
+              "width": "448px",
+              "height": "44px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#a9bfb2",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "intro",
+            "elementId": "journal.intro",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "唯有文字不会随时间消逝。。",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "记录引语"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "128px",
+              "top": "300px",
+              "width": "440px",
+              "height": "140px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "42px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "explanation",
+            "elementId": "journal.explanation",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "记下看见的、听见的，\n也留住尚未确定的地方。\n\n这是一页演示记录。",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "记录说明"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "128px",
+              "top": "490px",
+              "width": "440px",
+              "height": "196px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#b7b5a2",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "stamp",
+            "elementId": "journal.stamp",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/panel-name.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "预览题签"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-name"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "128px",
+              "top": "734px",
+              "width": "424px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "previewTag",
+            "elementId": "journal.previewTag",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "仅本次预览会话",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "预览范围"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "150px",
+              "top": "748px",
+              "width": "380px",
+              "height": "44px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#9bc8ba",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "privacy",
+            "elementId": "journal.privacy",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "不会写入正式游戏存档。\n关闭此标签页后结束预览。",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "存储说明"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "128px",
+              "top": "840px",
+              "width": "448px",
+              "height": "88px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#b7b5a2",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "paper",
+            "elementId": "journal.paper",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/panel-journal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "16,12,12,12"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "纸页记录"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-journal"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "640px",
+              "top": "112px",
+              "width": "1136px",
+              "height": "740px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "paperLabel",
+            "elementId": "journal.paperLabel",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "今 夜 记 录",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "纸页题签"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "728px",
+              "top": "158px",
+              "width": "926px",
+              "height": "44px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#6b5137",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "titleLabel",
+            "elementId": "journal.titleLabel",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "标题",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "标题标签"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "728px",
+              "top": "224px",
+              "width": "840px",
+              "height": "36px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#70563d",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "title",
+            "elementId": "journal.title",
+            "controlType": "Input",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.Journal.Title"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "记录标题输入"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": "singleline"
+              },
+              {
+                "name": "data-max-length",
+                "value": "80"
+              },
+              {
+                "name": "data-placeholder",
+                "value": "给这一夜取个名字"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "728px",
+              "top": "272px",
+              "width": "944px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "36px",
+              "color": "#392d27",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "bodyLabel",
+            "elementId": "journal.bodyLabel",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "正文",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "正文标签"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "728px",
+              "top": "370px",
+              "width": "840px",
+              "height": "36px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#70563d",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "body",
+            "elementId": "journal.body",
+            "controlType": "Input",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.Journal.Body"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "记录正文输入"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": "multiline"
+              },
+              {
+                "name": "data-max-length",
+                "value": "12000"
+              },
+              {
+                "name": "data-placeholder",
+                "value": "写下今夜的见闻……"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "728px",
+              "top": "418px",
+              "width": "944px",
+              "height": "328px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#392d27",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "count",
+            "elementId": "journal.count",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "标题 0/80 · 正文 0/12000",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "输入字数"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "728px",
+              "top": "780px",
+              "width": "944px",
+              "height": "32px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#70563d",
+              "textAlign": "right",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "status",
+            "elementId": "journal.status",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "草稿 · 尚未保存到预览",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.Journal.Status"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-source-name",
+                "value": "保存反馈"
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "680px",
+              "top": "872px",
+              "width": "1060px",
+              "height": "44px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#a9c6b6",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "back",
+            "elementId": "journal.back",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "返回后室",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.Journal.Return"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-source-name",
+                "value": "返回后室"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "128px",
+              "top": "936px",
+              "width": "376px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "savedPreview",
+            "elementId": "journal.savedPreview",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "查看已保存",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.Journal.ReadSaved"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-source-name",
+                "value": "查看已保存记录"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "856px",
+              "top": "936px",
+              "width": "440px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "saveEntry",
+            "elementId": "journal.saveEntry",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "保存到本次预览",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.Journal.Save"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-primary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "12,6,12,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "primary"
+              },
+              {
+                "name": "data-source-name",
+                "value": "保存预览记录"
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-primary-normal"
+              },
+              {
+                "name": "data-input-mode",
+                "value": ""
+              },
+              {
+                "name": "data-max-length",
+                "value": ""
+              },
+              {
+                "name": "data-placeholder",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1336px",
+              "top": "936px",
+              "width": "440px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          }
+        ]
+      }
+    }
+  ]
+}

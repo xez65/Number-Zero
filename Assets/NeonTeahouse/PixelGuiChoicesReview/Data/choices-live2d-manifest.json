@@ -1,0 +1,99 @@
+{
+  "namespace": "NeonTeahouse.PixelGui",
+  "characters": [
+    {
+      "key": "taki",
+      "name": "椎名立希",
+      "source": "Assets/NeonTeahouse/Characters/taki/model/Taki_01.model3.json",
+      "sourceSettingsSha256": "b311c8224044a0467fefc8ce06f9ed393821cfa004815dbaaabd9a7c50c76159",
+      "idle": "idle01",
+      "mocSha256": "a779fbed738f9b9f24f0118d6c7e4dd7c25f687face75b5767477738b1322287",
+      "files": [
+        {
+          "relative": "Taki_01.moc3",
+          "source": "Assets/NeonTeahouse/Characters/taki/model/Taki_01.moc3",
+          "bytes": 907712,
+          "sha256": "a779fbed738f9b9f24f0118d6c7e4dd7c25f687face75b5767477738b1322287",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/taki/Taki_01.moc3"
+        },
+        {
+          "relative": "Taki_01.1024/texture_00.png",
+          "source": "Assets/NeonTeahouse/Characters/taki/model/Taki_01.1024/texture_00.png",
+          "bytes": 205218,
+          "sha256": "cc85e94aedcc3c02014ef8b8b10aca92a0b15cd20dc6df2574416daea06a2bc5",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/taki/Taki_01.1024/texture_00.png"
+        },
+        {
+          "relative": "Taki_01.1024/texture_01.png",
+          "source": "Assets/NeonTeahouse/Characters/taki/model/Taki_01.1024/texture_01.png",
+          "bytes": 284077,
+          "sha256": "424e593305983c530067cee8e60663d69e8c9c762dcb846da0d11c4dba595c01",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/taki/Taki_01.1024/texture_01.png"
+        },
+        {
+          "relative": "Taki_01.physics3.json",
+          "source": "Assets/NeonTeahouse/Characters/taki/model/Taki_01.physics3.json",
+          "bytes": 11290,
+          "sha256": "8f82fd00f70fd11109a1f63b6fd451411f568bb84f577112dc0a1ca800f9f274",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/taki/Taki_01.physics3.json"
+        },
+        {
+          "relative": "motions/0003.motion3.json",
+          "source": "Assets/NeonTeahouse/Characters/taki/model/motions/0003.motion3.json",
+          "bytes": 250077,
+          "sha256": "948ee17668a88227265476a1c4aa5edf3663004e641d49f55abe1b312aef291d",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/taki/motions/0003.motion3.json"
+        }
+      ],
+      "modelPath": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/taki/Taki_01.model3.json",
+      "modelSha256": "c75d5a7c0d562ba11f5764f5cd68febb15fe8346fdc8a4cd71f89cb6f656c822"
+    },
+    {
+      "key": "soyo",
+      "name": "长崎素世",
+      "source": "Assets/NeonTeahouse/Characters/suyo/FireSoyo_01.model3.json",
+      "sourceSettingsSha256": "02a29cf8656989dfb8fba13c9b89707dae94b3242e2b1e282afe8dfdee212c96",
+      "idle": "soyo/idle01",
+      "mocSha256": "0cc5a3469d6d6d3f3c21783ef0a05e37310ce98f04bcd331318177cd2eb7e868",
+      "files": [
+        {
+          "relative": "FireSoyo_01.moc3",
+          "source": "Assets/NeonTeahouse/Characters/suyo/FireSoyo_01.moc3",
+          "bytes": 989248,
+          "sha256": "0cc5a3469d6d6d3f3c21783ef0a05e37310ce98f04bcd331318177cd2eb7e868",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/soyo/FireSoyo_01.moc3"
+        },
+        {
+          "relative": "FireSoyo_01.1024/texture_00.png",
+          "source": "Assets/NeonTeahouse/Characters/suyo/FireSoyo_01.1024/texture_00.png",
+          "bytes": 251231,
+          "sha256": "83a33168d19563f148441b7fcc41889ac5b60f688229fe4b2c8f467da3506e3c",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/soyo/FireSoyo_01.1024/texture_00.png"
+        },
+        {
+          "relative": "FireSoyo_01.1024/texture_01.png",
+          "source": "Assets/NeonTeahouse/Characters/suyo/FireSoyo_01.1024/texture_01.png",
+          "bytes": 521644,
+          "sha256": "44a1f0e07db15f0baa9fa4b78f1be7950bb106067f2c8975e5af1b5458e2661c",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/soyo/FireSoyo_01.1024/texture_01.png"
+        },
+        {
+          "relative": "FireSoyo_01.physics3.json",
+          "source": "Assets/NeonTeahouse/Characters/suyo/FireSoyo_01.physics3.json",
+          "bytes": 10680,
+          "sha256": "df7d1f5c1fc683469353c23fee368f9ce62433e1855aa7c58492696a8adea325",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/soyo/FireSoyo_01.physics3.json"
+        },
+        {
+          "relative": "motions/0378.motion3.json",
+          "source": "Assets/NeonTeahouse/Characters/suyo/motions/0378.motion3.json",
+          "bytes": 123901,
+          "sha256": "15c76603e3b9cf598a519a65acd929d6fc830b9847b6316951859643eb9f8e42",
+          "path": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/soyo/motions/0378.motion3.json"
+        }
+      ],
+      "modelPath": "Assets/NeonTeahouse/PixelGuiChoicesReview/Models/soyo/FireSoyo_01.model3.json",
+      "modelSha256": "845d7525e739c35e4949d9671951a22c656c865d4d612aac3243b164407e10b2"
+    }
+  ]
+}

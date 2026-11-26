@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "character": "高松灯 · 独立近距离对白胸像候选",
+  "characterId": "tomori",
+  "clips": [
+    {
+      "view": "front",
+      "action": "Idle",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Idle/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_listen/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_think/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_hesitate/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_warm/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_farewell/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_resolve/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_sad/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_tense/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_hand_tremble",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Script_hand_tremble/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_tired_smile",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Script_tired_smile/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_focus_lost",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Script_focus_lost/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_focus_return",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Script_focus_return/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_cup_tremble",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Script_cup_tremble/clip"
+    },
+    {
+      "view": "front",
+      "action": "PaperHeldIdle",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/PaperHeldIdle/clip"
+    },
+    {
+      "view": "front",
+      "action": "PaperTableIdle",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/PaperTableIdle/clip"
+    },
+    {
+      "view": "front",
+      "action": "HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "CupTableIdle",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/CupTableIdle/clip"
+    },
+    {
+      "view": "front",
+      "action": "PickCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/PickCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "PutCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/PutCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_listen_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_think_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_hesitate_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_warm_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_farewell_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_resolve_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_sad_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense_PaperHeld",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_tense_PaperHeld/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_listen_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_think_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_hesitate_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_warm_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_farewell_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_resolve_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_sad_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense_PaperTable",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_tense_PaperTable/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_listen_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_think_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_hesitate_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_warm_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_farewell_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_resolve_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_sad_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense_HoldCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_tense_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_listen_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_think_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_hesitate_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_warm_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_farewell_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_resolve_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_sad_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense_TableCup",
+      "resource": "PixelCharacters/tomori-bust-candidate/front/Behavior_tense_TableCup/clip"
+    }
+  ],
+  "expressions": [
+    {
+      "tag": "neutral",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "listen",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "think",
+      "state": "thinking",
+      "focus": ""
+    },
+    {
+      "tag": "hesitate",
+      "state": "hesitate",
+      "focus": ""
+    },
+    {
+      "tag": "warm",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "smile",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "farewell",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "fatigued",
+      "state": "tired",
+      "focus": ""
+    },
+    {
+      "tag": "tense",
+      "state": "tense",
+      "focus": ""
+    },
+    {
+      "tag": "resolve",
+      "state": "resolved",
+      "focus": ""
+    },
+    {
+      "tag": "sad",
+      "state": "sad",
+      "focus": ""
+    },
+    {
+      "tag": "hurt",
+      "state": "hurt",
+      "focus": ""
+    },
+    {
+      "tag": "surprised",
+      "state": "surprised",
+      "focus": ""
+    },
+    {
+      "tag": "script_focus_lost",
+      "state": "defocused",
+      "focus": "defocused"
+    },
+    {
+      "tag": "script_focus_return",
+      "state": "neutral",
+      "focus": "focused"
+    }
+  ],
+  "contextActions": [
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_PaperHeld"
+    },
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_think",
+      "target": "Behavior_think_PaperHeld"
+    },
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_hesitate",
+      "target": "Behavior_hesitate_PaperHeld"
+    },
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_warm",
+      "target": "Behavior_warm_PaperHeld"
+    },
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_PaperHeld"
+    },
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_resolve",
+      "target": "Behavior_resolve_PaperHeld"
+    },
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_sad",
+      "target": "Behavior_sad_PaperHeld"
+    },
+    {
+      "context": "PaperHeld",
+      "action": "Behavior_tense",
+      "target": "Behavior_tense_PaperHeld"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_PaperTable"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_think",
+      "target": "Behavior_think_PaperTable"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_hesitate",
+      "target": "Behavior_hesitate_PaperTable"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_warm",
+      "target": "Behavior_warm_PaperTable"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_PaperTable"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_resolve",
+      "target": "Behavior_resolve_PaperTable"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_sad",
+      "target": "Behavior_sad_PaperTable"
+    },
+    {
+      "context": "PaperTable",
+      "action": "Behavior_tense",
+      "target": "Behavior_tense_PaperTable"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_think",
+      "target": "Behavior_think_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_hesitate",
+      "target": "Behavior_hesitate_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_warm",
+      "target": "Behavior_warm_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_resolve",
+      "target": "Behavior_resolve_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_sad",
+      "target": "Behavior_sad_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_tense",
+      "target": "Behavior_tense_HoldCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_think",
+      "target": "Behavior_think_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_hesitate",
+      "target": "Behavior_hesitate_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_warm",
+      "target": "Behavior_warm_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_resolve",
+      "target": "Behavior_resolve_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_sad",
+      "target": "Behavior_sad_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_tense",
+      "target": "Behavior_tense_TableCup"
+    }
+  ]
+}

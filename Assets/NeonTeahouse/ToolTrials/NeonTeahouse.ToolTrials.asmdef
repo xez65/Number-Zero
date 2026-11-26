@@ -1,0 +1,14 @@
+{
+  "name": "NeonTeahouse.ToolTrials",
+  "references": [
+    "NeonTeahouse.Runtime",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "PrimeTween.Runtime",
+    "LoopScrollRect.Runtime",
+    "Macaca.ViewSystem",
+    "Macaca.Utility",
+    "TMPEffects"
+  ],
+  "autoReferenced": true
+}

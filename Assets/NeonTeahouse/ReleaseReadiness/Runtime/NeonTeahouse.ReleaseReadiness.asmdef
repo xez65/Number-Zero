@@ -1,0 +1,7 @@
+{
+  "name": "NeonTeahouse.ReleaseReadiness",
+  "rootNamespace": "NeonTeahouse.ReleaseReadiness",
+  "references": [ "NeonTeahouse.Runtime", "Live2D.Cubism", "UnityEngine.UI" ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

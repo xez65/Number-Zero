@@ -1,0 +1,22 @@
+{
+    "name": "LoopScrollRect.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.ugui",
+            "expression": "2.6.0",
+            "define": "LOOPSCROLLRECT_UGUI_2_6_OR_NEWER"
+        }
+    ],
+    "noEngineReferences": false
+}

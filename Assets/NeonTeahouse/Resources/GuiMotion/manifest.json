@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "Remotion 4.0.537",
+  "date": "2026-10-28",
+  "frameOrder": "left-to-right, top-to-bottom",
+  "entries": [
+    {
+      "id": "ink-stroke",
+      "resource": "GuiMotion/ink-stroke",
+      "frameWidth": 512,
+      "frameHeight": 96,
+      "columns": 8,
+      "rows": 2,
+      "frameCount": 12,
+      "fps": 30,
+      "loop": false,
+      "holdLast": true,
+      "sha256": "75a3c392389f94f7e206dbf53e8661191d6bc2734bdee92d7afdc26e027f108f"
+    },
+    {
+      "id": "save-seal",
+      "resource": "GuiMotion/save-seal",
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "columns": 8,
+      "rows": 3,
+      "frameCount": 18,
+      "fps": 30,
+      "loop": false,
+      "holdLast": false,
+      "sha256": "3cea1fbd0f454ed18ae781fde5ac0b5ccd44dade4ac37a2d7bee225af9b5701e"
+    },
+    {
+      "id": "cup-ripple",
+      "resource": "GuiMotion/cup-ripple",
+      "frameWidth": 256,
+      "frameHeight": 128,
+      "columns": 8,
+      "rows": 3,
+      "frameCount": 18,
+      "fps": 30,
+      "loop": false,
+      "holdLast": false,
+      "sha256": "9e8f561a43127282218d6f230c4be2e278ed33989648003e6713717f6db15983"
+    },
+    {
+      "id": "paper-reveal",
+      "resource": "GuiMotion/paper-reveal",
+      "frameWidth": 512,
+      "frameHeight": 256,
+      "columns": 8,
+      "rows": 2,
+      "frameCount": 12,
+      "fps": 30,
+      "loop": false,
+      "holdLast": false,
+      "sha256": "b15bd106984cab85665cd4ca25368d0f3256b5fe5fdeaa33fdfd85e03ddab47d"
+    },
+    {
+      "id": "steam",
+      "resource": "GuiMotion/steam",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "columns": 8,
+      "rows": 5,
+      "frameCount": 36,
+      "fps": 30,
+      "loop": true,
+      "holdLast": false,
+      "sha256": "0da91a7eebb8faf778f2e25744927bc3a5adaa1521f4008992928a3e5eeff196"
+    }
+  ]
+}

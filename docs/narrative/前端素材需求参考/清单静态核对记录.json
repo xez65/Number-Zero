@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-18",
+  "scope": "交付文档、CSV、逐项提示词与现有参考的静态核对；未运行Unity或生成新美术",
+  "markdown_links_checked": 7,
+  "request_rows": 44,
+  "proposed_image_files": 33,
+  "interface_requests": 8,
+  "effect_groups": 3,
+  "first_batch_image_files": [
+    "bg-teahouse-past-daily.png",
+    "obj-second-cup.png",
+    "obj-private-tea-note.png"
+  ],
+  "reference_paths_exist": true,
+  "errors": [],
+  "visual_review": {
+    "tool": "项目级claude-vision-skill/vision.js",
+    "input": "existing-reference-contact-sheet.png",
+    "use": "辅助区分界面、场景与物件表现层；截图中文字是否独立以源码为准",
+    "limitation": "未识别全部素材、未验证角色参考图、未验收新素材"
+  },
+  "deliverables": [
+    {
+      "path": "docs\\narrative\\霓虹茶舍_前端素材需求清单与生成提示词.md",
+      "bytes": 44897
+    },
+    {
+      "path": "docs\\narrative\\霓虹茶舍_前端素材需求清单.csv",
+      "bytes": 87606
+    },
+    {
+      "path": "docs\\narrative\\霓虹茶舍_素材生成提示词_逐项版.txt",
+      "bytes": 75579
+    }
+  ]
+}

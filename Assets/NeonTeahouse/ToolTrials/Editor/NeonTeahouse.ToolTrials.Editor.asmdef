@@ -1,0 +1,15 @@
+{
+  "name": "NeonTeahouse.ToolTrials.Editor",
+  "references": [
+    "NeonTeahouse.ToolTrials",
+    "NeonTeahouse.Runtime",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "Auto9Slicer.Editor",
+    "TMPEffects"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

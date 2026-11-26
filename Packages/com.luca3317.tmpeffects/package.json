@@ -1,0 +1,38 @@
+{
+  "name": "com.luca3317.tmpeffects",
+  "description": "Easily animate text and apply other kinds of effects to your TextMeshPro texts using custom tags",
+  "version": "0.3.2",
+  "unity": "2021.3",
+  "displayName": "TMPEffects",
+  "author": {
+    "name": "Luca Weist",
+    "url": "https://github.com/Luca3317"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
+  "documentationUrl": "https://tmpeffects.luca3317.dev",
+  "license": "MIT",
+  "keywords": [
+    "textmeshpro",
+    "text",
+    "tmp",
+    "animation",
+    "writer",
+    "effect",
+    "tags",
+    "custom-tags"
+  ],
+  "samples": [
+    {
+      "displayName": "Example Scene Animations",
+      "description": "Contains exemplary scene animations",
+      "path": "Samples~/Example SceneAnimations"
+    },
+    {
+      "displayName": "Example Scenes",
+      "description": "Example Scenes",
+      "path": "Samples~/Example Scenes"
+    }
+  ]
+}

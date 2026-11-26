@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-18",
+  "timezone": "Asia/Shanghai",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.14",
+  "scope": "Independent narrative and approved outline; no game execution",
+  "han_character_count_including_appendices": 25781,
+  "main_scene_counts": {
+    "序章 先把水烧开": 3,
+    "第一日 杯沿留着一点甜": 8,
+    "第二日 没有签收的回信": 8,
+    "第三日 明天不必这么苦": 9,
+    "第四日 门开以后": 9
+  },
+  "main_scene_total": 37,
+  "main_memories": 4,
+  "daily_abc_feedback_groups": 4,
+  "tomori_versions": 2,
+  "endings": 3,
+  "legal_tomori_ending_combinations": 6,
+  "docx_markdown_visible_text_matches": true,
+  "new_manuscript_old_name_count": 0,
+  "approved_outline_old_name_count": 0,
+  "protected_sources": [
+    {
+      "path": "Locus/knowledge/design/neon-teahouse-worldbuilding.md",
+      "sha256": "D56BF277B084145B7A3A0C636F038402564E925CA117A24651097596BAECD08E",
+      "unchanged": true
+    },
+    {
+      "path": "长安夜话demo/data/story.js",
+      "sha256": "A87B1E0397859ECF4902D9D808BD806251D49AC2D19BA932EE459C12BFC7ACDC",
+      "unchanged": true
+    },
+    {
+      "path": "长安夜话demo/js/main_extended.js",
+      "sha256": "52D5318DBAC14495F2281D5169AEC137F35ADC4BA7C1AE04198DE4B20752CE65",
+      "unchanged": true
+    },
+    {
+      "path": "长安夜话demo/霓虹茶舍_Day1-Day4全流程互动剧本.md",
+      "sha256": "EC957F251B96B7A28E3BBE4027248B4D0931744E00788600CD9390FAA6D715A0",
+      "unchanged": true
+    },
+    {
+      "path": "长安夜话demo/论文/论文实现状态映射.md",
+      "sha256": "DDEB74F55537F42C03FA5E85616502D084B3825191C3527A2B547C3018C74CDE",
+      "unchanged": true
+    },
+    {
+      "path": "长安夜话demo/论文/霓虹茶舍_毕业论文模板初稿.docx",
+      "sha256": "186C4DAC2C766F9495354DC9437DD7ECC3C7AD8D7BAE3C4D7AF35D42B5AEC92A",
+      "unchanged": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/narrative/霓虹茶舍_四日篇完整互动剧本_乐奈版.md",
+      "bytes": 98116,
+      "sha256": "c7956ddb7dc232bc7f5c0f80d835aece59530dbf30eb8d0f8c36bf37fa57fdc2"
+    },
+    {
+      "path": "docs/narrative/霓虹茶舍_四日篇完整互动剧本_乐奈版.docx",
+      "bytes": 80260,
+      "sha256": "a1baa47f83bf8b40695a1842f4bc2f4daa98b58a9e5a500aa5d188588ce0b424"
+    },
+    {
+      "path": "docs/narrative/霓虹茶舍_四日篇互动剧本详细大纲_确认版_乐奈.md",
+      "bytes": 58810,
+      "sha256": "b1c075813b4b4f45fbe6b531f9ed30ed181149f25924cd36262e9aed475bbab4"
+    },
+    {
+      "path": "docs/narrative/tools/build_script_docx.py",
+      "bytes": 6327,
+      "sha256": "0175bbae7a4b6f51b0330f7ab9e93ff5aaee65817524adb24e07df33728413d3"
+    }
+  ],
+  "word_render_pages": 51,
+  "outside_page_characters": 0
+}

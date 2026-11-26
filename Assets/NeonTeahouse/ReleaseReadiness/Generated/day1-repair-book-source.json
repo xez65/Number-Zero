@@ -1,0 +1,14 @@
+{
+    "source": "Assets/NeonTeahouse/Art/Day1/evidence/day1-evidence.png",
+    "selectedObject": "lower-left bound repair booklet",
+    "sourceWidth": 1246,
+    "sourceHeight": 1085,
+    "outputWidth": 78,
+    "outputHeight": 105,
+    "rectangleFromTopLeft": {
+        "x": 17,
+        "y": 448,
+        "width": 454,
+        "height": 613
+    }
+}

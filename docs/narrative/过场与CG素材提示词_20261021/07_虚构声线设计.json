@@ -1,0 +1,56 @@
+[
+  {
+    "speakerId": "taki",
+    "speaker": "椎名立希",
+    "language": "Chinese",
+    "voiceDescription": "虚构的女性声线，音区中低，音色紧实清楚，带少量自然粗粝感但不持续沙哑。普通话自然口语，句子短而落点明确，关心别人时音量放轻而语气仍稳。中等语速，停顿克制，情绪主要通过呼吸和词尾变化表达。",
+    "neutralReferenceText": "窗外的雨已经停了。桌上有一杯温水和一本合上的册子。请先坐一会儿，等灯亮了再走。",
+    "auditionCheck": "平静句、急促短句与很轻的关心都应像同一个人。",
+    "referenceStatus": "待生成、试听和选定"
+  },
+  {
+    "speakerId": "anon",
+    "speaker": "千早爱音",
+    "language": "Chinese",
+    "voiceDescription": "虚构的女性声线，音区中高，明亮、清楚、有自然笑意，尾音有轻微弹性而不持续上扬。普通话自然口语，中等偏轻快语速，擅长用玩笑缓解紧张；认真询问时收起笑意，让词句清楚而平等。",
+    "neutralReferenceText": "窗外的雨已经停了。桌上有一杯温水和一本合上的册子。请先坐一会儿，等灯亮了再走。",
+    "auditionCheck": "活泼与认真使用同一音色，避免每次变成不同年龄的声音。",
+    "referenceStatus": "待生成、试听和选定"
+  },
+  {
+    "speakerId": "suyo",
+    "speaker": "长崎素世",
+    "language": "Chinese",
+    "voiceDescription": "虚构的女性声线，中音区略偏低，柔和、近距离、气息平稳，吐字完整而音量不高。普通话自然口语，语速稍慢，常在说完事实后停一下，情感隐藏在很细的迟疑里。偶尔轻声发问，句尾不拖长。",
+    "neutralReferenceText": "窗外的雨已经停了。桌上有一杯温水和一本合上的册子。请先坐一会儿，等灯亮了再走。",
+    "auditionCheck": "声音轻但可辨，停顿不演成神秘低语。",
+    "referenceStatus": "待生成、试听和选定"
+  },
+  {
+    "speakerId": "eri",
+    "speaker": "乐奈",
+    "language": "Chinese",
+    "voiceDescription": "虚构的女性声线，中音区，清亮中带一点干脆的质感，普通话自然口语。中等略快语速，路况和实事说得直接，谈到旧信时把速度稍微放下。表达利落，玩笑短促，关心藏在实际提醒中。",
+    "neutralReferenceText": "窗外的雨已经停了。桌上有一杯温水和一本合上的册子。请先坐一会儿，等灯亮了再走。",
+    "auditionCheck": "利落与未说完的心意都保留同一发声位置。",
+    "referenceStatus": "待生成、试听和选定"
+  },
+  {
+    "speakerId": "tomori",
+    "speaker": "高松灯",
+    "language": "Chinese",
+    "voiceDescription": "虚构的成熟女性声线，音区中低，平稳、准确、礼貌，音色有厚度但不夸张压低。普通话吐字清晰，语速中等略慢，陈述事实时有明确的句间边界。情绪松动时允许短暂停顿和轻微气息不稳，仍保持同一声线。",
+    "neutralReferenceText": "窗外的雨已经停了。桌上有一杯温水和一本合上的册子。请先坐一会儿，等灯亮了再走。",
+    "auditionCheck": "临床式平静、承担责任和疲惫的日常对白都应连贯。",
+    "referenceStatus": "待生成、试听和选定"
+  },
+  {
+    "speakerId": "sakiko",
+    "speaker": "丰川祥子",
+    "language": "Chinese",
+    "voiceDescription": "虚构的女性声线，中低音区，清晰、端正、略带距离，普通话自然而精确。中等语速，词尾收得干净，承认责任时语速放缓，短暂停顿后把关键事实说完整。克制的内疚通过落点和呼吸表达。",
+    "neutralReferenceText": "窗外的雨已经停了。桌上有一杯温水和一本合上的册子。请先坐一会儿，等灯亮了再走。",
+    "auditionCheck": "避免把内疚全部演成哭腔，保留陈述能力。",
+    "referenceStatus": "待生成、试听和选定"
+  }
+]

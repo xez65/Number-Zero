@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "storyVersion": 2,
+  "saveSchemaVersion": 2,
+  "prologue": [],
+  "customer": {
+    "id": "tomori",
+    "name": "高松灯",
+    "role": "停职中的记忆医疗校忆师",
+    "portrait": "assets/character/tomori.png",
+    "portraitAlt": "高松灯身穿白色医疗服的全身立绘",
+    "initial": {
+      "trust": 12,
+      "stress": 68,
+      "nostalgia": 34
+    },
+    "moods": [
+      "她把空茶盒放得与桌沿平行，白色医疗袍上的公司徽记已经被拆除。",
+      "她第一次把事实、推断与自己造成的伤害分开陈述。",
+      "她收起离线探针，决定回到曲江地下带出证据。"
+    ]
+  },
+  "title": "第三夜 · 曲江没有被播放的哀歌",
+  "subtitle": "盛景回放不能代替承认创伤。",
+  "location": "曲江池—芙蓉园幸福体验区 / 地下冷却层",
+  "clock": "OPEN 21:05",
+  "description": "高松灯带着空茶盒与十九日失忆后的警告来到茶馆。曲江体验系统播放盛景，却把《哀江头》的哀痛调低到安全值。",
+  "art": {
+    "background": "assets/background/day3-qujiang-memory.png",
+    "backgroundAlt": "曲江水面与地下冷却层记忆场景",
+    "evidence": "assets/evidence/day3-evidence.png",
+    "evidenceAlt": "空茶盒、离线探针与地下设施物证组",
+    "journal": "assets/journal/day3.png",
+    "journalAlt": "第三夜曲江未播放哀歌手账页",
+    "transition": "assets/transition/day3.png",
+    "transitionAlt": "第三夜曲江章节画面"
+  },
+  "historicalAnchor": {
+    "title": "曲江、芙蓉园与杜甫《哀江头》",
+    "facts": [
+      "曲江是唐长安重要游赏区域。",
+      "芙蓉园是与曲江相邻的皇家园林，二者不能混称同一地点。",
+      "杜甫困居叛军控制下的长安时写《哀江头》，以眼前衰败追忆昔日曲江游幸。"
+    ],
+    "boundary": "曲江池不等同于芙蓉园；诗歌是文学见证，不是逐帧现场档案，幸福体验区、福仙地下设施与殖圈均为未来虚构。"
+  },
+  "introLines": [
+    {
+      "speaker": "旁白",
+      "text": "曲江与相邻的芙蓉园曾承载长安游赏记忆。杜甫困居被占长安时写下《哀江头》，以眼前衰败追忆昔日游幸。"
+    },
+    {
+      "speaker": "旁白",
+      "text": "未来体验系统反复播放车马、花影与宴饮，却把作品中的哀痛强度调低，理由是“避免游客不适”。"
+    },
+    {
+      "speaker": "高松灯",
+      "text": "我叫高松灯。这里不是医院，这里是地狱。一定要离开——这是我失去十九天记忆后，在自己手上发现的警告。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "你希望我证明它是真的？"
+    },
+    {
+      "speaker": "高松灯",
+      "text": "我希望有一份事实能够证明我无罪。"
+    }
+  ],
+  "clue": "体验系统调低哀痛，空茶盒却留下地下冷却层的矿物痕迹。",
+  "observation": {
+    "clue": "体验记录把“哀痛强度”调低；空茶盒内壁的矿物沉积来自曲江地下水循环。",
+    "text": "高松灯手上的警告刀痕与惯用手一致，但这只能证明她可能亲手刻下，不能单独证明十九日内发生了什么。",
+    "interpretation": "被过滤的痛苦仍然存在。物证能缩小推断范围，却不能替人宣判。",
+    "facts": [
+      "fact_qujiang_grief_filtered",
+      "fact_facility_below_qujiang"
+    ],
+    "stressDelta": -2,
+    "nostalgiaDelta": 10
+  },
+  "conversation": {
+    "prompt": "高松灯要求一份“证明我无罪”的事实。",
+    "previewLines": [
+      {
+        "speaker": "高松灯",
+        "text": "我批准过治疗。我曾经以为制度已经替病人取得许可。"
+      },
+      {
+        "speaker": "椎名立希",
+        "text": "你失去的十九天不能抹掉十九天之前的决定。"
+      },
+      {
+        "speaker": "高松灯",
+        "text": "所以请区分：我不记得什么，我做过什么，以及我现在仍要承担什么。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "separate_fact_inference",
+        "label": "我不能证明你无罪，但能听你区分事实与推断",
+        "response": "高松灯：事实是我签过字。推断是我为何被清除。责任不因推断未决而消失。",
+        "understandingGain": 3,
+        "facts": [
+          "fact_tomori_prior_harm"
+        ],
+        "flags": {
+          "tomori_accountability": true
+        }
+      },
+      {
+        "id": "ask_for_consent",
+        "label": "先问那些被治疗的人是否同意",
+        "response": "高松灯：手续不等于同意。我花了太久才肯把这两个词分开。",
+        "understandingGain": 3,
+        "facts": [
+          "fact_tomori_prior_harm"
+        ],
+        "flags": {
+          "tomori_consent_focus": true
+        }
+      }
+    ]
+  },
+  "teaProfile": {
+    "preferredRecipe": "aged_white",
+    "ideal": {
+      "base": "white",
+      "addon": "aged_peel",
+      "temperature": [
+        82,
+        90
+      ],
+      "steep": [
+        70,
+        90
+      ]
+    },
+    "targetAttributes": {
+      "memory": 70,
+      "bitter": 20,
+      "calm": 25,
+      "sweet": 0
+    },
+    "grading": {
+      "cRules": [
+        {
+          "bases": [],
+          "addons": [
+            "honey",
+            "osmanthus"
+          ],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "focus",
+              "value": 60
+            }
+          ],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "bitter",
+              "value": 35
+            }
+          ],
+          "maxAttributes": []
+        }
+      ],
+      "bRules": [
+        {
+          "bases": [
+            "white"
+          ],
+          "addons": [
+            "aged_peel"
+          ],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "memory",
+              "value": 45
+            }
+          ],
+          "maxAttributes": [
+            {
+              "id": "sweet",
+              "value": 29
+            },
+            {
+              "id": "focus",
+              "value": 59
+            },
+            {
+              "id": "bitter",
+              "value": 34
+            }
+          ]
+        }
+      ]
+    },
+    "hint": "不要用甜味替她完成赦免。让苦味存在，也为它保留出口。",
+    "gradeFeedback": {
+      "A": {
+        "title": "苦味被允许存在",
+        "text": "{{base}}让{{addon}}的苦香清楚留下。高松灯承认：“我签过字，我造成过伤害。”她决定先复制罪证、疏散具有自主意志的被囚者，再处理设施。椎名立希清晰记起束缚台、铜扣和茶方：“龙井、桂花、七十度、三十秒。”",
+        "quote": "“活着不是赦免。活着意味着明天仍有责任。”",
+        "memoryGain": 25,
+        "understandingGain": 3,
+        "facts": [
+          "fact_tomori_resolved"
+        ],
+        "flags": {
+          "tomori_resolved": true
+        }
+      },
+      "B": {
+        "title": "苦味有出口",
+        "text": "{{base}}与{{addon}}没有掩盖问题。高松灯放弃索求即时无罪证明，决定回去查明殖圈。椎名立希恢复束缚台的声音和半份茶方。",
+        "quote": "“不知道全部，也不能假装没有造成伤害。”",
+        "memoryGain": 17,
+        "understandingGain": 1,
+        "facts": [
+          "fact_tomori_investigates_facility"
+        ]
+      },
+      "C": {
+        "title": "甜味暂时盖住警报",
+        "text": "这杯茶暂时把苦味压低。高松灯指出它在替自己回避，却仍决定行动。椎名立希只恢复白衣恐惧和铜扣声。",
+        "quote": "“安慰不是判决。我仍要回去查明。”",
+        "memoryGain": 10,
+        "understandingGain": 0,
+        "facts": [
+          "fact_tomori_investigates_facility"
+        ]
+      }
+    }
+  },
+  "departureLines": [
+    {
+      "speaker": "高松灯",
+      "text": "我会先带出证据和仍能选择方向的人，隔离曲江水系与地表游人。火不能替任何人决定生死。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "如果你回来，位置仍在。位置不是赦免。"
+    }
+  ],
+  "backroom": {
+    "journalPrompt": "如果一段历史只留下盛景，谁来保存不适合展示的哀痛？",
+    "recapTitle": "曲江没有被播放的哀歌",
+    "recap": "曲江体验系统过滤《哀江头》的哀痛；空茶盒把福仙设施指向地下冷却层，高松灯开始区分失忆、行为与责任。",
+    "clue": "曲江与芙蓉园的区别、被调低的哀痛，以及束缚台上的抵抗茶方。",
+    "unlockedRecipe": "aged_white",
+    "recipeNote": "未来茶饮，并非唐代茶法复原。"
+  },
+  "supportingBeatLines": [
+    {
+      "speaker": "长崎素世",
+      "text": "今天我喜欢这只歪杯托，所以我把它放在柜台上。"
+    },
+    {
+      "speaker": "长崎素世",
+      "text": "白衣的气味让我想起一些声音，但那是反应，不是可以替别人定罪的证词。"
+    }
+  ],
+  "postConversationLines": [
+    {
+      "when": {
+        "flag": "tomori_accountability",
+        "equals": true
+      },
+      "speaker": "高松灯",
+      "text": "我会把事实、推断和责任分别记录。无法证明无罪，不妨碍我先承认造成过伤害。"
+    },
+    {
+      "when": {
+        "flag": "tomori_consent_focus",
+        "equals": true
+      },
+      "speaker": "高松灯",
+      "text": "手续曾替病人回答，但手续不是同意。我必须回去寻找那些被省略的回答。"
+    }
+  ],
+  "gate": {
+    "title": "第三日：曲江没有被播放的哀歌",
+    "description": "曲江水面仍在播放被许可的盛景。一个从地下冷却层醒来的人，带来了系统不愿展示的部分。",
+    "next": "检查空茶盒、体验记录与手上警告，区分事实、推断和责任"
+  }
+}

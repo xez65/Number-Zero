@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "character": "千早爱音 · 独立近距离对白胸像候选",
+  "characterId": "anon",
+  "clips": [
+    {
+      "view": "front",
+      "action": "Idle",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Idle/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_listen/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_think/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_hesitate/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_warm/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_farewell/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_resolve/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_sad/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_tense/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_surprised",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_surprised/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_cup_hold",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_cup_hold/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_bitter_taste",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_bitter_taste/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_wry_smile",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_wry_smile/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_tired_smile",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_tired_smile/clip"
+    },
+    {
+      "view": "front",
+      "action": "PickCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/PickCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "PutCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/PutCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "CupTableIdle",
+      "resource": "PixelCharacters/anon-bust-candidate/front/CupTableIdle/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_listen_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_think_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_hesitate_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_warm_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_farewell_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_resolve_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_sad_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_tense_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_surprised_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_surprised_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_wry_smile_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_wry_smile_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_tired_smile_HoldCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_tired_smile_HoldCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_listen_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_think_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hesitate_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_hesitate_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_warm_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_farewell_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_resolve_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_sad_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_tense_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_surprised_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Behavior_surprised_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_wry_smile_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_wry_smile_TableCup/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_tired_smile_TableCup",
+      "resource": "PixelCharacters/anon-bust-candidate/front/Script_tired_smile_TableCup/clip"
+    }
+  ],
+  "expressions": [
+    {
+      "tag": "neutral",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "listen",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "think",
+      "state": "thinking",
+      "focus": ""
+    },
+    {
+      "tag": "hesitate",
+      "state": "hesitate",
+      "focus": ""
+    },
+    {
+      "tag": "warm",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "smile",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "farewell",
+      "state": "warm",
+      "focus": ""
+    },
+    {
+      "tag": "fatigued",
+      "state": "tired",
+      "focus": ""
+    },
+    {
+      "tag": "tense",
+      "state": "tense",
+      "focus": ""
+    },
+    {
+      "tag": "resolve",
+      "state": "resolved",
+      "focus": ""
+    },
+    {
+      "tag": "sad",
+      "state": "sad",
+      "focus": ""
+    },
+    {
+      "tag": "hurt",
+      "state": "hurt",
+      "focus": ""
+    },
+    {
+      "tag": "surprised",
+      "state": "surprised",
+      "focus": ""
+    },
+    {
+      "tag": "wry_smile",
+      "state": "wry",
+      "focus": ""
+    },
+    {
+      "tag": "tired_smile",
+      "state": "tired",
+      "focus": ""
+    }
+  ],
+  "contextActions": [
+    {
+      "context": "HoldCup",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_think",
+      "target": "Behavior_think_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_hesitate",
+      "target": "Behavior_hesitate_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_warm",
+      "target": "Behavior_warm_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_resolve",
+      "target": "Behavior_resolve_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_sad",
+      "target": "Behavior_sad_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_tense",
+      "target": "Behavior_tense_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Behavior_surprised",
+      "target": "Behavior_surprised_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Script_wry_smile",
+      "target": "Script_wry_smile_HoldCup"
+    },
+    {
+      "context": "HoldCup",
+      "action": "Script_tired_smile",
+      "target": "Script_tired_smile_HoldCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_listen",
+      "target": "Behavior_listen_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_think",
+      "target": "Behavior_think_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_hesitate",
+      "target": "Behavior_hesitate_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_warm",
+      "target": "Behavior_warm_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_farewell",
+      "target": "Behavior_farewell_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_resolve",
+      "target": "Behavior_resolve_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_sad",
+      "target": "Behavior_sad_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_tense",
+      "target": "Behavior_tense_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Behavior_surprised",
+      "target": "Behavior_surprised_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Script_wry_smile",
+      "target": "Script_wry_smile_TableCup"
+    },
+    {
+      "context": "TableCup",
+      "action": "Script_tired_smile",
+      "target": "Script_tired_smile_TableCup"
+    }
+  ]
+}

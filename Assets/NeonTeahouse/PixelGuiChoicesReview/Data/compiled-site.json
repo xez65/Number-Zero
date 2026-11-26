@@ -1,0 +1,1369 @@
+{
+  "schemaVersion": "1.0",
+  "site": {
+    "siteId": "changan-pixel-gui-choices",
+    "displayName": "交谈 · 回应",
+    "designWidth": 1920,
+    "designHeight": 1080
+  },
+  "theme": {
+    "themeId": "ink-celadon-gold",
+    "pageBackground": "#171c27",
+    "textPrimary": "#e9dec3",
+    "accentColor": "#66b9b5",
+    "outlineColor": "transparent"
+  },
+  "pages": [
+    {
+      "pageId": "choices",
+      "runtimePageId": "choices",
+      "displayName": "交谈 · 回应",
+      "prefabName": "PixelGuiChoices_choices",
+      "targetLayer": "Normal",
+      "logicalPath": "UI/PixelGuiChoicesReview/choices",
+      "root": {
+        "name": "PixelGuiChoices_choices",
+        "controlType": "Div",
+        "visual": {
+          "backgroundColor": "#171c27"
+        },
+        "layout": {
+          "width": "1920px",
+          "height": "1080px"
+        },
+        "children": [
+          {
+            "name": "background",
+            "elementId": "choices.background",
+            "controlType": "Image",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/tearoom.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "茶室夜景"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "scene-tearoom"
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "0px",
+              "top": "0px",
+              "width": "1920px",
+              "height": "1080px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "sceneShade",
+            "elementId": "choices.sceneShade",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "茶室阅读遮罩"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "0px",
+              "top": "0px",
+              "width": "1920px",
+              "height": "1080px"
+            },
+            "visual": {
+              "enableFill": true,
+              "backgroundColor": "rgba(16,21,30,0.35)"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "actorTaki",
+            "elementId": "choices.actorTaki",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "椎名立希 · Live2D"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": "taki"
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "30px",
+              "top": "120px",
+              "width": "420px",
+              "height": "920px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "actorSoyo",
+            "elementId": "choices.actorSoyo",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "长崎素世 · Live2D"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": "soyo"
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "456px",
+              "top": "120px",
+              "width": "420px",
+              "height": "920px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "conversation",
+            "elementId": "choices.conversation",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-general.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "10,10,10,10"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "木铜回应面板"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-general"
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "904px",
+              "top": "42px",
+              "width": "960px",
+              "height": "996px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "section",
+            "elementId": "choices.section",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "壹 / 留下你的回应",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "回应题签"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "968px",
+              "top": "88px",
+              "width": "820px",
+              "height": "44px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#d4b477",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "speakerPlate",
+            "elementId": "choices.speakerPlate",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-name.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "说话人名牌"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-name"
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "966px",
+              "top": "166px",
+              "width": "380px",
+              "height": "78px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "speaker",
+            "elementId": "choices.speaker",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "椎名立希",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "当前说话人"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "990px",
+              "top": "181px",
+              "width": "332px",
+              "height": "46px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#d4b477",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "questionPanel",
+            "elementId": "choices.questionPanel",
+            "controlType": "Div",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-dialogue.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "10,10,10,10"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "问题木框"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "panel-dialogue"
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "966px",
+              "top": "264px",
+              "width": "836px",
+              "height": "208px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "question",
+            "elementId": "choices.question",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "如果文字与记忆不一样，\n你会相信眼前的纸，还是相信自己？",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "问题正文"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1006px",
+              "top": "306px",
+              "width": "756px",
+              "height": "126px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "36px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "responseLabel",
+            "elementId": "choices.responseLabel",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "选择一种回应",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "回应提示"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "974px",
+              "top": "500px",
+              "width": "810px",
+              "height": "38px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#95aba0",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "options",
+            "elementId": "choices.options",
+            "controlType": "Scroll",
+            "tag": "div",
+            "text": "",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.Choices"
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "回应滚动列表"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": "button-choice-normal"
+              },
+              {
+                "name": "data-option-font-size",
+                "value": "30"
+              },
+              {
+                "name": "data-option-min-height",
+                "value": "116"
+              },
+              {
+                "name": "data-option-gap",
+                "value": "18"
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "972px",
+              "top": "556px",
+              "width": "828px",
+              "height": "336px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "hint",
+            "elementId": "choices.hint",
+            "controlType": "Text",
+            "tag": "div",
+            "text": "可以先听一听，不必急着给出答案。",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": ""
+              },
+              {
+                "name": "data-preview-target",
+                "value": ""
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": ""
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "0,0,0,0"
+              },
+              {
+                "name": "data-button-family",
+                "value": ""
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "回应说明"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": ""
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "974px",
+              "top": "914px",
+              "width": "810px",
+              "height": "36px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "24px",
+              "color": "#b4aa97",
+              "textAlign": "left",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          },
+          {
+            "name": "back",
+            "elementId": "choices.back",
+            "controlType": "Button",
+            "tag": "button",
+            "text": "返回茶馆",
+            "attributes": [
+              {
+                "name": "data-binding-key",
+                "value": "Preview.ReturnToReception"
+              },
+              {
+                "name": "data-preview-target",
+                "value": "dialogue"
+              },
+              {
+                "name": "data-pixel-sprite",
+                "value": "Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png"
+              },
+              {
+                "name": "data-slice-ltrb",
+                "value": "6,6,6,6"
+              },
+              {
+                "name": "data-button-family",
+                "value": "secondary"
+              },
+              {
+                "name": "data-initial-hidden",
+                "value": "false"
+              },
+              {
+                "name": "data-preview-value",
+                "value": "0"
+              },
+              {
+                "name": "data-source-name",
+                "value": "返回茶馆"
+              },
+              {
+                "name": "data-visible-when",
+                "value": ""
+              },
+              {
+                "name": "data-disabled-when",
+                "value": ""
+              },
+              {
+                "name": "data-empty-text",
+                "value": ""
+              },
+              {
+                "name": "data-asset-id",
+                "value": "button-secondary-normal"
+              },
+              {
+                "name": "data-model-key",
+                "value": ""
+              },
+              {
+                "name": "data-option-asset",
+                "value": ""
+              },
+              {
+                "name": "data-option-font-size",
+                "value": ""
+              },
+              {
+                "name": "data-option-min-height",
+                "value": ""
+              },
+              {
+                "name": "data-option-gap",
+                "value": ""
+              }
+            ],
+            "layout": {
+              "position": "absolute",
+              "left": "1448px",
+              "top": "966px",
+              "width": "352px",
+              "height": "72px"
+            },
+            "visual": {
+              "enableFill": false,
+              "backgroundColor": "transparent"
+            },
+            "textStyle": {
+              "fontSize": "30px",
+              "color": "#e9dec3",
+              "textAlign": "center",
+              "lineHeight": "1.3"
+            },
+            "children": []
+          }
+        ]
+      }
+    }
+  ]
+}

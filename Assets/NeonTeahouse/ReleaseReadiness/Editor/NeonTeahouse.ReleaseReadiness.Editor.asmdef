@@ -1,0 +1,8 @@
+{
+  "name": "NeonTeahouse.ReleaseReadiness.Editor",
+  "rootNamespace": "NeonTeahouse.ReleaseReadiness.Editor",
+  "references": [ "NeonTeahouse.ReleaseReadiness", "NeonTeahouse.Runtime", "UnityEngine.UI" ],
+  "includePlatforms": [ "Editor" ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

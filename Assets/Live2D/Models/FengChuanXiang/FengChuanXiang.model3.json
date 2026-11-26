@@ -1,0 +1,3682 @@
+{
+ "Version": 3,
+ "FileReferences": {
+  "Moc": "FengChuanXiang.moc3",
+  "Textures": [
+   "FengChuanXiang.2048/texture_00.png"
+  ],
+  "DisplayInfo": "FengChuanXiang.cdi3.json",
+  "Motions": {
+   "anon_angry01": [
+    {
+     "File": "Motions/anon/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_smile01": [
+    {
+     "File": "Motions/anon/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_thinking01": [
+    {
+     "File": "Motions/anon/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nnf02": [
+    {
+     "File": "Motions/anon/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_smile04": [
+    {
+     "File": "Motions/anon/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_serious02": [
+    {
+     "File": "Motions/anon/serious02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_smile02": [
+    {
+     "File": "Motions/anon/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_angry04": [
+    {
+     "File": "Motions/anon/angry04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nnf_right01": [
+    {
+     "File": "Motions/anon/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nf05": [
+    {
+     "File": "Motions/anon/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nnf05": [
+    {
+     "File": "Motions/anon/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_angry02": [
+    {
+     "File": "Motions/anon/angry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nnf04": [
+    {
+     "File": "Motions/anon/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_thinking03": [
+    {
+     "File": "Motions/anon/thinking03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_angry03": [
+    {
+     "File": "Motions/anon/angry03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nf_right01": [
+    {
+     "File": "Motions/anon/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_sad01": [
+    {
+     "File": "Motions/anon/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nf_left01": [
+    {
+     "File": "Motions/anon/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_kandou02": [
+    {
+     "File": "Motions/anon/kandou02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_shame01": [
+    {
+     "File": "Motions/anon/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_cry01": [
+    {
+     "File": "Motions/anon/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nf03": [
+    {
+     "File": "Motions/anon/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_cry02": [
+    {
+     "File": "Motions/anon/cry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nnf03": [
+    {
+     "File": "Motions/anon/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nf02": [
+    {
+     "File": "Motions/anon/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_bye01": [
+    {
+     "File": "Motions/anon/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_shame02": [
+    {
+     "File": "Motions/anon/shame02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_smile03": [
+    {
+     "File": "Motions/anon/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_sad02": [
+    {
+     "File": "Motions/anon/sad02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_wink01": [
+    {
+     "File": "Motions/anon/wink01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_thinking02": [
+    {
+     "File": "Motions/anon/thinking02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_kime02": [
+    {
+     "File": "Motions/anon/kime02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nnf01": [
+    {
+     "File": "Motions/anon/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nf01": [
+    {
+     "File": "Motions/anon/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nnf_left01": [
+    {
+     "File": "Motions/anon/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_kandou01": [
+    {
+     "File": "Motions/anon/kandou01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_nf04": [
+    {
+     "File": "Motions/anon/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_surprised01": [
+    {
+     "File": "Motions/anon/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_serious01": [
+    {
+     "File": "Motions/anon/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_idle01": [
+    {
+     "File": "Motions/anon/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_kime01": [
+    {
+     "File": "Motions/anon/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_e235_gacha01": [
+    {
+     "File": "Motions/anon/live_event_235_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_e253_gacha01": [
+    {
+     "File": "Motions/anon/live_event_253_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "anon_e253_smile01": [
+    {
+     "File": "Motions/anon/live_event_253_ur/smile01_ingameV2.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nnf04": [
+    {
+     "File": "Motions/mana/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_angry01": [
+    {
+     "File": "Motions/mana/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_eeto01": [
+    {
+     "File": "Motions/mana/eeto01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nf_left01": [
+    {
+     "File": "Motions/mana/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_gattsu01": [
+    {
+     "File": "Motions/mana/gattsu01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_jaan01": [
+    {
+     "File": "Motions/mana/jaan01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_shame01": [
+    {
+     "File": "Motions/mana/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nf01": [
+    {
+     "File": "Motions/mana/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nnf01": [
+    {
+     "File": "Motions/mana/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nf03": [
+    {
+     "File": "Motions/mana/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nf05": [
+    {
+     "File": "Motions/mana/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_surprised01": [
+    {
+     "File": "Motions/mana/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nnf03": [
+    {
+     "File": "Motions/mana/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_sad01": [
+    {
+     "File": "Motions/mana/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nf_right01": [
+    {
+     "File": "Motions/mana/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nnf05": [
+    {
+     "File": "Motions/mana/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nnf_right01": [
+    {
+     "File": "Motions/mana/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_idle01": [
+    {
+     "File": "Motions/mana/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_cry01": [
+    {
+     "File": "Motions/mana/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nf04": [
+    {
+     "File": "Motions/mana/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nf02": [
+    {
+     "File": "Motions/mana/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_smile03": [
+    {
+     "File": "Motions/mana/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_bye01": [
+    {
+     "File": "Motions/mana/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_smile01": [
+    {
+     "File": "Motions/mana/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nnf02": [
+    {
+     "File": "Motions/mana/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_smile02": [
+    {
+     "File": "Motions/mana/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mana_nnf_left01": [
+    {
+     "File": "Motions/mana/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nf02": [
+    {
+     "File": "Motions/mutsumi/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nf_left01": [
+    {
+     "File": "Motions/mutsumi/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nf01": [
+    {
+     "File": "Motions/mutsumi/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_bye01": [
+    {
+     "File": "Motions/mutsumi/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nf_right01": [
+    {
+     "File": "Motions/mutsumi/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nnf_left01": [
+    {
+     "File": "Motions/mutsumi/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nnf02": [
+    {
+     "File": "Motions/mutsumi/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_smile02": [
+    {
+     "File": "Motions/mutsumi/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_surprised01": [
+    {
+     "File": "Motions/mutsumi/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_angry01": [
+    {
+     "File": "Motions/mutsumi/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nf04": [
+    {
+     "File": "Motions/mutsumi/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_idle01": [
+    {
+     "File": "Motions/mutsumi/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nnf01": [
+    {
+     "File": "Motions/mutsumi/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_kime01": [
+    {
+     "File": "Motions/mutsumi/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_sad02": [
+    {
+     "File": "Motions/mutsumi/sad02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nf03": [
+    {
+     "File": "Motions/mutsumi/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nf05": [
+    {
+     "File": "Motions/mutsumi/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nnf05": [
+    {
+     "File": "Motions/mutsumi/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nnf04": [
+    {
+     "File": "Motions/mutsumi/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nnf_right01": [
+    {
+     "File": "Motions/mutsumi/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_smile01": [
+    {
+     "File": "Motions/mutsumi/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_odoodo01": [
+    {
+     "File": "Motions/mutsumi/odoodo01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_sad01": [
+    {
+     "File": "Motions/mutsumi/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_nnf03": [
+    {
+     "File": "Motions/mutsumi/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_smile04": [
+    {
+     "File": "Motions/mutsumi/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "mutsumi_thinking01": [
+    {
+     "File": "Motions/mutsumi/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_angry01": [
+    {
+     "File": "Motions/nyamu/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nf02": [
+    {
+     "File": "Motions/nyamu/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_serious01": [
+    {
+     "File": "Motions/nyamu/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nnf05": [
+    {
+     "File": "Motions/nyamu/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nnf03": [
+    {
+     "File": "Motions/nyamu/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_smile02": [
+    {
+     "File": "Motions/nyamu/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_smile01": [
+    {
+     "File": "Motions/nyamu/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_kime01": [
+    {
+     "File": "Motions/nyamu/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nnf01": [
+    {
+     "File": "Motions/nyamu/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nf04": [
+    {
+     "File": "Motions/nyamu/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nf05": [
+    {
+     "File": "Motions/nyamu/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_bye01": [
+    {
+     "File": "Motions/nyamu/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nnf04": [
+    {
+     "File": "Motions/nyamu/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nf01": [
+    {
+     "File": "Motions/nyamu/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nf03": [
+    {
+     "File": "Motions/nyamu/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nnf02": [
+    {
+     "File": "Motions/nyamu/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nf_left01": [
+    {
+     "File": "Motions/nyamu/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_surprised02": [
+    {
+     "File": "Motions/nyamu/surprised02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_kime02": [
+    {
+     "File": "Motions/nyamu/kime02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_cry01": [
+    {
+     "File": "Motions/nyamu/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nnf_left01": [
+    {
+     "File": "Motions/nyamu/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_smile03": [
+    {
+     "File": "Motions/nyamu/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nf_right01": [
+    {
+     "File": "Motions/nyamu/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_nnf_right01": [
+    {
+     "File": "Motions/nyamu/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_idle01": [
+    {
+     "File": "Motions/nyamu/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_surprised01": [
+    {
+     "File": "Motions/nyamu/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "nyamu_sad01": [
+    {
+     "File": "Motions/nyamu/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_kime01": [
+    {
+     "File": "Motions/rana/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_angry03": [
+    {
+     "File": "Motions/rana/angry03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nnf_right01": [
+    {
+     "File": "Motions/rana/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_serious01": [
+    {
+     "File": "Motions/rana/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nf05": [
+    {
+     "File": "Motions/rana/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_smile04": [
+    {
+     "File": "Motions/rana/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_sad01": [
+    {
+     "File": "Motions/rana/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_smile01": [
+    {
+     "File": "Motions/rana/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_niya01": [
+    {
+     "File": "Motions/rana/niya01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_bye01": [
+    {
+     "File": "Motions/rana/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nnf01": [
+    {
+     "File": "Motions/rana/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nnf04": [
+    {
+     "File": "Motions/rana/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_thinking01": [
+    {
+     "File": "Motions/rana/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nf_right01": [
+    {
+     "File": "Motions/rana/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nf03": [
+    {
+     "File": "Motions/rana/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nnf02": [
+    {
+     "File": "Motions/rana/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nf01": [
+    {
+     "File": "Motions/rana/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_shame01": [
+    {
+     "File": "Motions/rana/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_sigh01": [
+    {
+     "File": "Motions/rana/sigh01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nf02": [
+    {
+     "File": "Motions/rana/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_angry02": [
+    {
+     "File": "Motions/rana/angry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_idle01": [
+    {
+     "File": "Motions/rana/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nnf03": [
+    {
+     "File": "Motions/rana/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_smile02": [
+    {
+     "File": "Motions/rana/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nf04": [
+    {
+     "File": "Motions/rana/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nnf05": [
+    {
+     "File": "Motions/rana/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_angry01": [
+    {
+     "File": "Motions/rana/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nnf_left01": [
+    {
+     "File": "Motions/rana/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_nf_left01": [
+    {
+     "File": "Motions/rana/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_surprised01": [
+    {
+     "File": "Motions/rana/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_serious02": [
+    {
+     "File": "Motions/rana/serious02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_cry01": [
+    {
+     "File": "Motions/rana/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "rana_e240_gacha01": [
+    {
+     "File": "Motions/rana/live_event_240_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nnf01": [
+    {
+     "File": "Motions/sakiko/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nf03": [
+    {
+     "File": "Motions/sakiko/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nnf04": [
+    {
+     "File": "Motions/sakiko/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nnf_left01": [
+    {
+     "File": "Motions/sakiko/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_bye02": [
+    {
+     "File": "Motions/sakiko/bye02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_bye01": [
+    {
+     "File": "Motions/sakiko/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nf02": [
+    {
+     "File": "Motions/sakiko/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_angry05": [
+    {
+     "File": "Motions/sakiko/angry05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_surprised02": [
+    {
+     "File": "Motions/sakiko/surprised02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_odoodo01": [
+    {
+     "File": "Motions/sakiko/odoodo01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_surprised01": [
+    {
+     "File": "Motions/sakiko/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nf_left01": [
+    {
+     "File": "Motions/sakiko/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nf04": [
+    {
+     "File": "Motions/sakiko/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nnf02": [
+    {
+     "File": "Motions/sakiko/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_angry02": [
+    {
+     "File": "Motions/sakiko/angry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_cry01": [
+    {
+     "File": "Motions/sakiko/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_angry04": [
+    {
+     "File": "Motions/sakiko/angry04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_angry07": [
+    {
+     "File": "Motions/sakiko/angry07.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nnf05": [
+    {
+     "File": "Motions/sakiko/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nf_right01": [
+    {
+     "File": "Motions/sakiko/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_angry03": [
+    {
+     "File": "Motions/sakiko/angry03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_sigh02": [
+    {
+     "File": "Motions/sakiko/sigh02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_angry06": [
+    {
+     "File": "Motions/sakiko/angry06.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_cry04": [
+    {
+     "File": "Motions/sakiko/cry04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nf01": [
+    {
+     "File": "Motions/sakiko/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_smile06": [
+    {
+     "File": "Motions/sakiko/smile06.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nnf03": [
+    {
+     "File": "Motions/sakiko/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nnf_right01": [
+    {
+     "File": "Motions/sakiko/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_kime01": [
+    {
+     "File": "Motions/sakiko/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_smile03": [
+    {
+     "File": "Motions/sakiko/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_sad01": [
+    {
+     "File": "Motions/sakiko/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_thinking02": [
+    {
+     "File": "Motions/sakiko/thinking02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_serious01": [
+    {
+     "File": "Motions/sakiko/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nod01": [
+    {
+     "File": "Motions/sakiko/nod01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_smile01": [
+    {
+     "File": "Motions/sakiko/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_nf05": [
+    {
+     "File": "Motions/sakiko/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_cry03": [
+    {
+     "File": "Motions/sakiko/cry03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_cry05": [
+    {
+     "File": "Motions/sakiko/cry05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_serious02": [
+    {
+     "File": "Motions/sakiko/serious02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_cry02": [
+    {
+     "File": "Motions/sakiko/cry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_angry01": [
+    {
+     "File": "Motions/sakiko/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_idle01": [
+    {
+     "File": "Motions/sakiko/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_smile05": [
+    {
+     "File": "Motions/sakiko/smile05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_sigh01": [
+    {
+     "File": "Motions/sakiko/sigh01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_smile02": [
+    {
+     "File": "Motions/sakiko/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_smile04": [
+    {
+     "File": "Motions/sakiko/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_thinking01": [
+    {
+     "File": "Motions/sakiko/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_shame01": [
+    {
+     "File": "Motions/sakiko/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_sad02": [
+    {
+     "File": "Motions/sakiko/sad02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "sakiko_shame02": [
+    {
+     "File": "Motions/sakiko/shame02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_serious02": [
+    {
+     "File": "Motions/soyo/serious02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nnf02": [
+    {
+     "File": "Motions/soyo/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_bye02": [
+    {
+     "File": "Motions/soyo/bye02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_bye01": [
+    {
+     "File": "Motions/soyo/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nf02": [
+    {
+     "File": "Motions/soyo/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nnf04": [
+    {
+     "File": "Motions/soyo/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_kime01": [
+    {
+     "File": "Motions/soyo/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nnf_left01": [
+    {
+     "File": "Motions/soyo/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nnf03": [
+    {
+     "File": "Motions/soyo/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_serious04": [
+    {
+     "File": "Motions/soyo/serious04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_cry02": [
+    {
+     "File": "Motions/soyo/cry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_shame01": [
+    {
+     "File": "Motions/soyo/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nnf01": [
+    {
+     "File": "Motions/soyo/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nf04": [
+    {
+     "File": "Motions/soyo/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_angry01": [
+    {
+     "File": "Motions/soyo/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_thinking02": [
+    {
+     "File": "Motions/soyo/thinking02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_odoodo01": [
+    {
+     "File": "Motions/soyo/odoodo01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nnf05": [
+    {
+     "File": "Motions/soyo/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nnf_right01": [
+    {
+     "File": "Motions/soyo/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_ando01": [
+    {
+     "File": "Motions/soyo/ando01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nf_left01": [
+    {
+     "File": "Motions/soyo/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_idle01": [
+    {
+     "File": "Motions/soyo/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_sad01": [
+    {
+     "File": "Motions/soyo/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nf05": [
+    {
+     "File": "Motions/soyo/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nf01": [
+    {
+     "File": "Motions/soyo/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_sad02": [
+    {
+     "File": "Motions/soyo/sad02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_smile03": [
+    {
+     "File": "Motions/soyo/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_smile01": [
+    {
+     "File": "Motions/soyo/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_angry02": [
+    {
+     "File": "Motions/soyo/angry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nf_right01": [
+    {
+     "File": "Motions/soyo/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_smile02": [
+    {
+     "File": "Motions/soyo/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_serious01": [
+    {
+     "File": "Motions/soyo/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_smile04": [
+    {
+     "File": "Motions/soyo/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_smile05": [
+    {
+     "File": "Motions/soyo/smile05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_thinking01": [
+    {
+     "File": "Motions/soyo/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_serious03": [
+    {
+     "File": "Motions/soyo/serious03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_sad03": [
+    {
+     "File": "Motions/soyo/sad03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_shame02": [
+    {
+     "File": "Motions/soyo/shame02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_nf03": [
+    {
+     "File": "Motions/soyo/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_angry03": [
+    {
+     "File": "Motions/soyo/angry03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_cry01": [
+    {
+     "File": "Motions/soyo/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_wink01": [
+    {
+     "File": "Motions/soyo/wink01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_kandou01": [
+    {
+     "File": "Motions/soyo/kandou01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_surprised01": [
+    {
+     "File": "Motions/soyo/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_e235_gacha01": [
+    {
+     "File": "Motions/soyo/live_event_235_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "soyo_e250_gacha01": [
+    {
+     "File": "Motions/soyo/live_event_250_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_angry03": [
+    {
+     "File": "Motions/taki/angry03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_bye01": [
+    {
+     "File": "Motions/taki/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nnf03": [
+    {
+     "File": "Motions/taki/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_idle01": [
+    {
+     "File": "Motions/taki/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nnf02": [
+    {
+     "File": "Motions/taki/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_smile02": [
+    {
+     "File": "Motions/taki/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_smile01": [
+    {
+     "File": "Motions/taki/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_smile03": [
+    {
+     "File": "Motions/taki/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_shame01": [
+    {
+     "File": "Motions/taki/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_surprised02": [
+    {
+     "File": "Motions/taki/surprised02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_sad02": [
+    {
+     "File": "Motions/taki/sad02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_sigh01": [
+    {
+     "File": "Motions/taki/sigh01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_surprised01": [
+    {
+     "File": "Motions/taki/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nf04": [
+    {
+     "File": "Motions/taki/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nnf05": [
+    {
+     "File": "Motions/taki/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_cry01": [
+    {
+     "File": "Motions/taki/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nnf04": [
+    {
+     "File": "Motions/taki/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_kime01": [
+    {
+     "File": "Motions/taki/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nf_right01": [
+    {
+     "File": "Motions/taki/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nf02": [
+    {
+     "File": "Motions/taki/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_shame02": [
+    {
+     "File": "Motions/taki/shame02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_angry01": [
+    {
+     "File": "Motions/taki/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_ando01": [
+    {
+     "File": "Motions/taki/ando01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nf01": [
+    {
+     "File": "Motions/taki/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nnf01": [
+    {
+     "File": "Motions/taki/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_smile04": [
+    {
+     "File": "Motions/taki/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_kandou01": [
+    {
+     "File": "Motions/taki/kandou01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_serious02": [
+    {
+     "File": "Motions/taki/serious02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nnf_right01": [
+    {
+     "File": "Motions/taki/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_pui01": [
+    {
+     "File": "Motions/taki/pui01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_angry02": [
+    {
+     "File": "Motions/taki/angry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_serious01": [
+    {
+     "File": "Motions/taki/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_sad03": [
+    {
+     "File": "Motions/taki/sad03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nf_left01": [
+    {
+     "File": "Motions/taki/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_sigh02": [
+    {
+     "File": "Motions/taki/sigh02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nnf_left01": [
+    {
+     "File": "Motions/taki/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_sad01": [
+    {
+     "File": "Motions/taki/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_angry04": [
+    {
+     "File": "Motions/taki/angry04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_cry02": [
+    {
+     "File": "Motions/taki/cry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nf03": [
+    {
+     "File": "Motions/taki/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_bye02": [
+    {
+     "File": "Motions/taki/bye02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_thinking01": [
+    {
+     "File": "Motions/taki/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_nf05": [
+    {
+     "File": "Motions/taki/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "taki_e240_gacha01": [
+    {
+     "File": "Motions/taki/live_event_240_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nnf04": [
+    {
+     "File": "Motions/tomori/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_sing02": [
+    {
+     "File": "Motions/tomori/sing02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_smile02": [
+    {
+     "File": "Motions/tomori/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_angry02": [
+    {
+     "File": "Motions/tomori/angry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nf03": [
+    {
+     "File": "Motions/tomori/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nf04": [
+    {
+     "File": "Motions/tomori/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nnf01": [
+    {
+     "File": "Motions/tomori/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_thinking02": [
+    {
+     "File": "Motions/tomori/thinking02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nf02": [
+    {
+     "File": "Motions/tomori/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_sad04": [
+    {
+     "File": "Motions/tomori/sad04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_sad02": [
+    {
+     "File": "Motions/tomori/sad02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_surprised01": [
+    {
+     "File": "Motions/tomori/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nf05": [
+    {
+     "File": "Motions/tomori/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nf01": [
+    {
+     "File": "Motions/tomori/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nf_left01": [
+    {
+     "File": "Motions/tomori/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_smile01": [
+    {
+     "File": "Motions/tomori/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_smile04": [
+    {
+     "File": "Motions/tomori/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_cry02": [
+    {
+     "File": "Motions/tomori/cry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_shame02": [
+    {
+     "File": "Motions/tomori/shame02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_kandou03": [
+    {
+     "File": "Motions/tomori/kandou03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nnf02": [
+    {
+     "File": "Motions/tomori/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nnf_left01": [
+    {
+     "File": "Motions/tomori/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nnf05": [
+    {
+     "File": "Motions/tomori/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_kandou02": [
+    {
+     "File": "Motions/tomori/kandou02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_kime01": [
+    {
+     "File": "Motions/tomori/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_sing01": [
+    {
+     "File": "Motions/tomori/sing01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_sad01": [
+    {
+     "File": "Motions/tomori/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_thinking01": [
+    {
+     "File": "Motions/tomori/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_shame01": [
+    {
+     "File": "Motions/tomori/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nnf_right01": [
+    {
+     "File": "Motions/tomori/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_bye01": [
+    {
+     "File": "Motions/tomori/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_serious01": [
+    {
+     "File": "Motions/tomori/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nnf03": [
+    {
+     "File": "Motions/tomori/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_cry01": [
+    {
+     "File": "Motions/tomori/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_serious02": [
+    {
+     "File": "Motions/tomori/serious02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_kime02": [
+    {
+     "File": "Motions/tomori/kime02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_angry01": [
+    {
+     "File": "Motions/tomori/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_sad03": [
+    {
+     "File": "Motions/tomori/sad03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_kandou01": [
+    {
+     "File": "Motions/tomori/kandou01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_idle01": [
+    {
+     "File": "Motions/tomori/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_nf_right01": [
+    {
+     "File": "Motions/tomori/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_smile03": [
+    {
+     "File": "Motions/tomori/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_cd3_gacha01": [
+    {
+     "File": "Motions/tomori/collabo_d_3_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_e235_gacha01": [
+    {
+     "File": "Motions/tomori/live_event_235_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "tomori_e250_gacha01": [
+    {
+     "File": "Motions/tomori/live_event_250_ur/gacha01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nf_right01": [
+    {
+     "File": "Motions/uika/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_smile03": [
+    {
+     "File": "Motions/uika/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_serious01": [
+    {
+     "File": "Motions/uika/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_idle01": [
+    {
+     "File": "Motions/uika/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_sad01": [
+    {
+     "File": "Motions/uika/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nnf02": [
+    {
+     "File": "Motions/uika/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nnf05": [
+    {
+     "File": "Motions/uika/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nf03": [
+    {
+     "File": "Motions/uika/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_smile01": [
+    {
+     "File": "Motions/uika/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_smile02": [
+    {
+     "File": "Motions/uika/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_kime01": [
+    {
+     "File": "Motions/uika/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_surprised01": [
+    {
+     "File": "Motions/uika/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nf05": [
+    {
+     "File": "Motions/uika/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nf_left01": [
+    {
+     "File": "Motions/uika/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_cry01": [
+    {
+     "File": "Motions/uika/cry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nf02": [
+    {
+     "File": "Motions/uika/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nnf_right01": [
+    {
+     "File": "Motions/uika/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nnf04": [
+    {
+     "File": "Motions/uika/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_mitore01": [
+    {
+     "File": "Motions/uika/mitore01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nf01": [
+    {
+     "File": "Motions/uika/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_angry01": [
+    {
+     "File": "Motions/uika/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nnf_left01": [
+    {
+     "File": "Motions/uika/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nf04": [
+    {
+     "File": "Motions/uika/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nnf01": [
+    {
+     "File": "Motions/uika/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_nnf03": [
+    {
+     "File": "Motions/uika/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "uika_shame01": [
+    {
+     "File": "Motions/uika/shame01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nf02": [
+    {
+     "File": "Motions/umiri/nf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nnf05": [
+    {
+     "File": "Motions/umiri/nnf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nf_left01": [
+    {
+     "File": "Motions/umiri/nf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nf05": [
+    {
+     "File": "Motions/umiri/nf05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nf04": [
+    {
+     "File": "Motions/umiri/nf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nf01": [
+    {
+     "File": "Motions/umiri/nf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_idle01": [
+    {
+     "File": "Motions/umiri/idle01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nnf04": [
+    {
+     "File": "Motions/umiri/nnf04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nnf01": [
+    {
+     "File": "Motions/umiri/nnf01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_smile01": [
+    {
+     "File": "Motions/umiri/smile01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nnf02": [
+    {
+     "File": "Motions/umiri/nnf02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_bye01": [
+    {
+     "File": "Motions/umiri/bye01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_surprised01": [
+    {
+     "File": "Motions/umiri/surprised01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_kime01": [
+    {
+     "File": "Motions/umiri/kime01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_angry02": [
+    {
+     "File": "Motions/umiri/angry02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nnf03": [
+    {
+     "File": "Motions/umiri/nnf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nf03": [
+    {
+     "File": "Motions/umiri/nf03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_smile02": [
+    {
+     "File": "Motions/umiri/smile02.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_sigh01": [
+    {
+     "File": "Motions/umiri/sigh01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nf_right01": [
+    {
+     "File": "Motions/umiri/nf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nnf_left01": [
+    {
+     "File": "Motions/umiri/nnf_left01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_smile03": [
+    {
+     "File": "Motions/umiri/smile03.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_angry01": [
+    {
+     "File": "Motions/umiri/angry01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_thinking01": [
+    {
+     "File": "Motions/umiri/thinking01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_nnf_right01": [
+    {
+     "File": "Motions/umiri/nnf_right01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_serious01": [
+    {
+     "File": "Motions/umiri/serious01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_smile04": [
+    {
+     "File": "Motions/umiri/smile04.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_smile05": [
+    {
+     "File": "Motions/umiri/smile05.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ],
+   "umiri_sad01": [
+    {
+     "File": "Motions/umiri/sad01.motion3.json",
+     "FadeInTime": 0.5,
+     "FadeOutTime": 0.5
+    }
+   ]
+  },
+  "Expressions": [
+   {
+    "Name": "anon_default",
+    "File": "Expressions/anon_default.exp3.json"
+   },
+   {
+    "Name": "anon_angry02",
+    "File": "Expressions/anon_angry02.exp3.json"
+   },
+   {
+    "Name": "anon_kandou02",
+    "File": "Expressions/anon_kandou02.exp3.json"
+   },
+   {
+    "Name": "anon_thinking01",
+    "File": "Expressions/anon_thinking01.exp3.json"
+   },
+   {
+    "Name": "anon_idle01",
+    "File": "Expressions/anon_idle01.exp3.json"
+   },
+   {
+    "Name": "anon_shame02",
+    "File": "Expressions/anon_shame02.exp3.json"
+   },
+   {
+    "Name": "anon_surprised01",
+    "File": "Expressions/anon_surprised01.exp3.json"
+   },
+   {
+    "Name": "anon_kime01",
+    "File": "Expressions/anon_kime01.exp3.json"
+   },
+   {
+    "Name": "anon_shame01",
+    "File": "Expressions/anon_shame01.exp3.json"
+   },
+   {
+    "Name": "anon_bye01",
+    "File": "Expressions/anon_bye01.exp3.json"
+   },
+   {
+    "Name": "anon_cry01",
+    "File": "Expressions/anon_cry01.exp3.json"
+   },
+   {
+    "Name": "anon_cry02",
+    "File": "Expressions/anon_cry02.exp3.json"
+   },
+   {
+    "Name": "anon_serious02",
+    "File": "Expressions/anon_serious02.exp3.json"
+   },
+   {
+    "Name": "anon_angry04",
+    "File": "Expressions/anon_angry04.exp3.json"
+   },
+   {
+    "Name": "anon_thinking03",
+    "File": "Expressions/anon_thinking03.exp3.json"
+   },
+   {
+    "Name": "anon_kandou01",
+    "File": "Expressions/anon_kandou01.exp3.json"
+   },
+   {
+    "Name": "anon_smile03",
+    "File": "Expressions/anon_smile03.exp3.json"
+   },
+   {
+    "Name": "anon_kime02",
+    "File": "Expressions/anon_kime02.exp3.json"
+   },
+   {
+    "Name": "anon_smile01",
+    "File": "Expressions/anon_smile01.exp3.json"
+   },
+   {
+    "Name": "anon_wink01",
+    "File": "Expressions/anon_wink01.exp3.json"
+   },
+   {
+    "Name": "anon_thinking02",
+    "File": "Expressions/anon_thinking02.exp3.json"
+   },
+   {
+    "Name": "anon_sad01",
+    "File": "Expressions/anon_sad01.exp3.json"
+   },
+   {
+    "Name": "anon_angry01",
+    "File": "Expressions/anon_angry01.exp3.json"
+   },
+   {
+    "Name": "anon_angry03",
+    "File": "Expressions/anon_angry03.exp3.json"
+   },
+   {
+    "Name": "anon_smile02",
+    "File": "Expressions/anon_smile02.exp3.json"
+   },
+   {
+    "Name": "anon_serious01",
+    "File": "Expressions/anon_serious01.exp3.json"
+   },
+   {
+    "Name": "anon_smile04",
+    "File": "Expressions/anon_smile04.exp3.json"
+   },
+   {
+    "Name": "anon_sad02",
+    "File": "Expressions/anon_sad02.exp3.json"
+   },
+   {
+    "Name": "mana_smile03",
+    "File": "Expressions/mana_smile03.exp3.json"
+   },
+   {
+    "Name": "mana_sad01",
+    "File": "Expressions/mana_sad01.exp3.json"
+   },
+   {
+    "Name": "mana_smile02",
+    "File": "Expressions/mana_smile02.exp3.json"
+   },
+   {
+    "Name": "mana_angry01",
+    "File": "Expressions/mana_angry01.exp3.json"
+   },
+   {
+    "Name": "mana_default",
+    "File": "Expressions/mana_default.exp3.json"
+   },
+   {
+    "Name": "mana_idle01",
+    "File": "Expressions/mana_idle01.exp3.json"
+   },
+   {
+    "Name": "mana_surprised01",
+    "File": "Expressions/mana_surprised01.exp3.json"
+   },
+   {
+    "Name": "mana_smile01",
+    "File": "Expressions/mana_smile01.exp3.json"
+   },
+   {
+    "Name": "mana_cry01",
+    "File": "Expressions/mana_cry01.exp3.json"
+   },
+   {
+    "Name": "mutsumi_angry01",
+    "File": "Expressions/mutsumi_angry01.exp3.json"
+   },
+   {
+    "Name": "mutsumi_sad01",
+    "File": "Expressions/mutsumi_sad01.exp3.json"
+   },
+   {
+    "Name": "mutsumi_smile02",
+    "File": "Expressions/mutsumi_smile02.exp3.json"
+   },
+   {
+    "Name": "mutsumi_default",
+    "File": "Expressions/mutsumi_default.exp3.json"
+   },
+   {
+    "Name": "mutsumi_idle01",
+    "File": "Expressions/mutsumi_idle01.exp3.json"
+   },
+   {
+    "Name": "mutsumi_smile01",
+    "File": "Expressions/mutsumi_smile01.exp3.json"
+   },
+   {
+    "Name": "mutsumi_smile04",
+    "File": "Expressions/mutsumi_smile04.exp3.json"
+   },
+   {
+    "Name": "mutsumi_surprised01",
+    "File": "Expressions/mutsumi_surprised01.exp3.json"
+   },
+   {
+    "Name": "nyamu_idle01",
+    "File": "Expressions/nyamu_idle01.exp3.json"
+   },
+   {
+    "Name": "nyamu_surprised01",
+    "File": "Expressions/nyamu_surprised01.exp3.json"
+   },
+   {
+    "Name": "nyamu_smile03",
+    "File": "Expressions/nyamu_smile03.exp3.json"
+   },
+   {
+    "Name": "nyamu_default",
+    "File": "Expressions/nyamu_default.exp3.json"
+   },
+   {
+    "Name": "nyamu_smile02",
+    "File": "Expressions/nyamu_smile02.exp3.json"
+   },
+   {
+    "Name": "nyamu_sad01",
+    "File": "Expressions/nyamu_sad01.exp3.json"
+   },
+   {
+    "Name": "nyamu_angry01",
+    "File": "Expressions/nyamu_angry01.exp3.json"
+   },
+   {
+    "Name": "nyamu_smile01",
+    "File": "Expressions/nyamu_smile01.exp3.json"
+   },
+   {
+    "Name": "nyamu_serious01",
+    "File": "Expressions/nyamu_serious01.exp3.json"
+   },
+   {
+    "Name": "nyamu_cry01",
+    "File": "Expressions/nyamu_cry01.exp3.json"
+   },
+   {
+    "Name": "rana_angry01",
+    "File": "Expressions/rana_angry01.exp3.json"
+   },
+   {
+    "Name": "rana_cry01",
+    "File": "Expressions/rana_cry01.exp3.json"
+   },
+   {
+    "Name": "rana_sigh01",
+    "File": "Expressions/rana_sigh01.exp3.json"
+   },
+   {
+    "Name": "rana_idle01",
+    "File": "Expressions/rana_idle01.exp3.json"
+   },
+   {
+    "Name": "rana_kime01",
+    "File": "Expressions/rana_kime01.exp3.json"
+   },
+   {
+    "Name": "rana_shame01",
+    "File": "Expressions/rana_shame01.exp3.json"
+   },
+   {
+    "Name": "rana_smile01",
+    "File": "Expressions/rana_smile01.exp3.json"
+   },
+   {
+    "Name": "rana_serious01",
+    "File": "Expressions/rana_serious01.exp3.json"
+   },
+   {
+    "Name": "rana_default",
+    "File": "Expressions/rana_default.exp3.json"
+   },
+   {
+    "Name": "rana_serious02",
+    "File": "Expressions/rana_serious02.exp3.json"
+   },
+   {
+    "Name": "rana_niya01",
+    "File": "Expressions/rana_niya01.exp3.json"
+   },
+   {
+    "Name": "rana_smile04",
+    "File": "Expressions/rana_smile04.exp3.json"
+   },
+   {
+    "Name": "rana_smile02",
+    "File": "Expressions/rana_smile02.exp3.json"
+   },
+   {
+    "Name": "rana_angry03",
+    "File": "Expressions/rana_angry03.exp3.json"
+   },
+   {
+    "Name": "rana_thinking01",
+    "File": "Expressions/rana_thinking01.exp3.json"
+   },
+   {
+    "Name": "rana_sad01",
+    "File": "Expressions/rana_sad01.exp3.json"
+   },
+   {
+    "Name": "rana_bye01",
+    "File": "Expressions/rana_bye01.exp3.json"
+   },
+   {
+    "Name": "rana_angry02",
+    "File": "Expressions/rana_angry02.exp3.json"
+   },
+   {
+    "Name": "rana_surprised01",
+    "File": "Expressions/rana_surprised01.exp3.json"
+   },
+   {
+    "Name": "sakiko_angry02",
+    "File": "Expressions/sakiko_angry02.exp3.json"
+   },
+   {
+    "Name": "sakiko_default",
+    "File": "Expressions/sakiko_default.exp3.json"
+   },
+   {
+    "Name": "sakiko_kime01",
+    "File": "Expressions/sakiko_kime01.exp3.json"
+   },
+   {
+    "Name": "sakiko_cry04",
+    "File": "Expressions/sakiko_cry04.exp3.json"
+   },
+   {
+    "Name": "sakiko_angry07",
+    "File": "Expressions/sakiko_angry07.exp3.json"
+   },
+   {
+    "Name": "sakiko_idle01",
+    "File": "Expressions/sakiko_idle01.exp3.json"
+   },
+   {
+    "Name": "sakiko_sad01",
+    "File": "Expressions/sakiko_sad01.exp3.json"
+   },
+   {
+    "Name": "sakiko_smile04",
+    "File": "Expressions/sakiko_smile04.exp3.json"
+   },
+   {
+    "Name": "sakiko_surprised02",
+    "File": "Expressions/sakiko_surprised02.exp3.json"
+   },
+   {
+    "Name": "sakiko_sigh01",
+    "File": "Expressions/sakiko_sigh01.exp3.json"
+   },
+   {
+    "Name": "sakiko_shame02",
+    "File": "Expressions/sakiko_shame02.exp3.json"
+   },
+   {
+    "Name": "sakiko_cry03",
+    "File": "Expressions/sakiko_cry03.exp3.json"
+   },
+   {
+    "Name": "sakiko_cry02",
+    "File": "Expressions/sakiko_cry02.exp3.json"
+   },
+   {
+    "Name": "sakiko_odoodo01",
+    "File": "Expressions/sakiko_odoodo01.exp3.json"
+   },
+   {
+    "Name": "sakiko_cry01",
+    "File": "Expressions/sakiko_cry01.exp3.json"
+   },
+   {
+    "Name": "sakiko_smile02",
+    "File": "Expressions/sakiko_smile02.exp3.json"
+   },
+   {
+    "Name": "sakiko_angry01",
+    "File": "Expressions/sakiko_angry01.exp3.json"
+   },
+   {
+    "Name": "sakiko_smile03",
+    "File": "Expressions/sakiko_smile03.exp3.json"
+   },
+   {
+    "Name": "sakiko_thinking02",
+    "File": "Expressions/sakiko_thinking02.exp3.json"
+   },
+   {
+    "Name": "sakiko_shame01",
+    "File": "Expressions/sakiko_shame01.exp3.json"
+   },
+   {
+    "Name": "sakiko_smile01",
+    "File": "Expressions/sakiko_smile01.exp3.json"
+   },
+   {
+    "Name": "sakiko_serious02",
+    "File": "Expressions/sakiko_serious02.exp3.json"
+   },
+   {
+    "Name": "sakiko_sigh02",
+    "File": "Expressions/sakiko_sigh02.exp3.json"
+   },
+   {
+    "Name": "sakiko_smile05",
+    "File": "Expressions/sakiko_smile05.exp3.json"
+   },
+   {
+    "Name": "sakiko_sad02",
+    "File": "Expressions/sakiko_sad02.exp3.json"
+   },
+   {
+    "Name": "sakiko_smile06",
+    "File": "Expressions/sakiko_smile06.exp3.json"
+   },
+   {
+    "Name": "sakiko_surprised01",
+    "File": "Expressions/sakiko_surprised01.exp3.json"
+   },
+   {
+    "Name": "sakiko_serious01",
+    "File": "Expressions/sakiko_serious01.exp3.json"
+   },
+   {
+    "Name": "sakiko_thinking01",
+    "File": "Expressions/sakiko_thinking01.exp3.json"
+   },
+   {
+    "Name": "soyo_angry01",
+    "File": "Expressions/soyo_angry01.exp3.json"
+   },
+   {
+    "Name": "soyo_ando01",
+    "File": "Expressions/soyo_ando01.exp3.json"
+   },
+   {
+    "Name": "soyo_thinking01",
+    "File": "Expressions/soyo_thinking01.exp3.json"
+   },
+   {
+    "Name": "soyo_odoodo01",
+    "File": "Expressions/soyo_odoodo01.exp3.json"
+   },
+   {
+    "Name": "soyo_serious04",
+    "File": "Expressions/soyo_serious04.exp3.json"
+   },
+   {
+    "Name": "soyo_sad03",
+    "File": "Expressions/soyo_sad03.exp3.json"
+   },
+   {
+    "Name": "soyo_cry01",
+    "File": "Expressions/soyo_cry01.exp3.json"
+   },
+   {
+    "Name": "soyo_surprised01",
+    "File": "Expressions/soyo_surprised01.exp3.json"
+   },
+   {
+    "Name": "soyo_wink01",
+    "File": "Expressions/soyo_wink01.exp3.json"
+   },
+   {
+    "Name": "soyo_kandou01",
+    "File": "Expressions/soyo_kandou01.exp3.json"
+   },
+   {
+    "Name": "soyo_smile03",
+    "File": "Expressions/soyo_smile03.exp3.json"
+   },
+   {
+    "Name": "soyo_sad02",
+    "File": "Expressions/soyo_sad02.exp3.json"
+   },
+   {
+    "Name": "soyo_angry03",
+    "File": "Expressions/soyo_angry03.exp3.json"
+   },
+   {
+    "Name": "soyo_cry02",
+    "File": "Expressions/soyo_cry02.exp3.json"
+   },
+   {
+    "Name": "soyo_smile02",
+    "File": "Expressions/soyo_smile02.exp3.json"
+   },
+   {
+    "Name": "soyo_smile05",
+    "File": "Expressions/soyo_smile05.exp3.json"
+   },
+   {
+    "Name": "soyo_smile04",
+    "File": "Expressions/soyo_smile04.exp3.json"
+   },
+   {
+    "Name": "soyo_shame02",
+    "File": "Expressions/soyo_shame02.exp3.json"
+   },
+   {
+    "Name": "soyo_thinking02",
+    "File": "Expressions/soyo_thinking02.exp3.json"
+   },
+   {
+    "Name": "soyo_idle01",
+    "File": "Expressions/soyo_idle01.exp3.json"
+   },
+   {
+    "Name": "soyo_smile01",
+    "File": "Expressions/soyo_smile01.exp3.json"
+   },
+   {
+    "Name": "soyo_bye01",
+    "File": "Expressions/soyo_bye01.exp3.json"
+   },
+   {
+    "Name": "soyo_kime01",
+    "File": "Expressions/soyo_kime01.exp3.json"
+   },
+   {
+    "Name": "soyo_sad01",
+    "File": "Expressions/soyo_sad01.exp3.json"
+   },
+   {
+    "Name": "soyo_serious01",
+    "File": "Expressions/soyo_serious01.exp3.json"
+   },
+   {
+    "Name": "soyo_default",
+    "File": "Expressions/soyo_default.exp3.json"
+   },
+   {
+    "Name": "soyo_shame01",
+    "File": "Expressions/soyo_shame01.exp3.json"
+   },
+   {
+    "Name": "soyo_serious02",
+    "File": "Expressions/soyo_serious02.exp3.json"
+   },
+   {
+    "Name": "soyo_serious03",
+    "File": "Expressions/soyo_serious03.exp3.json"
+   },
+   {
+    "Name": "soyo_bye02",
+    "File": "Expressions/soyo_bye02.exp3.json"
+   },
+   {
+    "Name": "soyo_angry02",
+    "File": "Expressions/soyo_angry02.exp3.json"
+   },
+   {
+    "Name": "taki_kime01",
+    "File": "Expressions/taki_kime01.exp3.json"
+   },
+   {
+    "Name": "taki_bye01",
+    "File": "Expressions/taki_bye01.exp3.json"
+   },
+   {
+    "Name": "taki_angry02",
+    "File": "Expressions/taki_angry02.exp3.json"
+   },
+   {
+    "Name": "taki_sad01",
+    "File": "Expressions/taki_sad01.exp3.json"
+   },
+   {
+    "Name": "taki_angry03",
+    "File": "Expressions/taki_angry03.exp3.json"
+   },
+   {
+    "Name": "taki_cry02",
+    "File": "Expressions/taki_cry02.exp3.json"
+   },
+   {
+    "Name": "taki_pui01",
+    "File": "Expressions/taki_pui01.exp3.json"
+   },
+   {
+    "Name": "taki_smile03",
+    "File": "Expressions/taki_smile03.exp3.json"
+   },
+   {
+    "Name": "taki_ando01",
+    "File": "Expressions/taki_ando01.exp3.json"
+   },
+   {
+    "Name": "taki_surprised02",
+    "File": "Expressions/taki_surprised02.exp3.json"
+   },
+   {
+    "Name": "taki_sad02",
+    "File": "Expressions/taki_sad02.exp3.json"
+   },
+   {
+    "Name": "taki_serious02",
+    "File": "Expressions/taki_serious02.exp3.json"
+   },
+   {
+    "Name": "taki_serious01",
+    "File": "Expressions/taki_serious01.exp3.json"
+   },
+   {
+    "Name": "taki_shame02",
+    "File": "Expressions/taki_shame02.exp3.json"
+   },
+   {
+    "Name": "taki_smile02",
+    "File": "Expressions/taki_smile02.exp3.json"
+   },
+   {
+    "Name": "taki_smile04",
+    "File": "Expressions/taki_smile04.exp3.json"
+   },
+   {
+    "Name": "taki_thinking01",
+    "File": "Expressions/taki_thinking01.exp3.json"
+   },
+   {
+    "Name": "taki_surprised01",
+    "File": "Expressions/taki_surprised01.exp3.json"
+   },
+   {
+    "Name": "taki_default",
+    "File": "Expressions/taki_default.exp3.json"
+   },
+   {
+    "Name": "taki_sigh02",
+    "File": "Expressions/taki_sigh02.exp3.json"
+   },
+   {
+    "Name": "taki_bye02",
+    "File": "Expressions/taki_bye02.exp3.json"
+   },
+   {
+    "Name": "taki_sad03",
+    "File": "Expressions/taki_sad03.exp3.json"
+   },
+   {
+    "Name": "taki_angry04",
+    "File": "Expressions/taki_angry04.exp3.json"
+   },
+   {
+    "Name": "taki_idle01",
+    "File": "Expressions/taki_idle01.exp3.json"
+   },
+   {
+    "Name": "taki_sigh01",
+    "File": "Expressions/taki_sigh01.exp3.json"
+   },
+   {
+    "Name": "taki_kandou01",
+    "File": "Expressions/taki_kandou01.exp3.json"
+   },
+   {
+    "Name": "taki_smile01",
+    "File": "Expressions/taki_smile01.exp3.json"
+   },
+   {
+    "Name": "taki_cry01",
+    "File": "Expressions/taki_cry01.exp3.json"
+   },
+   {
+    "Name": "taki_angry01",
+    "File": "Expressions/taki_angry01.exp3.json"
+   },
+   {
+    "Name": "taki_shame01",
+    "File": "Expressions/taki_shame01.exp3.json"
+   },
+   {
+    "Name": "tomori_surprised01",
+    "File": "Expressions/tomori_surprised01.exp3.json"
+   },
+   {
+    "Name": "tomori_sad04",
+    "File": "Expressions/tomori_sad04.exp3.json"
+   },
+   {
+    "Name": "tomori_angry01",
+    "File": "Expressions/tomori_angry01.exp3.json"
+   },
+   {
+    "Name": "tomori_bye01",
+    "File": "Expressions/tomori_bye01.exp3.json"
+   },
+   {
+    "Name": "tomori_cry01",
+    "File": "Expressions/tomori_cry01.exp3.json"
+   },
+   {
+    "Name": "tomori_kime01",
+    "File": "Expressions/tomori_kime01.exp3.json"
+   },
+   {
+    "Name": "tomori_cry02",
+    "File": "Expressions/tomori_cry02.exp3.json"
+   },
+   {
+    "Name": "tomori_sad01",
+    "File": "Expressions/tomori_sad01.exp3.json"
+   },
+   {
+    "Name": "tomori_kandou02",
+    "File": "Expressions/tomori_kandou02.exp3.json"
+   },
+   {
+    "Name": "tomori_smile02",
+    "File": "Expressions/tomori_smile02.exp3.json"
+   },
+   {
+    "Name": "tomori_sad02",
+    "File": "Expressions/tomori_sad02.exp3.json"
+   },
+   {
+    "Name": "tomori_smile03",
+    "File": "Expressions/tomori_smile03.exp3.json"
+   },
+   {
+    "Name": "tomori_kandou01",
+    "File": "Expressions/tomori_kandou01.exp3.json"
+   },
+   {
+    "Name": "tomori_serious02",
+    "File": "Expressions/tomori_serious02.exp3.json"
+   },
+   {
+    "Name": "tomori_kime02",
+    "File": "Expressions/tomori_kime02.exp3.json"
+   },
+   {
+    "Name": "tomori_sing02",
+    "File": "Expressions/tomori_sing02.exp3.json"
+   },
+   {
+    "Name": "tomori_smile04",
+    "File": "Expressions/tomori_smile04.exp3.json"
+   },
+   {
+    "Name": "tomori_sad03",
+    "File": "Expressions/tomori_sad03.exp3.json"
+   },
+   {
+    "Name": "tomori_shame02",
+    "File": "Expressions/tomori_shame02.exp3.json"
+   },
+   {
+    "Name": "tomori_thinking01",
+    "File": "Expressions/tomori_thinking01.exp3.json"
+   },
+   {
+    "Name": "tomori_smile01",
+    "File": "Expressions/tomori_smile01.exp3.json"
+   },
+   {
+    "Name": "tomori_shame01",
+    "File": "Expressions/tomori_shame01.exp3.json"
+   },
+   {
+    "Name": "tomori_idle",
+    "File": "Expressions/tomori_idle.exp3.json"
+   },
+   {
+    "Name": "tomori_serious01",
+    "File": "Expressions/tomori_serious01.exp3.json"
+   },
+   {
+    "Name": "tomori_thinking02",
+    "File": "Expressions/tomori_thinking02.exp3.json"
+   },
+   {
+    "Name": "tomori_default",
+    "File": "Expressions/tomori_default.exp3.json"
+   },
+   {
+    "Name": "tomori_sing01",
+    "File": "Expressions/tomori_sing01.exp3.json"
+   },
+   {
+    "Name": "tomori_kandou03",
+    "File": "Expressions/tomori_kandou03.exp3.json"
+   },
+   {
+    "Name": "tomori_angry02",
+    "File": "Expressions/tomori_angry02.exp3.json"
+   },
+   {
+    "Name": "uika_surprised01",
+    "File": "Expressions/uika_surprised01.exp3.json"
+   },
+   {
+    "Name": "uika_shame01",
+    "File": "Expressions/uika_shame01.exp3.json"
+   },
+   {
+    "Name": "uika_smile02",
+    "File": "Expressions/uika_smile02.exp3.json"
+   },
+   {
+    "Name": "uika_angry01",
+    "File": "Expressions/uika_angry01.exp3.json"
+   },
+   {
+    "Name": "uika_cry01",
+    "File": "Expressions/uika_cry01.exp3.json"
+   },
+   {
+    "Name": "uika_sad01",
+    "File": "Expressions/uika_sad01.exp3.json"
+   },
+   {
+    "Name": "uika_idle01",
+    "File": "Expressions/uika_idle01.exp3.json"
+   },
+   {
+    "Name": "uika_default",
+    "File": "Expressions/uika_default.exp3.json"
+   },
+   {
+    "Name": "uika_serious01",
+    "File": "Expressions/uika_serious01.exp3.json"
+   },
+   {
+    "Name": "uika_kime01",
+    "File": "Expressions/uika_kime01.exp3.json"
+   },
+   {
+    "Name": "uika_smile01",
+    "File": "Expressions/uika_smile01.exp3.json"
+   },
+   {
+    "Name": "umiri_angry01",
+    "File": "Expressions/umiri_angry01.exp3.json"
+   },
+   {
+    "Name": "umiri_smile04",
+    "File": "Expressions/umiri_smile04.exp3.json"
+   },
+   {
+    "Name": "umiri_sad01",
+    "File": "Expressions/umiri_sad01.exp3.json"
+   },
+   {
+    "Name": "umiri_serious01",
+    "File": "Expressions/umiri_serious01.exp3.json"
+   },
+   {
+    "Name": "umiri_smile05",
+    "File": "Expressions/umiri_smile05.exp3.json"
+   },
+   {
+    "Name": "umiri_surprised01",
+    "File": "Expressions/umiri_surprised01.exp3.json"
+   },
+   {
+    "Name": "umiri_default",
+    "File": "Expressions/umiri_default.exp3.json"
+   },
+   {
+    "Name": "umiri_idle01",
+    "File": "Expressions/umiri_idle01.exp3.json"
+   },
+   {
+    "Name": "umiri_smile01",
+    "File": "Expressions/umiri_smile01.exp3.json"
+   },
+   {
+    "Name": "umiri_sigh01",
+    "File": "Expressions/umiri_sigh01.exp3.json"
+   },
+   {
+    "Name": "umiri_smile02",
+    "File": "Expressions/umiri_smile02.exp3.json"
+   },
+   {
+    "Name": "umiri_smile03",
+    "File": "Expressions/umiri_smile03.exp3.json"
+   },
+   {
+    "Name": "defense_smile.exp3",
+    "File": "Expressions/defense_smile.exp3.json"
+   },
+   {
+    "Name": "defense_surprise.exp3",
+    "File": "Expressions/defense_surprise.exp3.json"
+   }
+  ]
+ },
+ "Groups": [
+  {
+   "Target": "Parameter",
+   "Name": "LipSync",
+   "Ids": [
+    "PARAM_MOUTH_OPEN_Y"
+   ]
+  },
+  {
+   "Target": "Parameter",
+   "Name": "EyeBlink",
+   "Ids": [
+    "PARAM_EYE_L_OPEN",
+    "PARAM_EYE_R_OPEN"
+   ]
+  }
+ ]
+}

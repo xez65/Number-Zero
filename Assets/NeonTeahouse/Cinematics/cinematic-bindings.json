@@ -1,0 +1,646 @@
+{
+  "narrativeRevision": "rana-four-days-20261019-v1",
+  "cues": [
+    {
+      "id": "film-01",
+      "title": "雨夜归店",
+      "sequenceId": "day1.opening",
+      "startNodeId": "day1.opening.3bfd5318e4ce.1",
+      "endNodeId": "day1.opening.72ffd79da804.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "正式序章过场替换此前逐句序章与两处local选择；完成或跳过后进入顾客敲门。当前使用静图字幕降级，待接入正式完整视频。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "雨落在终南山旧路。椎名立希醒来，左手下意识伸向身后，却没有人握住。",
+        "旧灯仍亮着。她避开灯罩的铁刺，跨过翘起的门槛。名字写在衣物内签上，身体比她更早认出了这里。",
+        "炉火燃起来。她舀水、拿杯，将第二只杯子放到对面。热气里传来一句没听全的话，抬头时，座位空着。",
+        "白天从桌面上移过去。她用包茶纸订起薄册，写下椎名立希，又记下第一日。傍晚，有人敲门。"
+      ],
+      "fallbackBackgroundIds": [
+        "bg-zhongnan-old-road",
+        "bg-teahouse-entrance-night",
+        "bg-teahouse-current",
+        "bg-teahouse-dawn-shared"
+      ]
+    },
+    {
+      "id": "film-day2-transition",
+      "title": "第二日 · 旧路来信",
+      "sequenceId": "day2.opening",
+      "startNodeId": "day2.opening.32b44846d354.1",
+      "endNodeId": "day2.opening.32b44846d354.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "后室的灯熄下。昨夜留下的字迹还在，山路上的雨声延续到第二日傍晚。"
+      ]
+    },
+    {
+      "id": "film-day3-transition",
+      "title": "第三日 · 白灯之后",
+      "sequenceId": "day3.opening",
+      "startNodeId": "day3.opening.52df1f69c300.1",
+      "endNodeId": "day3.opening.52df1f69c300.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "又一夜过去。手账合起时，窗外的雾仍没有散。第三日傍晚，远处飘来很淡的消毒气味。"
+      ]
+    },
+    {
+      "id": "film-day4-transition",
+      "title": "第四日 · 门开以后",
+      "sequenceId": "day4.opening",
+      "startNodeId": "day4.opening.87255a628b8c.1",
+      "endNodeId": "day4.opening.87255a628b8c.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "手账停在尚未写完的地方。第四日傍晚，茶馆的炉火再次亮起，门外传来脚步声。"
+      ]
+    },
+    {
+      "id": "film-epilogue-transition",
+      "title": "尾声 · 同一夜",
+      "sequenceId": "epilogue.common",
+      "startNodeId": "epilogue.common.110d7722d31a.1",
+      "endNodeId": "epilogue.common.110d7722d31a.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "四日流程结束后、共通尾声开始前的独立动画槽；先看尾声，再由执念确定立希去留。当前静图字幕降级，不替代既有film-04。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "四日的相遇留在茶馆里。同一夜的曲江地下，另一盏灯仍未熄灭。"
+      ]
+    },
+    {
+      "id": "film-epilogue-rescued",
+      "title": "尾声 · 灯还在",
+      "sequenceId": "epilogue.rescued",
+      "startNodeId": "epilogue.rescued.8d84b9f0103a.1",
+      "endNodeId": "epilogue.rescued.8d84b9f0103a.1",
+      "grade": "",
+      "outcome": "rescued",
+      "productionNotes": "由回忆度与共情度确定的获救尾声独立动画槽；播后保留全部分支对白，不提前替代执念结局。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "同一夜，维护出口外的接应灯还亮着。有人沿着确认过的路，向高松灯所在的地方赶去。"
+      ]
+    },
+    {
+      "id": "film-epilogue-missing",
+      "title": "尾声 · 下一杯茶",
+      "sequenceId": "epilogue.missing",
+      "startNodeId": "epilogue.missing.5345a718f91f.1",
+      "endNodeId": "epilogue.missing.5345a718f91f.1",
+      "grade": "",
+      "outcome": "missing",
+      "productionNotes": "由回忆度与共情度确定的失联尾声独立动画槽；播后保留全部分支对白，不提前替代执念结局。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "同一夜，雨落进曲江的暗处。茶馆里，水已经烧开，约好的下一杯茶还没有人来喝。"
+      ]
+    },
+    {
+      "id": "film-epilogue-fire",
+      "title": "尾声 · 曲江的火",
+      "sequenceId": "epilogue.fire",
+      "startNodeId": "epilogue.fire.001",
+      "endNodeId": "epilogue.fire.001",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "新版共通尾声入口。首句在曲江雨中外围接应处，使用对应环境背景降级，不提前展示冷却层起火，不使用大明宫裂隙背景；正式视频待制作。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "雨落在曲江的隔离带上。游客已经撤到外面，地下随后传来火警。"
+      ]
+    },
+    {
+      "id": "film-epilogue-partner",
+      "title": "尾声 · 一同回去",
+      "sequenceId": "epilogue.partner",
+      "startNodeId": "epilogue.partner.001",
+      "endNodeId": "epilogue.partner.001",
+      "grade": "",
+      "outcome": "partner",
+      "productionNotes": "双项达到条件的伙伴分支入口。首句仍在茶馆后室，入口仅用后室背景降级。伙伴返回茶馆时已清醒，不能使用横抱昏迷旧图；符合清醒状态的返回新CG与完整分支视频待制作。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "后室里，旧战甲露出灰白的肩扣。立希接上接口，右肩的旧伤疼了起来。"
+      ]
+    },
+    {
+      "id": "film-epilogue-sheltered",
+      "title": "尾声 · 先带你出去",
+      "sequenceId": "epilogue.sheltered",
+      "startNodeId": "epilogue.sheltered.001",
+      "endNodeId": "epilogue.sheltered.001",
+      "grade": "",
+      "outcome": "sheltered",
+      "productionNotes": "仅共情达到条件的获救分支入口。首句在茶馆后室，使用后室背景降级；旧甲没有接通，营救采用背负，不使用战甲横抱旧CG。背负营救新CG与完整分支视频待制作，不补入旧事争吵。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "后室里，旧甲的接口没有亮。立希把扣带放回干布，带上水和布。"
+      ]
+    },
+    {
+      "id": "film-epilogue-fox",
+      "title": "尾声 · 出口的微光",
+      "sequenceId": "epilogue.fox",
+      "startNodeId": "epilogue.fox.001",
+      "endNodeId": "epilogue.fox.001",
+      "grade": "",
+      "outcome": "fox",
+      "productionNotes": "仅回忆达到条件的狐狸分支入口。首句仍在茶馆后室，使用后室背景降级；正式狐狸CG和视频待制作，不能确认高松灯死亡。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "后室里，旧甲重新接通。素世用布带绕牢不能闭合的肩扣。"
+      ]
+    },
+    {
+      "id": "film-epilogue-ashes",
+      "title": "尾声 · 火尽之处",
+      "sequenceId": "epilogue.ashes",
+      "startNodeId": "epilogue.ashes.001",
+      "endNodeId": "epilogue.ashes.001",
+      "grade": "",
+      "outcome": "ashes",
+      "productionNotes": "两项均未达到条件的焚毁分支入口。首句仍在茶馆后室，使用后室背景降级；火灾和死亡由后续正文推进，不能在准备出门时提前显示着火或遗体。正式新CG与视频待制作。",
+      "boundaryMode": "transition",
+      "fallbackCaptions": [
+        "后室里，立希翻出半截扣带，却记不起接法。联络器也没有新的位置。"
+      ]
+    },
+    {
+      "id": "cg-01-A",
+      "title": "第二次试茶",
+      "sequenceId": "day1.post-tea",
+      "startNodeId": "day1.post-tea.7129cfb18e25.1",
+      "endNodeId": "day1.post-tea.c11216555a31.1",
+      "grade": "A",
+      "outcome": "",
+      "productionNotes": "cg-01的A级画面；按此等级的可见信息制作独立裁切，不能共用泄漏细节的A级全图。"
+    },
+    {
+      "id": "cg-01-B",
+      "title": "第二次试茶",
+      "sequenceId": "day1.post-tea",
+      "startNodeId": "day1.post-tea.9a5b2ea94bcd.1",
+      "endNodeId": "day1.post-tea.90589b4598a8.1",
+      "grade": "B",
+      "outcome": "",
+      "productionNotes": "cg-01的B级画面；按此等级的可见信息制作独立裁切，不能共用泄漏细节的A级全图。"
+    },
+    {
+      "id": "cg-01-C",
+      "title": "第二次试茶",
+      "sequenceId": "day1.post-tea",
+      "startNodeId": "day1.post-tea.c9a6d40e2dcd.1",
+      "endNodeId": "day1.post-tea.dd28e0f1630e.1",
+      "grade": "C",
+      "outcome": "",
+      "productionNotes": "cg-01的C级画面；按此等级的可见信息制作独立裁切，不能共用泄漏细节的A级全图。"
+    },
+    {
+      "id": "cg-02-A",
+      "title": "你愿意一起吗",
+      "sequenceId": "day2.post-tea",
+      "startNodeId": "day2.post-tea.3f7fe8af31e0.1",
+      "endNodeId": "day2.post-tea.a908f5e0ac7a.1",
+      "grade": "A",
+      "outcome": "",
+      "productionNotes": "cg-02的A级画面；按此等级的可见信息制作独立裁切，不能共用泄漏细节的A级全图。"
+    },
+    {
+      "id": "cg-02-B",
+      "title": "你愿意一起吗",
+      "sequenceId": "day2.post-tea",
+      "startNodeId": "day2.post-tea.7e94f23b71ab.1",
+      "endNodeId": "day2.post-tea.60e2618441b3.2",
+      "grade": "B",
+      "outcome": "",
+      "productionNotes": "cg-02的B级画面；按此等级的可见信息制作独立裁切，不能共用泄漏细节的A级全图。"
+    },
+    {
+      "id": "cg-02-C",
+      "title": "你愿意一起吗",
+      "sequenceId": "day2.post-tea",
+      "startNodeId": "day2.post-tea.0d0de93819cc.1",
+      "endNodeId": "day2.post-tea.0d0de93819cc.1",
+      "grade": "C",
+      "outcome": "",
+      "productionNotes": "cg-02的C级画面；按此等级的可见信息制作独立裁切，不能共用泄漏细节的A级全图。"
+    },
+    {
+      "id": "cg-03",
+      "title": "关门以前先商量",
+      "sequenceId": "day3.conversation",
+      "startNodeId": "day3.conversation.ca1f7c8cd3fe.1",
+      "endNodeId": "day3.conversation.19cd2a7c25f1.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "调茶前所有路线共通；只覆盖和解后的拥抱，松开后回原界面。"
+    },
+    {
+      "id": "film-02-A",
+      "title": "没有把名字交出去",
+      "sequenceId": "day3.post-tea",
+      "startNodeId": "day3.post-tea.ce5716f1b359.1",
+      "endNodeId": "day3.post-tea.ce5716f1b359.1",
+      "grade": "A",
+      "outcome": "",
+      "productionNotes": "清除片段A级视频。播后回到原节点文字，低等级不配完整茶方。"
+    },
+    {
+      "id": "film-03-A",
+      "title": "门开以后",
+      "sequenceId": "day4.post-tea",
+      "startNodeId": "day4.post-tea.64b06d297136.1",
+      "endNodeId": "day4.post-tea.64b06d297136.1",
+      "grade": "A",
+      "outcome": "",
+      "productionNotes": "伏击、分离、裂隙分段剪辑的A级版本；不跟随镜头穿入裂隙。"
+    },
+    {
+      "id": "cg-04-A",
+      "title": "差一点握住的手",
+      "sequenceId": "day4.post-tea",
+      "startNodeId": "day4.post-tea.cc10f4a51b0b.1",
+      "endNodeId": "day4.post-tea.c1ecf8541a1b.1",
+      "grade": "A",
+      "outcome": "",
+      "productionNotes": "分离走廊的A级静态画面，和裂隙设施分开。"
+    },
+    {
+      "id": "film-02-B",
+      "title": "没有把名字交出去",
+      "sequenceId": "day3.post-tea",
+      "startNodeId": "day3.post-tea.741fdfa1abad.1",
+      "endNodeId": "day3.post-tea.741fdfa1abad.1",
+      "grade": "B",
+      "outcome": "",
+      "productionNotes": "清除片段B级视频。播后回到原节点文字，低等级不配完整茶方。"
+    },
+    {
+      "id": "film-03-B",
+      "title": "门开以后",
+      "sequenceId": "day4.post-tea",
+      "startNodeId": "day4.post-tea.79a3aca48983.1",
+      "endNodeId": "day4.post-tea.79a3aca48983.1",
+      "grade": "B",
+      "outcome": "",
+      "productionNotes": "伏击、分离、裂隙分段剪辑的B级版本；不跟随镜头穿入裂隙。"
+    },
+    {
+      "id": "cg-04-B",
+      "title": "差一点握住的手",
+      "sequenceId": "day4.post-tea",
+      "startNodeId": "day4.post-tea.84be29f4b701.1",
+      "endNodeId": "day4.post-tea.84be29f4b701.1",
+      "grade": "B",
+      "outcome": "",
+      "productionNotes": "分离走廊的B级静态画面，和裂隙设施分开。"
+    },
+    {
+      "id": "film-02-C",
+      "title": "没有把名字交出去",
+      "sequenceId": "day3.post-tea",
+      "startNodeId": "day3.post-tea.031c1a063fb6.1",
+      "endNodeId": "day3.post-tea.031c1a063fb6.1",
+      "grade": "C",
+      "outcome": "",
+      "productionNotes": "清除片段C级视频。播后回到原节点文字，低等级不配完整茶方。"
+    },
+    {
+      "id": "film-03-C",
+      "title": "门开以后",
+      "sequenceId": "day4.post-tea",
+      "startNodeId": "day4.post-tea.47dfc0f62dfd.1",
+      "endNodeId": "day4.post-tea.47dfc0f62dfd.1",
+      "grade": "C",
+      "outcome": "",
+      "productionNotes": "伏击、分离、裂隙分段剪辑的C级版本；不跟随镜头穿入裂隙。"
+    },
+    {
+      "id": "cg-04-C",
+      "title": "差一点握住的手",
+      "sequenceId": "day4.post-tea",
+      "startNodeId": "day4.post-tea.8de7d3990b91.1",
+      "endNodeId": "day4.post-tea.8de7d3990b91.1",
+      "grade": "C",
+      "outcome": "",
+      "productionNotes": "分离走廊的C级静态画面，和裂隙设施分开。"
+    },
+    {
+      "id": "film-04",
+      "title": "火起来以前",
+      "sequenceId": "epilogue.common",
+      "startNodeId": "epilogue.common.110d7722d31a.1",
+      "endNodeId": "epilogue.common.110d7722d31a.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "共通动作短视频，长对白继续在原文字节点读；已经完成转移和水系隔离的顺序不可颠倒。"
+    },
+    {
+      "id": "cg-05-rescued",
+      "title": "战后归来",
+      "sequenceId": "epilogue.rescued",
+      "startNodeId": "epilogue.rescued.7568b0d30a28.1",
+      "endNodeId": "epilogue.rescued.7568b0d30a28.1",
+      "grade": "",
+      "outcome": "rescued",
+      "productionNotes": "获救新版先作为独立画面，继续后保留原接应与喝茶正文；失联不等同死亡。",
+      "transitionBeforeDialogue": true,
+      "presentationContext": "营救之后 · 茶馆门前"
+    },
+    {
+      "id": "cg-05-missing",
+      "title": "下一杯茶",
+      "sequenceId": "epilogue.missing",
+      "startNodeId": "epilogue.missing.4e271c5df43a.1",
+      "endNodeId": "epilogue.missing.4e271c5df43a.1",
+      "grade": "",
+      "outcome": "missing",
+      "productionNotes": "获救新版先作为独立画面，继续后保留原接应与喝茶正文；失联不等同死亡。"
+    },
+    {
+      "id": "cg-ending-keep-light",
+      "title": "留灯",
+      "sequenceId": "ending.keep-light",
+      "startNodeId": "ending.keep-light.27e2129fecb8.1",
+      "endNodeId": "ending.keep-light.b3f64a008b2b.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "三结局同规格；此槽仅覆盖尾声分支汇合后的结尾三段，信件物件按既定分支保留。"
+    },
+    {
+      "id": "cg-ending-old-aroma",
+      "title": "旧香",
+      "sequenceId": "ending.old-aroma",
+      "startNodeId": "ending.old-aroma.0f33066b1488.1",
+      "endNodeId": "ending.old-aroma.8761eb605c43.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "新版旧香为携证离店继续追索。停用旧版封存CG及保管差分，当前以天亮茶馆背景回退，等待携证出发新CG。"
+    },
+    {
+      "id": "cg-ending-quiet-light",
+      "title": "静灯",
+      "sequenceId": "ending.quiet-light",
+      "startNodeId": "ending.quiet-light.8a37568e37d9.1",
+      "endNodeId": "ending.quiet-light.fac1eceee331.1",
+      "grade": "",
+      "outcome": "",
+      "productionNotes": "新版静灯为离开茶馆。停用旧版店内迎客CG，当前以天亮茶馆背景回退，等待离店新CG。"
+    },
+    {
+      "id": "cg-epilogue-partner-return",
+      "title": "一起回到茶馆",
+      "sequenceId": "epilogue.partner",
+      "startNodeId": "epilogue.partner.026",
+      "endNodeId": "epilogue.partner.026",
+      "grade": "",
+      "outcome": "partner",
+      "productionNotes": "清醒高松灯的新版像素CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，不提前放到分支开场。",
+      "transitionBeforeDialogue": true,
+      "presentationContext": "天亮以后 · 茶馆门前"
+    },
+    {
+      "id": "cg-epilogue-sheltered-carry",
+      "title": "先带你出去",
+      "sequenceId": "epilogue.sheltered",
+      "startNodeId": "epilogue.sheltered.017",
+      "endNodeId": "epilogue.sheltered.017",
+      "grade": "",
+      "outcome": "sheltered",
+      "productionNotes": "清醒高松灯的新版像素CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，不提前放到分支开场。",
+      "transitionBeforeDialogue": true,
+      "presentationContext": "深夜 · 曲江地下冷却层"
+    }
+  ],
+  "voices": [
+    {
+      "id": "voice-d1-anon-wait",
+      "nodeId": "day1.post-tea.27c9025b493a.1",
+      "speakerId": "anon",
+      "expectedText": "“你先别看。等我念。”"
+    },
+    {
+      "id": "voice-d1-taki-tomorrow",
+      "nodeId": "day1.post-tea.e5d2e74e14b3.1",
+      "speakerId": "taki",
+      "expectedText": "“我明天还喝。”"
+    },
+    {
+      "id": "voice-d1-anon-less-frown",
+      "nodeId": "day1.post-tea.89b6eca2f41d.1",
+      "speakerId": "anon",
+      "expectedText": "“那明天你少皱一点眉。”"
+    },
+    {
+      "id": "voice-d1-anon-less-frown-variant-2",
+      "nodeId": "day1.post-tea.89b6eca2f41d.2",
+      "speakerId": "anon",
+      "expectedText": "“那明天你少皱一点眉。”"
+    },
+    {
+      "id": "voice-d2-anon-willing",
+      "nodeId": "day2.post-tea.60e2618441b3.1",
+      "speakerId": "anon",
+      "expectedText": "“我问的是你愿不愿意。”"
+    },
+    {
+      "id": "voice-d2-anon-willing-variant-2",
+      "nodeId": "day2.post-tea.60e2618441b3.2",
+      "speakerId": "anon",
+      "expectedText": "“我问你愿不愿意。”"
+    },
+    {
+      "id": "voice-d2-taki-choice",
+      "nodeId": "day2.post-tea.7f9758145c31.1",
+      "speakerId": "taki",
+      "expectedText": "“我护你，不再是因为命令。”"
+    },
+    {
+      "id": "voice-d2-anon-no",
+      "nodeId": "day2.post-tea.effd1b734b69.1",
+      "speakerId": "anon",
+      "expectedText": "“那以后我问你茶好不好，你得说真话。”"
+    },
+    {
+      "id": "voice-d2-anon-rely",
+      "nodeId": "day2.post-tea.cfce17ee5e5a.1",
+      "speakerId": "anon",
+      "expectedText": "“你也可以靠我一下。”"
+    },
+    {
+      "id": "voice-d3-anon-before-door",
+      "nodeId": "day3.conversation.e5ba5edfef45.1",
+      "speakerId": "anon",
+      "expectedText": "“下次关门前，先跟我说。”"
+    },
+    {
+      "id": "voice-d3-anon-angry",
+      "nodeId": "day3.conversation.82d0b43f2475.1",
+      "speakerId": "anon",
+      "expectedText": "“我还是生气。”"
+    },
+    {
+      "id": "voice-d3-taki-recipe",
+      "nodeId": "day3.post-tea.b1477999e4ef.1",
+      "speakerId": "taki",
+      "expectedText": "“龙井……桂花……”"
+    },
+    {
+      "id": "voice-d3-taki-numbers",
+      "nodeId": "day3.post-tea.f0b1b0b0d3cc.1",
+      "speakerId": "taki",
+      "expectedText": "“七十度。三十秒。”"
+    },
+    {
+      "id": "voice-d3-tomori-buckle",
+      "nodeId": "day3.post-tea.798ed3a5538e.1",
+      "speakerId": "tomori",
+      "expectedText": "“我可以把它解开，放远一点。”"
+    },
+    {
+      "id": "voice-d3-taki-fear",
+      "nodeId": "day3.post-tea.34304ee7309a.1",
+      "speakerId": "taki",
+      "expectedText": "“我一松，就什么都没了。我不敢。”"
+    },
+    {
+      "id": "voice-d4-anon-left",
+      "nodeId": "day4.post-tea.307e4af8f13b.1",
+      "speakerId": "anon",
+      "expectedText": "“往左！”"
+    },
+    {
+      "id": "voice-d4-anon-hold",
+      "nodeId": "day4.post-tea.a823b2394bb0.1",
+      "speakerId": "anon",
+      "expectedText": "“起来。我能撑。”"
+    },
+    {
+      "id": "voice-d4-taki-anon",
+      "nodeId": "day4.post-tea.304eead0df87.1",
+      "speakerId": "taki",
+      "expectedText": "“爱音！”"
+    },
+    {
+      "id": "voice-d4-taki-correct",
+      "nodeId": "day4.post-tea.eecfb0b2bb2f.1",
+      "speakerId": "taki",
+      "expectedText": "“开门那一段，我改。”"
+    },
+    {
+      "id": "voice-d4-taki-keep",
+      "nodeId": "day4.post-tea.cfc9fb8441d1.1",
+      "speakerId": "taki",
+      "expectedText": "“你低头那一段，我留着。”"
+    },
+    {
+      "id": "voice-epilogue-tomori-door",
+      "nodeId": "epilogue.common.0e5f75738151.1",
+      "speakerId": "tomori",
+      "expectedText": "“我来开门。愿意走的，门外有接应。”"
+    },
+    {
+      "id": "voice-epilogue-tomori-cloth",
+      "nodeId": "epilogue.common.d08e87a16830.1",
+      "speakerId": "tomori",
+      "expectedText": "“可以抱着那块布走。”"
+    },
+    {
+      "id": "voice-epilogue-tomori-go",
+      "nodeId": "epilogue.common.5a76b8fc2b9e.1",
+      "speakerId": "tomori",
+      "expectedText": "“去那里。不要回来找我。”"
+    },
+    {
+      "id": "voice-rescued-taki-taste",
+      "nodeId": "epilogue.rescued.9a36c1a41f3e.1",
+      "speakerId": "taki",
+      "expectedText": "“先尝。”"
+    },
+    {
+      "id": "voice-rescued-tomori-light",
+      "nodeId": "epilogue.rescued.cdcb5a21006a.1",
+      "speakerId": "tomori",
+      "expectedText": "“这个淡了。”"
+    },
+    {
+      "id": "voice-rescued-taki-request",
+      "nodeId": "epilogue.rescued.710c340cb7af.1",
+      "speakerId": "taki",
+      "expectedText": "“你自己要的。”"
+    },
+    {
+      "id": "voice-missing-tomori-next",
+      "nodeId": "epilogue.missing.909c329d6d14.1",
+      "speakerId": "tomori",
+      "expectedText": "“还有……茶馆那边，下一杯能不能少放一点陈皮？”"
+    },
+    {
+      "id": "voice-missing-suyo-thread",
+      "nodeId": "epilogue.missing.9109d12be034.1",
+      "speakerId": "suyo",
+      "expectedText": "“她还拉过一次。”"
+    },
+    {
+      "id": "voice-suyo-lamp",
+      "nodeId": "epilogue.rescued.3c8599d360e7.1",
+      "speakerId": "suyo",
+      "expectedText": "“灯我看着。你回来敲门。”"
+    },
+    {
+      "id": "voice-eri-write",
+      "nodeId": "day2.departure.b44bcbcf3703.1",
+      "speakerId": "eri",
+      "expectedText": "“想起什么先写下来。你要是又忘了，我还能拿出来跟你对。”"
+    },
+    {
+      "id": "voice-eri-return",
+      "nodeId": "day2.departure.8f1e7cea1118.1",
+      "speakerId": "eri",
+      "expectedText": "“得去买点糖。我娘还等着。”"
+    },
+    {
+      "id": "voice-sakiko-account",
+      "nodeId": "day4.post-tea.99fb494ac1e9.1",
+      "speakerId": "sakiko",
+      "expectedText": "“我知道。只要不抬头，她们就还没叫到我。我那时一直在等你别再看我。”"
+    },
+    {
+      "id": "voice-sakiko-choice",
+      "nodeId": "day4.post-tea.7d40b89d6ff7.1",
+      "speakerId": "sakiko",
+      "expectedText": "“她托我找的就是你。灯在这里。你若不接，我也没有别的话能拿来劝。”"
+    },
+    {
+      "id": "voice-ending-taki-keep",
+      "nodeId": "decision.keep-light.b2d67dd451fa.1",
+      "speakerId": "taki",
+      "expectedText": "“我留下。明天有人来，总得有热水。”"
+    },
+    {
+      "id": "voice-ending-taki-aroma",
+      "nodeId": "decision.old-aroma.6b4db625a449.1",
+      "speakerId": "taki",
+      "expectedText": "“我去找爱音。城南那条线，还能问。”"
+    },
+    {
+      "id": "voice-ending-taki-quiet",
+      "nodeId": "decision.quiet-light.d9fab0e23b9d.1",
+      "speakerId": "taki",
+      "expectedText": "“我想出去住一阵。店里的事，交代完就走。”"
+    }
+  ]
+}

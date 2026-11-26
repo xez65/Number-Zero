@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403ae2dd693bb1d4b924f6b8d206b053, type: 3}
+  m_Name: MotionFadeList
+  m_EditorClassIdentifier: Live2D.Cubism::Live2D.Cubism.Framework.MotionFade.CubismFadeMotionList
+  MotionInstanceIds: 10f0af36b8642848bef8144c3b98685ba0d0d0340ccf7c7907b8f31193cc164747439b0010ea322f64b37b04c606d8168f7be35eb608ae5dd2b9510104dde02381a7600e831bee6e021c4b41c34fd967426c5616039b051473e47d6856867207a5bace1859e4080736304f5f7cd0940428413540a61aff699dcdc96f86cdab6e10b4fe002dbee54866a3a85805ca711adfe17573bca72004f4127d15
+  CubismFadeMotionObjects:
+  - {fileID: 11400000, guid: 99f5131a1534c214d9ecc665442ad421, type: 2}
+  - {fileID: 11400000, guid: 658acc33dfe19214dbdc6de13dde8d38, type: 2}
+  - {fileID: 11400000, guid: 115588c5dc9a2a24fa582d8ff6f022f0, type: 2}
+  - {fileID: 11400000, guid: b3b3f591764cbca4b93ac7ccdc3452cc, type: 2}
+  - {fileID: 11400000, guid: 2f4d99de7539f4349b59b7c70f1031d1, type: 2}
+  - {fileID: 11400000, guid: 9289666828d25444e88360f2205db5ae, type: 2}
+  - {fileID: 11400000, guid: ed62d87203d907f42820d0515c2f4942, type: 2}
+  - {fileID: 11400000, guid: 16900fcaee08ca24ca0d2598c8a67197, type: 2}
+  - {fileID: 11400000, guid: 271815af9b505b2478eee3a2d0bbdc54, type: 2}
+  - {fileID: 11400000, guid: 3a1ad6cb833f7164c906fc6d16e8b66b, type: 2}
+  - {fileID: 11400000, guid: ee2d20f4bfcbda04fb5ab98735f525db, type: 2}
+  - {fileID: 11400000, guid: 595d78bf35a85b941984260b981338d7, type: 2}
+  - {fileID: 11400000, guid: 1ef10e75a3267b747882c51c4c869bd3, type: 2}
+  - {fileID: 11400000, guid: 9e45496d47f40b947a390be0155a4c60, type: 2}
+  - {fileID: 11400000, guid: 9d5ee536d8a8c68408bc219d599e13e5, type: 2}
+  - {fileID: 11400000, guid: 74a48383bc1f17b4f8b906277a2c12c1, type: 2}
+  - {fileID: 11400000, guid: 20aa34d37536c7f4d809659495bd0567, type: 2}
+  - {fileID: 11400000, guid: 8c1425f755ddd5249b40ed728672901d, type: 2}
+  - {fileID: 11400000, guid: aed65ed5fe0cf264b88bd9b5e6580b3e, type: 2}
+  - {fileID: 11400000, guid: d631b4f7b935a254481556158f92e25d, type: 2}
+  - {fileID: 11400000, guid: 3a6bc9a989107c443a55be3b646348e7, type: 2}
+  - {fileID: 11400000, guid: 2f7fb53f28ec1c248a0423f4ee90e56a, type: 2}
+  - {fileID: 11400000, guid: 2e8a378587f60ca469f8b7f5e841c448, type: 2}
+  - {fileID: 11400000, guid: 99461b5c8aa623942b138f8a2fed6011, type: 2}
+  - {fileID: 11400000, guid: 32e4662bafff3cd4aade6f49cfbc46ee, type: 2}
+  - {fileID: 11400000, guid: f3ea7372972b3684b97fac3d3cdb3332, type: 2}
+  - {fileID: 11400000, guid: 0429e1e6e38337c43b93709313e07ff0, type: 2}
+  - {fileID: 11400000, guid: b8f54d162316f5e4a821a46c025fb837, type: 2}
+  - {fileID: 11400000, guid: 9ce1ca7faada1d44aa2aea263e3ca302, type: 2}
+  - {fileID: 11400000, guid: 95f8fa630ab86cb42b5c09395314aecc, type: 2}
+  - {fileID: 11400000, guid: e97b80da4dba4ee429d1a3f93899b8dd, type: 2}
+  - {fileID: 11400000, guid: da3c4c07d6f185644a314f12e20dbbc6, type: 2}
+  - {fileID: 11400000, guid: 11713706b7df49348bb8518ff5ea092a, type: 2}
+  - {fileID: 11400000, guid: 1b61aef6fddc17e4f8bb9d2fc1d3e954, type: 2}
+  - {fileID: 11400000, guid: 0e1d0813b1488544e97003588232584f, type: 2}
+  - {fileID: 11400000, guid: b6d9bc0a442fd3a4da00985f853b3031, type: 2}
+  - {fileID: 11400000, guid: 28061cdb649f75b44be849c2ad7b98fd, type: 2}
+  - {fileID: 11400000, guid: ac272bab3c9e478479f6e7b3785a7b73, type: 2}
+  - {fileID: 11400000, guid: e20cc711ac12c1d4c962284a311ab919, type: 2}

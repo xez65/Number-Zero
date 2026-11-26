@@ -1,0 +1,9 @@
+<linker>
+  <!-- Cubism exposes no public source-list getter. The presenter reads this immutable
+       field only at layer lifecycle boundaries and safely refuses unknown SDK layouts. -->
+  <assembly fullname="Live2D.Cubism">
+    <type fullname="Live2D.Cubism.Framework.Motion.CubismMotionLayer" preserve="nothing">
+      <field name="_cubismFadeMotionList" />
+    </type>
+  </assembly>
+</linker>

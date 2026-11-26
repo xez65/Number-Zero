@@ -1,0 +1,533 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using NeonTeahouse.Content;
+using NeonTeahouse.Audio;
+using NeonTeahouse.Flow;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
+using UnityEngine.Video;
+
+namespace NeonTeahouse.UI
+{
+    /// <summary>Media presentation reports boundary completion to Flow, which alone moves the story and owns rewards.</summary>
+    public sealed partial class CinematicPlayer : MonoBehaviour
+    {
+        public event Action<string, bool> Started;
+        public event Action<string, bool, bool> VideoFinished;
+        public event Action<CinematicCue, bool> BoundaryFinished;
+        public event Action<string> AdvanceRequested;
+        public event Action RefreshRequested;
+        public event Func<bool> SaveRequested;
+        public bool IsBlocking => root != null && root.activeSelf;
+        public bool IsPlayingVideo => playingVideo;
+        public bool IsPlayingVoice => voiceAudio != null && voiceAudio.isPlaying;
+        public string CurrentCueId => active?.id;
+        public string LastPlaybackError { get; private set; }
+
+        private Day1View host;
+        private CinematicCatalog catalog;
+        private CinematicCue active;
+        private GameObject root, dialogue;
+        private Image illustration;
+        private RawImage videoImage;
+        private Text speaker, body, heading, status;
+        private ScrollRect dialogueScroll;
+        private Button next, skip, pause;
+        private VideoPlayer video;
+        private AudioSource voiceAudio, movieAudio;
+        private Canvas presentationCanvas;
+        private Canvas presentationHostCanvas;
+        private CanvasGroup presentationGroup;
+        private GraphicRaycaster presentationRaycaster;
+        private int presentationSortingLayer, presentationSortingOrder;
+        private bool modalSuppressed, resumeVoiceAfterModal;
+        private bool pendingCompletion, pendingSkipped, syncAfterSuppression;
+        private string pendingError;
+        private AudioDirector productionAudio;
+        public void BindAudioDirector(AudioDirector director)
+        {
+            productionAudio = director;
+            if (productionAudio != null) productionAudio.BindMediaSources(voiceAudio, movieAudio);
+        }
+        private RenderTexture videoTexture;
+        private string currentNode, voiceNode, activeKey;
+        private bool playingVideo, paused;
+        private bool showingTransition;
+        private bool boundaryFallback, boundaryInProgress;
+        private int fallbackIndex;
+        private Sprite resolvedIllustration;
+        private readonly HashSet<string> dismissedTransitions = new HashSet<string>(StringComparer.Ordinal);
+        private float elapsed;
+        private readonly HashSet<string> failedVideos = new HashSet<string>(StringComparer.Ordinal);
+        private GameObject previousFocus;
+
+        public void Configure(Day1View view, CinematicCatalog media)
+        {
+            host = view; catalog = media;
+            if (root == null) Build();
+        }
+
+        public void Sync(Day1Content content, Day1Snapshot state)
+        {
+            if (root == null || host == null) return;
+            if (state == null || state.Phase != Day1Phase.Narrative)
+            { Hide(); return; }
+            if (host.CinematicSuppressed) { syncAfterSuppression = true; SetModalSuppressed(true); return; }
+            if (SetModalSuppressed(false)) return;
+            var node = NarrativeSequencePlayer.Current(content, state);
+            var cue = catalog?.Find(content, state);
+            if (node == null) { Hide(); return; }
+            currentNode = node.id;
+            resolvedIllustration = cue?.ResolveIllustration(state);
+            if (activeKey != cue?.id)
+            {
+                ResetVisuals(); active = cue; activeKey = cue?.id;
+                if (cue != null && cue.IsBoundary)
+                {
+                    boundaryInProgress = true;
+                    Started?.Invoke(cue.id, true);
+                    if (cue.video != null && !failedVideos.Contains(cue.id)) StartVideo(cue.video);
+                    else StartBoundaryFallback();
+                }
+                else if (cue != null && (resolvedIllustration != null || cue.video != null))
+                {
+                    var shouldPlay = cue.video != null && !state.completedCinematics.Contains(cue.id) &&
+                        !failedVideos.Contains(cue.id) && (node.id == cue.startNodeId || state.pendingCinematic == cue.id);
+                    if ((resolvedIllustration != null || shouldPlay) &&
+                        (!cue.transitionBeforeDialogue || !state.completedCinematics.Contains(cue.id)))
+                        Started?.Invoke(cue.id, shouldPlay || cue.transitionBeforeDialogue);
+                    if (shouldPlay) StartVideo(cue.video);
+                }
+            }
+            if (active?.IsBoundary == true && boundaryInProgress)
+            {
+                RenderBoundary(); movieAudio.volume = productionAudio != null ? 1 : state.Settings.volume; return;
+            }
+            showingTransition = active != null && active.transitionBeforeDialogue && resolvedIllustration != null &&
+                !dismissedTransitions.Contains(active.id) && !state.completedCinematics.Contains(active.id);
+            if (active != null && ((resolvedIllustration != null && (!active.transitionBeforeDialogue || showingTransition)) || playingVideo))
+            {
+                SetVisible(true);
+                var context = showingTransition ? active.presentationContext : node.context;
+                heading.text = string.IsNullOrWhiteSpace(context) ? active.title : context + " / " + active.title;
+                illustration.sprite = resolvedIllustration;
+                illustration.enabled = resolvedIllustration != null && !playingVideo;
+                dialogue.SetActive(!playingVideo && !showingTransition);
+                next.gameObject.SetActive(!playingVideo);
+                next.GetComponentInChildren<Text>().text = showingTransition ? "继续剧情 →" : "继续对白 →";
+                skip.gameObject.SetActive(playingVideo);
+                pause.gameObject.SetActive(playingVideo);
+                speaker.text = NarrativePresentation.Speaker(node.speaker, node.speakerId, node.id);
+                var displayText = NarrativePresentation.Body(node.speaker, node.text);
+                if (body.text != displayText)
+                {
+                    body.rectTransform.anchoredPosition = Vector2.zero;
+                    dialogueScroll.verticalNormalizedPosition = 1;
+                }
+                body.text = displayText;
+            }
+            else SetVisible(false);
+            if (!playingVideo && !showingTransition) SyncVoice(node, state.Settings.volume);
+            movieAudio.volume = productionAudio != null ? 1 : state.Settings.volume;
+        }
+
+        private void StartBoundaryFallback(bool preserveUserPause = false)
+        {
+            var userWasPaused = paused;
+            boundaryFallback = true; playingVideo = false; paused = preserveUserPause && userWasPaused; fallbackIndex = 0; elapsed = 0;
+            if (productionAudio != null) productionAudio.SetMoviePlayback(false);
+            status.text = "";
+            ReleaseTexture(); videoImage.gameObject.SetActive(false);
+            // RenderBoundary resolves only the visible fallback page; video behavior is unchanged.
+        }
+
+        private void RenderBoundary()
+        {
+            SetVisible(true);
+            heading.text = active.title;
+            var backdrop = boundaryFallback ? FallbackBackgroundForPage() : resolvedIllustration;
+            illustration.sprite = backdrop;
+            illustration.enabled = backdrop != null && !playingVideo;
+            dialogue.SetActive(boundaryFallback);
+            next.gameObject.SetActive(boundaryFallback);
+            skip.gameObject.SetActive(true); pause.gameObject.SetActive(playingVideo || boundaryFallback);
+            next.GetComponentInChildren<Text>().text = "继续 →";
+            speaker.text = "";
+            if (boundaryFallback)
+            {
+                var captions = active.fallbackCaptions;
+                body.text = captions != null && captions.Length > 0 ? "（" + captions[fallbackIndex] + "）" : "（夜色渐褪，茶馆的灯还亮着。）";
+                pause.interactable = true;
+                pause.GetComponentInChildren<Text>().text = paused ? "继续播放" : "暂停";
+            }
+        }
+
+        private void FinishBoundary(bool skipped)
+        {
+            if (!boundaryInProgress || active == null) return;
+            var cue = active;
+            boundaryInProgress = false; boundaryFallback = false; playingVideo = false; paused = false;
+            if (productionAudio != null) productionAudio.SetMoviePlayback(false);
+            video.Stop(); ReleaseTexture(); videoImage.gameObject.SetActive(false); SetVisible(false);
+            BoundaryFinished?.Invoke(cue, skipped);
+        }
+
+        private void NextBoundaryCaption()
+        {
+            elapsed = 0;
+            if (++fallbackIndex >= (active.fallbackCaptions?.Length ?? 0)) FinishBoundary(false);
+            else RenderBoundary();
+        }
+
+        private void SyncVoice(NarrativeNode node, float volume)
+        {
+            voiceAudio.volume = productionAudio != null ? 1 : volume;
+            if (voiceNode == node.id) return;
+            voiceAudio.Stop(); voiceNode = node.id;
+            var clip = catalog?.voices.FirstOrDefault(x => x.nodeId == node.id && x.expectedText == node.text)?.audio;
+            if (clip != null) { voiceAudio.clip = clip; voiceAudio.Play(); }
+        }
+
+        private void SetVisible(bool visible)
+        {
+            if (root == null) return;
+            if (visible && !root.activeSelf)
+            {
+                var system = EventSystem.current;
+                previousFocus = system != null ? system.currentSelectedGameObject : null;
+                root.SetActive(true);
+                (playingVideo ? skip : next).Select();
+            }
+            else if (!visible && root.activeSelf)
+            {
+                root.SetActive(false);
+                if (previousFocus != null && previousFocus.activeInHierarchy && !PresentationSuppressed && EventSystem.current != null)
+                    EventSystem.current.SetSelectedGameObject(previousFocus);
+                previousFocus = null;
+            }
+            if (host != null) host.CinematicInputBlocked = visible;
+        }
+
+        private void StartVideo(VideoClip clip)
+        {
+            playingVideo = true; paused = false; elapsed = 0; LastPlaybackError = null;
+            if (productionAudio != null) productionAudio.SetMoviePlayback(true, false, clip.audioTrackCount > 0);
+            voiceAudio.Stop();
+            videoTexture = new RenderTexture(1920, 1080, 0, RenderTextureFormat.ARGB32);
+            videoTexture.Create(); video.targetTexture = videoTexture; videoImage.texture = videoTexture;
+            videoImage.gameObject.SetActive(true);
+            video.clip = clip; video.Prepare();
+            status.text = "正在载入…";
+            pause.GetComponentInChildren<Text>().text = "暂停";
+            pause.interactable = false;
+        }
+
+        private void Prepared(VideoPlayer sender)
+        {
+            if (!playingVideo || sender.clip != active?.video) return;
+            elapsed = 0; pause.interactable = true;
+            status.text = "";
+            if (!paused && !PresentationSuppressed) sender.Play();
+            UpdateMovieAudioState();
+        }
+
+        private void Finished(VideoPlayer sender) { if (playingVideo) FinishVideo(false, null); }
+        private void Failed(VideoPlayer sender, string error) { if (playingVideo) FinishVideo(false, error); }
+
+        public void FinishVideo(bool skipped, string error)
+        {
+            if (!playingVideo && !boundaryInProgress) return;
+            // Decode/end callbacks can arrive on the frame a modal opens. Preserve the first
+            // outcome and deliver it once after that modal closes, without advancing hidden text.
+            if (PresentationSuppressed)
+            {
+                if (!pendingCompletion) { pendingCompletion = true; pendingSkipped = skipped; pendingError = error; }
+                return;
+            }
+            if (boundaryInProgress)
+            {
+                if (error != null)
+                {
+                    if (boundaryFallback) return;
+                    LastPlaybackError = error; failedVideos.Add(active.id); video.Stop();
+                    StartBoundaryFallback(true); RenderBoundary();
+                }
+                else FinishBoundary(skipped);
+                return;
+            }
+            if (!playingVideo) return;
+            var id = active.id;
+            playingVideo = false; paused = false; video.Stop();
+            if (productionAudio != null) productionAudio.SetMoviePlayback(false);
+            ReleaseTexture(); videoImage.gameObject.SetActive(false);
+            skip.gameObject.SetActive(false); pause.gameObject.SetActive(false);
+            dialogue.SetActive(true); next.gameObject.SetActive(true);
+            illustration.enabled = resolvedIllustration != null;
+            if (error != null)
+            {
+                LastPlaybackError = error; failedVideos.Add(id);
+                status.text = "画面暂不可用，请继续阅读剧情。";
+            }
+            else status.text = "";
+            VideoFinished?.Invoke(id, skipped, error != null);
+            if (resolvedIllustration == null) SetVisible(false);
+            else next.Select();
+        }
+
+        private void TogglePause()
+        {
+            if (PresentationSuppressed) return;
+            if (boundaryFallback)
+            {
+                paused = !paused; RenderBoundary(); return;
+            }
+            if (!playingVideo || !video.isPrepared) return;
+            paused = !paused;
+            if (paused) video.Pause(); else video.Play();
+            UpdateMovieAudioState();
+            pause.GetComponentInChildren<Text>().text = paused ? "继续播放" : "暂停";
+        }
+
+        private bool PresentationSuppressed => modalSuppressed || host != null && host.CinematicSuppressed;
+
+        // Returns true when a deferred terminal callback changed the story, so a caller must
+        // stop using its pre-modal snapshot. User pause and modal pause are independent.
+        private bool SetModalSuppressed(bool suppressed)
+        {
+            if (modalSuppressed == suppressed) return false;
+            modalSuppressed = suppressed;
+            SetPresentationLayer(suppressed);
+            if (suppressed)
+            {
+                if (playingVideo && video != null && video.isPlaying) video.Pause();
+                resumeVoiceAfterModal = voiceAudio != null && voiceAudio.isPlaying;
+                if (resumeVoiceAfterModal) voiceAudio.Pause();
+                UpdateMovieAudioState();
+                return false;
+            }
+            if (pendingCompletion)
+            {
+                var skipped = pendingSkipped; var error = pendingError;
+                pendingCompletion = pendingSkipped = false; pendingError = null;
+                resumeVoiceAfterModal = false;
+                syncAfterSuppression = false; // The terminal event renders the latest flow itself.
+                FinishVideo(skipped, error);
+                RestoreCinematicFocus();
+                return true;
+            }
+            if (playingVideo && !paused && video != null && video.isPrepared) video.Play();
+            if (resumeVoiceAfterModal && voiceAudio != null) voiceAudio.UnPause();
+            resumeVoiceAfterModal = false;
+            UpdateMovieAudioState();
+            RestoreCinematicFocus();
+            if (syncAfterSuppression)
+            {
+                syncAfterSuppression = false;
+                // Ask the owner to project its current flow, not a snapshot captured under a modal.
+                // This also starts a first cue that was blocked by the menu's exit transition.
+                RefreshRequested?.Invoke();
+                return true;
+            }
+            return false;
+        }
+
+        private void RestoreCinematicFocus()
+        {
+            if (root != null && root.activeInHierarchy && EventSystem.current != null)
+            {
+                var target = paused ? pause : playingVideo ? skip : next;
+                if (target != null && target.gameObject.activeInHierarchy && target.IsInteractable()) target.Select();
+            }
+        }
+
+        private void SetPresentationLayer(bool suppressed)
+        {
+            // Keep this canvas independent. Toggling overrideSorting invalidates the native
+            // depths of its Graphics; even ForceUpdateCanvases can leave them at -1 until a
+            // later render, so the resumed controls disappear from GraphicRaycaster candidates.
+            // A modal lowers only the sort order and disables input, preserving that identity.
+            if (presentationRaycaster != null) presentationRaycaster.enabled = false;
+            if (presentationCanvas != null)
+            {
+                var hostOrder = presentationHostCanvas != null ? presentationHostCanvas.sortingOrder : presentationSortingOrder - 1000;
+                presentationCanvas.overrideSorting = true;
+                presentationCanvas.sortingLayerID = presentationHostCanvas != null ? presentationHostCanvas.sortingLayerID : presentationSortingLayer;
+                presentationCanvas.sortingOrder = suppressed ? hostOrder - 1 : hostOrder + 1000;
+            }
+            if (presentationGroup != null)
+            {
+                presentationGroup.interactable = !suppressed;
+                presentationGroup.blocksRaycasts = !suppressed;
+            }
+            if (presentationRaycaster != null) presentationRaycaster.enabled = !suppressed;
+            if (!suppressed && root != null && root.activeInHierarchy) Canvas.ForceUpdateCanvases();
+        }
+
+        private void UpdateMovieAudioState()
+        {
+            if (productionAudio == null) return;
+            var hasSoundtrack = video != null && video.clip != null && video.clip.audioTrackCount > 0;
+            productionAudio.SetMoviePlayback(playingVideo, paused || PresentationSuppressed, hasSoundtrack);
+        }
+
+        private void Update()
+        {
+            if (host == null) return;
+            if (SetModalSuppressed(host.CinematicSuppressed) || modalSuppressed) return;
+            if (boundaryFallback)
+            {
+                if (!paused)
+                {
+                    elapsed += Time.unscaledDeltaTime;
+                    var textLength = active.fallbackCaptions?[fallbackIndex]?.Length ?? 20;
+                    if (elapsed >= Mathf.Max(5, textLength * .16f)) NextBoundaryCaption();
+                }
+                return;
+            }
+            if (!playingVideo || paused) return;
+            elapsed += Time.unscaledDeltaTime;
+            if ((!video.isPrepared && elapsed > 12) || (video.isPrepared && elapsed > Math.Max(30, video.length + 15)))
+                FinishVideo(false, "Video preparation or playback timed out.");
+        }
+
+        public void ResetSession()
+        {
+            Hide(); failedVideos.Clear(); dismissedTransitions.Clear(); activeKey = null; voiceNode = null; LastPlaybackError = null;
+        }
+
+        private void Hide()
+        {
+            ResetVisuals(); active = null; activeKey = null; voiceNode = null; showingTransition = false; SetVisible(false);
+        }
+
+        private void ResetVisuals()
+        {
+            fallbackBackgroundCache.Clear();
+            if (productionAudio != null) productionAudio.ResetMediaState();
+            playingVideo = false; paused = false; boundaryFallback = false; boundaryInProgress = false;
+            pendingCompletion = pendingSkipped = modalSuppressed = resumeVoiceAfterModal = syncAfterSuppression = false;
+            pendingError = null;
+            SetPresentationLayer(false);
+            if (video != null) video.Stop();
+            if (voiceAudio != null) voiceAudio.Stop();
+            ReleaseTexture();
+            if (videoImage != null) videoImage.gameObject.SetActive(false);
+            if (status != null) status.text = "";
+        }
+
+        private void ReleaseTexture()
+        {
+            if (video != null) video.targetTexture = null;
+            if (videoImage != null) videoImage.texture = null;
+            if (videoTexture != null) { videoTexture.Release(); Destroy(videoTexture); videoTexture = null; }
+        }
+
+        private void OnDisable() { Hide(); }
+
+        private void OnDestroy()
+        {
+            ResetVisuals();
+            if (host != null) host.CinematicInputBlocked = false;
+        }
+
+        private void Build()
+        {
+            var canvas = new GameObject("CinematicCanvas", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
+            canvas.transform.SetParent(host.transform, false);
+            Stretch(canvas.GetComponent<RectTransform>());
+            var c = canvas.GetComponent<Canvas>(); presentationCanvas = c;
+            var gameCanvas = host.GetComponentInParent<Canvas>();
+            var baseCanvas = gameCanvas != null ? gameCanvas.rootCanvas : null;
+            presentationHostCanvas = baseCanvas;
+            c.renderMode = RenderMode.ScreenSpaceOverlay; c.overrideSorting = true;
+            c.sortingLayerID = baseCanvas != null ? baseCanvas.sortingLayerID : 0;
+            c.sortingOrder = (baseCanvas != null ? baseCanvas.sortingOrder : 0) + 1000;
+            presentationSortingLayer = c.sortingLayerID;
+            presentationSortingOrder = c.sortingOrder;
+            presentationRaycaster = canvas.GetComponent<GraphicRaycaster>();
+            var scaler = canvas.GetComponent<CanvasScaler>(); scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1920, 1080); scaler.matchWidthOrHeight = .5f;
+            var canvasGroup = canvas.AddComponent<CanvasGroup>(); presentationGroup = canvasGroup; canvasGroup.ignoreParentGroups = true;
+            root = new GameObject("CinematicOverlay", typeof(RectTransform), typeof(Image)); root.transform.SetParent(canvas.transform, false);
+            Stretch(root.GetComponent<RectTransform>()); root.GetComponent<Image>().color = Color.black;
+            illustration = NewImage("CinematicIllustration", root.transform); illustration.preserveAspect = true; Stretch(illustration.rectTransform);
+            videoImage = new GameObject("CinematicVideo", typeof(RectTransform), typeof(RawImage)).GetComponent<RawImage>();
+            videoImage.transform.SetParent(root.transform, false); Stretch(videoImage.rectTransform); videoImage.raycastTarget = false;
+            var fit = videoImage.gameObject.AddComponent<AspectRatioFitter>(); fit.aspectMode = AspectRatioFitter.AspectMode.FitInParent; fit.aspectRatio = 16f / 9f;
+            var font = host.JournalInput.textComponent.font;
+            heading = NewText("CinematicTitle", root.transform, font, 28); Box(heading.rectTransform, 52, 28, 1450, 50);
+            status = NewText("CinematicStatus", root.transform, font, 22); Box(status.rectTransform, 52, 96, 1500, 50);
+            dialogue = new GameObject("CinematicDialogue", typeof(RectTransform), typeof(Image)); dialogue.transform.SetParent(root.transform, false);
+            Box(dialogue.GetComponent<RectTransform>(), 48, 774, 1824, 220); dialogue.GetComponent<Image>().color = new Color(.04f, .07f, .09f, .94f);
+            speaker = NewText("CinematicSpeaker", dialogue.transform, font, 26); Box(speaker.rectTransform, 24, 12, 1700, 38);
+            var viewport = new GameObject("CinematicTextViewport", typeof(RectTransform), typeof(Image), typeof(RectMask2D), typeof(ScrollRect));
+            viewport.transform.SetParent(dialogue.transform, false); Box(viewport.GetComponent<RectTransform>(), 24, 58, 1776, 150);
+            viewport.GetComponent<Image>().color = Color.clear;
+            body = NewText("CinematicText", viewport.transform, font, 28); Box(body.rectTransform, 0, 0, 1750, 400);
+            var contentSizer = body.gameObject.AddComponent<ContentSizeFitter>(); contentSizer.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+            var scroll = viewport.GetComponent<ScrollRect>(); dialogueScroll = scroll; scroll.viewport = viewport.GetComponent<RectTransform>(); scroll.content = body.rectTransform;
+            scroll.horizontal = false; scroll.movementType = ScrollRect.MovementType.Clamped; scroll.scrollSensitivity = 35;
+            next = NewButton("CinematicContinue", "继续对白 →", font, 1500, 1010, ContinuePresentation);
+            skip = NewButton("CinematicSkip", "跳过动画", font, 980, 1010, () => FinishVideo(true, null));
+            pause = NewButton("CinematicPause", "暂停", font, 1240, 1010, TogglePause);
+            var save = NewButton("CinematicSave", "保存进度", font, 52, 1010, () => {
+                status.text = SaveRequested?.Invoke() == true ? "进度已保存。" : "保存失败，请重试。";
+            });
+            // A scene-authored template changes only the layout of these same controls.
+            // No Resources fallback and no canvas replacement: older scenes keep their UI.
+            var formalControls = host.GetComponentsInChildren<Production.FormalCinematicControls>(true).FirstOrDefault(x => !x.IsBound);
+            if (formalControls != null)
+                formalControls.AdoptOriginal(root.transform, heading, status, dialogue, speaker, body, dialogueScroll, next, skip, pause, save);
+            voiceAudio = gameObject.AddComponent<AudioSource>(); voiceAudio.playOnAwake = false; voiceAudio.spatialBlend = 0;
+            movieAudio = gameObject.AddComponent<AudioSource>(); movieAudio.playOnAwake = false; movieAudio.spatialBlend = 0;
+            video = gameObject.AddComponent<VideoPlayer>(); video.playOnAwake = false; video.waitForFirstFrame = true; video.isLooping = false;
+            video.renderMode = VideoRenderMode.RenderTexture; video.audioOutputMode = VideoAudioOutputMode.AudioSource;
+            video.controlledAudioTrackCount = 1; video.SetTargetAudioSource(0, movieAudio);
+            video.prepareCompleted += Prepared; video.loopPointReached += Finished; video.errorReceived += Failed;
+            if (productionAudio != null) productionAudio.BindMediaSources(voiceAudio, movieAudio);
+            root.SetActive(false);
+        }
+
+        private void ContinuePresentation()
+        {
+            if (PresentationSuppressed) return;
+            if (boundaryFallback) { NextBoundaryCaption(); return; }
+            if (playingVideo) return;
+            if (showingTransition)
+            {
+                dismissedTransitions.Add(active.id); showingTransition = false;
+                VideoFinished?.Invoke(active.id, false, false);
+                RefreshRequested?.Invoke();
+                return;
+            }
+            AdvanceRequested?.Invoke(currentNode);
+        }
+
+        private Image NewImage(string name, Transform parent)
+        {
+            var image = new GameObject(name, typeof(RectTransform), typeof(Image)).GetComponent<Image>();
+            image.transform.SetParent(parent, false); image.raycastTarget = false; return image;
+        }
+        private Text NewText(string name, Transform parent, Font font, int size)
+        {
+            var text = new GameObject(name, typeof(RectTransform), typeof(Text)).GetComponent<Text>();
+            text.transform.SetParent(parent, false); text.font = font; text.fontSize = size;
+            text.color = new Color(.92f, .88f, .77f); text.alignment = TextAnchor.UpperLeft; text.supportRichText = false; text.raycastTarget = false;
+            return text;
+        }
+        private Button NewButton(string name, string label, Font font, float x, float y, Action action)
+        {
+            var button = new GameObject(name, typeof(RectTransform), typeof(Image), typeof(Button)).GetComponent<Button>();
+            button.transform.SetParent(root.transform, false); Box(button.GetComponent<RectTransform>(), x, y, 240, 52);
+            button.GetComponent<Image>().color = new Color(.13f, .22f, .24f);
+            var text = NewText("Label", button.transform, font, 24); Stretch(text.rectTransform); text.alignment = TextAnchor.MiddleCenter; text.text = label;
+            button.onClick.AddListener(() => {
+                if (!PresentationSuppressed && button.gameObject.activeInHierarchy && button.IsInteractable()) action();
+            }); return button;
+        }
+        private static void Stretch(RectTransform rect) { rect.anchorMin = Vector2.zero; rect.anchorMax = Vector2.one; rect.offsetMin = Vector2.zero; rect.offsetMax = Vector2.zero; }
+        private static void Box(RectTransform rect, float x, float y, float w, float h) { rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0, 1); rect.anchoredPosition = new Vector2(x, -y); rect.sizeDelta = new Vector2(w, h); }
+    }
+}

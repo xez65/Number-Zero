@@ -1,0 +1,8 @@
+{
+  "name": "NeonTeahouse.ReleaseReadiness.Tests.PlayMode",
+  "rootNamespace": "NeonTeahouse.ReleaseReadiness.Tests",
+  "references": ["NeonTeahouse.ReleaseReadiness", "NeonTeahouse.Runtime", "UnityEngine.UI"],
+  "includePlatforms": [],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

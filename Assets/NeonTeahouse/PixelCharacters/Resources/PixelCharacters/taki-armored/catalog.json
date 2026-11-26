@@ -1,0 +1,764 @@
+{
+  "version": 1,
+  "character": "taki-armored",
+  "characterId": "taki",
+  "clips": [
+    {
+      "view": "front",
+      "action": "Behavior_hesitate",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_hesitate/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_resolve",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_resolve/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_sad",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_sad/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_tense",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_tense/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_think",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_think/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_warm",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_warm/clip"
+    },
+    {
+      "view": "front",
+      "action": "Idle",
+      "resource": "PixelCharacters/taki-armored/front/Idle/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_bitter_taste",
+      "resource": "PixelCharacters/taki-armored/front/Script_bitter_taste/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_breath_catch",
+      "resource": "PixelCharacters/taki-armored/front/Script_breath_catch/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_cup_hold",
+      "resource": "PixelCharacters/taki-armored/front/Script_cup_hold/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_hand_tremble",
+      "resource": "PixelCharacters/taki-armored/front/Script_hand_tremble/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_look_back",
+      "resource": "PixelCharacters/taki-armored/front/Script_look_back/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_pain_restraint",
+      "resource": "PixelCharacters/taki-armored/front/Script_pain_restraint/clip"
+    },
+    {
+      "view": "front",
+      "action": "Talk",
+      "resource": "PixelCharacters/taki-armored/front/Talk/clip"
+    },
+    {
+      "view": "front",
+      "action": "Walk",
+      "resource": "PixelCharacters/taki-armored/front/Walk/clip"
+    },
+    {
+      "view": "front",
+      "action": "Turn",
+      "resource": "PixelCharacters/taki-armored/front/Turn/clip"
+    },
+    {
+      "view": "front",
+      "action": "Fan",
+      "resource": "PixelCharacters/taki-armored/front/Fan/clip"
+    },
+    {
+      "view": "front",
+      "action": "Blink",
+      "resource": "PixelCharacters/taki-armored/front/Blink/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_angry",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_angry/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_farewell",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_farewell/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_fatigued",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_fatigued/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_hurt",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_hurt/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_listen",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_listen/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_smile",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_smile/clip"
+    },
+    {
+      "view": "front",
+      "action": "Behavior_surprised",
+      "resource": "PixelCharacters/taki-armored/front/Behavior_surprised/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_agree",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_agree/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_deny",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_deny/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_relief",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_relief/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_restrain_anger",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_restrain_anger/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_start_stop",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_start_stop/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_startled",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_startled/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_uncertain",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_uncertain/clip"
+    },
+    {
+      "view": "front",
+      "action": "Gesture_withdraw_hurt",
+      "resource": "PixelCharacters/taki-armored/front/Gesture_withdraw_hurt/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_cup_tremble",
+      "resource": "PixelCharacters/taki-armored/front/Script_cup_tremble/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_embarrassed",
+      "resource": "PixelCharacters/taki-armored/front/Script_embarrassed/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_focus_lost",
+      "resource": "PixelCharacters/taki-armored/front/Script_focus_lost/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_focus_return",
+      "resource": "PixelCharacters/taki-armored/front/Script_focus_return/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_freeze",
+      "resource": "PixelCharacters/taki-armored/front/Script_freeze/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_guilt",
+      "resource": "PixelCharacters/taki-armored/front/Script_guilt/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_inhale_aroma",
+      "resource": "PixelCharacters/taki-armored/front/Script_inhale_aroma/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_recover_tears",
+      "resource": "PixelCharacters/taki-armored/front/Script_recover_tears/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_tears_fall",
+      "resource": "PixelCharacters/taki-armored/front/Script_tears_fall/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_tired_smile",
+      "resource": "PixelCharacters/taki-armored/front/Script_tired_smile/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_wry_smile",
+      "resource": "PixelCharacters/taki-armored/front/Script_wry_smile/clip"
+    },
+    {
+      "view": "front",
+      "action": "Script_draw_guard",
+      "resource": "PixelCharacters/taki-armored/front/Script_draw_guard/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_hesitate",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_hesitate/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_resolve",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_resolve/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_sad",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_sad/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_tense",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_tense/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_think",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_think/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_warm",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_warm/clip"
+    },
+    {
+      "view": "side",
+      "action": "Idle",
+      "resource": "PixelCharacters/taki-armored/side/Idle/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_bitter_taste",
+      "resource": "PixelCharacters/taki-armored/side/Script_bitter_taste/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_breath_catch",
+      "resource": "PixelCharacters/taki-armored/side/Script_breath_catch/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_cup_hold",
+      "resource": "PixelCharacters/taki-armored/side/Script_cup_hold/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_hand_tremble",
+      "resource": "PixelCharacters/taki-armored/side/Script_hand_tremble/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_look_back",
+      "resource": "PixelCharacters/taki-armored/side/Script_look_back/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_pain_restraint",
+      "resource": "PixelCharacters/taki-armored/side/Script_pain_restraint/clip"
+    },
+    {
+      "view": "side",
+      "action": "Talk",
+      "resource": "PixelCharacters/taki-armored/side/Talk/clip"
+    },
+    {
+      "view": "side",
+      "action": "Walk",
+      "resource": "PixelCharacters/taki-armored/side/Walk/clip"
+    },
+    {
+      "view": "side",
+      "action": "Turn",
+      "resource": "PixelCharacters/taki-armored/side/Turn/clip"
+    },
+    {
+      "view": "side",
+      "action": "Fan",
+      "resource": "PixelCharacters/taki-armored/side/Fan/clip"
+    },
+    {
+      "view": "side",
+      "action": "Blink",
+      "resource": "PixelCharacters/taki-armored/side/Blink/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_angry",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_angry/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_farewell",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_farewell/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_fatigued",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_fatigued/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_hurt",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_hurt/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_listen",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_listen/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_smile",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_smile/clip"
+    },
+    {
+      "view": "side",
+      "action": "Behavior_surprised",
+      "resource": "PixelCharacters/taki-armored/side/Behavior_surprised/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_agree",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_agree/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_deny",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_deny/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_relief",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_relief/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_restrain_anger",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_restrain_anger/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_start_stop",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_start_stop/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_startled",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_startled/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_uncertain",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_uncertain/clip"
+    },
+    {
+      "view": "side",
+      "action": "Gesture_withdraw_hurt",
+      "resource": "PixelCharacters/taki-armored/side/Gesture_withdraw_hurt/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_cup_tremble",
+      "resource": "PixelCharacters/taki-armored/side/Script_cup_tremble/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_embarrassed",
+      "resource": "PixelCharacters/taki-armored/side/Script_embarrassed/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_focus_lost",
+      "resource": "PixelCharacters/taki-armored/side/Script_focus_lost/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_focus_return",
+      "resource": "PixelCharacters/taki-armored/side/Script_focus_return/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_freeze",
+      "resource": "PixelCharacters/taki-armored/side/Script_freeze/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_guilt",
+      "resource": "PixelCharacters/taki-armored/side/Script_guilt/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_inhale_aroma",
+      "resource": "PixelCharacters/taki-armored/side/Script_inhale_aroma/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_recover_tears",
+      "resource": "PixelCharacters/taki-armored/side/Script_recover_tears/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_tears_fall",
+      "resource": "PixelCharacters/taki-armored/side/Script_tears_fall/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_tired_smile",
+      "resource": "PixelCharacters/taki-armored/side/Script_tired_smile/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_wry_smile",
+      "resource": "PixelCharacters/taki-armored/side/Script_wry_smile/clip"
+    },
+    {
+      "view": "side",
+      "action": "Script_draw_guard",
+      "resource": "PixelCharacters/taki-armored/side/Script_draw_guard/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_hesitate",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_hesitate/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_resolve",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_resolve/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_sad",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_sad/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_tense",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_tense/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_think",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_think/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_warm",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_warm/clip"
+    },
+    {
+      "view": "back",
+      "action": "Idle",
+      "resource": "PixelCharacters/taki-armored/back/Idle/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_bitter_taste",
+      "resource": "PixelCharacters/taki-armored/back/Script_bitter_taste/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_breath_catch",
+      "resource": "PixelCharacters/taki-armored/back/Script_breath_catch/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_cup_hold",
+      "resource": "PixelCharacters/taki-armored/back/Script_cup_hold/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_hand_tremble",
+      "resource": "PixelCharacters/taki-armored/back/Script_hand_tremble/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_look_back",
+      "resource": "PixelCharacters/taki-armored/back/Script_look_back/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_pain_restraint",
+      "resource": "PixelCharacters/taki-armored/back/Script_pain_restraint/clip"
+    },
+    {
+      "view": "back",
+      "action": "Talk",
+      "resource": "PixelCharacters/taki-armored/back/Talk/clip"
+    },
+    {
+      "view": "back",
+      "action": "Walk",
+      "resource": "PixelCharacters/taki-armored/back/Walk/clip"
+    },
+    {
+      "view": "back",
+      "action": "Turn",
+      "resource": "PixelCharacters/taki-armored/back/Turn/clip"
+    },
+    {
+      "view": "back",
+      "action": "Fan",
+      "resource": "PixelCharacters/taki-armored/back/Fan/clip"
+    },
+    {
+      "view": "back",
+      "action": "Blink",
+      "resource": "PixelCharacters/taki-armored/back/Blink/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_angry",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_angry/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_farewell",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_farewell/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_fatigued",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_fatigued/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_hurt",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_hurt/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_listen",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_listen/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_smile",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_smile/clip"
+    },
+    {
+      "view": "back",
+      "action": "Behavior_surprised",
+      "resource": "PixelCharacters/taki-armored/back/Behavior_surprised/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_agree",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_agree/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_deny",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_deny/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_relief",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_relief/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_restrain_anger",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_restrain_anger/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_start_stop",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_start_stop/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_startled",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_startled/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_uncertain",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_uncertain/clip"
+    },
+    {
+      "view": "back",
+      "action": "Gesture_withdraw_hurt",
+      "resource": "PixelCharacters/taki-armored/back/Gesture_withdraw_hurt/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_cup_tremble",
+      "resource": "PixelCharacters/taki-armored/back/Script_cup_tremble/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_embarrassed",
+      "resource": "PixelCharacters/taki-armored/back/Script_embarrassed/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_focus_lost",
+      "resource": "PixelCharacters/taki-armored/back/Script_focus_lost/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_focus_return",
+      "resource": "PixelCharacters/taki-armored/back/Script_focus_return/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_freeze",
+      "resource": "PixelCharacters/taki-armored/back/Script_freeze/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_guilt",
+      "resource": "PixelCharacters/taki-armored/back/Script_guilt/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_inhale_aroma",
+      "resource": "PixelCharacters/taki-armored/back/Script_inhale_aroma/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_recover_tears",
+      "resource": "PixelCharacters/taki-armored/back/Script_recover_tears/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_tears_fall",
+      "resource": "PixelCharacters/taki-armored/back/Script_tears_fall/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_tired_smile",
+      "resource": "PixelCharacters/taki-armored/back/Script_tired_smile/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_wry_smile",
+      "resource": "PixelCharacters/taki-armored/back/Script_wry_smile/clip"
+    },
+    {
+      "view": "back",
+      "action": "Script_draw_guard",
+      "resource": "PixelCharacters/taki-armored/back/Script_draw_guard/clip"
+    }
+  ],
+  "expressions": [
+    {
+      "tag": "angry",
+      "state": "angry",
+      "focus": ""
+    },
+    {
+      "tag": "farewell",
+      "state": "farewell",
+      "focus": ""
+    },
+    {
+      "tag": "fatigued",
+      "state": "fatigued",
+      "focus": ""
+    },
+    {
+      "tag": "hesitate",
+      "state": "hesitate",
+      "focus": ""
+    },
+    {
+      "tag": "hurt",
+      "state": "hurt",
+      "focus": ""
+    },
+    {
+      "tag": "listen",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "neutral",
+      "state": "neutral",
+      "focus": ""
+    },
+    {
+      "tag": "resolve",
+      "state": "resolve",
+      "focus": ""
+    },
+    {
+      "tag": "sad",
+      "state": "sad",
+      "focus": ""
+    },
+    {
+      "tag": "script_focus_lost",
+      "state": "neutral",
+      "focus": "defocused"
+    },
+    {
+      "tag": "script_focus_return",
+      "state": "neutral",
+      "focus": "focused"
+    },
+    {
+      "tag": "smile",
+      "state": "smile",
+      "focus": ""
+    },
+    {
+      "tag": "surprised",
+      "state": "surprised",
+      "focus": ""
+    },
+    {
+      "tag": "tense",
+      "state": "tense",
+      "focus": ""
+    },
+    {
+      "tag": "think",
+      "state": "think",
+      "focus": ""
+    },
+    {
+      "tag": "warm",
+      "state": "warm",
+      "focus": ""
+    }
+  ]
+}

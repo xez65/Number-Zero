@@ -1,0 +1,12 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.9,
+  "FadeOutTime": 0,
+  "Parameters": [
+    {
+      "Id": "ParamEyeHighlight",
+      "Value": 1,
+      "Blend": "Overwrite"
+    }
+  ]
+}

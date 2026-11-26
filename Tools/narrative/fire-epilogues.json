@@ -1,0 +1,2991 @@
+{
+  "schemaVersion": 1,
+  "subtitleRevision": "fire-four-epilogues-20261028-v1",
+  "sequences": [
+    {
+      "id": "epilogue.fire",
+      "nodes": [
+        {
+          "id": "epilogue.fire.001",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "曲江的雨落进隔离带，地表的乐声停了。疏散广播在空街上重播，地下传来第一声火警。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fire.002",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "茶馆后室，联络器突然亮起。口讯只剩几段可辨的字，冷却层、转移、有人尚未出来。",
+          "context": "当下 · 茶馆后室",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fire.003",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“再发一次位置。”",
+          "context": "当下 · 茶馆后室",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fire.004",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "立希把听见的编号写下。第二次口讯没有接上，纸上留着半行空白。",
+          "context": "当下 · 茶馆后室",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fire.005",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "素世将干布和水放到门边，替她压住被风掀起的路线。立希先把可以确认的两个接点圈了出来。",
+          "context": "当下 · 茶馆后室",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fire.006",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“有回话，我往驿站送。”",
+          "context": "当下 · 茶馆后室",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fire.007",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "立希将联络器放进贴身的衣袋，把纸上的路线折好。窗外的雨势没有减，门边已经放着出门要用的干布。",
+          "context": "当下 · 茶馆后室",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fire.008",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "地下的门有的敞着，有的仍亮着红灯。火光照上湿墙，最后一批往外走的人在岔口停了一下，辨认前方的标记。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "火警响起以后",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        }
+      ]
+    },
+    {
+      "id": "epilogue.partner",
+      "nodes": [
+        {
+          "id": "epilogue.partner.001",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "柴架下的隔板被掀开，旧战甲露出灰白的肩扣。立希按记起的顺序接上接口，右肩的旧伤先疼了起来。",
+          "context": "当下 · 茶馆后室",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.002",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“这里别硬拉。我替你系住。”",
+          "context": "当下 · 茶馆后室",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.003",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "素世将布带绕过闭不牢的扣。立希试着抬臂，重新调整刀鞘，没有再去拽受伤的肩。",
+          "context": "当下 · 茶馆后室",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.004",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“口讯说的是冷却层。先找那边的维护出口。”",
+          "context": "当下 · 茶馆后室",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.005",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "乐奈留下的路线与撤离图在旧驿站处接上。立希认出一段曾经走过的维护路，把不确定的支线折到背面。",
+          "context": "当下 · 茶馆后室",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.006",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "她在接应处核过灯号，沿撤离的人让出的窄路往里走。门框下有一道湿脚印，末端停着一角白袍。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.007",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“高松灯。抬头。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.008",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯抬眼，先看她身后的出口，又看见立希肩侧那条布带。她压住地面，试着往旁边挪。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.009",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“人都送出去了。名单也交了。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.010",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“听见了。现在走。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.011",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯没有伸手。火警盖过她第一次开口，立希蹲低些，听见她说还差最后一点。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.012",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“我留下，至少能把这里……”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.013",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“你又替别人写完了？那天你说指标好了，就能继续。现在是你觉得到这里够了？”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.014",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯的手缩回袖里。立希握住膝侧的甲片，指节压得发白。地下的热风掠过两人之间，她仍没有起身离开。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.015",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“我没有忘。他们说不要继续，我写进了症状。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.016",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“那就活着听他们再说一次。我记得你做过什么，也不会把你留在这儿。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.017",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "她把手放到高松灯能碰到的地方。掌心沾着门上的灰，手指没有催促地动。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.018",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“我腿使不上力。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.019",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“我抱你。你看着出口，告诉我哪边还能走。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.partner.020",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯点了头。立希抱起她，肩扣尖锐地响了一声。她稳住重心，等那阵疼过去，才迈出第一步。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.partner.021",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "岔口有落下的铁架。高松灯伸手指向另一盏维护灯，立希借短暂的动力挪开挡路的架脚，抱着她从低处穿过。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.partner.022",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "雨落到战甲上。接应者接住高松灯的手臂，立希仍托着她的膝弯，等担架放稳才松手。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.partner.023",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "天亮前，高松灯接受了初步救治。立希在登记纸上写好接回茶馆的地址，另将问询时间抄在手账里。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.partner.024",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“你还肯让我回去？”",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.partner.025",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“先养伤。该回答的，别躲。”",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.026",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "茶馆的门从里面打开。素世先接湿外衣，再把靠灶的椅子移远一点，给高松灯留出伸腿的位置。",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.027",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯抱住暖水杯，指尖一点点松开。立希坐到对面，肩上的布带还没拆，袖子也湿着。",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.028",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“下次有人来补材料，我能一起核。漏掉的人，我想补上。”",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.029",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“先问他们愿不愿意。想不起的地方，写不清楚，别替他们补。”",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.030",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯拿过一张新纸，先写下自己的名字。需要谁来说明的地方，她留了空，问询的日期也没有划去。",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.031",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "立希伸手去解肩扣，手臂停在半途。高松灯看见了，放下笔，等她点头，才替她松开外侧的布结。",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.032",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“这一段，我帮你。”",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.033",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "战甲放回墙边，两人把湿布摊在不同的椅背上。高松灯留下来，开始陪立希核对来信、收拾桌面，也按约去接受询问。",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.034",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“水要沸了。帮我拿两只杯子。”",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "warm"
+          }
+        },
+        {
+          "id": "epilogue.partner.035",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯扶着椅背站起来，够到架下的客杯。立希将壶从火上移开，等她把杯子放稳。灶边的位置挤了一点，两个人各让开半步。",
+          "context": "当下 · 天亮以后 · 茶馆",
+          "title": "一起回到茶馆",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "warm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "epilogue.sheltered",
+      "nodes": [
+        {
+          "id": "epilogue.sheltered.001",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "立希在后室摸到旧甲的一段扣带，接上时却没有亮。她看着陌生的接口，把它放回干布，没有再耗去下一次口讯的时间。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.002",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "立希重听那段断续的口讯，终于辨出高松灯说门边有两道白漆。她把这几个字写在掌心，带着水和布赶到外围接应处。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.003",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“有人见过这道门吗？她会在那里等人。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.004",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "一名撤出来的工人辨认片刻，指向仍能通行的维护口。立希先核问哪段已经封闭，跟着对方画下的转角往里走。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.005",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "地下的墙面都被烟熏暗。第一道白漆前没有人，她又照着那人的指示，绕过一段积水。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.006",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“高松灯！听见就应一声。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.007",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "门后传来很轻的敲击。立希循声找到靠墙坐着的高松灯，她的联络器攥在掌心，已经不亮了。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.008",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“我按过了。后来没有声音。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.009",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“我听到前面的了。还能站吗？”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.010",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯试着撑起身体，膝盖一软，重新坐下。立希把水放到她手边，蹲低背过身。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.011",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“手搭这里。我背你。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.012",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“你的肩……”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.013",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“别抓右边。左边能借力。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.014",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯小心地搭住她。立希扶着墙起身，等脚下站稳，才将人的重量往背上挪。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.015",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "来时的转角被烟遮住。立希停在还能看清的灯下，向外喊了一声，得到接应者的回应才继续走。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.016",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“前面有一级台阶。左边矮一点。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.017",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "立希按她说的落脚。两人的衣服都蹭湿了，脚步慢得能听见每一次鞋底离开地面的声响。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.018",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "出口有人伸来手。立希先将高松灯送上台阶，自己扶住栏杆缓了一口气，跟着爬出来。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.019",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "救治人员检查高松灯的伤情，询问同行者的地址。立希说出茶馆的位置，将联络器放在登记纸旁。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.020",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“那里还有地方吗？”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.021",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“有。你先别挪腿。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.022",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "回茶馆时，素世已经把一张窄榻移到后室。她压住榻脚晃动的木片，立希扶高松灯坐下，等两边都稳住才撤手。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.023",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“水在旁边。要什么就叫，别自己够。”",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.024",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯低低应了一声。立希坐在门边，外衣下摆还在滴水，她拧出一股水，才发现自己一直抓得很紧。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.025",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“我想借一张纸。”",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.026",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“写什么？”",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.027",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“还记得的人和房间。等有人来问，我怕又漏掉。”",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.028",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "立希把纸与笔放近一点。高松灯写一行停一行，有一处名字想不起来，笔尖悬着，没有落下。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.029",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“空着吧。能查的慢慢查。”",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.030",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "写过的页放入问询的材料袋，照护安排留在另一张纸上。伤情没有替高松灯免去回答问题的日子。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.031",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "立希绕过窄榻去拿干布，高松灯伸手替她扶住将倒的水杯。杯底碰到桌面，清脆地响了一下。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.032",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“放这里，你好拿。”",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.033",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "立希换下湿布，搭在椅背。高松灯暂住后室，日子从换药、问询和一杯喝得下的温水开始。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.034",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "tomori",
+          "text": "“灯先不关。你睡吧。”",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "listen"
+          }
+        },
+        {
+          "id": "epilogue.sheltered.035",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "门掩到一半，立希听见里面道了谢。她把走廊里的盆移到墙边，给明早来换药的人留出路。",
+          "context": "当下 · 茶馆后室",
+          "title": "后室留一盏灯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "listen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "epilogue.fox",
+      "nodes": [
+        {
+          "id": "epilogue.fox.001",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "旧甲在立希手中重新接通。她记起肩扣受损的次序，把不能闭合的一处交给素世，用布带绕牢。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.002",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“能找到她在哪里吗？”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.003",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“能认出一段路。到了里面还得问。”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.004",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "乐奈的路线与立希记起的维护通路接上。她赶到外围，问过撤离的位置，带着接应者的灯号往里走。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.005",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "第一间冷却室是空的。第二间门开了一半，床下拖出一条旧布，布角沾着水。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.006",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“高松灯！”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.007",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "回答她的是一声很细的叫声。一只小狐狸缩在门边，前爪压着布，见她靠近便向后退。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.008",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "撤出的护工认出那块白布，说高松灯先把小狐狸送过了隔离门，自己又折回里面。立希蹲低些，看见结上挂着素世补衣时用过的线。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.009",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“是她带你出来的？”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.010",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "小狐狸没有回答，盯着她的战甲发抖。立希把刀鞘移到另一侧，摊开没有拿东西的手。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.011",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "走廊传来金属落地的声音。小狐狸猛地缩起身，立希将干布铺在地上，向后让出一点空隙。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.012",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“先过来。这边能出去。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.013",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "它嗅了嗅布沿，终于把前爪搭上去。立希拢住布的两侧，没有勒紧，等它停住挣动才托起来。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.014",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "她抱着小狐狸沿剩下的通路找了一段。每到门口都喊高松灯的名字，回应只有报警与水声。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.015",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“高松灯！我找到它了。你在哪边？”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.016",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "一道隔离门开始下降。外侧接应者反复叫她撤回，立希把看见的房间编号报出去，又问能否从另一边进入。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.017",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "对方说目前不能确认。她站到门边最后一刻，终于退出来，小狐狸的爪子紧紧勾住她胸前的布。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.018",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "维护出口有人点名。立希说高松灯没有出来，指着路线纸上自己走过的地方，留下尚未查完的区域。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.019",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "小狐狸被带到干燥处检查，立希一直站在旁边。有人问它的名字，她摇头，将旧布一并放进带盖的篮子。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.fox.020",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“别拿走那块布。它一直抱着。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.021",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "天亮前，她带着篮子回到茶馆。素世迎到门边，目光越过她的肩，看向后面空着的路。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.022",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“她呢？”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.023",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“没找到。接应处还在核名单。”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.024",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "素世的手停在门闩上。篮子里轻轻动了一下，她低头，认出系在白布里的那段线。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.025",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "立希将小狐狸安置在远离灶火的角落，放了浅水碟。它伏在旧布上，迟迟没有去喝。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.026",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“给它留一点安静。我看着。”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.027",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "立希坐下，把地下的编号抄进手账。她写高松灯未归，笔尖压出一道深痕，没有接着写死亡。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.028",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“我只看见它。别替她定下来。”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.029",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "素世点头，将问询与寻人的两份纸分开放好。送来的证词仍留待核实，缺席的人也没有从责任记录里被抹去。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.030",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "小狐狸伸出鼻尖，碰到浅碟的边缘。立希把杯子往旁边移开，手腕发酸，这时才看见衣料上勾出的细洞。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.031",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“我替你缝。先把甲卸了。”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.032",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "她扶住桌沿，让素世解开肩扣。旧甲落地后，身体轻了一些，门口空着的位置却没有变。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.033",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "当日第一份协查回执送到茶馆，只确认有一只小狐狸被带回。高松灯的下落仍空着，立希把下一处要问的名字圈起。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.034",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“有消息就叫我。我去把水换温一点。”",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.fox.035",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "她端起浅碟，绕开篮子旁的布角。小狐狸抬头望着她，等水重新放下，才从旧布里慢慢挪出来。",
+          "context": "当下 · 茶馆后室",
+          "title": "带回来的旧布",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "epilogue.ashes",
+      "nodes": [
+        {
+          "id": "epilogue.ashes.001",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "立希在后室翻到半截扣带，记不起它该接在哪里。联络器也没有新的位置，她只得带上能用的路线，赶往外围。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.002",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "接应处的门换过一次编号。立希问见没见过白袍，有人指向转移名单，名单上尚没有高松灯的去向。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.003",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“我再问一遍。高松灯，有人见过她出来吗？”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.004",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "没有人能给她确切的回答。她将名字留在值守处，跟着最后能通行的一段路向里走。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.005",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "地下，高松灯把记录器放在膝边。身旁的人已经撤走，火警照着门上的旧编号，她仍留在原处。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.006",
+          "kind": "line",
+          "speaker": "高松灯",
+          "speakerId": "tomori",
+          "guestId": "tomori",
+          "text": "“还剩下这些。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.007",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "她将设施内最后一处焚毁开关推到底。高热沿尚未隔断的管廊延伸，纸页、床架和控制台一并陷进火里。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.008",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "tomori",
+          "text": "高松灯望着出口，手离开开关，向前撑了一下。门外没有传来她能辨认的回声，她没有再站起来。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "tomori",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.009",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "立希在转角被热浪逼退。她用湿布捂住口鼻，敲打隔离门，另一侧只剩很重的燃烧声。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.010",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“里面还有人！能不能从另一边开？”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.011",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "救援者拉住她，告诉她先退到能呼吸的地方。她后退两步，仍盯着门，反复报那个名字。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.012",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "火势压下去时，地下已经认不出原来的房间。立希跟在救援者身后，跨过被水浸透的灰，一直没有再喊。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.013",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "高松灯被找到时已经死亡。救援者完成确认，用干布盖好，轻声询问立希能否辨认。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.014",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“是她。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.015",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "她蹲到担架旁，看见布边露出素世补过的那一小截衣角。手伸过去，停在上方，最终只将滑下的盖布拉平。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.016",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "联络器被装入物品袋，镜面已经暗了。立希隔着袋子握了一会儿，交回登记者手里。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.017",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "",
+          "text": "“时间和地方都记清楚。别只写一个失联。”",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.018",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "她在辨认栏签下名字。笔在指间滑了一次，旁人替她压住纸，她重新握紧，写完最后一笔。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.019",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "",
+          "text": "设施内尚存的器具与原始记录被火焚毁。外部已收到的材料另列清单，死亡与失去的证据都不能代替其中需要回答的问题。",
+          "context": "当下 · 深夜 · 曲江地下",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "tense"
+          }
+        },
+        {
+          "id": "epilogue.ashes.020",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "立希带着死亡确认回到茶馆。推开门时，素世正往杯子里倒水，见她一人回来，停住了壶。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.021",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“接到了吗？”",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.022",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“我到的时候，已经晚了。”",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.023",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "素世将壶慢慢放下。立希把确认纸放在干燥的桌面，两人隔着桌沿站着，谁也没有马上去拿。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.024",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "炉上的水重新沸起来。立希伸手去关火，第一次没拨动，素世绕过来替她拨开了挡住的木片。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.025",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“坐一会儿。我来。”",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.026",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "立希坐到门边，衣摆下落出几粒湿灰。她弯腰想捡，手指碰到地面，却忘了要拿什么。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.027",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "素世把盛温水的杯子放到她手里。立希握住杯壁，水面仍在晃，她很久才喝下一口。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.028",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“那张淡一点的配方，还在吗？”",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.029",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "素世从柜里拿出纸。页角卷着，立希压平，记起高松灯还没有喝过其中这一次修改。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.030",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "她把配方夹回手账。旁边另存死亡确认与问询材料，没有将任何一份当作可以撕掉另一份的理由。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.031",
+          "kind": "line",
+          "speaker": "长崎素世",
+          "speakerId": "suyo",
+          "guestId": "suyo",
+          "text": "“衣服先换下来。我把外面洗干净。”",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "suyo",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.032",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "立希点头，解了两次才解开外衣的结。素世接过去抖开，灰落进盆中，水很快变暗。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.033",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "稍后，立希去驿站补交回执，确认后续联络仍能找到自己。她没有替高松灯说出一个无从问到的最后愿望。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.034",
+          "kind": "line",
+          "speaker": "椎名立希",
+          "speakerId": "taki",
+          "guestId": "suyo",
+          "text": "“写她的名字。该留的都留下。”",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        },
+        {
+          "id": "epilogue.ashes.035",
+          "kind": "line",
+          "speaker": "旁白",
+          "speakerId": "",
+          "guestId": "suyo",
+          "text": "回屋后，她将那只空杯洗净，放上架。山外天亮了，茶馆仍有人等水，唯独答应的那一杯，再没有人来接。",
+          "context": "当下 · 茶馆后室",
+          "title": "没有接过的下一杯",
+          "grades": "",
+          "whenFlag": "",
+          "whenEquals": "",
+          "whenChoice": "",
+          "whenOption": "",
+          "outcome": "",
+          "behavior": {
+            "targetId": "taki",
+            "tag": "sad"
+          }
+        }
+      ]
+    }
+  ]
+}

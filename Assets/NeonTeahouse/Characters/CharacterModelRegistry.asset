@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf17e4c102296c847a429d929920ff0d, type: 3}
+  m_Name: CharacterModelRegistry
+  m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.CharacterModelRegistry
+  characters:
+  - {fileID: 11400000, guid: b70453e266ed641468ecc4614634b4f0, type: 2}
+  - {fileID: 11400000, guid: f06bb2abb1efd6048b8032d76579867f, type: 2}
+  - {fileID: 11400000, guid: 05b1d89ef46435c4e8f8a173a1aae460, type: 2}
+  - {fileID: 11400000, guid: ac659d9d45cf74e4b98efc5047ad9fb1, type: 2}
+  - {fileID: 11400000, guid: cce19c04177a8cd428724e12010acf8a, type: 2}
+  - {fileID: 11400000, guid: 20b5bd7066115594cbe0df8d3932251b, type: 2}
+  outfits:
+  - {fileID: 11400000, guid: bbb10c3eca0033c499ac805c60d924fb, type: 2}
+  productionDirections: {fileID: 4900000, guid: 8e57892719ffc97479f601992f4d93c1, type: 3}

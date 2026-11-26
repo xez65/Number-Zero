@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 70752c32cdec13840b8741b828258bbf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8428296740527630994
+    second: overlays_0
+  - first:
+      213: -7503397673959120609
+    second: overlays_1
+  - first:
+      213: -3011482259176770753
+    second: overlays_2
+  - first:
+      213: 4882374579367950568
+    second: overlays_3
+  - first:
+      213: 619276691674729828
+    second: overlays_4
+  - first:
+      213: -6583151190404221957
+    second: overlays_5
+  - first:
+      213: 5809500151419198685
+    second: overlays_6
+  - first:
+      213: -5707320106541285931
+    second: overlays_7
+  - first:
+      213: 1368562640291398050
+    second: overlays_8
+  - first:
+      213: -5462082199905897309
+    second: overlays_9
+  - first:
+      213: 297464887555619003
+    second: overlays_10
+  - first:
+      213: 1562951562240390925
+    second: overlays_11
+  - first:
+      213: -2190637217153374921
+    second: overlays_12
+  - first:
+      213: -4195941314097115993
+    second: overlays_13
+  - first:
+      213: 5465222851387403397
+    second: overlays_14
+  - first:
+      213: 4347088972952680264
+    second: overlays_15
+  - first:
+      213: 2134756316876259862
+    second: overlays_16
+  - first:
+      213: 7515855588669793384
+    second: overlays_17
+  - first:
+      213: -3011780466232752831
+    second: overlays_18
+  - first:
+      213: 5160287774803487718
+    second: overlays_19
+  - first:
+      213: -6301612740704002511
+    second: overlays_20
+  - first:
+      213: 4861391235680856976
+    second: overlays_21
+  - first:
+      213: -4974526354607852327
+    second: overlays_22
+  - first:
+      213: 5012555998935831222
+    second: overlays_23
+  - first:
+      213: -3038254062940974528
+    second: overlays_24
+  - first:
+      213: 4871821182365591110
+    second: overlays_25
+  - first:
+      213: 6352843356242789627
+    second: overlays_26
+  - first:
+      213: 7792628231487862502
+    second: overlays_27
+  - first:
+      213: 7477991994354358403
+    second: overlays_28
+  - first:
+      213: -3219401324253823197
+    second: overlays_29
+  - first:
+      213: 3665822901796385647
+    second: overlays_30
+  - first:
+      213: 1378409974330437495
+    second: overlays_31
+  - first:
+      213: -2968918039997791667
+    second: overlays_32
+  - first:
+      213: 4792491286920649600
+    second: overlays_33
+  - first:
+      213: -7275425445819488041
+    second: overlays_34
+  - first:
+      213: -4170290114286755390
+    second: overlays_35
+  - first:
+      213: -2166140257351907006
+    second: overlays_36
+  - first:
+      213: -128439704205412446
+    second: overlays_37
+  - first:
+      213: 4988544716378892680
+    second: overlays_38
+  - first:
+      213: -8735549127424632100
+    second: overlays_39
+  - first:
+      213: -7761398164802619339
+    second: overlays_40
+  - first:
+      213: -6869146604732424647
+    second: overlays_41
+  - first:
+      213: -7750249868586841486
+    second: overlays_42
+  - first:
+      213: -3683760399018251866
+    second: overlays_43
+  - first:
+      213: 4648884591505038421
+    second: overlays_44
+  - first:
+      213: -249454478974148132
+    second: overlays_45
+  - first:
+      213: -4013193757772798691
+    second: overlays_46
+  - first:
+      213: -6161511837033808789
+    second: overlays_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: overlays_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a6bb00b3357f470800000000000000
+      internalID: 8428296740527630994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_1
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11ac2bf1939ed790800000000000000
+      internalID: -7503397673959120609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_2
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33b06e37d01536d0800000000000000
+      internalID: -3011482259176770753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_3
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8bf9fdfcda1c340800000000000000
+      internalID: 4882374579367950568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_4
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d83f8bedc189800800000000000000
+      internalID: 619276691674729828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_5
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 7
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf334411fd2f3a4a0800000000000000
+      internalID: -6583151190404221957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 7
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc5bef8b9d7f9050800000000000000
+      internalID: 5809500151419198685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_7
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 7
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd792e0a968bc0b0800000000000000
+      internalID: -5707320106541285931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_8
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 4
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1807b687c1ef210800000000000000
+      internalID: 1368562640291398050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_9
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 4
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4ff94bd29c234b0800000000000000
+      internalID: -5462082199905897309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_10
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 4
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb877eb3dbec02400800000000000000
+      internalID: 297464887555619003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_11
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 4
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07fa7c3a28b0b510800000000000000
+      internalID: 1562951562240390925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_12
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735a2d7be0b4991e0800000000000000
+      internalID: -2190637217153374921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_13
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac0bda1b9505c5c0800000000000000
+      internalID: -4195941314097115993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_14
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c2b433a3f58db40800000000000000
+      internalID: 5465222851387403397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_15
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847bcd79366f35c30800000000000000
+      internalID: 4347088972952680264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_16
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6124e6d4f8d20ad10800000000000000
+      internalID: 2134756316876259862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_17
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8642cc156dead4860800000000000000
+      internalID: 7515855588669793384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_18
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1458cb08f910436d0800000000000000
+      internalID: -3011780466232752831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_19
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebe3fb04660d9740800000000000000
+      internalID: 5160287774803487718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_20
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e1346899c2c88a0800000000000000
+      internalID: -6301612740704002511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_21
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b64f47291277340800000000000000
+      internalID: 4861391235680856976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_22
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4b7cbf2aee6fab0800000000000000
+      internalID: -4974526354607852327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_23
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2d2559f1d209540800000000000000
+      internalID: 5012555998935831222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_24
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0421401f604f5d5d0800000000000000
+      internalID: -3038254062940974528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_25
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646ef18ad8f2c9340800000000000000
+      internalID: 4871821182365591110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_26
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf44d8aaf55d92850800000000000000
+      internalID: 6352843356242789627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_27
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6b384e61af42c60800000000000000
+      internalID: 7792628231487862502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_28
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388d4b8491a27c760800000000000000
+      internalID: 7477991994354358403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_29
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fbd6e7d836253d0800000000000000
+      internalID: -3219401324253823197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_30
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63b01fb18e9fd230800000000000000
+      internalID: 3665822901796385647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_31
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 8
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f22da8198112310800000000000000
+      internalID: 1378409974330437495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_32
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42ceaac5c84cc6d0800000000000000
+      internalID: -2968918039997791667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_33
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 5
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b5f0a0f69528240800000000000000
+      internalID: 4792491286920649600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_34
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d867189a1f780b90800000000000000
+      internalID: -7275425445819488041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_35
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c16d977c372026c0800000000000000
+      internalID: -4170290114286755390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_36
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249cdd2a9e250f1e0800000000000000
+      internalID: -2166140257351907006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_37
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7b7cff4c0b73ef0800000000000000
+      internalID: -128439704205412446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_38
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8896ae53dfeda3540800000000000000
+      internalID: 4988544716378892680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_39
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 7
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda91edf95815c680800000000000000
+      internalID: -8735549127424632100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_40
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 7
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5383292ad79f94490800000000000000
+      internalID: -7761398164802619339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_41
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 7
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ed7daae83eba0a0800000000000000
+      internalID: -6869146604732424647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_42
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a0d5e9ec4917490800000000000000
+      internalID: -7750249868586841486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_43
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9adda3f67a0ecc0800000000000000
+      internalID: -3683760399018251866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_44
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cd176b7e7248040800000000000000
+      internalID: 4648884591505038421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_45
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 4
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1ad191972c98cf0800000000000000
+      internalID: -249454478974148132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_46
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 4
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1523254a854e48c0800000000000000
+      internalID: -4013193757772798691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: overlays_47
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 4
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c3c3a11a9ed7aa0800000000000000
+      internalID: -6161511837033808789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      overlays_0: 8428296740527630994
+      overlays_1: -7503397673959120609
+      overlays_10: 297464887555619003
+      overlays_11: 1562951562240390925
+      overlays_12: -2190637217153374921
+      overlays_13: -4195941314097115993
+      overlays_14: 5465222851387403397
+      overlays_15: 4347088972952680264
+      overlays_16: 2134756316876259862
+      overlays_17: 7515855588669793384
+      overlays_18: -3011780466232752831
+      overlays_19: 5160287774803487718
+      overlays_2: -3011482259176770753
+      overlays_20: -6301612740704002511
+      overlays_21: 4861391235680856976
+      overlays_22: -4974526354607852327
+      overlays_23: 5012555998935831222
+      overlays_24: -3038254062940974528
+      overlays_25: 4871821182365591110
+      overlays_26: 6352843356242789627
+      overlays_27: 7792628231487862502
+      overlays_28: 7477991994354358403
+      overlays_29: -3219401324253823197
+      overlays_3: 4882374579367950568
+      overlays_30: 3665822901796385647
+      overlays_31: 1378409974330437495
+      overlays_32: -2968918039997791667
+      overlays_33: 4792491286920649600
+      overlays_34: -7275425445819488041
+      overlays_35: -4170290114286755390
+      overlays_36: -2166140257351907006
+      overlays_37: -128439704205412446
+      overlays_38: 4988544716378892680
+      overlays_39: -8735549127424632100
+      overlays_4: 619276691674729828
+      overlays_40: -7761398164802619339
+      overlays_41: -6869146604732424647
+      overlays_42: -7750249868586841486
+      overlays_43: -3683760399018251866
+      overlays_44: 4648884591505038421
+      overlays_45: -249454478974148132
+      overlays_46: -4013193757772798691
+      overlays_47: -6161511837033808789
+      overlays_5: -6583151190404221957
+      overlays_6: 5809500151419198685
+      overlays_7: -5707320106541285931
+      overlays_8: 1368562640291398050
+      overlays_9: -5462082199905897309
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

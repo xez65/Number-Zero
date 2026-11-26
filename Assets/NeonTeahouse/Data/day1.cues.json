@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "day": 1,
+  "cues": [
+    { "lineKey": "1.intro.2", "gestureTag": "Behavior_tense" },
+    { "lineKey": "1.intro.3", "expressionTag": "smile" },
+    { "lineKey": "1.departure.0", "expressionTag": "smile" }
+  ]
+}

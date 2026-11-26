@@ -1,0 +1,142 @@
+{
+  "pageId": "choices",
+  "previewOnly": true,
+  "defaultSample": "two",
+  "contentSource": "演示文本，沿用已认可接待页问题与两条回应；扩展示例不属于正式剧情。",
+  "samples": [
+    {
+      "id": "two",
+      "label": "两项回应",
+      "speaker": "椎名立希",
+      "question": "如果文字与记忆不一样，\n你会相信眼前的纸，还是相信自己？",
+      "options": [
+        {
+          "id": "keep",
+          "text": "保留这份差异，让它成为一份见证。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "ask",
+          "text": "去问问其他见证者，也许有人记得。",
+          "enabled": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "multiple",
+      "label": "多项回应",
+      "speaker": "椎名立希",
+      "question": "如果文字与记忆不一样，\n你会相信眼前的纸，还是相信自己？",
+      "options": [
+        {
+          "id": "keep",
+          "text": "保留这份差异，让它成为一份见证。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "ask",
+          "text": "去问问其他见证者，也许有人记得。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "read",
+          "text": "再读一遍异稿，看看遗漏了什么。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "listen",
+          "text": "先听来客把话说完。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "wait",
+          "text": "添一盏茶，等记忆慢慢清楚。",
+          "enabled": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "long",
+      "label": "长句与滚动",
+      "speaker": "椎名立希",
+      "question": "纸上的字与记忆有了出入。\n你想怎样保存今夜的见闻？",
+      "options": [
+        {
+          "id": "long-keep",
+          "text": "先把纸上看见的文字和自己记得的细节分别记录下来，也记下此刻无法确定的地方。以后再遇见其他见证者时，可以把这些不同的记录放在一起慢慢读，不必现在就要求所有人给出同一个答案，也不把尚未确认的猜测写成已经发生的事实。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "long-ask",
+          "text": "带着这份异稿去找其他见证者，让每个人按自己的记忆说一说那一晚发生的事；询问之前先不告诉对方纸上写了什么，为彼此保留独立回想的空间。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "reread",
+          "text": "把异稿重新读一遍，留意字迹、折痕和空白。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "hold",
+          "text": "暂时收好异稿，等来客愿意继续时再谈。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "tea",
+          "text": "先添一盏茶，让今晚的沉默也有位置。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "remember",
+          "text": "记住此刻的迟疑，它同样属于这一夜。",
+          "enabled": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "disabled",
+      "label": "包含禁用回应",
+      "speaker": "椎名立希",
+      "question": "如果文字与记忆不一样，\n你会相信眼前的纸，还是相信自己？",
+      "options": [
+        {
+          "id": "keep",
+          "text": "保留这份差异，让它成为一份见证。",
+          "enabled": true,
+          "reason": ""
+        },
+        {
+          "id": "locked",
+          "text": "请另一位见证者当面对照。",
+          "enabled": false,
+          "reason": "尚未听完这位来客的讲述"
+        },
+        {
+          "id": "listen",
+          "text": "先听来客把话说完。",
+          "enabled": true,
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "独立界面预览，不调用正式剧情命令",
+    "不读取或写入正式游戏存档",
+    "选择只回到旧版接待支持页并显示本次预览回应",
+    "交谈页HTML明确审核通过前不生成该页Unity模板"
+  ]
+}

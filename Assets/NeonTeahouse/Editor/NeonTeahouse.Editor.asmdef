@@ -1,0 +1,13 @@
+{
+  "name": "NeonTeahouse.Editor",
+  "rootNamespace": "NeonTeahouse.Editor",
+  "references": [
+    "NeonTeahouse.Runtime",
+    "Live2D.Cubism",
+    "Live2D.Cubism.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false
+}

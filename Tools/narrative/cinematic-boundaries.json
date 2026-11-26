@@ -1,0 +1,138 @@
+[
+  {
+    "id": "film-01",
+    "title": "雨夜归店",
+    "sequenceId": "day1.opening",
+    "boundaryMode": "replace",
+    "fallbackCaptions": [
+      "雨落在终南山旧路。椎名立希醒来，左手下意识伸向身后，却没有人握住。",
+      "旧灯仍亮着。她避开灯罩的铁刺，跨过翘起的门槛。名字写在衣物内签上，身体比她更早认出了这里。",
+      "炉火燃起来。她舀水、拿杯，将第二只杯子放到对面。热气里传来一句没听全的话，抬头时，座位空着。",
+      "白天从桌面上移过去。她用包茶纸订起薄册，写下椎名立希，又记下第一日。傍晚，有人敲门。"
+    ],
+    "productionNotes": "正式序章过场替换此前逐句序章与两处local选择；完成或跳过后进入顾客敲门。当前使用静图字幕降级，待接入正式完整视频。",
+    "endTextSnippet": "白天的光从桌子一端慢慢移到另一端",
+    "fallbackBackgroundIds": [
+      "bg-zhongnan-old-road",
+      "bg-teahouse-entrance-night",
+      "bg-teahouse-current",
+      "bg-teahouse-dawn-shared"
+    ]
+  },
+  {
+    "id": "film-day2-transition",
+    "title": "第二日 · 旧路来信",
+    "sequenceId": "day2.opening",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "后室的灯熄下。昨夜留下的字迹还在，山路上的雨声延续到第二日傍晚。"
+    ],
+    "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。"
+  },
+  {
+    "id": "film-day3-transition",
+    "title": "第三日 · 白灯之后",
+    "sequenceId": "day3.opening",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "又一夜过去。手账合起时，窗外的雾仍没有散。第三日傍晚，远处飘来很淡的消毒气味。"
+    ],
+    "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。"
+  },
+  {
+    "id": "film-day4-transition",
+    "title": "第四日 · 门开以后",
+    "sequenceId": "day4.opening",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "手账停在尚未写完的地方。第四日傍晚，茶馆的炉火再次亮起，门外传来脚步声。"
+    ],
+    "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。"
+  },
+  {
+    "id": "film-epilogue-transition",
+    "title": "尾声 · 同一夜",
+    "sequenceId": "epilogue.common",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "四日的相遇留在茶馆里。同一夜的曲江地下，另一盏灯仍未熄灭。"
+    ],
+    "productionNotes": "四日流程结束后、共通尾声开始前的独立动画槽；先看尾声，再由执念确定立希去留。当前静图字幕降级，不替代既有film-04。"
+  },
+  {
+    "id": "film-epilogue-rescued",
+    "title": "尾声 · 灯还在",
+    "sequenceId": "epilogue.rescued",
+    "outcome": "rescued",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "同一夜，维护出口外的接应灯还亮着。有人沿着确认过的路，向高松灯所在的地方赶去。"
+    ],
+    "productionNotes": "由回忆度与共情度确定的获救尾声独立动画槽；播后保留全部分支对白，不提前替代执念结局。"
+  },
+  {
+    "id": "film-epilogue-missing",
+    "title": "尾声 · 下一杯茶",
+    "sequenceId": "epilogue.missing",
+    "outcome": "missing",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "同一夜，雨落进曲江的暗处。茶馆里，水已经烧开，约好的下一杯茶还没有人来喝。"
+    ],
+    "productionNotes": "由回忆度与共情度确定的失联尾声独立动画槽；播后保留全部分支对白，不提前替代执念结局。"
+  },
+  {
+    "id": "film-epilogue-fire",
+    "title": "尾声 · 曲江的火",
+    "sequenceId": "epilogue.fire",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "雨落在曲江的隔离带上。游客已经撤到外面，地下随后传来火警。"
+    ],
+    "productionNotes": "新版共通尾声入口。首句在曲江雨中外围接应处，使用对应环境背景降级，不提前展示冷却层起火，不使用大明宫裂隙背景；正式视频待制作。"
+  },
+  {
+    "id": "film-epilogue-partner",
+    "title": "尾声 · 一同回去",
+    "sequenceId": "epilogue.partner",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "后室里，旧战甲露出灰白的肩扣。立希接上接口，右肩的旧伤疼了起来。"
+    ],
+    "productionNotes": "双项达到条件的伙伴分支入口。首句仍在茶馆后室，入口仅用后室背景降级。伙伴返回茶馆时已清醒，不能使用横抱昏迷旧图；符合清醒状态的返回新CG与完整分支视频待制作。",
+    "outcome": "partner"
+  },
+  {
+    "id": "film-epilogue-sheltered",
+    "title": "尾声 · 先带你出去",
+    "sequenceId": "epilogue.sheltered",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "后室里，旧甲的接口没有亮。立希把扣带放回干布，带上水和布。"
+    ],
+    "productionNotes": "仅共情达到条件的获救分支入口。首句在茶馆后室，使用后室背景降级；旧甲没有接通，营救采用背负，不使用战甲横抱旧CG。背负营救新CG与完整分支视频待制作，不补入旧事争吵。",
+    "outcome": "sheltered"
+  },
+  {
+    "id": "film-epilogue-fox",
+    "title": "尾声 · 出口的微光",
+    "sequenceId": "epilogue.fox",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "后室里，旧甲重新接通。素世用布带绕牢不能闭合的肩扣。"
+    ],
+    "productionNotes": "仅回忆达到条件的狐狸分支入口。首句仍在茶馆后室，使用后室背景降级；正式狐狸CG和视频待制作，不能确认高松灯死亡。",
+    "outcome": "fox"
+  },
+  {
+    "id": "film-epilogue-ashes",
+    "title": "尾声 · 火尽之处",
+    "sequenceId": "epilogue.ashes",
+    "boundaryMode": "transition",
+    "fallbackCaptions": [
+      "后室里，立希翻出半截扣带，却记不起接法。联络器也没有新的位置。"
+    ],
+    "productionNotes": "两项均未达到条件的焚毁分支入口。首句仍在茶馆后室，使用后室背景降级；火灾和死亡由后续正文推进，不能在准备出门时提前显示着火或遗体。正式新CG与视频待制作。",
+    "outcome": "ashes"
+  }
+]

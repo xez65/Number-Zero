@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "storyVersion": 2,
+  "saveSchemaVersion": 2,
+  "prologue": [],
+  "customer": {
+    "id": "eri",
+    "name": "绘里",
+    "role": "神行客驿年轻行者",
+    "portrait": "assets/character/eri.png",
+    "portraitAlt": "绘里背负路线箱与义足的全身立绘",
+    "initial": {
+      "trust": 24,
+      "stress": 76,
+      "nostalgia": 46
+    },
+    "moods": [
+      "她抱紧防水路线箱，过热的助跑义足在门槛边发出轻响。",
+      "她把两封无法被官方系统确认的信并排放在灯下。",
+      "她重新扣好箱带，准备继续去送还没有抵达的人。"
+    ]
+  },
+  "title": "第二夜 · 西市未送达的信",
+  "subtitle": "史书记录都城何时陷落，未必记录无名者去了哪里。",
+  "location": "西市—城南物流线—终南山—子午道旧支线",
+  "clock": "OPEN 20:10",
+  "description": "绘里从西市神行客驿赶来，带着一份关于 756 年长安陷落的离线展签，以及写给千早爱音的现代私信。",
+  "art": {
+    "background": "assets/background/day2-west-market-memory.png",
+    "backgroundAlt": "雨夜西市与城南物流线记忆场景",
+    "evidence": "assets/evidence/day2-evidence.png",
+    "evidenceAlt": "未送达信件、路线箱与封缄物证组",
+    "journal": "assets/journal/day2.png",
+    "journalAlt": "第二夜西市未送达信件手账页",
+    "transition": "assets/transition/day2.png",
+    "transitionAlt": "第二夜西市信件章节画面"
+  },
+  "historicalAnchor": {
+    "title": "756 年长安陷落与西市私人记录",
+    "facts": [
+      "西市是唐长安受管理的重要商贸中心。",
+      "756 年潼关失守后，唐玄宗离开长安，叛军随后占领都城。",
+      "子午道是穿越秦岭的真实道路。"
+    ],
+    "boundary": "本作无名商户家书、神行客驿和具体撤离段均为虚构；玄宗入蜀不是走子午道，子午道也不直接从西市起步。"
+  },
+  "introLines": [
+    {
+      "speaker": "旁白",
+      "text": "长崎素世已经坐在窗边。她带来的新杯托略微倾斜，却没有仿照任何古物。"
+    },
+    {
+      "speaker": "旁白",
+      "text": "绘里推门进来，液态金属蓑衣还在滴水。助跑义足过热，防水路线箱却抱得很稳。"
+    },
+    {
+      "speaker": "绘里",
+      "text": "我从西市出发，先走现代城南物流线，再转终南山北麓，最后才接上这条子午道维护支线。别误会，玄宗当年入蜀不是这么走的。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "你送什么？"
+    },
+    {
+      "speaker": "绘里",
+      "text": "两封都无法被系统确认的信。一封来自历史展陈，一封写给千早爱音。"
+    }
+  ],
+  "clue": "官方摘要没有普通人的名字；先核对路线箱与两封无法签收的信。",
+  "observation": {
+    "clue": "官方摘要写着“秩序短暂中断”，却没有一个普通人的名字。",
+    "text": "绘里的现代信封缝着母亲制作的护身结。路线图把西市、城南物流线、终南山与子午道支线明确分成四段，没有伪造一条直通古路。",
+    "interpretation": "城市陷落时，公共记录能标记政权更替，却可能舍弃没有权限的私人去向。",
+    "facts": [
+      "fact_private_records_erased",
+      "fact_ziwu_route_future_branch"
+    ],
+    "stressDelta": -4,
+    "nostalgiaDelta": 6
+  },
+  "conversation": {
+    "prompt": "收件人生死未知，这封信还算能送达吗？",
+    "previewLines": [
+      {
+        "speaker": "绘里",
+        "text": "这封信逾期太久了，可收件人没签退，我不能擅自丢。"
+      },
+      {
+        "speaker": "椎名立希",
+        "text": "我不能替千早爱音签收。"
+      },
+      {
+        "speaker": "绘里",
+        "text": "那就保管，或者先放在灯下。只要别替我把希望写成确定答案。"
+      }
+    ],
+    "choices": [
+      {
+        "id": "keep_without_signing",
+        "label": "我可以保管，但不替她签收",
+        "response": "绘里：好。保管和签收不是一回事，这条边界我认。",
+        "understandingGain": 2,
+        "facts": [
+          "fact_letter_entrusted"
+        ],
+        "flags": {
+          "letter_status": "kept"
+        }
+      },
+      {
+        "id": "wait_under_lamp",
+        "label": "先把信留在灯下，决定权仍属于你",
+        "response": "绘里：那它先等一夜。我明天仍然可以决定把它带走或留下。",
+        "understandingGain": 2,
+        "facts": [
+          "fact_letter_waiting"
+        ],
+        "flags": {
+          "letter_status": "waiting"
+        }
+      }
+    ]
+  },
+  "teaProfile": {
+    "preferredRecipe": "honey_black",
+    "ideal": {
+      "base": "black",
+      "addon": "honey",
+      "temperature": [
+        72,
+        84
+      ],
+      "steep": [
+        45,
+        70
+      ]
+    },
+    "targetAttributes": {
+      "warm": 70,
+      "comfort": 45,
+      "sweet": 25,
+      "bitter": 0
+    },
+    "grading": {
+      "cRules": [
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "focus",
+              "value": 60
+            }
+          ],
+          "maxAttributes": []
+        },
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "bitter",
+              "value": 25
+            }
+          ],
+          "maxAttributes": []
+        }
+      ],
+      "bRules": [
+        {
+          "bases": [],
+          "addons": [],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [
+            {
+              "id": "warm",
+              "value": 30
+            }
+          ],
+          "maxAttributes": [
+            {
+              "id": "focus",
+              "value": 59
+            },
+            {
+              "id": "bitter",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "bases": [
+            "white",
+            "longjing",
+            "oolong"
+          ],
+          "addons": [
+            "honey"
+          ],
+          "minTemperature": -1,
+          "minSteep": -1,
+          "minAttributes": [],
+          "maxAttributes": [
+            {
+              "id": "focus",
+              "value": 59
+            },
+            {
+              "id": "bitter",
+              "value": 24
+            }
+          ]
+        }
+      ]
+    },
+    "hint": "她跑了一夜，需要先回到室内；甜味可以被承认，但不要把希望泡成保证。",
+    "gradeFeedback": {
+      "A": {
+        "title": "奔逃者暂时回到室内",
+        "text": "{{base}}与{{addon}}让绘里的肩膀终于放松。她讲起母亲遭强制清除后，千早爱音只稳定了神经损伤，并没有凭空恢复已删除的记忆。椎名立希记起未来丹凤门权限区、西市接头与子午道支线，也听见自己说：“我护你，不再是因为命令。”",
+        "quote": "“这封信可以等待，我不能一直站在原地。”",
+        "memoryGain": 22,
+        "understandingGain": 2,
+        "facts": [
+          "fact_eri_helped_escape",
+          "fact_rikki_vow"
+        ]
+      },
+      "B": {
+        "title": "信留在灯下",
+        "text": "这杯{{base}}足够温暖，让绘里说完救援经过。路线记忆只恢复到西市，椎名立希听见一句承诺，却看不清承诺的对象。",
+        "quote": "“希望可以存在，但不能伪装成已经送达。”",
+        "memoryGain": 15,
+        "understandingGain": 1,
+        "facts": [
+          "fact_eri_helped_escape"
+        ]
+      },
+      "C": {
+        "title": "路线仍然中断",
+        "text": "茶味过于清醒，绘里只喝了一口，却没有撤回托付。暮鼓、义足与封锁中的坊门唤醒椎名立希的护卫本能。",
+        "quote": "“茶没送对，不代表信就该被退回。”",
+        "memoryGain": 9,
+        "understandingGain": 0,
+        "facts": [
+          "fact_eri_helped_escape"
+        ]
+      }
+    }
+  },
+  "departureLines": [
+    {
+      "speaker": "绘里",
+      "text": "我还要去护送两位同意转移的守序妖族。她们是委托人，不是货物。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "继续走吧。信会按照你选的方式留在这里。"
+    }
+  ],
+  "backroom": {
+    "journalPrompt": "史书记录一座城何时失守。谁记录没有坊籍的人去了哪里？",
+    "recapTitle": "西市未送达的信",
+    "recap": "756 年长安陷落的公共摘要没有普通人的姓名；绘里把现代私信带到旧灯下，并印证自己曾帮助二人逃亡。",
+    "clue": "两封未送达的信、未来子午道支线，以及不再属于命令的护卫承诺。",
+    "unlockedRecipe": "honey_black",
+    "recipeNote": "未来茶饮，并非唐代茶法复原。"
+  },
+  "supportingBeatLines": [
+    {
+      "when": {
+        "flag": "day1_preservation",
+        "equals": "variants"
+      },
+      "speaker": "长崎素世",
+      "text": "我把杯托歪斜的地方也留下了。昨天你说，差异不必被修成同一个样子。"
+    },
+    {
+      "when": {
+        "flag": "day1_preservation",
+        "equals": "consent"
+      },
+      "speaker": "长崎素世",
+      "text": "我还没有决定它好不好，但我决定先把它带来。昨天你把这个选择留给了我。"
+    },
+    {
+      "speaker": "椎名立希",
+      "text": "是否放上柜台，也由你决定。"
+    }
+  ],
+  "departureVariants": [
+    {
+      "when": {
+        "flag": "letter_status",
+        "equals": "kept"
+      },
+      "lines": [
+        {
+          "speaker": "绘里",
+          "text": "信交给你保管，但没有任何人替千早爱音签收。"
+        },
+        {
+          "speaker": "椎名立希",
+          "text": "我只保管它，不把等待写成已经抵达。"
+        }
+      ]
+    },
+    {
+      "when": {
+        "flag": "letter_status",
+        "equals": "waiting"
+      },
+      "lines": [
+        {
+          "speaker": "绘里",
+          "text": "那就让它在灯下等一夜。明天我仍可以改变决定。"
+        },
+        {
+          "speaker": "椎名立希",
+          "text": "位置会留着，决定仍属于你。"
+        }
+      ]
+    }
+  ],
+  "gate": {
+    "title": "第二日：西市未送达的信",
+    "description": "暮鼓之后，一位路线纹身大半熄灭的行者沿未来城南物流线转入终南山，再走上子午道维护支线。",
+    "next": "核对路线箱中的两封信，并决定如何保管无法签收的心意"
+  }
+}

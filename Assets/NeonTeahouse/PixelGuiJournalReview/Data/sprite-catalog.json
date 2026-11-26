@@ -1,0 +1,184 @@
+{
+  "assets": [
+    {
+      "id": "scene-tearoom",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source": "Design/PixelGui/html/tearoom.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/scene-tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "id": "panel-general",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "Design/PixelGui/png/panels/panel-general.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "id": "icon-journal",
+      "slice": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source": "Design/PixelGui/png/icons/icon-journal.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/icon-journal.png",
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15"
+    },
+    {
+      "id": "panel-name",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "source": "Design/PixelGui/png/panels/panel-name.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "id": "panel-journal",
+      "slice": [
+        16,
+        12,
+        12,
+        12
+      ],
+      "source": "Design/PixelGui/png/panels/panel-journal.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "id": "button-secondary-normal",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-secondary-normal.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "id": "button-primary-normal",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-primary-normal.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "id": "button-secondary-hover",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-secondary-hover.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "id": "button-secondary-pressed",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-secondary-pressed.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "id": "button-secondary-selected",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-secondary-selected.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "id": "button-secondary-disabled",
+      "slice": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-secondary-disabled.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "id": "button-primary-hover",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-primary-hover.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "id": "button-primary-pressed",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-primary-pressed.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "id": "button-primary-selected",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-primary-selected.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "id": "button-primary-disabled",
+      "slice": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "source": "Design/PixelGui/png/buttons/button-primary-disabled.png",
+      "unityPath": "Assets/NeonTeahouse/PixelGuiJournalReview/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    }
+  ]
+}

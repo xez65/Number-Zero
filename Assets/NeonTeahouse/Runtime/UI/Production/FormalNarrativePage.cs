@@ -1,0 +1,154 @@
+using System;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace NeonTeahouse.UI.Production
+{
+    /// <summary>Permanent display adoption of the original non-service widgets. No restoration cache or narrative state.</summary>
+    public sealed class FormalNarrativePage : MonoBehaviour
+    {
+        public const string ResourcePath="UI/Production/FormalNarrativePage";
+        public GameUITheme theme;
+        public FormalUtilitySlot[] slots=Array.Empty<FormalUtilitySlot>();
+        public GameObject normalGroup,promptGroup,choiceGroup,confirmGroup;
+        public FormalScrollableText normalReading,promptReading;
+        public ScrollRect choiceScroll;
+        public RectTransform toolbarBounds,saveStatusBounds;
+        public int toolbarGap=6;
+        private Text body,speaker;
+        private Image nameplate;
+        private Button advance;
+        private GameObject originalDialogue,originalChoices;
+        private Button[] choices;
+        private Text[] choiceLabels;
+        private bool bound,choicesVisible;
+        private string choiceSignature;
+        public ScrollRect ActiveReadingScroll=>choicesVisible?promptReading.scroll:normalReading.scroll;
+        public Text OriginalBody=>body;
+        public GameObject OriginalDialogue=>originalDialogue;
+
+        public FormalUtilitySlot Find(string id)=>Array.Find(slots,x=>x!=null&&x.id==id);
+        public bool Validate(out string error)
+        {
+            if(theme?.font==null||normalGroup==null||promptGroup==null||choiceGroup==null||confirmGroup==null||
+                normalReading?.scroll?.content==null||promptReading?.scroll?.content==null||choiceScroll?.viewport==null||toolbarBounds==null||saveStatusBounds==null)
+            {error="正式非营业对白页缺少主题、阅读区或布局引用。";return false;}
+            var names=new System.Collections.Generic.HashSet<string>(StringComparer.Ordinal);
+            foreach(var slot in slots)if(slot?.rect==null||!names.Add(slot.id)){error="非营业对白布局槽缺失或重名。";return false;}
+            foreach(var id in new[]{"portrait","header","title","subtitle","meta","dialogueOwner","nameplate","speaker","advance","choiceAdvance","reading"})
+                if(!names.Contains(id)){error="缺少非营业对白布局槽："+id;return false;}
+            error=null;return true;
+        }
+
+        public void AdoptOriginal(RectTransform viewport,GameObject header,Text title,Text subtitle,Text meta,
+            GameObject dialogue,Text originalBody,Text originalSpeaker,Image originalNameplate,Text progress,Button originalAdvance,
+            GameObject choicePanel,Button[] originalButtons,Text[] originalLabels)
+        {
+            if(bound)return;
+            if(!Validate(out var error))throw new InvalidOperationException(error);
+            body=originalBody;speaker=originalSpeaker;nameplate=originalNameplate;advance=originalAdvance;
+            originalDialogue=dialogue;originalChoices=choicePanel;choices=originalButtons;choiceLabels=originalLabels;
+            Adopt("portrait",viewport);Adopt("header",header.transform);TransferTemplateChildren(Find("header").rect,header.transform);
+            Adopt("title",title);StyleText(title,16);Adopt("subtitle",subtitle);StyleText(subtitle,12);Adopt("meta",meta);StyleText(meta,12);
+            Plain(header,true);
+            Adopt("dialogueOwner",dialogue.transform);TransferTemplateChildren(Find("dialogueOwner").rect,dialogue.transform);Plain(dialogue,false);
+            var backdrop=dialogue.transform.Find("NarrativeBackdrop");if(backdrop!=null)backdrop.gameObject.SetActive(false);
+            Adopt("nameplate",nameplate);TransferTemplateChildren(Find("nameplate").rect,nameplate.transform);Plain(nameplate.gameObject,true);
+            Adopt("speaker",speaker);StyleText(speaker,12);speaker.color=theme.gold;
+            if(progress!=null)progress.gameObject.SetActive(false);
+            StyleText(body,12);normalReading.text=promptReading.text=body;
+            var placeholder=choiceScroll.content;if(placeholder!=null)placeholder.gameObject.SetActive(false);
+            originalChoices.transform.SetParent(choiceScroll.viewport,false);
+            var content=(RectTransform)originalChoices.transform;
+            content.anchorMin=new Vector2(0,1);content.anchorMax=Vector2.one;content.pivot=new Vector2(0,1);
+            content.anchoredPosition=Vector2.zero;content.sizeDelta=Vector2.zero;content.localScale=Vector3.one;
+            choiceScroll.content=content;Plain(originalChoices,false);
+            var layout=originalChoices.GetComponent<VerticalLayoutGroup>();
+            if(layout==null)layout=originalChoices.AddComponent<VerticalLayoutGroup>();
+            layout.padding=new RectOffset(0,0,0,0);layout.spacing=6;layout.childControlWidth=layout.childControlHeight=true;
+            layout.childForceExpandWidth=true;layout.childForceExpandHeight=false;
+            var fitter=originalChoices.GetComponent<ContentSizeFitter>();
+            if(fitter==null)fitter=originalChoices.AddComponent<ContentSizeFitter>();
+            fitter.horizontalFit=ContentSizeFitter.FitMode.Unconstrained;fitter.verticalFit=ContentSizeFitter.FitMode.PreferredSize;
+            foreach(var button in choices)StyleButton(button);
+            StyleButton(advance);
+            foreach(var bar in dialogue.GetComponentsInChildren<DialogueReadingControlsBar>(true))PlaceReadingBar((RectTransform)bar.transform);
+            bound=true;SwitchMode(false); // All objects are the originals captured by the one ServicePageBindings owner.
+        }
+
+        public void Present(bool hasChoices,bool legacyEndingChoice,string key)
+        {
+            if(!bound)return;
+            if(hasChoices!=choicesVisible)SwitchMode(hasChoices);
+            normalGroup.SetActive(!hasChoices);promptGroup.SetActive(hasChoices);choiceGroup.SetActive(hasChoices);
+            confirmGroup.SetActive(hasChoices&&legacyEndingChoice);
+            nameplate.gameObject.SetActive(!hasChoices&&!string.IsNullOrEmpty(speaker.text));
+            (hasChoices?promptReading:normalReading).Refresh(key);
+            if(!hasChoices)return;
+            var signature=key+"|"+string.Join("|",choiceLabels.Select(x=>x.text));
+            if(signature==choiceSignature)return;
+            choiceSignature=signature;
+            var width=Mathf.Max(1,Mathf.FloorToInt(choiceScroll.viewport.rect.width)-12);
+            for(var i=0;i<choices.Length;i++)
+            {
+                var label=choiceLabels[i];
+                var height=Mathf.Ceil(label.cachedTextGeneratorForLayout.GetPreferredHeight(label.text??"",label.GetGenerationSettings(new Vector2(width,0)))/label.pixelsPerUnit);
+                var element=choices[i].GetComponent<LayoutElement>();
+                if(element==null)element=choices[i].gameObject.AddComponent<LayoutElement>();
+                element.minHeight=element.preferredHeight=Mathf.Max(28,height+8);
+            }
+            LayoutRebuilder.ForceRebuildLayoutImmediate(choiceScroll.content);choiceScroll.StopMovement();choiceScroll.verticalNormalizedPosition=1;
+        }
+
+        private void SwitchMode(bool hasChoices)
+        {
+            choicesVisible=hasChoices;
+            var scroll=hasChoices?promptReading.scroll:normalReading.scroll;
+            body.transform.SetParent(scroll.content,false);FormalUtilityPage.Fill(body.rectTransform);
+            advance.transform.SetParent(Find(hasChoices?"choiceAdvance":"advance").rect,false);FormalUtilityPage.Fill((RectTransform)advance.transform);
+        }
+        public void PlaceReadingBar(RectTransform rect)
+        {
+            rect.SetParent(Find("reading").rect,false);rect.anchorMin=rect.anchorMax=rect.pivot=new Vector2(0,0);
+            rect.anchoredPosition=Vector2.zero;rect.localScale=Vector3.one;rect.localRotation=Quaternion.identity;
+        }
+        private void Adopt(string id,Component original)
+        {original.transform.SetParent(Find(id).rect,false);FormalUtilityPage.Fill((RectTransform)original.transform);}
+        private static void TransferTemplateChildren(RectTransform template,Transform original)
+        {for(var i=template.childCount-1;i>=0;i--){var child=template.GetChild(i);if(child!=original)child.SetParent(original,false);}}
+        private void StyleText(Text text,int size)
+        {
+            text.font=theme.font;text.fontSize=size;text.color=theme.body;text.fontStyle=FontStyle.Normal;text.lineSpacing=theme.lineSpacing;
+            text.resizeTextForBestFit=false;text.supportRichText=false;text.raycastTarget=false;text.enabled=true;
+            text.horizontalOverflow=HorizontalWrapMode.Wrap;text.verticalOverflow=VerticalWrapMode.Overflow;text.alignment=TextAnchor.UpperLeft;
+        }
+        private void StyleButton(Button button)
+        {
+            foreach(var motion in button.GetComponents<GuiButtonMotion>())motion.enabled=false;
+            foreach(var focus in button.GetComponents<Day1FocusRing>())focus.enabled=false;
+            foreach(var outline in button.GetComponentsInChildren<Outline>(true))outline.enabled=false;
+            var old=button.transform.Find("GuiMotionBorder");if(old!=null)old.gameObject.SetActive(false);
+            button.transition=Selectable.Transition.ColorTint;button.spriteState=default;
+            var image=button.GetComponent<Image>();image.sprite=null;image.overrideSprite=null;image.color=Color.white;
+            var colors=button.colors;colors.normalColor=colors.disabledColor=theme.ink;
+            colors.highlightedColor=colors.selectedColor=colors.pressedColor=theme.button;colors.colorMultiplier=1;colors.fadeDuration=.1f;button.colors=colors;
+            foreach(var icon in button.GetComponentsInChildren<Image>(true))if(icon!=image){icon.enabled=false;icon.raycastTarget=false;}
+            var text=button.GetComponentInChildren<Text>(true);StyleText(text,12);
+            FormalUtilityPage.Fill(text.rectTransform);text.rectTransform.offsetMin=new Vector2(6,4);text.rectTransform.offsetMax=new Vector2(-6,-4);
+            text.alignment=button==advance?TextAnchor.MiddleCenter:TextAnchor.MiddleLeft;
+            Border(button.transform);
+        }
+        private void Plain(GameObject root,bool opaque)
+        {
+            var image=root.GetComponent<Image>();if(image!=null){image.enabled=true;image.sprite=null;image.overrideSprite=null;image.color=opaque?theme.ink:Color.clear;image.raycastTarget=false;}
+            if(opaque)Border(root.transform);
+        }
+        private void Border(Transform root)
+        {
+            var border=root.GetComponentInChildren<FormalPixelBorder>(true);
+            if(border==null){var node=new GameObject("FormalNarrativeBorder",typeof(RectTransform),typeof(CanvasRenderer),typeof(FormalPixelBorder));node.transform.SetParent(root,false);FormalUtilityPage.Fill((RectTransform)node.transform);border=node.GetComponent<FormalPixelBorder>();}
+            border.theme=theme;border.color=theme.border;border.raycastTarget=false;
+        }
+    }
+}

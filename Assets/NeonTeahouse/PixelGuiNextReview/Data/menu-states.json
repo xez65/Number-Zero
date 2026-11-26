@@ -1,0 +1,45 @@
+{
+  "pageId": "menu",
+  "previewOnly": true,
+  "defaultSample": "has-save",
+  "samples": [
+    {
+      "id": "has-save",
+      "label": "有演示存档",
+      "hasSave": true,
+      "confirmation": false
+    },
+    {
+      "id": "no-save",
+      "label": "无演示存档",
+      "hasSave": false,
+      "confirmation": false
+    },
+    {
+      "id": "confirm",
+      "label": "开始确认",
+      "hasSave": true,
+      "confirmation": true
+    }
+  ],
+  "sources": [
+    {
+      "file": "Assets/NeonTeahouse/Runtime/UI/Day1View.cs",
+      "scope": "menu labels and no-save disabled state"
+    },
+    {
+      "file": "Assets/NeonTeahouse/Runtime/Day1Bootstrap.cs",
+      "scope": "new game and continue behavior, read only"
+    },
+    {
+      "file": "Design/PixelGui/DELIVERY.txt",
+      "scope": "approved art and game title"
+    }
+  ],
+  "limits": [
+    "不读写正式游戏存档",
+    "不调用正式游戏命令",
+    "九个旧页面仅作为本页导航支持",
+    "当前页HTML明确审核通过前不生成Unity模板"
+  ]
+}

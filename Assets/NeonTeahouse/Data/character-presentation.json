@@ -1,0 +1,5242 @@
+{
+  "schemaVersion": 1,
+  "sourceRevision": "rana-four-days-20261019-v1",
+  "nodes": [
+    {
+      "nodeId": "day1.opening.3bfd5318e4ce.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.82c8c83926cd.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
+    },
+    {
+      "nodeId": "day1.opening.71a084f1bdaf.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.2ff445c202ec.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.89ebc8a6417a.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
+    },
+    {
+      "nodeId": "day1.opening.92f20d4ffa01.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.d49489601f72.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.27eb0b58a99c.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.3a57821952ca.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.dec17b696bf7.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.06dcb32ccdc3.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.ebee0f3ccec4.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.c121a93d68df.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
+    },
+    {
+      "nodeId": "day1.opening.7811cfd18b84.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.20588af57eaa.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.choice-1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.094ae99bfde5.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.a6f339f04ada.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.2c0f8e3ea2e5.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.44804770531e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.2f21587ac50f.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hand_tremble"
+      }
+    },
+    {
+      "nodeId": "day1.opening.451d4a6ab442.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.e7b39d08ab82.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.1c9e0831e055.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.ed17d5f03d0d.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.1373456e83da.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.95ea6b8cdced.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.23614d59be22.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.69dd713d44d8.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.939b9d925704.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.71529a2bd8da.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.335dc0203343.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.9d6f98dfeba4.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "prologue.cup",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.37e7f210de8e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day1.opening.0d73ded8ee57.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "cup_hold"
+      }
+    },
+    {
+      "nodeId": "day1.opening.4bd050a6e6b8.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "bitter_taste"
+      }
+    },
+    {
+      "nodeId": "day1.opening.61273a7d19f2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.b50d6e51a475.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.efa70c040955.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.72ffd79da804.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.e66e7114c27a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.0b377d239d83.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.32841ff788d5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.58e15774255d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.582e429769af.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.b1b88d391afb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.a29044fda9d1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.604e8f956eb0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.c224a2858edb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.7e6d9d4cf557.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.9dca744d1cfd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.960c44a4e75e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.69f730a4037d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.f3b28ed8eddf.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.252b802a3abf.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.f7d3a15a64a8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.98670e62639a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.ba3c52f93e57.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.7256d60c9f27.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.4b7c605b3181.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.35fe912d18c4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.9906e7195a7c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.f861ce617b97.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.b96c219bf204.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.c40bbe1260a2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.7f67ed3966db.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.9a8637ea61b9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.ae5d9ca8e0ac.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.opening.5bf5455121ba.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.c8e5642e98c0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.e23da32a3f4c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.47c9859f6d29.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.4cef9f7d42b5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.0bd9fe9af7e9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.55a946142386.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.10f37bcb4533.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "hand_tremble"
+      }
+    },
+    {
+      "nodeId": "day1.observation.f116a615f3d8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.0783d1e0342a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.d2564eb7cb76.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.5d356d539d03.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.65b02ca95019.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.cd30e9bfc8e5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.8689a3581b2f.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "wry_smile"
+      }
+    },
+    {
+      "nodeId": "day1.observation.e016de8f1d34.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.observation.f63802f024a0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.choice-3",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.67e6ca9cf774.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.e72e3e5f5729.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.a5f04ab0fd0c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.b3b315371340.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.4099e8569193.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.58495083c236.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.a9aeabe28450.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.7a3a031dd2ed.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.25139fe6c887.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.646ccb777791.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.707b6feafcf0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.3a99080130d5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.911e984266be.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "freeze"
+      }
+    },
+    {
+      "nodeId": "day1.conversation.e1b60a316c80.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.48cfada9d653.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.09f439cfa0d2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.3401c345ebb3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.7abb4f7e25e8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.ae33255c8a46.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.12ab103b1749.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.2cc63a654798.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.5b601447d798.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.40bee33f23b4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.b149ad74c2c6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.196ec77143a1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.255aa2ccf77d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.75f7146b25b4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.d48b60dffab7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.5457cbf611c9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.abef2c4abfac.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.conversation.5d6a2057f392.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.76d5eea721a4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.1f2c84b57dcb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.aa699e9a079b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.3a3bf3c80855.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.30002e762948.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.b3d958c97b01.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.5b125671d896.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.985de01dd983.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.5811d06f61f8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.pre-brew.a99b12db1649.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.e54aca1bcd19.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "cup_hold"
+      }
+    },
+    {
+      "nodeId": "day1.post-tea.4064d9bc536a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.4d46ce998178.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.c4a3a3927592.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.c7dcf2a68a14.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.77ec23f5bcc7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.344206456d2e.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "inhale_aroma"
+      }
+    },
+    {
+      "nodeId": "day1.post-tea.91503c483ddf.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.e4434a74c7e7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.0d3fa8decec5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.335dc0203343.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.6e3b7c8d859d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.28d5556715bf.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "cup_tremble"
+      }
+    },
+    {
+      "nodeId": "day1.post-tea.ea5f4b0c2962.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.46231544f626.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.d9840ace1510.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.32df4c4c77f3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.30b547294655.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.3ccd62ed8058.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.4a404aa5ca64.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.c75a4d95e9b6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.27c9025b493a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.a4b3fe10c82b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.b02d2ec03392.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.6c702c4b5527.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.6d14e28fef1e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.28ec4f22ade4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.3a923934ae73.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.1d9f557a797a.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "anon",
+        "tag": "cup_hold"
+      }
+    },
+    {
+      "nodeId": "day1.post-tea.e5ec2ec4c36f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.f084c6f0fa14.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.c06d520b9691.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.aa4ad8b87d28.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.6e45ac3de4ae.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.cb55476f0f0e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.474c337495e0.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "anon",
+        "tag": "bitter_taste"
+      }
+    },
+    {
+      "nodeId": "day1.post-tea.1fdb86ce6ebb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.cc89b2ea6dbd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.7a73594b3064.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.250453cd0aa0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.64750bca1404.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.96a066cc1aea.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.19cb0468b5c3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.1a0acd8bde9d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.1639f0633275.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.b0d68b998dcc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.b66d95d4ed19.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "anon",
+        "tag": "wry_smile"
+      }
+    },
+    {
+      "nodeId": "day1.post-tea.2ee8128effb6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.a871af955d5c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.265d1f8cc5e8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.786478da501e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.7129cfb18e25.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.2cd59a9c53b8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.b9b58a36c18f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.1e03e840b41b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.921382ad3ea8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.92960c558335.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.e5d2e74e14b3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.93c2d8900f43.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.4bfb28e8daa5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.4b57c120e7b2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.89b6eca2f41d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.6879cee705f5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.ddc543183c11.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.224472d521bc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.971b8e37de6c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.b4321b994b16.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.bef0a9d23671.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.8b8a441e3b69.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.1f258e2edbe0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.63e159634517.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.c11216555a31.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.9a5b2ea94bcd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.b66d95d4ed19.2",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "anon",
+        "tag": "wry_smile"
+      }
+    },
+    {
+      "nodeId": "day1.post-tea.0fc066ce8bfa.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.89b6eca2f41d.2",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.90589b4598a8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.c9a6d40e2dcd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.8d1485825dba.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.dd28e0f1630e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.4f811533295a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.8efbf4d23274.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.25f5e5310729.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.2584309d0308.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.008d1abe660d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.05b96d17068d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.d59be1b0f8af.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.06015a68adc6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.c408e37e3a60.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.1ba7725c43b4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.76f0d2f71cec.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.92051fc27e81.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.884aa9c4266e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.cb29e1e73750.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.4ffa1790ab63.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.8905aca9bef5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.ddfc43216226.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.02445f9d9538.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.a73f6549595c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.2c6b4eb2271d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.d7d594ed44a1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.907c4e75ffa5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.5d5eb080e2e6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.757bf40511d4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.2a03c3d7c39a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.dfefeed89437.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.cc8cf8612838.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.119fadebf637.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.post-tea.ba05dadca1e6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.01daf32a9cae.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.926ef4f6c480.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.c08588345b93.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.2407953950d2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.c2f812237114.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.39dd0ae9dcd4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.13f0c1c665a9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.departure.bac19bbcb5b3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.before-journal.d8a636a7a112.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.before-journal.d03da4cd1cc2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.424970f02313.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.8f716a323eca.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.2237fd0a098f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.7850ab9ad8a1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.2c2f36d11211.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.9ae22d5211d7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.87bc1e34c3a5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day1.after-journal.065b0b760cd1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.32b44846d354.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.ffa055300908.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.32e4d811b5e7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.742c6580070f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.be4f1744e938.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.c6b642e45045.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.827c1aa67096.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.ec25c388ca50.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.b26eb46fd43b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.821c2b61104e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.3334be4557dc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.370f64403a03.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.e4a9eade1b06.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.8adf4d429446.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.3695a1c47fcf.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.abf098a0bf9e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.414ed89be681.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.564b50bbb223.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.50932a40babc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.4cfb6089ec5c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.b3115d6abf3b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.6f63b93b0ae0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.ca26ce510660.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.e28412374351.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.2c2d85fea9e0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.fe2d9ff5e972.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.66d3a151e070.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.fd794b74eb79.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.03555aa88e1c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.5e813b240451.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.90aa1710d45f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.7a5a548ebaa3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.4a67251595ff.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.667acde5bce7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.ff18ffa7c554.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.74e6762e6cd6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.8d15b883671a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.cbbe0cef1313.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.df9a2f4c5a15.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.9532eb73ed3c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.6b9740888296.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.547b3c156b87.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.opening.b37f7d0a66e6.1",
+      "takiOutfit": "casual",
+      "nativeTargetId": "eri",
+      "nativeGestureTag": "Contact_box_hold"
+    },
+    {
+      "nodeId": "day2.observation.6f92554e43e2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.observation.371e80cf3875.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.observation.cd5c1dcc78f2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.observation.e79ffb3cd14a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.observation.a7aa732c6003.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.observation.211ebf028c5d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.b68a50b129ae.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.d954b20ede84.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.5c510fba029a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.c3c2602c23a2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.77e664eeef39.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.58bd144f4449.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.7ff7ba0259b9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.828068370957.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.7bccdfc8674e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.d4b5113bf0a2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.56b0ff208044.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.2c63a061952f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.c9edd1013b56.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.2a07e5148a39.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.c778b0ab2a98.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.8e2044bb9228.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.cad171565653.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.6fb99be8bc57.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.13b72dd5eb1e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.0d523ec5c077.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.00efbbd0ef8f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.05a60deca6da.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.30234ff68eb9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.983b7df29394.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.767462c96f29.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "eri",
+        "tag": "embarrassed"
+      }
+    },
+    {
+      "nodeId": "day2.conversation.b2d682d38819.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.74014b28d126.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.conversation.c9db947e9c36.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.6c58f37003a5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.eb3546f172cc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.51464eda8831.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.e518be259e4b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.efae2d5185b8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.7876f371ca45.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.c74dc2aa8572.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.3b98c69c7d5e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.96b2592e9ea6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.pre-brew.3f8b4641bcfa.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.12342979a9c2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.ed1265696142.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.c5cd781f1663.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.9fa421f7c226.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.bd487465d57b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.4d4e852c6a74.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.d988042d9ae0.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "eri",
+        "tag": "cup_hold"
+      }
+    },
+    {
+      "nodeId": "day2.post-tea.a072020ec76f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.f083cdd90825.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.f0f5d26deebd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.173563e564e5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.55cce56d7720.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.68283ccf7a4f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.2b6d415deb28.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.859b58cc201f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.dd7bde4ab8de.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.d94130f71f8d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.0886166dcd91.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.3d17278a6ca9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.0aae2eb26b4e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.ca0636b4ae9f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.ca8055f8b505.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
+    },
+    {
+      "nodeId": "day2.post-tea.db39a95e731e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.0386e023c637.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.db44cc9ef80e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.586aa36ebd35.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.7a3abc764659.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.71bd368fc46e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.5aeb510edddc.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.b408805769be.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.506a60f195a9.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.3e55dfd24676.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.d8eff391966f.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.ac1fd0949bf9.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.1e9d91183d1d.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.576a77bef000.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.c9e33dd2bd1f.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.3f7fe8af31e0.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.cfdb4742ce25.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.ede0c7109289.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.eb728e40be2b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.5eed7e71ed4b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.be0eab6f2f90.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.0b173b00e6d5.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.816eaf348473.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.2d72bd1d6640.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.843993cea05b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.88022b5db1bd.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.5b24fa5930bb.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.dcd29044d60a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.c20c712c9c9a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.19aff51d57cf.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.83a0acc7f426.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.16e47f4ba572.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.0b756fa3eca8.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.c1e9d09ee8a4.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.13a2eea8bdb9.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.60e2618441b3.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.2d7031200300.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.7f9758145c31.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.77b0f0029d04.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.effd1b734b69.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.87ea3b560fd7.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.cdd0c436596b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.1a25e813f29f.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.b8d6019b67b7.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "anon",
+        "tag": "bitter_taste"
+      }
+    },
+    {
+      "nodeId": "day2.post-tea.a908f5e0ac7a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.b3e0e3c27db4.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.a2a2e6f2a183.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.f495ad171bfc.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.86917a68d934.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.cfce17ee5e5a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.12e153b10c21.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.f8020038408d.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.b3f7dee215de.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.7e94f23b71ab.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.60e2618441b3.2",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.b24a8030508d.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.ef66222085bd.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.97728d81958f.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.0d0de93819cc.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.1f7acb1eaddd.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day2.post-tea.3bdb56f4f03e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.45b9c42a7be5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.0ad91b14d0a4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.8c94a4791083.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.4ecc56dad124.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.f356d185d802.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.92f1ee74f450.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.8601941b2c28.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.0a26b38a6f64.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.4f354319a8d8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.40b220d75531.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.8ff2b8533d7a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.e1c8b89f8330.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.133a1761f154.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.cd378d2fbd99.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.b3cd4add020a.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "eri",
+        "tag": "recover_tears"
+      }
+    },
+    {
+      "nodeId": "day2.post-tea.dc7df2e3b7bb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.e70a43b37b4e.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "eri",
+        "tag": "wry_smile"
+      }
+    },
+    {
+      "nodeId": "day2.post-tea.e06135ef8cab.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.e47ea9d2dd46.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.fcc9da5a6a1b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.4f41638c6b36.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.09aa89f7e173.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.209e1e51bb95.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.33a6ece4dc0c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.f4cb770de7f1.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "eri",
+        "tag": "tears_fall"
+      }
+    },
+    {
+      "nodeId": "day2.post-tea.choice-4",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.afe05f99c149.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.854054eb8f08.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.27bd92221e7f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.26574516bf92.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.c20283b244fc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.e01668efe45a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.90471658b5f1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.8dd07309cd07.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.17f4be2f6918.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.3e8bae9fb1c4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.a5ab1abe6ef9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.c715d0f77ee7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.d5ea3bc0f8e3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.05634244f8d2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.post-tea.f68687a6ffed.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.ada8f5df98bf.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.c099380d4055.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.79942a03c507.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.73ab8ffcc224.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.bba35bd2cca3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.8f1e7cea1118.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.1a3fb68502a9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.b12e6862633b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.e2c031f69616.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.a5159489b431.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.540c45f7b5f2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.8d5fa17da7e1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.bd8fc41307a7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.741df50eaef6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.065d16a14890.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.231279991b0e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.b44bcbcf3703.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.ff6101410c7a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.f8d9f44a1412.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "eri",
+        "tag": "look_back"
+      }
+    },
+    {
+      "nodeId": "day2.departure.7a48770cf790.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.07faf35aa6cb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.3dcdb4c618c6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.ee1c272c1853.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.departure.bc025623646c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.before-journal.fd7dd4d4f3e4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.before-journal.604c8830154a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.2ae2001d8b4e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.6d666e1968e1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.a82f8a105d71.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.e1fa81e6abee.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.b1a371ca037f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.086048607ee8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.0433ca65ea3e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.51f560344933.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day2.after-journal.51d1c29bb2c5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.52df1f69c300.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.07faf35aa6cb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.ae81327f69c1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.faade83c87d0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.51dc849b252c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.5bfd2a0f6830.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.959c1068f278.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.722b4700f663.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.7c4635004f61.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.f23ae2f0ed7c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.0a154c38be03.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.bf3af9869bce.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.9247ed098e26.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.d1735e8e4d00.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.44f2354eb268.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.9893190519b4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.3ec8855a0289.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.cda8a43f3317.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.b0c2f9dfda9b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.6cab686dd28a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.a967a22ea45a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.5c20b3bef743.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.bed41b4d3f61.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.2cc8b1c32331.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.d5b4e21faf82.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.171aead35b10.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.3d6521d1c186.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.b4eb3f52ce5e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.17eae154a901.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.11d0bc65b71c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.d0430597d2cc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.09b9e1896527.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.d3a8b1c352f1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.4ec0bf928ea4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.98006093e179.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.03caec182463.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.23f2e962cf3b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.opening.f27182ce4f0e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.observation.07684b6eacb9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.observation.f0f409dbb406.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.choice-5",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.f8ece680485c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.b44f0b42e18d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.329fe1389a34.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.3074d0c26aa3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.622219afd390.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.eed0bcdca880.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.a3ee04c973c2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.47973677e613.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.b241fdb7ad16.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.2dd4e9a470c4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.a002a0e85812.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.7ecd9407788b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.039cea444585.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.129ea19b30d9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.08293a93ff1b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.aa3e05b0a4ba.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.76daf2ae7c8b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.adb0ab26432e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.22d4f488200b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.cbd6c731b2ec.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.9b28f1202ed3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.94293370b652.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.8cec20af022f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.6b888b08858f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.6fdda7f2c9ac.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.f29f855df07e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.dcfb1f06b913.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.333d6f68de7f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.676685534ca6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.232f20dc3ad0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.86adc58a1cdb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.66bc468a61f4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.6b4ab1097b09.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.ff3a2cfff3f9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.747201cc0251.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.3c3456a7e500.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.a374c356e6ab.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.ac9017570b3e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.40fd92dce7cd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.9e1faaad5283.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.47aeafb38760.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.00b2b486b6bd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.d0e4640c3ce4.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "anon",
+        "tag": "sad"
+      }
+    },
+    {
+      "nodeId": "day3.conversation.9b86aaac0132.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.e679f4eb5995.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.0810ad0dc745.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.12eded88dc2d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.e7c3e927d203.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.615f504e1b67.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.ab4d58b4d897.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.8cf8a9431423.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.671b94af0ab3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.844b8dd4588a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.d58e1b7ebb0a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.0745a62a94fd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.20d4372d866c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.2f2452c32feb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.7cd53af7230f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.8b3922ac334c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.171cf0604bec.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.cd8aad20be36.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.0e33e96f6625.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.d6586bb99d8d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.626a75fcf98b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.dd944ccc66c8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.acef1fc639a0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.ca1f7c8cd3fe.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.e5ba5edfef45.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.a5ab1abe6ef9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.82d0b43f2475.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.2d49e0e01684.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.19cd2a7c25f1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.aaa3180455c3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.11a283a65620.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.8d1f6badd191.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.a3691576c249.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.58814af0b95e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.254b791006a2.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "anon",
+        "tag": "tired_smile"
+      }
+    },
+    {
+      "nodeId": "day3.conversation.31775075fab3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.7d979e46b740.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.00f0feef3d61.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.ff18836269a0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.1b2c186bffb6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.8253f42e7c6c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.32e8ed0e365d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.conversation.c99701371516.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.e1334fd4ef83.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.458e5e57a434.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.ea4bf438f9d1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.9844b3b31014.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.79189dd50f38.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.61ae5b328646.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.b39f3499de13.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.3f725f991514.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.802eb4d8d0ca.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.c43a3fe9eab5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.pre-brew.f78552f81596.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.c016f083a0a1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.84b5badd593c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.4d5853571bbf.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.8796759b1301.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.30324accc531.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hand_tremble"
+      }
+    },
+    {
+      "nodeId": "day3.post-tea.ad0b5ff9c338.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.6011c5825b93.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.5aaf202afd31.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.37539cc32a38.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.98038a95abbd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.a1697ceed1b5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.299bc3ebf8cc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.02d5d2bd9651.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.f6f330509615.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.f2fd35a07886.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.e1af5326b561.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.da91c755cd0c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.7bf36215a9f2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.2c5a9f25fef4.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "focus_lost"
+      }
+    },
+    {
+      "nodeId": "day3.post-tea.ce5716f1b359.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.ad41f1000c28.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.b1477999e4ef.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.29a5622d52de.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.e146ae4bf614.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.f0b1b0b0d3cc.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.58498c5cd277.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.741fdfa1abad.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.031c1a063fb6.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day3.post-tea.da3fe1329056.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "focus_return"
+      }
+    },
+    {
+      "nodeId": "day3.post-tea.798ed3a5538e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.6230877930ed.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.47d18423e24d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.96aeca4644af.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.34304ee7309a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.bab0515e6064.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.1de4145eb28d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.856ed6df152d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.b54397735d46.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.3e4aedb1f006.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.9a2cbeb0639b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.5c7039362d5f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.4dc55166d1aa.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.fb459f92da33.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.fda511a2d6ad.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.aa69505686d3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.950bdf41d61c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.0d48fe22bd4f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.af22410f1efd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.d6c2d742a9c2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.a30df35c5bd5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.e55731de7383.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.42b7b16126f2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.184ab96ae0b3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.a444d3f9aa0c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.b168d3e0bc62.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.d22b03588c08.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.93d6009e9e77.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.b9f6bdb9d723.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.77c52d44480f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.c82c164cc4cd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.963a29a938a1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.2c5a54f4a8ea.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.4c03adb97829.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.d33deb8696af.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.7442dd4cf9ac.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.12edc2ea887c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.a85d75057398.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.bff4bb2fcb76.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.231279991b0e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.e875c1b6744e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.668d0d93c561.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.0884121b86cb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.9cbc04f8230b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.post-tea.506089bff8f1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.9e173694caa8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.0c2f26278ec8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.f8b3eb435418.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.ddf4842adde5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.8be11906795c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.7ef470a0ab65.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.51b6b902e35f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.50ac82792e45.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.4f150a513e04.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.01026c29cfc1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.b8e970d49281.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.a82873e50a9b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.departure.0d2ba062fc4b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.before-journal.2edf35ab34dd.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.before-journal.5afacea4e49f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.e5e0e572f0c4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.c248b3889698.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.932c2dc9bf5f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.ce4bb2661e99.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.b191fc95da03.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.7e60a5972927.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.a54326c09e5b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day3.after-journal.9639eecaf823.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.87255a628b8c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.8e1f51908d7a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.15ff14a0a876.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.ef759b0e481d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.909d75cb3852.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.7530cb019a0f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.f3f97c1bd55d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.fc267f2589d9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.3e9269c3195c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.8e6527133ace.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.9b480f7911de.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.af80e0edd2a4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.fdf6d76fc047.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.2eadb866aad0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.c83147efbca4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.677e4b379ac9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.3a702119a3b3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.d22bd8da8ce4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.58b1384fd707.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.6d3e32f15ad6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.c9e26c208729.1",
+      "takiOutfit": "casual",
+      "nativeTargetId": "sakiko",
+      "nativeGestureTag": "Contact_raise_hands"
+    },
+    {
+      "nodeId": "day4.opening.176c0c3fc6e6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.8b765e9d2552.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.c7e76db16583.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.fc4b2fff9c80.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.bf2653ab0f23.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.21dde207c83b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.ffef391d99af.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.4695417c76ca.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "sakiko",
+        "tag": "breath_catch"
+      }
+    },
+    {
+      "nodeId": "day4.opening.5dd89b184d6e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.opening.93b3573ed2fe.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "sakiko",
+        "tag": "hand_tremble"
+      }
+    },
+    {
+      "nodeId": "day4.observation.55e08ff5cdd0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.8966e6a8d44f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.95a8d241c9c0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.24cfbcd0d013.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.844250f40052.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.bcc7af44c870.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.ec8a004272f6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.e7edb19c676d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.6edc4e9c51e9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.b54d50f81353.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.8ba3b7efed39.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.a705ab536584.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.b3cb049671a1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.6161bbf45d9e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.1ba974e157f8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.5716bbd037e6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.5caf7aaf9375.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.21c4de6c18b4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.83bde266b1a2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.36b1dd7631d8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.8bcfa159363c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.observation.d0fbc76cef74.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.e7c119ca7158.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.a4692b0092b6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.fb5a68e773ba.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.9a0bdf3d07c7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.b997a1a87c06.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.a3c5b2bd6f0e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.ebe68f38e8a3.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.85ddd5cb96eb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.b5c68f75fcde.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.e928e909f8f6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.choice-6",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.17bd26fff4ad.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.ae797525427b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.9c88a4185a3b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.a567d842abd5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.fa57031a4460.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.0879b9adedb1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.c2122ded0245.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.ca0bbcf3e9df.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.conversation.957984477a3a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.143a6fa65531.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.24e1149c722d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.463d632e0d2f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.f674df8c9c8b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.29f6979e60d6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.77910f1f7127.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.ae4e58fcbeef.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.e95f179a5fff.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "sakiko",
+        "tag": "cup_tremble"
+      }
+    },
+    {
+      "nodeId": "day4.pre-brew.c604255d2d6d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.pre-brew.deaa6c32ffd7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.3808cfbe9ffe.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "inhale_aroma"
+      }
+    },
+    {
+      "nodeId": "day4.post-tea.33b14ea09572.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.101c3933223b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.24c8e46c2a63.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.6bf576bc7d93.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.64b06d297136.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.b86cc8b98f08.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.d4fbae1d9c48.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.e2e4464303e0.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.4f4ac6627af6.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.394f34f89a29.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.a2bb71fcf460.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.2b090fb85c3b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.9dcf392c2db1.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.307e4af8f13b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.e3996d0f8ea4.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.4283cc0eaad2.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.1d3c0459cc98.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.a823b2394bb0.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.1771dd306b5b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.89879f74eb1e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.b93df40de07f.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.cb32e3b11588.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.be5e27b501f0.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.cc10f4a51b0b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.343f96537f02.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.304eead0df87.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.c1ecf8541a1b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.8241f182d093.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.c955a1fa26b7.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.ed6ccc3bcf84.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.90096dda50ce.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.9a80f37ce3db.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.928067db3078.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.79a3aca48983.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.84be29f4b701.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.b7e9dbfc7cd3.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.47dfc0f62dfd.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.8de7d3990b91.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "day4.post-tea.6101e79edd47.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.943d9d9e3ed4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.14a0cd075043.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.4b7565c4392a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.bcc7af44c870.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.3ff01c44fd7a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.666999116175.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.99fb494ac1e9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.9793ce8be3ea.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.eecfb0b2bb2f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.ed53c78a0c92.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "sakiko",
+        "tag": "breath_catch"
+      }
+    },
+    {
+      "nodeId": "day4.post-tea.cfc9fb8441d1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.79c0e6d7a9df.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.choice-7",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.b04018eadee8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.79d12f2469f2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.3e0e10c5e678.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.c75467a93142.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.bc0347330b7d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.f79a22b87549.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.2180d2cd7cad.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.e0cd44d045bb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.ce5befce09f1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.2c46c3d1671d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.b355e15b4837.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "sakiko",
+        "tag": "guilt"
+      }
+    },
+    {
+      "nodeId": "day4.post-tea.0bd841b1e36f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.8ba4932504ba.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.568fe77eee28.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.8acf9f2d1a34.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.fdf420fb0f2f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.a546d424338f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.ac01425ce815.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.45ec6c0e30ae.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.82ebd7f8d484.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.5879f5370803.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.85391e15ec50.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.7605480916af.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.98569b2720a6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.9a5a72e83234.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.8f3f1ad6c872.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.38f1f2e46ec7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.0c12d6095772.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.3844687ff91e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.9117b8bba86a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.80aa07993db9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.a50c10d9fa34.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.7d40b89d6ff7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.417cff507515.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.59e04b16fb82.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.post-tea.e16b71ee027b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.9be7f0793c6d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.b7b196062724.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.b1e36df0f1a6.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.bb64d580b35a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.55913a215824.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.c2f4cd76d78d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.f4083494dfac.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.fe219cc55891.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.aae9c88e31a7.1",
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "sakiko",
+        "tag": "look_back"
+      }
+    },
+    {
+      "nodeId": "day4.departure.2037c9e3bf86.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.59a81bacf8df.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.53923bd3f71b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.21f59e9d41ff.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.100be4aa8178.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.d0b4350b630a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.departure.f37b05d7b1f7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.before-journal.c15450565337.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.before-journal.60dbbd36dc34.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.before-journal.4034ba0cc8b2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.d9cac716f568.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.1165d77e953b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.3f3971d28b5e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.c70313f31bb1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.22b401d1fd52.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.34d4aca56cde.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.e6c8fe104652.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "day4.after-journal.a8efea7f232c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.110d7722d31a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.fbec9964efe8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.7dad70f21f6b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.d57bd2dc0d95.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.0f53574ec54d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.0e5f75738151.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.6834b4024a11.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.f73189dddbba.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.816f5fd9af72.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.e57e4eb5738a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.a7a38d0d0eef.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.095856b3b447.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.ea5be2426d7e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.d08e87a16830.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.36ba39eed92a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.7c221b578c90.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.600427697b29.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.6443febe8edc.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.03a25b1d6a32.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.80ed7cbdc6e2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.1f5ada39587c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.bac70d5c9c14.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.f648c6b26343.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.5a76b8fc2b9e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.37642627ce0a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.common.6f3ed2aa38f0.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.rescued.8d84b9f0103a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.rescued.4e3b2894e1a8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.rescued.ca471f968179.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.rescued.dd079b3ed905.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.c5707e485cdb.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.4a72f529c29a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.4f41804ddba5.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.3c8599d360e7.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.c8fbfaff7509.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.00aca186fd54.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.050cab512f1e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.529ec8e1e9dd.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.47dcfaed9d38.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.62d42f68546d.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.8e900036a11c.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.6094bceb819f.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.653293e3462a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.e2fcf00ac952.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.1e8491b6212b.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.0ebd10f4c217.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "focus_lost"
+      }
+    },
+    {
+      "nodeId": "epilogue.rescued.dd2fec986f25.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.f99a6abdab0f.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.3d3b535bb07a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.1d2e5154101a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.5e9f1e4c3573.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.a18c394e8f3f.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "focus_return"
+      }
+    },
+    {
+      "nodeId": "epilogue.rescued.39b4cb8ae455.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.82404c68ec2e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.3632c2b2c1c8.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.7ea5fcb08b37.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.bd430773affb.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.e02d9b3226a8.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.7568b0d30a28.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.7614950b31d6.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.e5246c5ef00a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.9a36c1a41f3e.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.9afc3d288462.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "cup_tremble"
+      }
+    },
+    {
+      "nodeId": "epilogue.rescued.cdcb5a21006a.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.710c340cb7af.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.rescued.c29a44b439be.1",
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tired_smile"
+      }
+    },
+    {
+      "nodeId": "epilogue.rescued.8d24d0a269b8.1",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.missing.5345a718f91f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.2f242ab65f5b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.30c196d2c257.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.ecadf3f8ca33.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.b42e9d332598.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.89fe80c48e2e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.2ed13d043530.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.960da03a5ac1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.29eff10b4405.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.a43b177fc48b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.41af08983511.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.7eea92280c9f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.41a3ca5b0f9d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.531b5cd36639.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.a5353fc78351.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.a86fc8db755a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.368b63a3a68d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.909c329d6d14.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.fa6f215fb3d7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.1eea70c08ae1.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.962bec56ce6e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.e6ef89cdbd2e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.b0aca0d0e9ad.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.295c9a840610.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.016e6c58bfba.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.3997d68e551d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.bc9a42929408.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.dadb7e5af349.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.9109d12be034.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.6009d0a1815c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.missing.4e271c5df43a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "decision.keep-light.b2d67dd451fa.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "decision.keep-light.ebe5fadac919.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "decision.old-aroma.6b4db625a449.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "decision.old-aroma.8c6fe50e6823.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "decision.quiet-light.d9fab0e23b9d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "decision.quiet-light.d31b36469f9b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.cd14e372368a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.9b0cfdbecd62.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.a5a515f1895b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.781165ae1c0a.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.5237fecd7183.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.4a220dbc95db.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.4573461220e9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.f78cb24aad6e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.78a31ac1a48d.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.841c1fa51f4c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.987782d3c84c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.796877acf76e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.53e469fd6182.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.95ef6c37dbab.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.2cd09730b398.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.e4965bb51678.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.e4965bb51678.1.v3-partner",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.e4965bb51678.1.v3-sheltered",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.76edde72a66f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.76edde72a66f.1.v3-partner",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.76edde72a66f.1.v3-sheltered",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.60f58bf46c76.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.60f58bf46c76.1.v3-fox",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.60f58bf46c76.1.v3-ashes",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.fb9e6a8e2b23.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.fb9e6a8e2b23.1.v3-fox",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.fb9e6a8e2b23.1.v3-ashes",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.e5ddb4ff6d82.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.6d4152e28402.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.bf5d1ff26e01.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.9cbf63be8943.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.27e2129fecb8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.012de739f080.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.keep-light.b3f64a008b2b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.0f33066b1488.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.262c5e81b5fe.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.4ceb5d5772ec.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.13509dbc7f15.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.fded3a76119c.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.5f569926c578.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.2330132bfa98.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.e453c6a5bcca.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.8761eb605c43.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.e076efaa48e7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.076e9cd3ac98.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.dc3010e2fab5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.dc3010e2fab5.1.v3-partner",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.dc3010e2fab5.1.v3-sheltered",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.3d99ec9f4fa2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.3d99ec9f4fa2.1.v3-fox",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.3d99ec9f4fa2.1.v3-ashes",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.eccc634aeedb.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.c1366f422ed5.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.d64ae990ca95.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.0e9fc32891d7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.7a6044abf2f4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.1753d5def435.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.4771d794fd04.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.old-aroma.7a5fd8c54d29.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.8a37568e37d9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.fac1eceee331.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.45eba1bce0ec.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.33eff2369f2f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.7aacd9324f2e.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.a63ae7b1f20f.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.f3bdaf63bcf2.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.f3bdaf63bcf2.1.v3-partner",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.f3bdaf63bcf2.1.v3-sheltered",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.00884b7ee48b.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.00884b7ee48b.1.v3-fox",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.00884b7ee48b.1.v3-ashes",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.87b1a14975f9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.c1caa727c7b8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.da64ea2d7d82.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.0f57e1e86d56.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.b5827cf6c132.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.7011accf65b8.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.5d9e1e063fee.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.609beb9554a7.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.b99d51382bc9.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "ending.quiet-light.b45ee0bf9ba4.1",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.001",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.002",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.003",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.004",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.005",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.006",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.007",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fire.008",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.partner.001",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.002",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.003",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.004",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.005",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.006",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.007",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.008",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.009",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.010",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.011",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.012",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.013",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.014",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.015",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.016",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.017",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.018",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.019",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.020",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.021",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.022",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.023",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.024",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.025",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.026",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.027",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.028",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.029",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.030",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.031",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.032",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.partner.033",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.partner.034",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.partner.035",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.001",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.002",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.003",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.004",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.005",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.006",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.007",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.008",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.009",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.010",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.011",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.012",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.013",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.014",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.015",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.016",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.017",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.018",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.019",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.020",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.021",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.022",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.023",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.024",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.025",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.026",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.027",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.028",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.029",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.030",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.031",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.032",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.033",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.034",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.sheltered.035",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fox.001",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.002",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.003",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.004",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.005",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.006",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.007",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.008",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.009",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.010",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.011",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.012",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.013",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.014",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.015",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.016",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.017",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.018",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.019",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.020",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.021",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.022",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.023",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.024",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.025",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.026",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.027",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.028",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.029",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.030",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.031",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.032",
+      "takiOutfit": "armored"
+    },
+    {
+      "nodeId": "epilogue.fox.033",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fox.034",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.fox.035",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.001",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.002",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.003",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.004",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.005",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.006",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.007",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.008",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.009",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.010",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.011",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.012",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.013",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.014",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.015",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.016",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.017",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.018",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.019",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.020",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.021",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.022",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.023",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.024",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.025",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.026",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.027",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.028",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.029",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.030",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.031",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.032",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.033",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.034",
+      "takiOutfit": "casual"
+    },
+    {
+      "nodeId": "epilogue.ashes.035",
+      "takiOutfit": "casual"
+    }
+  ]
+}

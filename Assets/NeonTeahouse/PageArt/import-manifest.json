@@ -1,0 +1,3564 @@
+{
+  "date": "2026-10-21",
+  "policy": "images and reference layout only; no bundled code, SDK, scenes, GUIDs or sample saves installed",
+  "archives": [
+    {
+      "file": "茶馆经营页.zip",
+      "sha256": "fc697866705e63872c048eb298e5ec6ccec05716e8ac2190f1e5324efb9fa6eb"
+    },
+    {
+      "file": "调茶_Unity交互预览_20261018.zip",
+      "sha256": "97ddeac861de45b30f545c2fb551d459cbb82bcc9c0c76423bcd2684869db857"
+    },
+    {
+      "file": "手账_Unity交互预览_20261018.zip",
+      "sha256": "2d49a79210c0de237eccbcb7a016abc75b31b09dd0c4e1af9aaa831df8e47fbf"
+    },
+    {
+      "file": "章节回顾_Unity交互预览_20261018.zip",
+      "sha256": "684ea97eebb7118f5ef36650287877db91c5e608a2c568706ba9c8192f939b83"
+    },
+    {
+      "file": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "sha256": "69d3d01c755ea7de9920ceb905f8128d067879c850d3f6deb97dbae0ffe69f72"
+    },
+    {
+      "file": "NeonTeahouse_Menu_UnityResources.zip",
+      "sha256": "10e9f0b0b5406e21730a38d607fcc4d65f74f81fde7467e9618427be9c6a0614"
+    },
+    {
+      "file": "NeonTeahouse_Settings_UnityResources.zip",
+      "sha256": "4635b922d807abbdf5f308684302d1d1c9aba6bad64099e69a5a216c77e82502"
+    },
+    {
+      "file": "茶柜_Unity交互预览_20261018.zip",
+      "sha256": "254b175f896ae355b1ac1e2005d8d0e69bce4d635b2db6eff970f862e571daa0"
+    },
+    {
+      "file": "茶柜_Unity素材包.zip",
+      "sha256": "e7917aecc7543dd3bf34d9b771fc81787d794e4a0c011b32d4c3e2bd05afec0f"
+    },
+    {
+      "file": "NeonTeahouse_Feedback_UnityResources.zip",
+      "sha256": "aa607fcf1eb4b91427b5817cec4219706755e9325c9a26365516f9f5cf85c4f3",
+      "role": "duplicate delivery audited; images imported from corresponding ZIP"
+    },
+    {
+      "file": "茶馆经营页.unitypackage",
+      "sha256": "75f4914ceb6372f1ddf46ede5554413a3f8e05984f9afa06d71f0a0c8abf761d",
+      "role": "duplicate delivery audited; images imported from corresponding ZIP"
+    }
+  ],
+  "sprites": [
+    {
+      "page": "operating",
+      "name": "addon-aged-peel",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-aged-peel.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-aged-peel.png",
+      "sha256": "48ee3c6b3336cab4c4488dc230fb04181049f7e3747dffb07fbf03c2ae54fe71"
+    },
+    {
+      "page": "operating",
+      "name": "addon-honey",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-honey.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-honey.png",
+      "sha256": "91b4e65381bc9f7cebdd78551c7a77ae91eb8084bad108fe5f427974123ca0be"
+    },
+    {
+      "page": "operating",
+      "name": "addon-mint",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-mint.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-mint.png",
+      "sha256": "adc655e19af621c22e289ece85071bd318ac454272760235b2a9b8196066f563"
+    },
+    {
+      "page": "operating",
+      "name": "addon-osmanthus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-osmanthus.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-osmanthus.png",
+      "sha256": "5059497da33d6e80889d117c9d74d0c141674b81dcbd9fabe04436334638dddf"
+    },
+    {
+      "page": "operating",
+      "name": "base-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-black.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-black.png",
+      "sha256": "f1ecd5020d7066a13323a0fd06766bb5aaf7227351f84b418ab4b1d8937dc58a"
+    },
+    {
+      "page": "operating",
+      "name": "base-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-longjing.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-longjing.png",
+      "sha256": "4753b5795e3f8dbcb7b5a67a745c7858fe8c0b57a1edc63fdc2fd6257f939f22"
+    },
+    {
+      "page": "operating",
+      "name": "base-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-oolong.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-oolong.png",
+      "sha256": "91ab8d500b75d39b523b8043b6d133d9fd49427174752bd1e3462908859ffbae"
+    },
+    {
+      "page": "operating",
+      "name": "base-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-white.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-white.png",
+      "sha256": "6d9ada7790f14a34c0070f869deb50130855bd2c58db299b74ca6825a637d22c"
+    },
+    {
+      "page": "operating",
+      "name": "button-choice-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-disabled.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-disabled.png",
+      "sha256": "ce0df6d843b33ba90b9b51416bb9eb093b55d7eb9f9bad58777eb3c7de606f62"
+    },
+    {
+      "page": "operating",
+      "name": "button-choice-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-hover.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-hover.png",
+      "sha256": "5aa15e95a27070a12bd188f42cd934813b354e6003de2a1258aa5fb591c615bb"
+    },
+    {
+      "page": "operating",
+      "name": "button-choice-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-normal.png",
+      "sha256": "ee90360592b5d5e752cccc794608bc916bac6b3b2ab34935f366a623e63423e3"
+    },
+    {
+      "page": "operating",
+      "name": "button-choice-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-pressed.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-pressed.png",
+      "sha256": "4420d22913e716c28f819c614f9739c50fb48c3d89cbdbbb225e805c97938391"
+    },
+    {
+      "page": "operating",
+      "name": "button-choice-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-selected.png",
+      "sha256": "d2ae7062de985e23e9d56d36f9ee659a7cbebb13c4b199270e21d4ec7b3764be"
+    },
+    {
+      "page": "operating",
+      "name": "button-primary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-disabled.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    },
+    {
+      "page": "operating",
+      "name": "button-primary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-hover.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "page": "operating",
+      "name": "button-primary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "page": "operating",
+      "name": "button-primary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-pressed.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "page": "operating",
+      "name": "button-primary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "page": "operating",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "page": "operating",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "page": "operating",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "page": "operating",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "page": "operating",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "page": "operating",
+      "name": "canvas-background",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/canvas-background.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/canvas-background.png",
+      "sha256": "b6e22ed174c953ba0b524bc75443bbfe183c90f948ec68fe58e52dcdee7eab64"
+    },
+    {
+      "page": "operating",
+      "name": "checkbox-off",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-off.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/checkbox-off.png",
+      "sha256": "f02eac9f6e2e0e913c38286f82e611cfcb3d4837b5b88a08ccf3a6668b447baf"
+    },
+    {
+      "page": "operating",
+      "name": "checkbox-on",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-on.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/checkbox-on.png",
+      "sha256": "e3ca7d250e3382d2dd24a5439bbe34e8b3d1ab01d5292a6adf0b35be0cd066d4"
+    },
+    {
+      "page": "operating",
+      "name": "focus-ring",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/focus-ring.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/focus-ring.png",
+      "sha256": "6201242c11e69f0fbda532c72705546b7e2090ac1b5cfb1d24d8b6d412c9ecd4"
+    },
+    {
+      "page": "operating",
+      "name": "icon-back",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-back.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-back.png",
+      "sha256": "19dcf2e8edcf4b56e9bc62beb6262a316fb9a2ac1024c404594ff357f8253173"
+    },
+    {
+      "page": "operating",
+      "name": "icon-backlog",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-backlog.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-backlog.png",
+      "sha256": "a5acb87c10b55ce3fd573d8ad569ac3e12091337418dc9271d587dae30a9ef05"
+    },
+    {
+      "page": "operating",
+      "name": "icon-brew",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-brew.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-brew.png",
+      "sha256": "f5895b17c58a59c0c791933279539f63dadbd34963e7ace9e723783321f1ce5c"
+    },
+    {
+      "page": "operating",
+      "name": "icon-cabinet",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-cabinet.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-cabinet.png",
+      "sha256": "0f069daebc429475411a013e06882d9970842faefd641cdba3029c7630da6365"
+    },
+    {
+      "page": "operating",
+      "name": "icon-close",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-close.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-close.png",
+      "sha256": "e5a42d639c77a0a95c2cb52c11a3d38800dc4e5303de268fd10c080e0b5a697c"
+    },
+    {
+      "page": "operating",
+      "name": "icon-confirm",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-confirm.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-confirm.png",
+      "sha256": "b72b88f130ac7a6a01e7a4373adb9ce6bdd485392784ce1cf1bd938de60ddfdb"
+    },
+    {
+      "page": "operating",
+      "name": "icon-continue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-continue.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-continue.png",
+      "sha256": "de57bd750643b94a55de287e0ed0377d885ea0d575eb95cd69c2927c4a0c1ebd"
+    },
+    {
+      "page": "operating",
+      "name": "icon-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-journal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-journal.png",
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15"
+    },
+    {
+      "page": "operating",
+      "name": "icon-lock",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-lock.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-lock.png",
+      "sha256": "eb9ea0176260d784ca5775ee67cb91c4a8dac3c390d74c85c3569e50689d727d"
+    },
+    {
+      "page": "operating",
+      "name": "icon-minus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-minus.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-minus.png",
+      "sha256": "a0d9b4dc5fa0efd84e89a8cafdbe6044385d0e59b1a1c73d4f74e73bcaa6bdb6"
+    },
+    {
+      "page": "operating",
+      "name": "icon-observe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-observe.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-observe.png",
+      "sha256": "5255e339808c5d91027beecce461efbf223929f216b25c67dc1a11c5120e81e2"
+    },
+    {
+      "page": "operating",
+      "name": "icon-plus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-plus.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-plus.png",
+      "sha256": "0d7fe0861e49ea6828d655e8d97cf742f758c5018a41010efbaf67745daf588f"
+    },
+    {
+      "page": "operating",
+      "name": "icon-save",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-save.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-save.png",
+      "sha256": "0ffafabc75f673189c81976fffcad5295f854871718e1ff958e506915385330e"
+    },
+    {
+      "page": "operating",
+      "name": "icon-settings",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-settings.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-settings.png",
+      "sha256": "986abdb6c2031ad7bcedebb46db837101ea2c80fc7320bf295761c7f9608a8db"
+    },
+    {
+      "page": "operating",
+      "name": "icon-talk",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-talk.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-talk.png",
+      "sha256": "144cf4f7fbcaa2adf5cc723d1de88e774e7e0e1af67482d66867a9932ccdc2be"
+    },
+    {
+      "page": "operating",
+      "name": "icon-volume",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-volume.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-volume.png",
+      "sha256": "e73a9e4eb3aca3468d04b406d782337225836df86a55017cca048f9cfb0a56a5"
+    },
+    {
+      "page": "operating",
+      "name": "panel-chapter",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-chapter.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-chapter.png",
+      "sha256": "528841a363c22517c1cf5b2a9e1736ea46bdfc0182fbf69ada68c62898c69134"
+    },
+    {
+      "page": "operating",
+      "name": "panel-dialogue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-dialogue.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-dialogue.png",
+      "sha256": "3c2ca35417051d948f200c3d46dd23541d0f6be632de0b8b31a4c308f903ab5a"
+    },
+    {
+      "page": "operating",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "page": "operating",
+      "name": "panel-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-journal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "page": "operating",
+      "name": "panel-modal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-modal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-modal.png",
+      "sha256": "767d1899ddacbb76702d580bfb1da10c1e0c767f269eb4054f613e907d1e36b5"
+    },
+    {
+      "page": "operating",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "page": "operating",
+      "name": "panel-recipe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-recipe.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-recipe.png",
+      "sha256": "c9819ac89b84cef7c83628b7f3f2265f27c24f3cc83eae08e99d6b49069d51f5"
+    },
+    {
+      "page": "operating",
+      "name": "panel-toast",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-toast.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-toast.png",
+      "sha256": "c751d3dfc2e1a16584b009a1bd988fd9e2001d10d05df707c294473e97286916"
+    },
+    {
+      "page": "operating",
+      "name": "progress-fill",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-fill.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/progress-fill.png",
+      "sha256": "a012db5c5f1f90faa60b96266f90bbc1c44c6b623e15e551af1ddb8b9451d66a"
+    },
+    {
+      "page": "operating",
+      "name": "progress-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-track.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/progress-track.png",
+      "sha256": "efd8d1c60b6a8a27b2e6a7feba28173dfa9c496e9a9ee011e566974104415d42"
+    },
+    {
+      "page": "operating",
+      "name": "recipe-aged-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-aged-white.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-aged-white.png",
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc"
+    },
+    {
+      "page": "operating",
+      "name": "recipe-honey-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-honey-black.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-honey-black.png",
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f"
+    },
+    {
+      "page": "operating",
+      "name": "recipe-mint-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-mint-longjing.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-mint-longjing.png",
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef"
+    },
+    {
+      "page": "operating",
+      "name": "recipe-osmanthus-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-oolong.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-osmanthus-oolong.png",
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693"
+    },
+    {
+      "page": "operating",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    },
+    {
+      "page": "operating",
+      "name": "scroll-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-thumb.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/scroll-thumb.png",
+      "sha256": "cd7fa91b9c6c6601c7e05a1f39bf282ab7c9792eabcabd8df650e83397c4e7ae"
+    },
+    {
+      "page": "operating",
+      "name": "scroll-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-track.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/scroll-track.png",
+      "sha256": "4f7d22c21f18833fab6ee7ba83f8a8f7ec3a6c7433ac9371886ef10ba404c273"
+    },
+    {
+      "page": "operating",
+      "name": "selection-marker",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/selection-marker.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/selection-marker.png",
+      "sha256": "b0bae6326668f66b1bb016115e2e3f55f686fd781243c253faef46e8393c819c"
+    },
+    {
+      "page": "operating",
+      "name": "slider-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-thumb.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/slider-thumb.png",
+      "sha256": "64a945b1f7ec186b7873747bad1fd6d8a1622180e36cae50b3ff5318f1a28302"
+    },
+    {
+      "page": "operating",
+      "name": "slider-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-track.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/slider-track.png",
+      "sha256": "9f093764fe33256cb6be13b8bb3eddee4555781bf3bbcaea599b0842b59ef12d"
+    },
+    {
+      "page": "operating",
+      "name": "tab-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tab-normal.png",
+      "sha256": "3637c67cf676f341e40a27c3dc2abc4aff8218588520fe1c9ba9052f46c59911"
+    },
+    {
+      "page": "operating",
+      "name": "tab-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tab-selected.png",
+      "sha256": "3e19af249b86ea3f5346824635cb2177f872b6542c1fff2cf68fb299f65f2490"
+    },
+    {
+      "page": "operating",
+      "name": "tearoom-mask",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom-mask.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tearoom-mask.png",
+      "sha256": "c8cff26658cdee108080fb3b470bd03ca09988544a1f395c14dbc5a58c8e0c50"
+    },
+    {
+      "page": "operating",
+      "name": "tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "page": "brewing",
+      "name": "recipe-mint-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-mint-longjing.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-mint-longjing.png",
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-chapter",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-chapter.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-chapter.png",
+      "sha256": "528841a363c22517c1cf5b2a9e1736ea46bdfc0182fbf69ada68c62898c69134"
+    },
+    {
+      "page": "brewing",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-journal.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "page": "brewing",
+      "name": "recipe-aged-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-aged-white.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-aged-white.png",
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc"
+    },
+    {
+      "page": "brewing",
+      "name": "button-primary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-normal.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-toast",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-toast.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-toast.png",
+      "sha256": "c751d3dfc2e1a16584b009a1bd988fd9e2001d10d05df707c294473e97286916"
+    },
+    {
+      "page": "brewing",
+      "name": "checkbox-on",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-on.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-on.png",
+      "sha256": "e3ca7d250e3382d2dd24a5439bbe34e8b3d1ab01d5292a6adf0b35be0cd066d4"
+    },
+    {
+      "page": "brewing",
+      "name": "button-primary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-hover.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "page": "brewing",
+      "name": "addon-mint",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-mint.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-mint.png",
+      "sha256": "adc655e19af621c22e289ece85071bd318ac454272760235b2a9b8196066f563"
+    },
+    {
+      "page": "brewing",
+      "name": "tab-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-normal.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-normal.png",
+      "sha256": "3637c67cf676f341e40a27c3dc2abc4aff8218588520fe1c9ba9052f46c59911"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-talk",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-talk.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-talk.png",
+      "sha256": "144cf4f7fbcaa2adf5cc723d1de88e774e7e0e1af67482d66867a9932ccdc2be"
+    },
+    {
+      "page": "brewing",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-modal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-modal.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-modal.png",
+      "sha256": "767d1899ddacbb76702d580bfb1da10c1e0c767f269eb4054f613e907d1e36b5"
+    },
+    {
+      "page": "brewing",
+      "name": "slider-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-track.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-track.png",
+      "sha256": "9f093764fe33256cb6be13b8bb3eddee4555781bf3bbcaea599b0842b59ef12d"
+    },
+    {
+      "page": "brewing",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-backlog",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-backlog.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-backlog.png",
+      "sha256": "a5acb87c10b55ce3fd573d8ad569ac3e12091337418dc9271d587dae30a9ef05"
+    },
+    {
+      "page": "brewing",
+      "name": "button-primary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-disabled.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-cabinet",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-cabinet.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-cabinet.png",
+      "sha256": "0f069daebc429475411a013e06882d9970842faefd641cdba3029c7630da6365"
+    },
+    {
+      "page": "brewing",
+      "name": "base-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-oolong.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-oolong.png",
+      "sha256": "91ab8d500b75d39b523b8043b6d133d9fd49427174752bd1e3462908859ffbae"
+    },
+    {
+      "page": "brewing",
+      "name": "progress-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-track.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-track.png",
+      "sha256": "efd8d1c60b6a8a27b2e6a7feba28173dfa9c496e9a9ee011e566974104415d42"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-journal.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-journal.png",
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15"
+    },
+    {
+      "page": "brewing",
+      "name": "scroll-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-thumb.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-thumb.png",
+      "sha256": "cd7fa91b9c6c6601c7e05a1f39bf282ab7c9792eabcabd8df650e83397c4e7ae"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-save",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-save.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-save.png",
+      "sha256": "0ffafabc75f673189c81976fffcad5295f854871718e1ff958e506915385330e"
+    },
+    {
+      "page": "brewing",
+      "name": "base-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-white.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-white.png",
+      "sha256": "6d9ada7790f14a34c0070f869deb50130855bd2c58db299b74ca6825a637d22c"
+    },
+    {
+      "page": "brewing",
+      "name": "addon-honey",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-honey.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-honey.png",
+      "sha256": "91b4e65381bc9f7cebdd78551c7a77ae91eb8084bad108fe5f427974123ca0be"
+    },
+    {
+      "page": "brewing",
+      "name": "base-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-longjing.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-longjing.png",
+      "sha256": "4753b5795e3f8dbcb7b5a67a745c7858fe8c0b57a1edc63fdc2fd6257f939f22"
+    },
+    {
+      "page": "brewing",
+      "name": "scroll-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-track.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-track.png",
+      "sha256": "4f7d22c21f18833fab6ee7ba83f8a8f7ec3a6c7433ac9371886ef10ba404c273"
+    },
+    {
+      "page": "brewing",
+      "name": "base-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-black.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-black.png",
+      "sha256": "f1ecd5020d7066a13323a0fd06766bb5aaf7227351f84b418ab4b1d8937dc58a"
+    },
+    {
+      "page": "brewing",
+      "name": "button-primary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-pressed.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "page": "brewing",
+      "name": "recipe-osmanthus-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-oolong.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-oolong.png",
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-confirm",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-confirm.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-confirm.png",
+      "sha256": "b72b88f130ac7a6a01e7a4373adb9ce6bdd485392784ce1cf1bd938de60ddfdb"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-close",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-close.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-close.png",
+      "sha256": "e5a42d639c77a0a95c2cb52c11a3d38800dc4e5303de268fd10c080e0b5a697c"
+    },
+    {
+      "page": "brewing",
+      "name": "recipe-honey-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-honey-black.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-honey-black.png",
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f"
+    },
+    {
+      "page": "brewing",
+      "name": "button-choice-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-selected.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-selected.png",
+      "sha256": "d2ae7062de985e23e9d56d36f9ee659a7cbebb13c4b199270e21d4ec7b3764be"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-continue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-continue.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-continue.png",
+      "sha256": "de57bd750643b94a55de287e0ed0377d885ea0d575eb95cd69c2927c4a0c1ebd"
+    },
+    {
+      "page": "brewing",
+      "name": "button-choice-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-disabled.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-disabled.png",
+      "sha256": "ce0df6d843b33ba90b9b51416bb9eb093b55d7eb9f9bad58777eb3c7de606f62"
+    },
+    {
+      "page": "brewing",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-settings",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-settings.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-settings.png",
+      "sha256": "986abdb6c2031ad7bcedebb46db837101ea2c80fc7320bf295761c7f9608a8db"
+    },
+    {
+      "page": "brewing",
+      "name": "selection-marker",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/selection-marker.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/selection-marker.png",
+      "sha256": "b0bae6326668f66b1bb016115e2e3f55f686fd781243c253faef46e8393c819c"
+    },
+    {
+      "page": "brewing",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-recipe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-recipe.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-recipe.png",
+      "sha256": "c9819ac89b84cef7c83628b7f3f2265f27c24f3cc83eae08e99d6b49069d51f5"
+    },
+    {
+      "page": "brewing",
+      "name": "focus-ring",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/focus-ring.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/focus-ring.png",
+      "sha256": "6201242c11e69f0fbda532c72705546b7e2090ac1b5cfb1d24d8b6d412c9ecd4"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-dialogue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-dialogue.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-dialogue.png",
+      "sha256": "3c2ca35417051d948f200c3d46dd23541d0f6be632de0b8b31a4c308f903ab5a"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-plus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-plus.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-plus.png",
+      "sha256": "0d7fe0861e49ea6828d655e8d97cf742f758c5018a41010efbaf67745daf588f"
+    },
+    {
+      "page": "brewing",
+      "name": "addon-aged-peel",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-aged-peel.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-aged-peel.png",
+      "sha256": "48ee3c6b3336cab4c4488dc230fb04181049f7e3747dffb07fbf03c2ae54fe71"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-lock",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-lock.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-lock.png",
+      "sha256": "eb9ea0176260d784ca5775ee67cb91c4a8dac3c390d74c85c3569e50689d727d"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "page": "brewing",
+      "name": "scene-tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scene-tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "page": "brewing",
+      "name": "progress-fill",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-fill.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-fill.png",
+      "sha256": "a012db5c5f1f90faa60b96266f90bbc1c44c6b623e15e551af1ddb8b9451d66a"
+    },
+    {
+      "page": "brewing",
+      "name": "tab-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-selected.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-selected.png",
+      "sha256": "3e19af249b86ea3f5346824635cb2177f872b6542c1fff2cf68fb299f65f2490"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-minus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-minus.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-minus.png",
+      "sha256": "a0d9b4dc5fa0efd84e89a8cafdbe6044385d0e59b1a1c73d4f74e73bcaa6bdb6"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-back",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-back.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-back.png",
+      "sha256": "19dcf2e8edcf4b56e9bc62beb6262a316fb9a2ac1024c404594ff357f8253173"
+    },
+    {
+      "page": "brewing",
+      "name": "slider-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-thumb.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-thumb.png",
+      "sha256": "64a945b1f7ec186b7873747bad1fd6d8a1622180e36cae50b3ff5318f1a28302"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-brew",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-brew.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-brew.png",
+      "sha256": "f5895b17c58a59c0c791933279539f63dadbd34963e7ace9e723783321f1ce5c"
+    },
+    {
+      "page": "brewing",
+      "name": "button-choice-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-normal.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-normal.png",
+      "sha256": "ee90360592b5d5e752cccc794608bc916bac6b3b2ab34935f366a623e63423e3"
+    },
+    {
+      "page": "brewing",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "page": "brewing",
+      "name": "button-primary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-selected.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-volume",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-volume.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-volume.png",
+      "sha256": "e73a9e4eb3aca3468d04b406d782337225836df86a55017cca048f9cfb0a56a5"
+    },
+    {
+      "page": "brewing",
+      "name": "button-choice-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-hover.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-hover.png",
+      "sha256": "5aa15e95a27070a12bd188f42cd934813b354e6003de2a1258aa5fb591c615bb"
+    },
+    {
+      "page": "brewing",
+      "name": "checkbox-off",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-off.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-off.png",
+      "sha256": "f02eac9f6e2e0e913c38286f82e611cfcb3d4837b5b88a08ccf3a6668b447baf"
+    },
+    {
+      "page": "brewing",
+      "name": "addon-osmanthus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-osmanthus.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-osmanthus.png",
+      "sha256": "5059497da33d6e80889d117c9d74d0c141674b81dcbd9fabe04436334638dddf"
+    },
+    {
+      "page": "brewing",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    },
+    {
+      "page": "brewing",
+      "name": "button-choice-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-pressed.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-pressed.png",
+      "sha256": "4420d22913e716c28f819c614f9739c50fb48c3d89cbdbbb225e805c97938391"
+    },
+    {
+      "page": "brewing",
+      "name": "icon-observe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-observe.png",
+      "archive": "调茶_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-observe.png",
+      "sha256": "5255e339808c5d91027beecce461efbf223929f216b25c67dc1a11c5120e81e2"
+    },
+    {
+      "page": "journal",
+      "name": "recipe-mint-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-mint-longjing.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-mint-longjing.png",
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef"
+    },
+    {
+      "page": "journal",
+      "name": "panel-chapter",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-chapter.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-chapter.png",
+      "sha256": "528841a363c22517c1cf5b2a9e1736ea46bdfc0182fbf69ada68c62898c69134"
+    },
+    {
+      "page": "journal",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "page": "journal",
+      "name": "panel-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-journal.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "page": "journal",
+      "name": "recipe-aged-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-aged-white.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-aged-white.png",
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc"
+    },
+    {
+      "page": "journal",
+      "name": "button-primary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-normal.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "page": "journal",
+      "name": "panel-toast",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-toast.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-toast.png",
+      "sha256": "c751d3dfc2e1a16584b009a1bd988fd9e2001d10d05df707c294473e97286916"
+    },
+    {
+      "page": "journal",
+      "name": "checkbox-on",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-on.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-on.png",
+      "sha256": "e3ca7d250e3382d2dd24a5439bbe34e8b3d1ab01d5292a6adf0b35be0cd066d4"
+    },
+    {
+      "page": "journal",
+      "name": "button-primary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-hover.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "page": "journal",
+      "name": "addon-mint",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-mint.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-mint.png",
+      "sha256": "adc655e19af621c22e289ece85071bd318ac454272760235b2a9b8196066f563"
+    },
+    {
+      "page": "journal",
+      "name": "tab-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-normal.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-normal.png",
+      "sha256": "3637c67cf676f341e40a27c3dc2abc4aff8218588520fe1c9ba9052f46c59911"
+    },
+    {
+      "page": "journal",
+      "name": "icon-talk",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-talk.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-talk.png",
+      "sha256": "144cf4f7fbcaa2adf5cc723d1de88e774e7e0e1af67482d66867a9932ccdc2be"
+    },
+    {
+      "page": "journal",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "page": "journal",
+      "name": "panel-modal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-modal.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-modal.png",
+      "sha256": "767d1899ddacbb76702d580bfb1da10c1e0c767f269eb4054f613e907d1e36b5"
+    },
+    {
+      "page": "journal",
+      "name": "slider-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-track.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-track.png",
+      "sha256": "9f093764fe33256cb6be13b8bb3eddee4555781bf3bbcaea599b0842b59ef12d"
+    },
+    {
+      "page": "journal",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "page": "journal",
+      "name": "icon-backlog",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-backlog.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-backlog.png",
+      "sha256": "a5acb87c10b55ce3fd573d8ad569ac3e12091337418dc9271d587dae30a9ef05"
+    },
+    {
+      "page": "journal",
+      "name": "button-primary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-disabled.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    },
+    {
+      "page": "journal",
+      "name": "icon-cabinet",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-cabinet.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-cabinet.png",
+      "sha256": "0f069daebc429475411a013e06882d9970842faefd641cdba3029c7630da6365"
+    },
+    {
+      "page": "journal",
+      "name": "base-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-oolong.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-oolong.png",
+      "sha256": "91ab8d500b75d39b523b8043b6d133d9fd49427174752bd1e3462908859ffbae"
+    },
+    {
+      "page": "journal",
+      "name": "progress-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-track.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-track.png",
+      "sha256": "efd8d1c60b6a8a27b2e6a7feba28173dfa9c496e9a9ee011e566974104415d42"
+    },
+    {
+      "page": "journal",
+      "name": "icon-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-journal.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-journal.png",
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15"
+    },
+    {
+      "page": "journal",
+      "name": "scroll-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-thumb.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-thumb.png",
+      "sha256": "cd7fa91b9c6c6601c7e05a1f39bf282ab7c9792eabcabd8df650e83397c4e7ae"
+    },
+    {
+      "page": "journal",
+      "name": "icon-save",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-save.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-save.png",
+      "sha256": "0ffafabc75f673189c81976fffcad5295f854871718e1ff958e506915385330e"
+    },
+    {
+      "page": "journal",
+      "name": "base-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-white.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-white.png",
+      "sha256": "6d9ada7790f14a34c0070f869deb50130855bd2c58db299b74ca6825a637d22c"
+    },
+    {
+      "page": "journal",
+      "name": "addon-honey",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-honey.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-honey.png",
+      "sha256": "91b4e65381bc9f7cebdd78551c7a77ae91eb8084bad108fe5f427974123ca0be"
+    },
+    {
+      "page": "journal",
+      "name": "base-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-longjing.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-longjing.png",
+      "sha256": "4753b5795e3f8dbcb7b5a67a745c7858fe8c0b57a1edc63fdc2fd6257f939f22"
+    },
+    {
+      "page": "journal",
+      "name": "scroll-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-track.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-track.png",
+      "sha256": "4f7d22c21f18833fab6ee7ba83f8a8f7ec3a6c7433ac9371886ef10ba404c273"
+    },
+    {
+      "page": "journal",
+      "name": "base-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-black.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-black.png",
+      "sha256": "f1ecd5020d7066a13323a0fd06766bb5aaf7227351f84b418ab4b1d8937dc58a"
+    },
+    {
+      "page": "journal",
+      "name": "button-primary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-pressed.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "page": "journal",
+      "name": "recipe-osmanthus-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-oolong.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-oolong.png",
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693"
+    },
+    {
+      "page": "journal",
+      "name": "icon-confirm",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-confirm.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-confirm.png",
+      "sha256": "b72b88f130ac7a6a01e7a4373adb9ce6bdd485392784ce1cf1bd938de60ddfdb"
+    },
+    {
+      "page": "journal",
+      "name": "icon-close",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-close.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-close.png",
+      "sha256": "e5a42d639c77a0a95c2cb52c11a3d38800dc4e5303de268fd10c080e0b5a697c"
+    },
+    {
+      "page": "journal",
+      "name": "recipe-honey-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-honey-black.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-honey-black.png",
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f"
+    },
+    {
+      "page": "journal",
+      "name": "button-choice-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-selected.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-selected.png",
+      "sha256": "d2ae7062de985e23e9d56d36f9ee659a7cbebb13c4b199270e21d4ec7b3764be"
+    },
+    {
+      "page": "journal",
+      "name": "icon-continue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-continue.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-continue.png",
+      "sha256": "de57bd750643b94a55de287e0ed0377d885ea0d575eb95cd69c2927c4a0c1ebd"
+    },
+    {
+      "page": "journal",
+      "name": "button-choice-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-disabled.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-disabled.png",
+      "sha256": "ce0df6d843b33ba90b9b51416bb9eb093b55d7eb9f9bad58777eb3c7de606f62"
+    },
+    {
+      "page": "journal",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "page": "journal",
+      "name": "icon-settings",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-settings.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-settings.png",
+      "sha256": "986abdb6c2031ad7bcedebb46db837101ea2c80fc7320bf295761c7f9608a8db"
+    },
+    {
+      "page": "journal",
+      "name": "selection-marker",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/selection-marker.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/selection-marker.png",
+      "sha256": "b0bae6326668f66b1bb016115e2e3f55f686fd781243c253faef46e8393c819c"
+    },
+    {
+      "page": "journal",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "page": "journal",
+      "name": "panel-recipe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-recipe.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-recipe.png",
+      "sha256": "c9819ac89b84cef7c83628b7f3f2265f27c24f3cc83eae08e99d6b49069d51f5"
+    },
+    {
+      "page": "journal",
+      "name": "focus-ring",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/focus-ring.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/focus-ring.png",
+      "sha256": "6201242c11e69f0fbda532c72705546b7e2090ac1b5cfb1d24d8b6d412c9ecd4"
+    },
+    {
+      "page": "journal",
+      "name": "panel-dialogue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-dialogue.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-dialogue.png",
+      "sha256": "3c2ca35417051d948f200c3d46dd23541d0f6be632de0b8b31a4c308f903ab5a"
+    },
+    {
+      "page": "journal",
+      "name": "icon-plus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-plus.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-plus.png",
+      "sha256": "0d7fe0861e49ea6828d655e8d97cf742f758c5018a41010efbaf67745daf588f"
+    },
+    {
+      "page": "journal",
+      "name": "addon-aged-peel",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-aged-peel.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-aged-peel.png",
+      "sha256": "48ee3c6b3336cab4c4488dc230fb04181049f7e3747dffb07fbf03c2ae54fe71"
+    },
+    {
+      "page": "journal",
+      "name": "icon-lock",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-lock.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-lock.png",
+      "sha256": "eb9ea0176260d784ca5775ee67cb91c4a8dac3c390d74c85c3569e50689d727d"
+    },
+    {
+      "page": "journal",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "page": "journal",
+      "name": "scene-tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scene-tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "page": "journal",
+      "name": "progress-fill",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-fill.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-fill.png",
+      "sha256": "a012db5c5f1f90faa60b96266f90bbc1c44c6b623e15e551af1ddb8b9451d66a"
+    },
+    {
+      "page": "journal",
+      "name": "tab-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-selected.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-selected.png",
+      "sha256": "3e19af249b86ea3f5346824635cb2177f872b6542c1fff2cf68fb299f65f2490"
+    },
+    {
+      "page": "journal",
+      "name": "icon-minus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-minus.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-minus.png",
+      "sha256": "a0d9b4dc5fa0efd84e89a8cafdbe6044385d0e59b1a1c73d4f74e73bcaa6bdb6"
+    },
+    {
+      "page": "journal",
+      "name": "icon-back",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-back.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-back.png",
+      "sha256": "19dcf2e8edcf4b56e9bc62beb6262a316fb9a2ac1024c404594ff357f8253173"
+    },
+    {
+      "page": "journal",
+      "name": "slider-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-thumb.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-thumb.png",
+      "sha256": "64a945b1f7ec186b7873747bad1fd6d8a1622180e36cae50b3ff5318f1a28302"
+    },
+    {
+      "page": "journal",
+      "name": "icon-brew",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-brew.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-brew.png",
+      "sha256": "f5895b17c58a59c0c791933279539f63dadbd34963e7ace9e723783321f1ce5c"
+    },
+    {
+      "page": "journal",
+      "name": "button-choice-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-normal.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-normal.png",
+      "sha256": "ee90360592b5d5e752cccc794608bc916bac6b3b2ab34935f366a623e63423e3"
+    },
+    {
+      "page": "journal",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "page": "journal",
+      "name": "button-primary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-selected.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "page": "journal",
+      "name": "icon-volume",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-volume.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-volume.png",
+      "sha256": "e73a9e4eb3aca3468d04b406d782337225836df86a55017cca048f9cfb0a56a5"
+    },
+    {
+      "page": "journal",
+      "name": "button-choice-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-hover.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-hover.png",
+      "sha256": "5aa15e95a27070a12bd188f42cd934813b354e6003de2a1258aa5fb591c615bb"
+    },
+    {
+      "page": "journal",
+      "name": "checkbox-off",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-off.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-off.png",
+      "sha256": "f02eac9f6e2e0e913c38286f82e611cfcb3d4837b5b88a08ccf3a6668b447baf"
+    },
+    {
+      "page": "journal",
+      "name": "addon-osmanthus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-osmanthus.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-osmanthus.png",
+      "sha256": "5059497da33d6e80889d117c9d74d0c141674b81dcbd9fabe04436334638dddf"
+    },
+    {
+      "page": "journal",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    },
+    {
+      "page": "journal",
+      "name": "button-choice-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-pressed.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-pressed.png",
+      "sha256": "4420d22913e716c28f819c614f9739c50fb48c3d89cbdbbb225e805c97938391"
+    },
+    {
+      "page": "journal",
+      "name": "icon-observe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-observe.png",
+      "archive": "手账_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-observe.png",
+      "sha256": "5255e339808c5d91027beecce461efbf223929f216b25c67dc1a11c5120e81e2"
+    },
+    {
+      "page": "backlog",
+      "name": "recipe-mint-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-mint-longjing.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-mint-longjing.png",
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-chapter",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-chapter.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-chapter.png",
+      "sha256": "528841a363c22517c1cf5b2a9e1736ea46bdfc0182fbf69ada68c62898c69134"
+    },
+    {
+      "page": "backlog",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-journal.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "page": "backlog",
+      "name": "recipe-aged-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-aged-white.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-aged-white.png",
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc"
+    },
+    {
+      "page": "backlog",
+      "name": "button-primary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-normal.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-toast",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-toast.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-toast.png",
+      "sha256": "c751d3dfc2e1a16584b009a1bd988fd9e2001d10d05df707c294473e97286916"
+    },
+    {
+      "page": "backlog",
+      "name": "checkbox-on",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-on.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-on.png",
+      "sha256": "e3ca7d250e3382d2dd24a5439bbe34e8b3d1ab01d5292a6adf0b35be0cd066d4"
+    },
+    {
+      "page": "backlog",
+      "name": "button-primary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-hover.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "page": "backlog",
+      "name": "addon-mint",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-mint.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-mint.png",
+      "sha256": "adc655e19af621c22e289ece85071bd318ac454272760235b2a9b8196066f563"
+    },
+    {
+      "page": "backlog",
+      "name": "tab-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-normal.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-normal.png",
+      "sha256": "3637c67cf676f341e40a27c3dc2abc4aff8218588520fe1c9ba9052f46c59911"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-talk",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-talk.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-talk.png",
+      "sha256": "144cf4f7fbcaa2adf5cc723d1de88e774e7e0e1af67482d66867a9932ccdc2be"
+    },
+    {
+      "page": "backlog",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-modal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-modal.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-modal.png",
+      "sha256": "767d1899ddacbb76702d580bfb1da10c1e0c767f269eb4054f613e907d1e36b5"
+    },
+    {
+      "page": "backlog",
+      "name": "slider-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-track.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-track.png",
+      "sha256": "9f093764fe33256cb6be13b8bb3eddee4555781bf3bbcaea599b0842b59ef12d"
+    },
+    {
+      "page": "backlog",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-backlog",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-backlog.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-backlog.png",
+      "sha256": "a5acb87c10b55ce3fd573d8ad569ac3e12091337418dc9271d587dae30a9ef05"
+    },
+    {
+      "page": "backlog",
+      "name": "button-primary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-disabled.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-cabinet",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-cabinet.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-cabinet.png",
+      "sha256": "0f069daebc429475411a013e06882d9970842faefd641cdba3029c7630da6365"
+    },
+    {
+      "page": "backlog",
+      "name": "base-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-oolong.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-oolong.png",
+      "sha256": "91ab8d500b75d39b523b8043b6d133d9fd49427174752bd1e3462908859ffbae"
+    },
+    {
+      "page": "backlog",
+      "name": "progress-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-track.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-track.png",
+      "sha256": "efd8d1c60b6a8a27b2e6a7feba28173dfa9c496e9a9ee011e566974104415d42"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-journal.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-journal.png",
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15"
+    },
+    {
+      "page": "backlog",
+      "name": "scroll-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-thumb.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-thumb.png",
+      "sha256": "cd7fa91b9c6c6601c7e05a1f39bf282ab7c9792eabcabd8df650e83397c4e7ae"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-save",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-save.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-save.png",
+      "sha256": "0ffafabc75f673189c81976fffcad5295f854871718e1ff958e506915385330e"
+    },
+    {
+      "page": "backlog",
+      "name": "base-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-white.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-white.png",
+      "sha256": "6d9ada7790f14a34c0070f869deb50130855bd2c58db299b74ca6825a637d22c"
+    },
+    {
+      "page": "backlog",
+      "name": "addon-honey",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-honey.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-honey.png",
+      "sha256": "91b4e65381bc9f7cebdd78551c7a77ae91eb8084bad108fe5f427974123ca0be"
+    },
+    {
+      "page": "backlog",
+      "name": "base-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-longjing.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-longjing.png",
+      "sha256": "4753b5795e3f8dbcb7b5a67a745c7858fe8c0b57a1edc63fdc2fd6257f939f22"
+    },
+    {
+      "page": "backlog",
+      "name": "scroll-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-track.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-track.png",
+      "sha256": "4f7d22c21f18833fab6ee7ba83f8a8f7ec3a6c7433ac9371886ef10ba404c273"
+    },
+    {
+      "page": "backlog",
+      "name": "base-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-black.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-black.png",
+      "sha256": "f1ecd5020d7066a13323a0fd06766bb5aaf7227351f84b418ab4b1d8937dc58a"
+    },
+    {
+      "page": "backlog",
+      "name": "button-primary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-pressed.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "page": "backlog",
+      "name": "recipe-osmanthus-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-oolong.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-oolong.png",
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-confirm",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-confirm.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-confirm.png",
+      "sha256": "b72b88f130ac7a6a01e7a4373adb9ce6bdd485392784ce1cf1bd938de60ddfdb"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-close",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-close.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-close.png",
+      "sha256": "e5a42d639c77a0a95c2cb52c11a3d38800dc4e5303de268fd10c080e0b5a697c"
+    },
+    {
+      "page": "backlog",
+      "name": "recipe-honey-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-honey-black.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-honey-black.png",
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f"
+    },
+    {
+      "page": "backlog",
+      "name": "button-choice-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-selected.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-selected.png",
+      "sha256": "d2ae7062de985e23e9d56d36f9ee659a7cbebb13c4b199270e21d4ec7b3764be"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-continue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-continue.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-continue.png",
+      "sha256": "de57bd750643b94a55de287e0ed0377d885ea0d575eb95cd69c2927c4a0c1ebd"
+    },
+    {
+      "page": "backlog",
+      "name": "button-choice-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-disabled.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-disabled.png",
+      "sha256": "ce0df6d843b33ba90b9b51416bb9eb093b55d7eb9f9bad58777eb3c7de606f62"
+    },
+    {
+      "page": "backlog",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-settings",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-settings.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-settings.png",
+      "sha256": "986abdb6c2031ad7bcedebb46db837101ea2c80fc7320bf295761c7f9608a8db"
+    },
+    {
+      "page": "backlog",
+      "name": "selection-marker",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/selection-marker.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/selection-marker.png",
+      "sha256": "b0bae6326668f66b1bb016115e2e3f55f686fd781243c253faef46e8393c819c"
+    },
+    {
+      "page": "backlog",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-recipe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-recipe.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-recipe.png",
+      "sha256": "c9819ac89b84cef7c83628b7f3f2265f27c24f3cc83eae08e99d6b49069d51f5"
+    },
+    {
+      "page": "backlog",
+      "name": "focus-ring",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/focus-ring.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/focus-ring.png",
+      "sha256": "6201242c11e69f0fbda532c72705546b7e2090ac1b5cfb1d24d8b6d412c9ecd4"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-dialogue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-dialogue.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-dialogue.png",
+      "sha256": "3c2ca35417051d948f200c3d46dd23541d0f6be632de0b8b31a4c308f903ab5a"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-plus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-plus.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-plus.png",
+      "sha256": "0d7fe0861e49ea6828d655e8d97cf742f758c5018a41010efbaf67745daf588f"
+    },
+    {
+      "page": "backlog",
+      "name": "addon-aged-peel",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-aged-peel.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-aged-peel.png",
+      "sha256": "48ee3c6b3336cab4c4488dc230fb04181049f7e3747dffb07fbf03c2ae54fe71"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-lock",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-lock.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-lock.png",
+      "sha256": "eb9ea0176260d784ca5775ee67cb91c4a8dac3c390d74c85c3569e50689d727d"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "page": "backlog",
+      "name": "scene-tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scene-tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "page": "backlog",
+      "name": "progress-fill",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-fill.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-fill.png",
+      "sha256": "a012db5c5f1f90faa60b96266f90bbc1c44c6b623e15e551af1ddb8b9451d66a"
+    },
+    {
+      "page": "backlog",
+      "name": "tab-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-selected.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-selected.png",
+      "sha256": "3e19af249b86ea3f5346824635cb2177f872b6542c1fff2cf68fb299f65f2490"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-minus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-minus.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-minus.png",
+      "sha256": "a0d9b4dc5fa0efd84e89a8cafdbe6044385d0e59b1a1c73d4f74e73bcaa6bdb6"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-back",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-back.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-back.png",
+      "sha256": "19dcf2e8edcf4b56e9bc62beb6262a316fb9a2ac1024c404594ff357f8253173"
+    },
+    {
+      "page": "backlog",
+      "name": "slider-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-thumb.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-thumb.png",
+      "sha256": "64a945b1f7ec186b7873747bad1fd6d8a1622180e36cae50b3ff5318f1a28302"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-brew",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-brew.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-brew.png",
+      "sha256": "f5895b17c58a59c0c791933279539f63dadbd34963e7ace9e723783321f1ce5c"
+    },
+    {
+      "page": "backlog",
+      "name": "button-choice-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-normal.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-normal.png",
+      "sha256": "ee90360592b5d5e752cccc794608bc916bac6b3b2ab34935f366a623e63423e3"
+    },
+    {
+      "page": "backlog",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "page": "backlog",
+      "name": "button-primary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-selected.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-volume",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-volume.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-volume.png",
+      "sha256": "e73a9e4eb3aca3468d04b406d782337225836df86a55017cca048f9cfb0a56a5"
+    },
+    {
+      "page": "backlog",
+      "name": "button-choice-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-hover.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-hover.png",
+      "sha256": "5aa15e95a27070a12bd188f42cd934813b354e6003de2a1258aa5fb591c615bb"
+    },
+    {
+      "page": "backlog",
+      "name": "checkbox-off",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-off.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-off.png",
+      "sha256": "f02eac9f6e2e0e913c38286f82e611cfcb3d4837b5b88a08ccf3a6668b447baf"
+    },
+    {
+      "page": "backlog",
+      "name": "addon-osmanthus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-osmanthus.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-osmanthus.png",
+      "sha256": "5059497da33d6e80889d117c9d74d0c141674b81dcbd9fabe04436334638dddf"
+    },
+    {
+      "page": "backlog",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    },
+    {
+      "page": "backlog",
+      "name": "button-choice-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-pressed.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-pressed.png",
+      "sha256": "4420d22913e716c28f819c614f9739c50fb48c3d89cbdbbb225e805c97938391"
+    },
+    {
+      "page": "backlog",
+      "name": "icon-observe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-observe.png",
+      "archive": "章节回顾_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-observe.png",
+      "sha256": "5255e339808c5d91027beecce461efbf223929f216b25c67dc1a11c5120e81e2"
+    },
+    {
+      "page": "feedback",
+      "name": "button-primary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-disabled.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    },
+    {
+      "page": "feedback",
+      "name": "button-primary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-hover.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "page": "feedback",
+      "name": "button-primary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-normal.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "page": "feedback",
+      "name": "button-primary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-pressed.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "page": "feedback",
+      "name": "button-primary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-selected.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "page": "feedback",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "page": "feedback",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "page": "feedback",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "page": "feedback",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "page": "feedback",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "page": "feedback",
+      "name": "feedback-scene-shade",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/feedback/feedback-scene-shade.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/feedback-scene-shade.png",
+      "sha256": "ed2757d0861a31f83654df0079685b7d94c9a79abe1119b6135cfea0ff9222c8"
+    },
+    {
+      "page": "feedback",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "page": "feedback",
+      "name": "panel-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-journal.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "page": "feedback",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "page": "feedback",
+      "name": "recipe-aged-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-aged-white.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/recipe-aged-white.png",
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc"
+    },
+    {
+      "page": "feedback",
+      "name": "recipe-honey-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-honey-black.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/recipe-honey-black.png",
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f"
+    },
+    {
+      "page": "feedback",
+      "name": "recipe-mint-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-mint-longjing.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/recipe-mint-longjing.png",
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef"
+    },
+    {
+      "page": "feedback",
+      "name": "recipe-osmanthus-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-oolong.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/recipe-osmanthus-oolong.png",
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693"
+    },
+    {
+      "page": "feedback",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    },
+    {
+      "page": "feedback",
+      "name": "scene-tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "NeonTeahouse_Feedback_UnityResources_AssemblyReferences.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiFeedbackReview/Sprites/scene-tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "page": "menu",
+      "name": "background-fade",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/menu/background-fade.png",
+      "archive": "NeonTeahouse_Menu_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiNextReview/Sprites/background-fade.png",
+      "sha256": "e38c35226a96b85bd1b6f1bdafbf5caba17a895b5d3f2477df0653afb6b14155"
+    },
+    {
+      "page": "menu",
+      "name": "lantern-glow",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/menu/lantern-glow.png",
+      "archive": "NeonTeahouse_Menu_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiNextReview/Sprites/lantern-glow.png",
+      "sha256": "d8555687ebb30733e863449aee59ae59603297dc5e61c77e4542d79563c78121"
+    },
+    {
+      "page": "menu",
+      "name": "menu-teapot-title",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/menu/menu-teapot-title.png",
+      "archive": "NeonTeahouse_Menu_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiNextReview/Sprites/menu-teapot-title.png",
+      "sha256": "a2e6ca49bee1c36951798db3deaf343d7e82ee095af92a44f55761e634c884d8"
+    },
+    {
+      "page": "menu",
+      "name": "menu-title-flame",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/menu/menu-title-flame.png",
+      "archive": "NeonTeahouse_Menu_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiNextReview/Sprites/menu-title-flame.png",
+      "sha256": "3e7646c45e46cb7322c340a5b8c95fd5f87ec90075bc95f6554cb0f37dedbd52"
+    },
+    {
+      "page": "menu",
+      "name": "menu-title-steam",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/menu/menu-title-steam.png",
+      "archive": "NeonTeahouse_Menu_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiNextReview/Sprites/menu-title-steam.png",
+      "sha256": "f29b8e78237807fba8e206e8ee1eb203f2f566874ae8393b5996d6cda2792d90"
+    },
+    {
+      "page": "menu",
+      "name": "scene-tearoom-neon-rain",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/menu/scene-tearoom-neon-rain.png",
+      "archive": "NeonTeahouse_Menu_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiNextReview/Sprites/scene-tearoom-neon-rain.png",
+      "sha256": "c6e42fef363dc5a2344c21762e77bc7de6ddc8efc3b3554d0196b456f8842474"
+    },
+    {
+      "page": "settings",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "page": "settings",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "page": "settings",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "page": "settings",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "page": "settings",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "page": "settings",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "page": "settings",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "page": "settings",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    },
+    {
+      "page": "settings",
+      "name": "scene-tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/scene-tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "page": "settings",
+      "name": "settings-shade",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/settings/settings-shade.png",
+      "archive": "NeonTeahouse_Settings_UnityResources.zip",
+      "member": "UnityAssets/Assets/NeonTeahouse/PixelGuiSettingsReview/Sprites/settings-shade.png",
+      "sha256": "e986c98c24728caf61e522ebdfd81caaa4f0762f28fcd02474878ec743efe1e6"
+    },
+    {
+      "page": "cabinet",
+      "name": "recipe-mint-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-mint-longjing.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-mint-longjing.png",
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-chapter",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-chapter.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-chapter.png",
+      "sha256": "528841a363c22517c1cf5b2a9e1736ea46bdfc0182fbf69ada68c62898c69134"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-journal.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719"
+    },
+    {
+      "page": "cabinet",
+      "name": "recipe-aged-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-aged-white.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-aged-white.png",
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-primary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-normal.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-toast",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-toast.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-toast.png",
+      "sha256": "c751d3dfc2e1a16584b009a1bd988fd9e2001d10d05df707c294473e97286916"
+    },
+    {
+      "page": "cabinet",
+      "name": "checkbox-on",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-on.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-on.png",
+      "sha256": "e3ca7d250e3382d2dd24a5439bbe34e8b3d1ab01d5292a6adf0b35be0cd066d4"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-primary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-hover.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da"
+    },
+    {
+      "page": "cabinet",
+      "name": "addon-mint",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-mint.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-mint.png",
+      "sha256": "adc655e19af621c22e289ece85071bd318ac454272760235b2a9b8196066f563"
+    },
+    {
+      "page": "cabinet",
+      "name": "tab-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-normal.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-normal.png",
+      "sha256": "3637c67cf676f341e40a27c3dc2abc4aff8218588520fe1c9ba9052f46c59911"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-talk",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-talk.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-talk.png",
+      "sha256": "144cf4f7fbcaa2adf5cc723d1de88e774e7e0e1af67482d66867a9932ccdc2be"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-modal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-modal.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-modal.png",
+      "sha256": "767d1899ddacbb76702d580bfb1da10c1e0c767f269eb4054f613e907d1e36b5"
+    },
+    {
+      "page": "cabinet",
+      "name": "slider-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-track.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-track.png",
+      "sha256": "9f093764fe33256cb6be13b8bb3eddee4555781bf3bbcaea599b0842b59ef12d"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-backlog",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-backlog.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-backlog.png",
+      "sha256": "a5acb87c10b55ce3fd573d8ad569ac3e12091337418dc9271d587dae30a9ef05"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-primary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-disabled.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-cabinet",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-cabinet.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-cabinet.png",
+      "sha256": "0f069daebc429475411a013e06882d9970842faefd641cdba3029c7630da6365"
+    },
+    {
+      "page": "cabinet",
+      "name": "base-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-oolong.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-oolong.png",
+      "sha256": "91ab8d500b75d39b523b8043b6d133d9fd49427174752bd1e3462908859ffbae"
+    },
+    {
+      "page": "cabinet",
+      "name": "progress-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-track.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-track.png",
+      "sha256": "efd8d1c60b6a8a27b2e6a7feba28173dfa9c496e9a9ee011e566974104415d42"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-journal.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-journal.png",
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15"
+    },
+    {
+      "page": "cabinet",
+      "name": "scroll-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-thumb.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-thumb.png",
+      "sha256": "cd7fa91b9c6c6601c7e05a1f39bf282ab7c9792eabcabd8df650e83397c4e7ae"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-save",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-save.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-save.png",
+      "sha256": "0ffafabc75f673189c81976fffcad5295f854871718e1ff958e506915385330e"
+    },
+    {
+      "page": "cabinet",
+      "name": "base-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-white.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-white.png",
+      "sha256": "6d9ada7790f14a34c0070f869deb50130855bd2c58db299b74ca6825a637d22c"
+    },
+    {
+      "page": "cabinet",
+      "name": "addon-honey",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-honey.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-honey.png",
+      "sha256": "91b4e65381bc9f7cebdd78551c7a77ae91eb8084bad108fe5f427974123ca0be"
+    },
+    {
+      "page": "cabinet",
+      "name": "base-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-longjing.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-longjing.png",
+      "sha256": "4753b5795e3f8dbcb7b5a67a745c7858fe8c0b57a1edc63fdc2fd6257f939f22"
+    },
+    {
+      "page": "cabinet",
+      "name": "scroll-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-track.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scroll-track.png",
+      "sha256": "4f7d22c21f18833fab6ee7ba83f8a8f7ec3a6c7433ac9371886ef10ba404c273"
+    },
+    {
+      "page": "cabinet",
+      "name": "base-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-black.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/base-black.png",
+      "sha256": "f1ecd5020d7066a13323a0fd06766bb5aaf7227351f84b418ab4b1d8937dc58a"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-primary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-pressed.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91"
+    },
+    {
+      "page": "cabinet",
+      "name": "recipe-osmanthus-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-oolong.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-oolong.png",
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-confirm",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-confirm.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-confirm.png",
+      "sha256": "b72b88f130ac7a6a01e7a4373adb9ce6bdd485392784ce1cf1bd938de60ddfdb"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-close",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-close.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-close.png",
+      "sha256": "e5a42d639c77a0a95c2cb52c11a3d38800dc4e5303de268fd10c080e0b5a697c"
+    },
+    {
+      "page": "cabinet",
+      "name": "recipe-honey-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-honey-black.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-honey-black.png",
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-choice-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-selected.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-selected.png",
+      "sha256": "d2ae7062de985e23e9d56d36f9ee659a7cbebb13c4b199270e21d4ec7b3764be"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-continue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-continue.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-continue.png",
+      "sha256": "de57bd750643b94a55de287e0ed0377d885ea0d575eb95cd69c2927c4a0c1ebd"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-choice-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-disabled.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-disabled.png",
+      "sha256": "ce0df6d843b33ba90b9b51416bb9eb093b55d7eb9f9bad58777eb3c7de606f62"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-settings",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-settings.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-settings.png",
+      "sha256": "986abdb6c2031ad7bcedebb46db837101ea2c80fc7320bf295761c7f9608a8db"
+    },
+    {
+      "page": "cabinet",
+      "name": "selection-marker",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/selection-marker.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/selection-marker.png",
+      "sha256": "b0bae6326668f66b1bb016115e2e3f55f686fd781243c253faef46e8393c819c"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-recipe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-recipe.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-recipe.png",
+      "sha256": "c9819ac89b84cef7c83628b7f3f2265f27c24f3cc83eae08e99d6b49069d51f5"
+    },
+    {
+      "page": "cabinet",
+      "name": "focus-ring",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/focus-ring.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/focus-ring.png",
+      "sha256": "6201242c11e69f0fbda532c72705546b7e2090ac1b5cfb1d24d8b6d412c9ecd4"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-dialogue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-dialogue.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-dialogue.png",
+      "sha256": "3c2ca35417051d948f200c3d46dd23541d0f6be632de0b8b31a4c308f903ab5a"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-plus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-plus.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-plus.png",
+      "sha256": "0d7fe0861e49ea6828d655e8d97cf742f758c5018a41010efbaf67745daf588f"
+    },
+    {
+      "page": "cabinet",
+      "name": "addon-aged-peel",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-aged-peel.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-aged-peel.png",
+      "sha256": "48ee3c6b3336cab4c4488dc230fb04181049f7e3747dffb07fbf03c2ae54fe71"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-lock",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-lock.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-lock.png",
+      "sha256": "eb9ea0176260d784ca5775ee67cb91c4a8dac3c390d74c85c3569e50689d727d"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a"
+    },
+    {
+      "page": "cabinet",
+      "name": "scene-tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/scene-tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1"
+    },
+    {
+      "page": "cabinet",
+      "name": "progress-fill",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-fill.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/progress-fill.png",
+      "sha256": "a012db5c5f1f90faa60b96266f90bbc1c44c6b623e15e551af1ddb8b9451d66a"
+    },
+    {
+      "page": "cabinet",
+      "name": "tab-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-selected.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/tab-selected.png",
+      "sha256": "3e19af249b86ea3f5346824635cb2177f872b6542c1fff2cf68fb299f65f2490"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-minus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-minus.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-minus.png",
+      "sha256": "a0d9b4dc5fa0efd84e89a8cafdbe6044385d0e59b1a1c73d4f74e73bcaa6bdb6"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-back",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-back.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-back.png",
+      "sha256": "19dcf2e8edcf4b56e9bc62beb6262a316fb9a2ac1024c404594ff357f8253173"
+    },
+    {
+      "page": "cabinet",
+      "name": "slider-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-thumb.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/slider-thumb.png",
+      "sha256": "64a945b1f7ec186b7873747bad1fd6d8a1622180e36cae50b3ff5318f1a28302"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-brew",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-brew.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-brew.png",
+      "sha256": "f5895b17c58a59c0c791933279539f63dadbd34963e7ace9e723783321f1ce5c"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-choice-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-normal.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-normal.png",
+      "sha256": "ee90360592b5d5e752cccc794608bc916bac6b3b2ab34935f366a623e63423e3"
+    },
+    {
+      "page": "cabinet",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-primary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-selected.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-volume",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-volume.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-volume.png",
+      "sha256": "e73a9e4eb3aca3468d04b406d782337225836df86a55017cca048f9cfb0a56a5"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-choice-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-hover.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-hover.png",
+      "sha256": "5aa15e95a27070a12bd188f42cd934813b354e6003de2a1258aa5fb591c615bb"
+    },
+    {
+      "page": "cabinet",
+      "name": "checkbox-off",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-off.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/checkbox-off.png",
+      "sha256": "f02eac9f6e2e0e913c38286f82e611cfcb3d4837b5b88a08ccf3a6668b447baf"
+    },
+    {
+      "page": "cabinet",
+      "name": "addon-osmanthus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-osmanthus.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/addon-osmanthus.png",
+      "sha256": "5059497da33d6e80889d117c9d74d0c141674b81dcbd9fabe04436334638dddf"
+    },
+    {
+      "page": "cabinet",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068"
+    },
+    {
+      "page": "cabinet",
+      "name": "button-choice-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-pressed.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/button-choice-pressed.png",
+      "sha256": "4420d22913e716c28f819c614f9739c50fb48c3d89cbdbbb225e805c97938391"
+    },
+    {
+      "page": "cabinet",
+      "name": "icon-observe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-observe.png",
+      "archive": "茶柜_Unity交互预览_20261018.zip",
+      "member": "Assets/NeonTeahouse/PixelGuiSupplement20261018/Common/Sprites/icon-observe.png",
+      "sha256": "5255e339808c5d91027beecce461efbf223929f216b25c67dc1a11c5120e81e2"
+    },
+    {
+      "page": "backroom",
+      "name": "addon-aged-peel",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-aged-peel.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-aged-peel.png",
+      "sha256": "48ee3c6b3336cab4c4488dc230fb04181049f7e3747dffb07fbf03c2ae54fe71",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "addon-honey",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-honey.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-honey.png",
+      "sha256": "91b4e65381bc9f7cebdd78551c7a77ae91eb8084bad108fe5f427974123ca0be",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "addon-mint",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-mint.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-mint.png",
+      "sha256": "adc655e19af621c22e289ece85071bd318ac454272760235b2a9b8196066f563",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "addon-osmanthus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/addon-osmanthus.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/addon-osmanthus.png",
+      "sha256": "5059497da33d6e80889d117c9d74d0c141674b81dcbd9fabe04436334638dddf",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "base-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-black.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-black.png",
+      "sha256": "f1ecd5020d7066a13323a0fd06766bb5aaf7227351f84b418ab4b1d8937dc58a",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "base-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-longjing.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-longjing.png",
+      "sha256": "4753b5795e3f8dbcb7b5a67a745c7858fe8c0b57a1edc63fdc2fd6257f939f22",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "base-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-oolong.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-oolong.png",
+      "sha256": "91ab8d500b75d39b523b8043b6d133d9fd49427174752bd1e3462908859ffbae",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "base-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/base-white.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/base-white.png",
+      "sha256": "6d9ada7790f14a34c0070f869deb50130855bd2c58db299b74ca6825a637d22c",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-choice-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-disabled.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-disabled.png",
+      "sha256": "ce0df6d843b33ba90b9b51416bb9eb093b55d7eb9f9bad58777eb3c7de606f62",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-choice-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-hover.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-hover.png",
+      "sha256": "5aa15e95a27070a12bd188f42cd934813b354e6003de2a1258aa5fb591c615bb",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-choice-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-normal.png",
+      "sha256": "ee90360592b5d5e752cccc794608bc916bac6b3b2ab34935f366a623e63423e3",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-choice-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-pressed.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-pressed.png",
+      "sha256": "4420d22913e716c28f819c614f9739c50fb48c3d89cbdbbb225e805c97938391",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-choice-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-choice-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-choice-selected.png",
+      "sha256": "d2ae7062de985e23e9d56d36f9ee659a7cbebb13c4b199270e21d4ec7b3764be",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-primary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-disabled.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-disabled.png",
+      "sha256": "04b214fd2b7f9bb2fa1082f436a0193fab6e226f1103602e901d6b1b64c06f93",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-primary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-hover.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-hover.png",
+      "sha256": "b14a5fa2fe074a15cc5024d45318bc3415ae8101373316a92d6aeacde56798da",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-primary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-normal.png",
+      "sha256": "eabc19814f4aa47cdef669ecd1e6578f154b652a5cfd9f652cdf0b3f6360e941",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-primary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-pressed.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-pressed.png",
+      "sha256": "ce4b6704366b1bd0a519ec4a80a3c3125db83015036725968ff9af1d25bd5d91",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-primary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-primary-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-primary-selected.png",
+      "sha256": "89255c41de0cd7c48a49e1450d2edebca151261796405aa0e14ce4b65be848cb",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-secondary-disabled",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-disabled.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-disabled.png",
+      "sha256": "417c341db75fe8fd49bbb003ff5f1d5d4a8a0319e1495ca562b65ef304f5a324",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-secondary-hover",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-hover.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-hover.png",
+      "sha256": "17ddcc71d10b6b52484b448a162841e9cc559a0d6f330b595e6a87a2e4b5e012",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-secondary-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-normal.png",
+      "sha256": "eb8ff973357834feb6222ab4a134b3fd5e583a240ba98ecdfef3babfb4999bed",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-secondary-pressed",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-pressed.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-pressed.png",
+      "sha256": "5f3af6d2d3d86b738cb582acfdc2a53cce382bb432e0600ed29f3dbece48d591",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "button-secondary-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/button-secondary-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/button-secondary-selected.png",
+      "sha256": "62705ced2173765c1824e7f6e2d02c36ed235ad21cc339c5dba6c822dce84b4e",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "canvas-background",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/canvas-background.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/canvas-background.png",
+      "sha256": "b6e22ed174c953ba0b524bc75443bbfe183c90f948ec68fe58e52dcdee7eab64",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "checkbox-off",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-off.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/checkbox-off.png",
+      "sha256": "f02eac9f6e2e0e913c38286f82e611cfcb3d4837b5b88a08ccf3a6668b447baf",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "checkbox-on",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/checkbox-on.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/checkbox-on.png",
+      "sha256": "e3ca7d250e3382d2dd24a5439bbe34e8b3d1ab01d5292a6adf0b35be0cd066d4",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "focus-ring",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/focus-ring.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/focus-ring.png",
+      "sha256": "6201242c11e69f0fbda532c72705546b7e2090ac1b5cfb1d24d8b6d412c9ecd4",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-back",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-back.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-back.png",
+      "sha256": "19dcf2e8edcf4b56e9bc62beb6262a316fb9a2ac1024c404594ff357f8253173",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-backlog",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-backlog.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-backlog.png",
+      "sha256": "a5acb87c10b55ce3fd573d8ad569ac3e12091337418dc9271d587dae30a9ef05",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-brew",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-brew.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-brew.png",
+      "sha256": "f5895b17c58a59c0c791933279539f63dadbd34963e7ace9e723783321f1ce5c",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-cabinet",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-cabinet.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-cabinet.png",
+      "sha256": "0f069daebc429475411a013e06882d9970842faefd641cdba3029c7630da6365",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-close",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-close.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-close.png",
+      "sha256": "e5a42d639c77a0a95c2cb52c11a3d38800dc4e5303de268fd10c080e0b5a697c",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-confirm",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-confirm.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-confirm.png",
+      "sha256": "b72b88f130ac7a6a01e7a4373adb9ce6bdd485392784ce1cf1bd938de60ddfdb",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-continue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-continue.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-continue.png",
+      "sha256": "de57bd750643b94a55de287e0ed0377d885ea0d575eb95cd69c2927c4a0c1ebd",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-journal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-journal.png",
+      "sha256": "0ca7df77916dbb37697aea74210f9e5e259a47f757f17f603a687d56e089ce15",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-lock",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-lock.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-lock.png",
+      "sha256": "eb9ea0176260d784ca5775ee67cb91c4a8dac3c390d74c85c3569e50689d727d",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-minus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-minus.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-minus.png",
+      "sha256": "a0d9b4dc5fa0efd84e89a8cafdbe6044385d0e59b1a1c73d4f74e73bcaa6bdb6",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-observe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-observe.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-observe.png",
+      "sha256": "5255e339808c5d91027beecce461efbf223929f216b25c67dc1a11c5120e81e2",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-plus",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-plus.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-plus.png",
+      "sha256": "0d7fe0861e49ea6828d655e8d97cf742f758c5018a41010efbaf67745daf588f",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-save",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-save.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-save.png",
+      "sha256": "0ffafabc75f673189c81976fffcad5295f854871718e1ff958e506915385330e",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-settings",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-settings.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-settings.png",
+      "sha256": "986abdb6c2031ad7bcedebb46db837101ea2c80fc7320bf295761c7f9608a8db",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-talk",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-talk.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-talk.png",
+      "sha256": "144cf4f7fbcaa2adf5cc723d1de88e774e7e0e1af67482d66867a9932ccdc2be",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "icon-volume",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/icon-volume.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/icon-volume.png",
+      "sha256": "e73a9e4eb3aca3468d04b406d782337225836df86a55017cca048f9cfb0a56a5",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-chapter",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-chapter.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-chapter.png",
+      "sha256": "528841a363c22517c1cf5b2a9e1736ea46bdfc0182fbf69ada68c62898c69134",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-dialogue",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-dialogue.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-dialogue.png",
+      "sha256": "3c2ca35417051d948f200c3d46dd23541d0f6be632de0b8b31a4c308f903ab5a",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-general",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-general.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-general.png",
+      "sha256": "7aac1db21c89959f709570d136b7dbbddee318854abc03f5e5d1ce37281cfe5f",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-journal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-journal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-journal.png",
+      "sha256": "45c6cfccd07b4456de08bc52c2c4242d834952000593c2808707689fa030c719",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-modal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-modal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-modal.png",
+      "sha256": "767d1899ddacbb76702d580bfb1da10c1e0c767f269eb4054f613e907d1e36b5",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-name",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-name.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-name.png",
+      "sha256": "0dcaa7033163708ae3f4e1fbeeed716614b94fd5ad6ced3e0798f58d7534576a",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-recipe",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-recipe.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-recipe.png",
+      "sha256": "c9819ac89b84cef7c83628b7f3f2265f27c24f3cc83eae08e99d6b49069d51f5",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "panel-toast",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/panel-toast.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/panel-toast.png",
+      "sha256": "c751d3dfc2e1a16584b009a1bd988fd9e2001d10d05df707c294473e97286916",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "progress-fill",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-fill.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/progress-fill.png",
+      "sha256": "a012db5c5f1f90faa60b96266f90bbc1c44c6b623e15e551af1ddb8b9451d66a",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "progress-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/progress-track.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/progress-track.png",
+      "sha256": "efd8d1c60b6a8a27b2e6a7feba28173dfa9c496e9a9ee011e566974104415d42",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "recipe-aged-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-aged-white.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-aged-white.png",
+      "sha256": "adebdd2325cb670b48ab1b52b8ee09110bef1749e332007e9d970fde777994dc",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "recipe-honey-black",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-honey-black.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-honey-black.png",
+      "sha256": "3a9b079a0de24b450cf33d6bbc1c42a5f2829c74aca522ba7f1a3e4c22f2cc3f",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "recipe-mint-longjing",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-mint-longjing.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-mint-longjing.png",
+      "sha256": "3e23564d758328796552b05d5719ec0145d97970388dd513353604e577cfa1ef",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "recipe-osmanthus-oolong",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-oolong.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-osmanthus-oolong.png",
+      "sha256": "67ec9e0b7da42ccfd5a46c59e07424a4ef8fbeaee4479d48ce82bc4c3e150693",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "recipe-osmanthus-white",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/recipe-osmanthus-white.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/recipe-osmanthus-white.png",
+      "sha256": "cff2419339329dd00b2c4c534ec80adf93fce64b5b85d99d1b97bf2043a3a068",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "scroll-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-thumb.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/scroll-thumb.png",
+      "sha256": "cd7fa91b9c6c6601c7e05a1f39bf282ab7c9792eabcabd8df650e83397c4e7ae",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "scroll-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/scroll-track.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/scroll-track.png",
+      "sha256": "4f7d22c21f18833fab6ee7ba83f8a8f7ec3a6c7433ac9371886ef10ba404c273",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "selection-marker",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/selection-marker.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/selection-marker.png",
+      "sha256": "b0bae6326668f66b1bb016115e2e3f55f686fd781243c253faef46e8393c819c",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "slider-thumb",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-thumb.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/slider-thumb.png",
+      "sha256": "64a945b1f7ec186b7873747bad1fd6d8a1622180e36cae50b3ff5318f1a28302",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "slider-track",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/slider-track.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/slider-track.png",
+      "sha256": "9f093764fe33256cb6be13b8bb3eddee4555781bf3bbcaea599b0842b59ef12d",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "tab-normal",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-normal.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tab-normal.png",
+      "sha256": "3637c67cf676f341e40a27c3dc2abc4aff8218588520fe1c9ba9052f46c59911",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "tab-selected",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tab-selected.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tab-selected.png",
+      "sha256": "3e19af249b86ea3f5346824635cb2177f872b6542c1fff2cf68fb299f65f2490",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "tearoom-mask",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom-mask.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tearoom-mask.png",
+      "sha256": "c8cff26658cdee108080fb3b470bd03ca09988544a1f395c14dbc5a58c8e0c50",
+      "sourcePage": "operating"
+    },
+    {
+      "page": "backroom",
+      "name": "tearoom",
+      "path": "Assets/NeonTeahouse/PageArt/Sprites/operating/tearoom.png",
+      "archive": "茶馆经营页.zip",
+      "member": "Source/Assets/NeonTeahouse/PixelGuiReview/Sprites/tearoom.png",
+      "sha256": "53c5ed3c147a9061998525305dd2379d39013ccf5eded955427dcf25b28335f1",
+      "sourcePage": "operating"
+    }
+  ],
+  "uniqueImages": 75,
+  "backroomLayoutSource": "Design/PixelGuiNext/pages/backroom.json",
+  "backroomSceneSource": "Design/PixelGuiNext/source/backroom-unity-scene.cs"
+}

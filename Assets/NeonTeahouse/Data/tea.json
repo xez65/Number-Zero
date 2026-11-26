@@ -1,0 +1,250 @@
+{
+  "bases": [
+    {
+      "id": "longjing",
+      "name": "龙井",
+      "desc": "清亮 · 让思绪变得锋利",
+      "image": "assets/tea/base-longjing.png",
+      "imageAlt": "龙井茶叶图标",
+      "tags": [
+        "专注",
+        "冷静"
+      ],
+      "attributes": {
+        "focus": 30,
+        "calm": 20
+      }
+    },
+    {
+      "id": "oolong",
+      "name": "乌龙",
+      "desc": "平衡 · 适合慢慢说话",
+      "image": "assets/tea/base-oolong.png",
+      "imageAlt": "乌龙茶叶图标",
+      "tags": [
+        "平衡",
+        "温暖"
+      ],
+      "attributes": {
+        "balance": 30,
+        "warm": 20
+      }
+    },
+    {
+      "id": "black",
+      "name": "红茶",
+      "desc": "醇厚 · 把人带回室内",
+      "image": "assets/tea/base-black.png",
+      "imageAlt": "红茶茶叶图标",
+      "tags": [
+        "温暖",
+        "能量"
+      ],
+      "attributes": {
+        "warm": 40,
+        "energy": 20
+      }
+    },
+    {
+      "id": "white",
+      "name": "白茶",
+      "desc": "清淡 · 留住一点旧时光",
+      "image": "assets/tea/base-white.png",
+      "imageAlt": "白茶茶叶图标",
+      "tags": [
+        "记忆",
+        "安静"
+      ],
+      "attributes": {
+        "memory": 30,
+        "calm": 20
+      }
+    }
+  ],
+  "addons": [
+    {
+      "id": "osmanthus",
+      "name": "桂花",
+      "desc": "香气会先到",
+      "image": "assets/tea/addon-osmanthus.png",
+      "imageAlt": "桂花辅料图标",
+      "tags": [
+        "温暖",
+        "记忆"
+      ],
+      "attributes": {
+        "warm": 30,
+        "memory": 20
+      }
+    },
+    {
+      "id": "honey",
+      "name": "蜂蜜",
+      "desc": "甜一点，也没关系",
+      "image": "assets/tea/addon-honey.png",
+      "imageAlt": "蜂蜜辅料图标",
+      "tags": [
+        "甜",
+        "安慰"
+      ],
+      "attributes": {
+        "sweet": 30,
+        "comfort": 20
+      }
+    },
+    {
+      "id": "mint",
+      "name": "薄荷",
+      "desc": "让呼吸变得清楚",
+      "image": "assets/tea/addon-mint.png",
+      "imageAlt": "薄荷辅料图标",
+      "tags": [
+        "专注"
+      ],
+      "attributes": {
+        "focus": 40
+      }
+    },
+    {
+      "id": "aged_peel",
+      "name": "陈皮",
+      "desc": "有一点时间的苦香",
+      "image": "assets/tea/addon-aged-peel.png",
+      "imageAlt": "陈皮辅料图标",
+      "tags": [
+        "记忆"
+      ],
+      "attributes": {
+        "memory": 30
+      }
+    }
+  ],
+  "temperaturePoints": [
+    {
+      "value": 70,
+      "name": "温柔",
+      "attributes": {
+        "calm": 12,
+        "warm": 8
+      }
+    },
+    {
+      "value": 80,
+      "name": "平衡",
+      "attributes": {
+        "balance": 10,
+        "comfort": 6
+      }
+    },
+    {
+      "value": 90,
+      "name": "浓烈",
+      "attributes": {
+        "bitter": 18,
+        "calm": -8,
+        "comfort": -5
+      }
+    }
+  ],
+  "steepPoints": [
+    {
+      "value": 30,
+      "name": "轻",
+      "attributes": {
+        "calm": 8,
+        "comfort": 4
+      }
+    },
+    {
+      "value": 60,
+      "name": "正",
+      "attributes": {
+        "balance": 10,
+        "warm": 5
+      }
+    },
+    {
+      "value": 90,
+      "name": "深",
+      "attributes": {
+        "memory": 12,
+        "bitter": 10,
+        "comfort": -4
+      }
+    }
+  ],
+  "recipes": [
+    {
+      "id": "osmanthus_oolong",
+      "name": "桂花乌龙",
+      "base": "oolong",
+      "addon": "osmanthus",
+      "image": "assets/tea/recipe-osmanthus-oolong.png",
+      "imageAlt": "桂花乌龙成品茶",
+      "desc": "香气先抵达，适合让沉默慢慢松开。",
+      "effects": [
+        "温暖 +50",
+        "平衡 +30",
+        "记忆 +20"
+      ]
+    },
+    {
+      "id": "honey_black",
+      "name": "蜂蜜红茶",
+      "base": "black",
+      "addon": "honey",
+      "image": "assets/tea/recipe-honey-black.png",
+      "imageAlt": "蜂蜜红茶成品茶",
+      "desc": "醇厚而甜，给疲惫的人留一盏灯。",
+      "effects": [
+        "温暖 +40",
+        "安慰 +20",
+        "甜味 +30",
+        "能量 +20"
+      ]
+    },
+    {
+      "id": "mint_longjing",
+      "name": "薄荷龙井",
+      "base": "longjing",
+      "addon": "mint",
+      "image": "assets/tea/recipe-mint-longjing.png",
+      "imageAlt": "薄荷龙井成品茶",
+      "desc": "清醒、利落，适合重新整理思绪。",
+      "effects": [
+        "专注 +70",
+        "冷静 +20"
+      ]
+    },
+    {
+      "id": "aged_white",
+      "name": "陈皮白茶",
+      "base": "white",
+      "addon": "aged_peel",
+      "image": "assets/tea/recipe-aged-white.png",
+      "imageAlt": "陈皮白茶成品茶",
+      "desc": "时间留下的苦香，适合回望旧事。",
+      "effects": [
+        "记忆 +60",
+        "冷静 +20"
+      ]
+    },
+    {
+      "id": "osmanthus_white",
+      "name": "桂花白茶",
+      "base": "white",
+      "addon": "osmanthus",
+      "image": "assets/tea/recipe-osmanthus-white.png",
+      "imageAlt": "桂花白茶成品茶",
+      "desc": "清淡的茶底托住花香，不打扰人的回忆。",
+      "effects": [
+        "记忆 +50",
+        "温暖 +30",
+        "冷静 +20"
+      ]
+    }
+  ],
+  "starterRecipes": [
+    "mint_longjing"
+  ]
+}
