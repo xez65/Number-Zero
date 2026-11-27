@@ -1,4 +1,4 @@
-// Matrix row E4 (SetExpression) - the assertion suite, Stage 9.
+﻿// Matrix row E4 (SetExpression) - the assertion suite, Stage 9.
 //
 // What the demo side does (measured 2026-09-24): nothing. The web's character is a static image
 // whose only change is a CSS class swap, so E4 is a row where Unity is asked to reach a state
@@ -62,7 +62,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ReportDir = Day1EvidencePaths.Dir(
             "expression",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage9-expression-20260924");
+            "tmp/day1-stage9-expression-20260924");
 
         private readonly List<string> reportLines = new List<string>();
 

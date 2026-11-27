@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
@@ -41,7 +41,7 @@ namespace NeonTeahouse.Tests
         /// </summary>
         private static readonly string SaveArchiveDir = Day1EvidencePaths.Dir(
             "saves",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4b-bad-save-20260920/saves");
+            "tmp/day1-stage4b-bad-save-20260920/saves");
 
         private readonly List<LogType> unexpectedLogs = new List<LogType>();
         private Day1Bootstrap bootstrap;

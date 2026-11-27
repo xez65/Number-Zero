@@ -9,7 +9,7 @@ $ErrorActionPreference = 'Stop'
 $testProject = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../..')).TrimEnd('\')
 $testOutput = [IO.Path]::GetFullPath((Join-Path $testProject $OutputPath))
 if (-not $testOutput.StartsWith((Join-Path $testProject 'Work')+'\',[StringComparison]::OrdinalIgnoreCase)) { throw 'Test evidence must be under this project Work directory.' }
-$testCli = 'C:/Users/Administrator/AppData/Local/Unity/bin/unity.exe'
+$testCli = if ($env:UNITY_CLI_PATH) { $env:UNITY_CLI_PATH } else { Join-Path $env:LOCALAPPDATA 'Unity/bin/unity.exe' }
 $testLock = [IO.File]::Open((Join-Path $testProject 'Work/.unity-project-test.lock'),[IO.FileMode]::OpenOrCreate,[IO.FileAccess]::ReadWrite,[IO.FileShare]::None)
 try {
 $prior = & $testCli command test status --project-path $testProject --caller plugin --skill unity-pipeline --format json | ConvertFrom-Json

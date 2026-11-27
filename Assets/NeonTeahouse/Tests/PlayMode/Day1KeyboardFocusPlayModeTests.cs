@@ -1,4 +1,4 @@
-// Matrix row F2 (键盘焦点) - the assertion suite, Stage 8.
+﻿// Matrix row F2 (键盘焦点) - the assertion suite, Stage 8.
 //
 // What the demo actually does, from stage8-facts.md §2, is narrower than the row's wording:
 // there is no keyboard handling in it at all - the whole repository has two .focus() calls
@@ -66,7 +66,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ReportDir = Day1EvidencePaths.Dir(
             "keyboard-focus",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage8-accessibility-20260923");
+            "tmp/day1-stage8-accessibility-20260923");
 
         // No fixed report name: Write() names each file after the case that produced it.
 

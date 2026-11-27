@@ -1,4 +1,4 @@
-// Matrix row F1 (视口适配) - the assertion suite, Stage 8.
+﻿// Matrix row F1 (视口适配) - the assertion suite, Stage 8.
 //
 // What the demo does and what this build does are two different mechanisms, and the row has to be
 // judged on the difference, not on a shared word. The web reflows: css/style.css:3 sets
@@ -133,7 +133,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ReportDir = Day1EvidencePaths.Dir(
             "viewport-fit",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage8-accessibility-20260923");
+            "tmp/day1-stage8-accessibility-20260923");
 
         private const string ReferenceReportName = "viewport-fit-reference-playmode.txt";
 

@@ -1,4 +1,4 @@
-// Matrix rows G1 (主菜单：开始/继续，按存档存在性禁用「继续」) and G5 (顶栏：主菜单/
+﻿// Matrix rows G1 (主菜单：开始/继续，按存档存在性禁用「继续」) and G5 (顶栏：主菜单/
 // 保存状态/手动保存/重置), end to end on a real boot.
 //
 // The web boots into its front door, not into the day: init() loads the save and then
@@ -42,7 +42,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ShotDir = Day1EvidencePaths.Dir(
             "shots",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage6-main-menu-20260922/shots");
+            "tmp/day1-stage6-main-menu-20260922/shots");
 
         // The sentences are literals, not Day1View constants, for the reason the clear-save
         // suite gives for its own: these are what the player reads, so the test has to be

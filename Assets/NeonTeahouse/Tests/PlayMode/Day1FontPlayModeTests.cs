@@ -1,4 +1,4 @@
-// 字体接入的运行时取证（A1）。
+﻿// 字体接入的运行时取证（A1）。
 //
 // 与 EditMode 的 Day1FontAssetTests 分工：那边量的是资产，这边量的是「跑起来的这一屏」。
 // 项目里字体只有一个入口（Day1View.LoadFont），而它历史上返回的是
@@ -33,12 +33,12 @@ namespace NeonTeahouse.Tests
         // （Day1EvidencePaths 的头注释解释了为什么回退不再指向任何批次目录）。
         private static readonly string ProbeDir = Day1EvidencePaths.Dir(
             "font-probe",
-            "C:/Users/Administrator/My project (2)/tmp/font-unity-integration-20260921");
+            "tmp/font-unity-integration-20260921");
 
         // 分字号渲染取证（PNG + 墨迹统计）落这里；同样由 DAY1_EVIDENCE_DIR 决定实际目录。
         private static readonly string RenderDir = Day1EvidencePaths.Dir(
             "font-render",
-            "C:/Users/Administrator/My project (2)/tmp/font-unity-integration-20260921");
+            "tmp/font-unity-integration-20260921");
 
         // 样例行逐字取自运行时真正显示给玩家的文案（Day1Flow.cs / Day1View.cs 的字面量），
         // 每个字都在这批的 563 字语料内 —— 画面上每一笔都是被测字体的真实字形，不混缺字框。

@@ -1,4 +1,4 @@
-// Spec 3.8 ruling 3, read against the shipped scene rather than against fakes.
+﻿// Spec 3.8 ruling 3, read against the shipped scene rather than against fakes.
 //
 // EditMode (Day1PresenterChainTests) pins the nesting rules with three named stand-ins. What only a
 // real boot can show is the part the stand-ins cannot lie about: the bake's CanvasGroup actually
@@ -48,7 +48,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ShotDir = Day1EvidencePaths.Dir(
             "shots",
-            "C:/Users/Administrator/My project (2)/tmp/stage12-multi-day-base-20260925/shots");
+            "tmp/stage12-multi-day-base-20260925/shots");
 
         private Day1Bootstrap bootstrap;
         private Day1View view;

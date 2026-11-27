@@ -1,4 +1,4 @@
-// Stage 12 task 21b's missing leg: the night transition driven inside the shipped scene.
+﻿// Stage 12 task 21b's missing leg: the night transition driven inside the shipped scene.
 //
 // DayNightContentResolverTests and DayNightBootstrapTests already cover the pure resolver, the
 // advance policy and a candidate transaction against a bootstrap the test assembled itself. What
@@ -69,7 +69,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ShotDir = Day1EvidencePaths.Dir(
             "shots",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage12-night-transition-20261002/shots");
+            "tmp/day1-stage12-night-transition-20261002/shots");
 
         /// <summary>
         /// Day1Flow's own default rejection sentence, which is what the gate press gets while the

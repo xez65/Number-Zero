@@ -1,4 +1,4 @@
-// Matrix row F3 (屏幕阅读器播报) - the assertion suite, Stage 8.
+﻿// Matrix row F3 (屏幕阅读器播报) - the assertion suite, Stage 8.
 //
 // What the demo ships for this row is one visually-hidden live region and two writes into it:
 // index.html:135 declares <div id="dialogueAnnouncer" aria-live="polite">, and
@@ -50,7 +50,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ReportDir = Day1EvidencePaths.Dir(
             "announcement",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage8-accessibility-20260923");
+            "tmp/day1-stage8-accessibility-20260923");
 
         // No fixed report name: Write() names each file after the case that produced it,
         // because the red round overwrote one shared file from four cases.

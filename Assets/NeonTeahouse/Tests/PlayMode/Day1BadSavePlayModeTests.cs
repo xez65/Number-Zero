@@ -1,4 +1,4 @@
-// Matrix row D6, end to end: a save this build refuses must still be on disk after
+﻿// Matrix row D6, end to end: a save this build refuses must still be on disk after
 // the new day starts, and the player must be told about it.
 //
 // EditMode (Day1BadSaveTests) pins the store and the decision table. These two cover
@@ -28,7 +28,7 @@ namespace NeonTeahouse.Tests
         /// </summary>
         private static readonly string BadSaveEvidenceDir = Day1EvidencePaths.Dir(
             "saves",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4b-bad-save-20260920/saves");
+            "tmp/day1-stage4b-bad-save-20260920/saves");
 
         private readonly System.Collections.Generic.List<LogType> unexpectedLogs =
             new System.Collections.Generic.List<LogType>();

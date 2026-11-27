@@ -1,4 +1,4 @@
-// Matrix row D7: 游戏内「清除存档 / 重开」, end to end on a real boot.
+﻿// Matrix row D7: 游戏内「清除存档 / 重开」, end to end on a real boot.
 //
 // The web reaches this from one button on its settings page (index.html:122, inside a
 // .settings-danger box whose only other member is the 危险操作 heading). The handler is
@@ -46,11 +46,11 @@ namespace NeonTeahouse.Tests
 
         private static readonly string ShotDir = Day1EvidencePaths.Dir(
             "shots",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4e-clear-save-20260921/shots");
+            "tmp/day1-stage4e-clear-save-20260921/shots");
 
         private static readonly string SaveEvidenceDir = Day1EvidencePaths.Dir(
             "saves",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4e-clear-save-20260921/saves");
+            "tmp/day1-stage4e-clear-save-20260921/saves");
 
         // Written as literals on purpose: these are the sentences the player reads, so
         // the test pins the copy rather than repeating whatever the code happens to

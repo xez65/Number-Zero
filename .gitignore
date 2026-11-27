@@ -33,3 +33,5 @@ sysinfo.txt
 *.unitypackage
 *.app
 Packages/packages-lock.json
+__pycache__/
+*.pyc

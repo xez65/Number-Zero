@@ -1,4 +1,4 @@
-// Matrix row D8, end to end: the switches have to survive a real boot, and the
+﻿// Matrix row D8, end to end: the switches have to survive a real boot, and the
 // autosave switch has to reach the disk write itself.
 //
 // EditMode (Day1SettingsTests / Day1SettingsViewTests) pins the model, the loader
@@ -47,7 +47,7 @@ namespace NeonTeahouse.Tests
         /// </summary>
         private static readonly string SettingsEvidenceDir = Day1EvidencePaths.Dir(
             "saves",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4c-settings-audio-20260921/saves");
+            "tmp/day1-stage4c-settings-audio-20260921/saves");
 
         /// <summary>
         /// "打开看一眼" for this row: the panel, the switches and the topbar readout are
@@ -55,7 +55,7 @@ namespace NeonTeahouse.Tests
         /// </summary>
         private static readonly string ShotDir = Day1EvidencePaths.Dir(
             "shots",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4c-settings-audio-20260921/shots");
+            "tmp/day1-stage4c-settings-audio-20260921/shots");
 
         /// <summary>
         /// The measured sample energies, written beside the shots so the numbers quoted in
@@ -63,7 +63,7 @@ namespace NeonTeahouse.Tests
         /// </summary>
         private static readonly string AudioEvidenceDir = Day1EvidencePaths.Dir(
             "audio",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4d-audio-integration-20260921/audio");
+            "tmp/day1-stage4d-audio-integration-20260921/audio");
 
         /// <summary>
         /// File name without extension, which is what Unity names the imported clip. A

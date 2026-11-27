@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.IO;
 using NeonTeahouse.Flow;
@@ -37,10 +37,10 @@ namespace NeonTeahouse.Tests
         // instead, and leaves the historical folder alone.
         private static readonly string ShotDir = Day1EvidencePaths.Dir(
             "flow-shots",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4b-bad-save-20260920");
+            "tmp/day1-stage4b-bad-save-20260920");
         private static readonly string SaveArchiveDir = Day1EvidencePaths.Dir(
             "saves",
-            "C:/Users/Administrator/My project (2)/tmp/day1-stage4b-bad-save-20260920/saves");
+            "tmp/day1-stage4b-bad-save-20260920/saves");
 
         // Where the figure's animation is visible on a 1920x1080 frame. Measured
         // 2026-09-18 by diffing two runs of the previous Cubism capture
