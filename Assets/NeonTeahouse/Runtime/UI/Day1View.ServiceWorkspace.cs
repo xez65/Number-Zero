@@ -46,11 +46,15 @@ namespace NeonTeahouse.UI
             if (string.IsNullOrEmpty(sequence) || !sequence.StartsWith("day", StringComparison.Ordinal) ||
                 sequence.EndsWith("before-journal", StringComparison.Ordinal) ||
                 sequence.EndsWith("after-journal", StringComparison.Ordinal)) return false;
-            // Use authored scene context; a past teahouse scene remains a full-screen memory.
+            // Use authored scene context; a past teahouse scene or outdoor street/porch remains a full-screen narrative scene.
             var context = node.context ?? string.Empty;
-            return context.StartsWith("当下", StringComparison.Ordinal) &&
-                (context.Contains("茶馆") || context.Contains("茶舍") || context.Contains("前堂") ||
-                 context.Contains("灶间") || context.Contains("桌边")) && !context.Contains("后室");
+            if (!context.StartsWith("当下", StringComparison.Ordinal)) return false;
+            if (context.Contains("后室") || context.Contains("门前") || context.Contains("门口") ||
+                context.Contains("外") || context.Contains("街") || context.Contains("巷") ||
+                context.Contains("路") || context.Contains("院") || context.Contains("桥") ||
+                context.Contains("河")) return false;
+            return context.Contains("茶馆") || context.Contains("茶舍") || context.Contains("前堂") ||
+                context.Contains("灶间") || context.Contains("桌边");
         }
 
         private void EnsureWorkspaceNameplate()

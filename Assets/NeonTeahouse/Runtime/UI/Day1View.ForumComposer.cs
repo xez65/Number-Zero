@@ -15,7 +15,8 @@ namespace NeonTeahouse.UI
         private Button forumReplySend;
         private Text forumReplyCounter, forumReplyStatus, forumReplyBarStatus;
         private string forumDraftThread;
-        private bool forumEditing, forumSending;
+        private bool forumEditing, forumSending, restoringForumReplyFromEscape;
+        private string lastForumReplyTypedText = string.Empty;
         private string ForumThreadId => phoneApp == "forum" && phoneItem >= 0 && phoneItem < phoneRecords.Count
             ? phoneRecords[phoneItem].Thread?.id : null;
 
@@ -57,11 +58,34 @@ namespace NeonTeahouse.UI
             Box(forumReplySend, 226, 198, 190, 44);
             BindHub(forumReplySend, SendForumReply);
             forumReplyInput.onValueChanged.AddListener(value => {
+                if (restoringForumReplyFromEscape) return;
+                if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKey(KeyCode.Escape))
+                {
+                    RestoreForumReplyAfterEscape();
+                    return;
+                }
+                lastForumReplyTypedText = value ?? string.Empty;
                 if (forumDraftThread != null) forumDrafts[forumDraftThread] = value;
                 forumReplyStatus.text = "";
                 RefreshForumReplyCounter();
             });
             LayoutForumComposer();
+        }
+
+        private void RestoreForumReplyAfterEscape()
+        {
+            if (forumReplyInput == null) return;
+            var expected = forumDraftThread != null && forumDrafts.TryGetValue(forumDraftThread, out var saved)
+                ? saved : lastForumReplyTypedText;
+            if (forumReplyInput.text == expected) return;
+            restoringForumReplyFromEscape = true;
+            try
+            {
+                forumReplyInput.SetTextWithoutNotify(expected ?? string.Empty);
+                if (forumDraftThread != null) forumDrafts[forumDraftThread] = expected ?? string.Empty;
+                RefreshForumReplyCounter();
+            }
+            finally { restoringForumReplyFromEscape = false; }
         }
 
         private void LayoutForumComposer()
@@ -74,7 +98,8 @@ namespace NeonTeahouse.UI
                 forumEditing = false;
                 forumDraftThread = id;
                 forumDrafts.TryGetValue(id ?? "", out var draft);
-                forumReplyInput.SetTextWithoutNotify(draft ?? "");
+                lastForumReplyTypedText = draft ?? "";
+                forumReplyInput.SetTextWithoutNotify(lastForumReplyTypedText);
                 forumReplyStatus.text = "";
                 forumReplyBarStatus.text = "立希";
             }

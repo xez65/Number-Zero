@@ -56,7 +56,7 @@ namespace NeonTeahouse.UI
                 BindHub(restart, () => ResetRequested?.Invoke());
                 HubText("heading").text = "后室"; HubText("monologueSpeaker").text = "椎名立希";
                 SetButtonLabel(HubButton("journal"), "手账"); SetButtonLabel(HubButton("cabinet"), "茶柜");
-                SetButtonLabel(HubButton("backlog"), "章节回顾"); SetButtonLabel(HubButton("back"), "去前堂看看");
+                SetButtonLabel(HubButton("backlog"), "剧情回顾"); SetButtonLabel(HubButton("back"), "去前堂看看");
                 var oldScene = backroomHubPanel.GetComponent<BackroomScenePresenter>();
                 if (oldScene != null) oldScene.enabled = false;
                 foreach (var id in new[] { "background", "sceneShade", "roomScene", "roomWindow", "roomShelf", "roomDesk", "roomLamp", "roomSteam", "roomCup", "roomCaption", "monologuePanel", "subtitle", "footer", "actorSlot", "phoneRest", "phoneOpenHint" })
@@ -76,7 +76,7 @@ namespace NeonTeahouse.UI
                 formalPhonePage.Adopt("replyBar", forumReplyBar.transform, false);
                 formalPhonePage.Adopt("composer", forumComposer.transform, false);
                 LayoutFormalComposerControls();
-                FormalBackroomPage.PlainImage(phoneScroll.viewport.GetComponent<Image>(), formalPhonePage.theme.ink);
+                FormalBackroomPage.PlainImage(phoneScroll.viewport.GetComponent<Image>(), formalPhonePage.theme.panel);
                 foreach (var id in new[] { "phoneFrame", "phoneScreen", "phoneRest", "phoneHomePanel", "phoneHomeHint", "phoneOpenHint" })
                     HideBackroomDecoration(id);
                 HubText("phoneHomeHeading").text = "翻看今晚的记录";
@@ -90,7 +90,13 @@ namespace NeonTeahouse.UI
                 var oldPlate = nightTeahousePanel.transform.Find("NightTeahouseReading");
                 formalNightPage.Adopt("note", oldPlate?.Find("NightTeahouseNote"));
                 formalNightPage.Adopt("return", nightTeahouseReturnButton);
-                if (oldPlate != null) oldPlate.gameObject.SetActive(false);
+                for (var i = 0; i < nightTeahousePanel.transform.childCount; i++)
+                {
+                    var child = nightTeahousePanel.transform.GetChild(i);
+                    if (child != formalNightPage.transform) child.gameObject.SetActive(false);
+                }
+                var nightBg = formalNightPage.transform.Find("Background")?.GetComponent<Image>();
+                if (nightBg != null) nightBg.color = new Color(0.56f, 0.64f, 0.78f, 1f);
                 formalNightBound = true;
             }
             RefreshFormalBackroomText();
@@ -133,13 +139,50 @@ namespace NeonTeahouse.UI
             var page = formalPhonePage;
             TransferFormalPhoneSlots(page.Find("replyBar").rect, forumReplyBar.transform);
             TransferFormalPhoneSlots(page.Find("composer").rect, forumComposer.transform);
-            FormalBackroomPage.PlainImage(forumReplyBar.GetComponent<Image>(), page.theme.ink);
-            FormalBackroomPage.PlainImage(forumComposer.GetComponent<Image>(), page.theme.ink);
+            FormalBackroomPage.PlainImage(forumReplyBar.GetComponent<Image>(), page.theme.ElevatedSurfaceColor);
+            FormalBackroomPage.PlainImage(forumComposer.GetComponent<Image>(), page.theme.ElevatedSurfaceColor);
+            EnsurePhoneDockDivider(forumReplyBar.transform, page.theme);
+            EnsurePhoneDockDivider(forumComposer.transform, page.theme);
             foreach (var id in new[] { "ForumReplyBarStatus", "ForumCompose" })
                 AdoptFormalPhoneChild(id, forumReplyBar.transform.Find(id));
+            var replyBarStatus = forumReplyBarStatus;
+            if (replyBarStatus != null)
+            {
+                FormalBackroomPage.Inset(replyBarStatus.rectTransform, 8, 2);
+                replyBarStatus.color = page.theme.neonCyan;
+            }
             foreach (var id in new[] { "ForumComposerHeading", "ForumReplyInput", "ForumReplyCounter", "ForumReplyStatus", "ForumReplyCancel", "ForumReplySend" })
                 AdoptFormalPhoneChild(id, forumComposer.transform.Find(id));
+            var composerHeading = forumComposer.transform.Find("ForumComposerHeading")?.GetComponent<Text>();
+            if (composerHeading != null) composerHeading.color = page.theme.neonCyan;
             forumReplyInput.lineType = InputField.LineType.MultiLineNewline;
+        }
+
+        private static void EnsurePhoneDockDivider(Transform dock, GameUITheme theme)
+        {
+            if (dock == null || theme == null) return;
+            var line = dock.Find("FormalDockDivider") as RectTransform;
+            if (line == null)
+            {
+                var node = new GameObject("FormalDockDivider", typeof(RectTransform), typeof(Image));
+                node.transform.SetParent(dock, false);
+                line = (RectTransform)node.transform;
+                line.anchorMin = new Vector2(0f, 1f);
+                line.anchorMax = new Vector2(1f, 1f);
+                line.pivot = new Vector2(0.5f, 1f);
+                line.anchoredPosition = Vector2.zero;
+                line.sizeDelta = new Vector2(0f, 1f);
+            }
+            var img = line.GetComponent<Image>();
+            if (img != null)
+            {
+                var cyan = theme.neonCyan;
+                img.sprite = null;
+                img.overrideSprite = null;
+                img.color = new Color(cyan.r, cyan.g, cyan.b, 0.72f);
+                img.raycastTarget = false;
+            }
+            line.SetAsLastSibling();
         }
 
         private static void TransferFormalPhoneSlots(RectTransform template, Transform retainedRoot)
@@ -147,14 +190,28 @@ namespace NeonTeahouse.UI
             for (var i = template.childCount - 1; i >= 0; i--)
             {
                 var child = template.GetChild(i);
-                if (child != retainedRoot) child.SetParent(retainedRoot, false);
+                if (child != retainedRoot)
+                {
+                    child.name += "Slot";
+                    child.gameObject.SetActive(false);
+                    child.SetParent(retainedRoot, false);
+                }
             }
         }
 
         private void AdoptFormalPhoneChild(string id, Transform child)
         {
-            // Slots are children of the same bar/editor, so hiding the editor still hides its input.
-            formalPhonePage.Adopt(id, child);
+            if (child == null) return;
+            var slot = formalPhonePage.Find(id) ?? throw new InvalidOperationException("Missing backroom slot " + id);
+            var rect = (RectTransform)child;
+            rect.anchorMin = slot.rect.anchorMin;
+            rect.anchorMax = slot.rect.anchorMax;
+            rect.pivot = slot.rect.pivot;
+            rect.anchoredPosition = slot.rect.anchoredPosition;
+            rect.sizeDelta = slot.rect.sizeDelta;
+            rect.localScale = Vector3.one;
+            rect.localRotation = Quaternion.identity;
+            formalPhonePage.Style(child.gameObject, slot.fontSize, slot.alignment);
         }
 
         private bool ApplyFormalForumLayout(bool detail)
@@ -193,7 +250,7 @@ namespace NeonTeahouse.UI
         {
             if (!HasFormalPhone || phoneContent == null || phoneScroll == null) return;
             var page = formalPhonePage; var width = backroomNodes["phoneFeed"].rect.width - 10;
-            var position = phoneScroll.verticalNormalizedPosition; var top = 4f;
+            var position = phoneScroll.verticalNormalizedPosition; var top = 2f;
             foreach (var row in phoneRows)
             {
                 if (row == null) continue;
@@ -221,7 +278,7 @@ namespace NeonTeahouse.UI
                     var size = text.name == "ForumThreadTitle" ? 16 : 12;
                     page.StyleText(text, size, TextAnchor.UpperLeft);
                     Box(text, 8, top, width - 16, 1000); var height = Mathf.Ceil(text.preferredHeight);
-                    Box(text, 8, top, width - 16, height); top += height + 8;
+                    Box(text, 8, top, width - 16, height); top += height + 5;
                 }
             }
             phoneContent.sizeDelta = new Vector2(width, Mathf.Max(phoneScroll.viewport.rect.height, top + 4));

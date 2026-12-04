@@ -67,6 +67,11 @@ namespace NeonTeahouse.UI
 
         public event Action ResetRequested;
 
+        public event Action QuitRequested;
+        public event Action DisplayModeToggleRequested;
+        public event Action ScaleModeToggleRequested;
+        public event Action TextSpeedCycleRequested;
+
         /// <summary>
         /// Row G3 (Stage 7): which of the two doors the player used. These are reports, not
         /// <see cref="Day1Command"/>s, for the same reason as the menu's five: opening the shelf
@@ -188,6 +193,12 @@ namespace NeonTeahouse.UI
         [SerializeField] private Text volumeValueText;
         [SerializeField] private Text dangerHeadingText;
         [SerializeField] private Button clearSaveButton;
+        [NonSerialized] private Text displayModeLabel;
+        [NonSerialized] private Button displayModeButton;
+        [NonSerialized] private Text scaleModeLabel;
+        [NonSerialized] private Button scaleModeButton;
+        [NonSerialized] private Text textSpeedLabel;
+        [NonSerialized] private Button textSpeedButton;
         [SerializeField] private Text saveStateText;
         [SerializeField] private Text tipActionLabel;
         [SerializeField] private Text tipHiddenLabel;
@@ -329,6 +340,8 @@ namespace NeonTeahouse.UI
         public const string MenuContinueLabel = "继续游戏";
         public const string MenuSaveHintAbsentText = "尚无存档";
         public const string MenuSaveHintPresentText = "已有存档";
+        public const string MenuQuitLabel = "退出游戏";
+        public const string TopResetConfirmLabel = "确认重置";
 
         // The two .menu-grid cards this build can back with behaviour. 剧情回顾 stays absent
         // because it lists the Day 2-4 recap and this slice has one day (row G2); 茶柜 shipped in
@@ -584,6 +597,7 @@ namespace NeonTeahouse.UI
         private GameObject modalBlocker;
         private GameObject activeModal;
         private GameObject focusBeforeModal;
+        private GameObject focusBeforeMenuOverlay;
         private bool feedbackDetailsExpanded;
         private string renderedFeedbackIdentity;
         private string renderedJournalText;
@@ -606,6 +620,11 @@ namespace NeonTeahouse.UI
         /// that the first click after a boot can never delete anything.
         /// </summary>
         [NonSerialized] private bool clearSaveArmed;
+        [NonSerialized] private bool resetArmed;
+        [NonSerialized] private float resetArmDeadline;
+        [NonSerialized] private float choicesShownAtUnscaledTime = -10f;
+        [NonSerialized] private bool lastChoicesVisible;
+        [NonSerialized] private Button menuQuitButton;
         [NonSerialized] private Day1Content lastContent;
 
         /// <summary>
@@ -832,6 +851,14 @@ namespace NeonTeahouse.UI
         public Button TopSaveButton => topSaveButton;
 
         public Button TopResetButton => topResetButton;
+
+        public Button MenuQuitButton => menuQuitButton;
+
+        public Button DisplayModeButton => displayModeButton;
+        public Button ScaleModeButton => scaleModeButton;
+        public Button TextSpeedButton => textSpeedButton;
+
+        public bool ResetArmed => resetArmed;
 
         /// <summary>
         /// Whether the door is up. Reads the plate, never a flag: the whole point of
@@ -1064,7 +1091,13 @@ namespace NeonTeahouse.UI
                 return;
             }
 
+            if (menuContinueButton != null)
+            {
+                menuContinueButton.interactable = resumableSaveExists;
+            }
+
             OpenOverlay(menuPanel);
+            SetResetArmed(false);
             SetMenuChildrenActive(true);
             ApplyProductionCopy();
             SetPageVisible(menuPanel, true);
@@ -1081,7 +1114,10 @@ namespace NeonTeahouse.UI
                     : MenuSaveHintAbsentText;
             }
             RefreshModalInteraction();
-            ApplyStoryFocus();
+            if (resumableSaveExists && menuContinueButton != null && menuContinueButton.interactable)
+                EventSystem.current?.SetSelectedGameObject(menuContinueButton.gameObject);
+            else
+                ApplyStoryFocus();
         }
 
         /// <summary>
@@ -1857,6 +1893,7 @@ namespace NeonTeahouse.UI
             TickReadingControls();
             TickGuiMotion();
             UpdateTeaPreparationWorkspace();
+            if (resetArmed && Time.unscaledTime >= resetArmDeadline) SetResetArmed(false);
             if (noticePanel != null && noticePanel.activeSelf &&
                 Time.unscaledTime >= noticeDeadlineUnscaledTime)
             {
@@ -2388,6 +2425,11 @@ namespace NeonTeahouse.UI
                 "MenuSettingsCardHint", menuPanel.transform, font, MenuSettingsCardHint, 24,
                 TextAnchor.UpperLeft, menuMuted, Color.clear);
             SetTopLeft(menuSettingsHintText.rectTransform, 1152f, 776f, 360f, 32f);
+
+            menuQuitButton = CreateButton(
+                "MenuQuitButton", menuPanel.transform, font, MenuQuitLabel, 24,
+                buttonColor);
+            SetTopLeft(menuQuitButton.GetComponent<RectTransform>(), 780f, 840f, 360f, 56f);
 
             // Rows C5/C6/G3: the tea cabinet. One panel where the web has two pages - #cabinetPage
             // behind the menu card (index.html:111) and #cabinetPanel behind the backroom hotspot
@@ -2924,6 +2966,7 @@ namespace NeonTeahouse.UI
                 if (overlay != null) SetPageVisible(overlay, false, 0);
             activeModal = null;
             SetClearSaveArmed(false);
+            SetResetArmed(false);
             RefreshBrewingButtons();
             RefreshModalInteraction();
             var held = focusBeforeModal == null ? null : focusBeforeModal.GetComponent<Selectable>();
@@ -3018,10 +3061,13 @@ namespace NeonTeahouse.UI
             modalBlocker = FindComponent<RectTransform>(transform, "ModalBlocker")?.gameObject;
             if (modalBlocker == null)
             {
-                modalBlocker = CreatePanel("ModalBlocker", transform, new Color(0f, 0f, 0f, 0.6f));
+                modalBlocker = CreatePanel("ModalBlocker", transform, new Color(0f, 0f, 0f, 0.82f));
                 Stretch(modalBlocker.GetComponent<RectTransform>(), 0f, 0f, 0f, 0f);
                 modalBlocker.SetActive(false);
             }
+            var blockerImage = modalBlocker.GetComponent<Image>();
+            if (blockerImage != null && blockerImage.color.a < 0.82f)
+                blockerImage.color = new Color(blockerImage.color.r, blockerImage.color.g, blockerImage.color.b, 0.82f);
             FindComponent<Button>(servicePanel.transform, "InfoButton").onClick.AddListener(() =>
             {
                 if (CanInteract(servicePanel.transform)) OpenTeaGuidance(TeaGuidancePage.TodayNotes);
@@ -3101,11 +3147,155 @@ namespace NeonTeahouse.UI
             if (control != null && control.gameObject.activeInHierarchy && CanInteract(control.transform)) action();
         }
 
+        private void RecordChoicesShown(bool visible)
+        {
+            if (visible && !lastChoicesVisible) choicesShownAtUnscaledTime = Time.unscaledTime;
+            lastChoicesVisible = visible;
+        }
+
+        internal void RestoreFocusAfterCinematic()
+        {
+            if (VisibleModal != null || ScreenTransitionBlocked || CinematicInputBlocked) return;
+            focusAnchorPhase = null;
+            ApplyStoryFocus();
+        }
+
+        public bool HandleEscapeKey()
+        {
+            if (ScreenTransitionBlocked || CinematicInputBlocked) return false;
+            var selected = EventSystem.current?.currentSelectedGameObject;
+            var activeInput = selected != null ? selected.GetComponentInParent<InputField>() : null;
+            if (activeInput != null)
+            {
+                if (activeInput == journalInput)
+                {
+                    RestoreJournalTextAfterEscape();
+                    activeInput.DeactivateInputField();
+                    var returnBtn = formalJournalPage != null
+                        ? formalJournalPage.Find("back")?.rect?.GetComponentInChildren<Button>(true)
+                        : (backroomPanel != null ? backroomPanel.transform.Find("ReturnToBackroom")?.GetComponent<Button>() : null);
+                    var nextTarget = FirstFocusable(saveJournalButton, returnBtn, endNightButton);
+                    EventSystem.current?.SetSelectedGameObject(nextTarget != null ? nextTarget.gameObject : null);
+                    return true;
+                }
+                if (activeInput == forumReplyInput)
+                {
+                    RestoreForumReplyAfterEscape();
+                    activeInput.DeactivateInputField();
+                    forumEditing = false;
+                    LayoutForumComposer();
+                    var compose = forumReplyBar != null ? forumReplyBar.transform.Find("ForumCompose")?.GetComponent<Button>() : null;
+                    var backBtn = backroomNodes.TryGetValue("phoneBack", out var backNode) ? backNode.GetComponent<Button>() : null;
+                    var nextTarget = FirstFocusable(compose, backBtn);
+                    EventSystem.current?.SetSelectedGameObject(nextTarget != null ? nextTarget.gameObject : null);
+                    return true;
+                }
+                activeInput.DeactivateInputField();
+                EventSystem.current?.SetSelectedGameObject(null);
+                ApplyStoryFocus();
+                return true;
+            }
+            if (activeModal == infoPanel && PageVisible(infoPanel)) { CloseEvidenceInfo(); return true; }
+            if (activeModal == brewReviewPanel && PageVisible(brewReviewPanel)) { CloseOverlay(brewReviewPanel); return true; }
+            if (activeModal == settingsPanel && PageVisible(settingsPanel)) { CloseSettings(); return true; }
+            if (activeModal == cabinetPanel && PageVisible(cabinetPanel)) { CloseCabinet(); CabinetCloseRequested?.Invoke(); return true; }
+            if (activeModal == storyPanel && PageVisible(storyPanel)) { CloseStoryRecap(); StoryCloseRequested?.Invoke(); return true; }
+            if (MenuVisible)
+            {
+                if (menuContinueButton != null && menuContinueButton.interactable)
+                {
+                    ContinueRequested?.Invoke();
+                    return true;
+                }
+                return false;
+            }
+            if (lastPhase == Day1Phase.Feedback && feedbackDetailsExpanded)
+            {
+                feedbackDetailsExpanded = false;
+                ApplyFeedbackDetails();
+                if (FormalServiceActive) ApplyFormalServicePresentation();
+                else ApplyServiceLayout();
+                var detailsBtn = FormalServiceActive && formalServicePage != null ? formalServicePage.feedbackDetailsButton : feedbackDetailsButton;
+                var target = FirstFocusable(detailsBtn, FeedbackContinueButton);
+                if (target != null) EventSystem.current?.SetSelectedGameObject(target.gameObject);
+                return true;
+            }
+            if (IsBackroomHubPhase)
+            {
+                if (nightTeahouseOpen)
+                {
+                    nightTeahouseOpen = false;
+                    RefreshBackroomHub();
+                    RefreshModalInteraction();
+                    ApplyStoryFocus();
+                    return true;
+                }
+                if (journalEditorOpen)
+                {
+                    NotifyJournalDraftLeaving();
+                    journalEditorOpen = false;
+                    RefreshBackroomHub();
+                    RefreshModalInteraction();
+                    ApplyStoryFocus();
+                    return true;
+                }
+                if (phoneOpen)
+                {
+                    if (forumEditing)
+                    {
+                        forumEditing = false;
+                        LayoutForumComposer();
+                        FocusPhoneSurface();
+                        return true;
+                    }
+                    if (phoneItem >= 0)
+                    {
+                        phoneItem = -1;
+                        RefreshPhoneFeed();
+                        return true;
+                    }
+                    if (phoneApp != "home")
+                    {
+                        OpenPhoneApp("home");
+                        return true;
+                    }
+                    phoneOpen = false;
+                    RefreshPhone();
+                    UiAudioRequested?.Invoke("sfx.phone");
+                    return true;
+                }
+            }
+            MenuOpenRequested?.Invoke();
+            return true;
+        }
+
+        public void SetResetArmed(bool armed)
+        {
+            resetArmed = armed;
+            resetArmDeadline = armed ? Time.unscaledTime + 5f : 0f;
+            if (topResetButton == null) return;
+            SetButtonLabel(topResetButton, armed ? TopResetConfirmLabel : TopResetLabel);
+            var border = topResetButton.transform.Find("FormalToolbarBorder")?.GetComponent<NeonTeahouse.UI.Production.FormalPixelBorder>();
+            if (border != null) border.isDanger = armed;
+            var theme = formalServicePage != null ? formalServicePage.theme : formalNarrativePage != null ? formalNarrativePage.theme : null;
+            if (formalToolbarActive && theme != null)
+            {
+                var tint = topResetButton.colors;
+                tint.normalColor = armed ? new Color32(72, 24, 28, 255) : new Color32(14, 18, 28, 255);
+                tint.highlightedColor = tint.pressedColor = tint.selectedColor = armed ? new Color32(118, 36, 40, 255) : theme.button;
+                tint.disabledColor = armed ? new Color32(48, 22, 24, 255) : new Color32(14, 18, 28, 255);
+                topResetButton.colors = tint;
+                if (border != null) border.color = armed ? theme.neonCrimson : new Color(theme.border.r, theme.border.g, theme.border.b, 0.55f);
+            }
+        }
+
         private void OpenOverlay(GameObject panel)
         {
             if (panel == null) return;
+            SetResetArmed(false);
             var previous = VisibleModal;
             if (previous == null) focusBeforeModal = EventSystem.current?.currentSelectedGameObject;
+            else if (previous == menuPanel && panel != menuPanel) focusBeforeMenuOverlay = EventSystem.current?.currentSelectedGameObject;
             var commitSettings = SettingsVisible && panel != settingsPanel;
             foreach (var overlay in new[] { infoPanel, brewReviewPanel, settingsPanel, cabinetPanel, storyPanel, unsavedJournalPanel })
                 if (overlay != null && overlay != panel) SetPageVisible(overlay, false);
@@ -3143,6 +3333,16 @@ namespace NeonTeahouse.UI
                 }
                 focusBeforeModal = null;
             }
+            else if (VisibleModal == menuPanel && focusBeforeMenuOverlay != null)
+            {
+                var preferredMenu = focusBeforeMenuOverlay;
+                focusBeforeMenuOverlay = null;
+                if (ScreenTransitionBlocked) DeferFocusDuringTransition(preferredMenu);
+                var heldMenu = preferredMenu.GetComponent<Selectable>();
+                if (heldMenu != null && heldMenu.gameObject.activeInHierarchy && heldMenu.IsInteractable() && !ScreenTransitionBlocked)
+                    EventSystem.current?.SetSelectedGameObject(heldMenu.gameObject);
+                else ApplyStoryFocus();
+            }
             else ApplyStoryFocus();
             if (panel == settingsPanel)
             {
@@ -3168,6 +3368,12 @@ namespace NeonTeahouse.UI
             if (revealDialogue) dialogueReveal.SetPaused(DialoguePaused);
             if (modalBlocker == null) return;
             modalBlocker.SetActive(modal != null);
+            var blockerImage = modalBlocker.GetComponent<Image>();
+            if (blockerImage != null)
+            {
+                var targetAlpha = modal == infoPanel && FormalServiceActive ? 0.28f : 0.82f;
+                blockerImage.color = new Color(blockerImage.color.r, blockerImage.color.g, blockerImage.color.b, targetAlpha);
+            }
             if (noticePanel != null) noticePanel.transform.SetAsLastSibling();
             if (modal == null) { RefreshTransitionInteraction(); return; }
             modalBlocker.transform.SetAsLastSibling();
@@ -3195,23 +3401,56 @@ namespace NeonTeahouse.UI
             }
             for (var index = 0; index < modalSelectables.Count; index++)
             {
-                var navigation = modalSelectables[index].navigation;
+                var control = modalSelectables[index];
+                var navigation = control.navigation;
                 navigation.mode = Navigation.Mode.Explicit;
-                var previous = modalSelectables[(index + modalSelectables.Count - 1) % modalSelectables.Count];
-                var next = modalSelectables[(index + 1) % modalSelectables.Count];
-                navigation.selectOnUp = previous;
-                navigation.selectOnLeft = modalSelectables[index] is Slider ? null : previous;
-                navigation.selectOnDown = next;
-                navigation.selectOnRight = modalSelectables[index] is Slider ? null : next;
-                modalSelectables[index].navigation = navigation;
+                navigation.selectOnUp = FindModalNeighbor(modalSelectables, index, Vector2.up);
+                navigation.selectOnDown = FindModalNeighbor(modalSelectables, index, Vector2.down);
+                navigation.selectOnLeft = control is Slider ? null : FindModalNeighbor(modalSelectables, index, Vector2.left);
+                navigation.selectOnRight = control is Slider ? null : FindModalNeighbor(modalSelectables, index, Vector2.right);
+                control.navigation = navigation;
             }
             RefreshTransitionInteraction();
         }
+
+        private Selectable FindModalNeighbor(List<Selectable> candidates, int originIndex, Vector2 direction)
+        {
+            var originCenter = ModalControlCenter(candidates[originIndex]);
+            var horizontal = Mathf.Abs(direction.x) > 0.5f;
+            Selectable best = null;
+            var bestScore = float.PositiveInfinity;
+            for (var i = 0; i < candidates.Count; i++)
+            {
+                if (i == originIndex) continue;
+                var delta = ModalControlCenter(candidates[i]) - originCenter;
+                var primary = delta.x * direction.x + delta.y * direction.y;
+                if (primary <= 2f) continue;
+                var ortho = horizontal ? Mathf.Abs(delta.y) : Mathf.Abs(delta.x);
+                var score = primary + (horizontal ? 4f : 3f) * ortho;
+                if (score < bestScore)
+                {
+                    bestScore = score;
+                    best = candidates[i];
+                }
+            }
+            return best;
+        }
+
+        private Vector2 ModalControlCenter(Selectable control)
+        {
+            var rect = (RectTransform)control.transform;
+            var worldCenter = rect.TransformPoint(rect.rect.center);
+            return transform.InverseTransformPoint(worldCenter);
+        }
+
+        private bool LegacyServiceOwnedByFormal => formalServiceBound || formalNarrativeBound;
 
         private void ApplyServiceLayout()
         {
             if (FormalServiceActive || FormalNarrativeActive) return;
             if (characterViewport == null) return;
+            if (!LegacyServiceOwnedByFormal)
+            {
             characterViewport.anchorMin = new Vector2(0.02f, 0.32f);
             characterViewport.anchorMax = new Vector2(0.675f, 0.85f);
             characterViewport.offsetMin = characterViewport.offsetMax = Vector2.zero;
@@ -3272,6 +3511,7 @@ namespace NeonTeahouse.UI
                 SetTopLeft(detailTexts[index].rectTransform, 16f, 436f + index * 44f, 544f, 40f);
             }
             SetBottomRight(FeedbackContinueButton.GetComponent<RectTransform>(), 16f, 16f, 380f, 72f);
+            }
             if (!HasFormalJournal)
             {
                 SetTopRight(backroomPanel.GetComponent<RectTransform>(), 24f, 170f, 576f, 886f);
@@ -3291,12 +3531,15 @@ namespace NeonTeahouse.UI
                 }
                 SetBottomRight(saveJournalButton.GetComponent<RectTransform>(), 16f, 8f, 280f, 64f);
             }
+            if (!LegacyServiceOwnedByFormal)
+            {
             if (evidenceArtImage != null)
             {
                 evidenceArtImage.transform.SetParent(contextPanel.transform, false);
                 var element = evidenceArtImage.GetComponent<LayoutElement>();
                 if (element == null) element = evidenceArtImage.gameObject.AddComponent<LayoutElement>();
                 element.preferredHeight = EvidenceArtBoxSize;
+            }
             }
             if (!HasFormalSettings)
             {
@@ -3306,6 +3549,7 @@ namespace NeonTeahouse.UI
                 SetTopLeft(volumeSlider.GetComponent<RectTransform>(), 130f, 228f, 340f, 68f);
                 volumeSlider.handleRect.sizeDelta = new Vector2(68f, 68f);
             }
+            if (!LegacyServiceOwnedByFormal)
             foreach (var button in GetComponentsInChildren<Button>(true))
             {
                 if (IsFormalServiceTransform(button.transform) || IsFormalNarrativeTransform(button.transform) || IsFormalUtilityTransform(button.transform) || IsFormalFinalUiTransform(button.transform) || IsFormalTeaGuidanceTransform(button.transform) || IsFormalBackroomTransform(button.transform) || IsFormalArchiveTransform(button.transform) || IsFormalCinematicTransform(button.transform) || button.GetComponentInParent<DialogueReadingControlsBar>() != null) continue;
@@ -3573,6 +3817,66 @@ namespace NeonTeahouse.UI
                 clearSaveButton.onClick.AddListener(
                     () => RunControl(clearSaveButton, () => ClearSaveRequested?.Invoke()));
             }
+            EnsureDisplayPreferenceControls();
+            if (displayModeButton != null)
+                displayModeButton.onClick.AddListener(() => RunControl(displayModeButton, () => DisplayModeToggleRequested?.Invoke()));
+            if (scaleModeButton != null)
+                scaleModeButton.onClick.AddListener(() => RunControl(scaleModeButton, () => ScaleModeToggleRequested?.Invoke()));
+            if (textSpeedButton != null)
+                textSpeedButton.onClick.AddListener(() => RunControl(textSpeedButton, () => TextSpeedCycleRequested?.Invoke()));
+        }
+
+        public void ApplyDisplayPreferences(NeonTeahouse.UI.Production.DisplayPreferences preferences)
+        {
+            EnsureDisplayPreferenceControls();
+            if (displayModeButton != null)
+                SetButtonLabel(displayModeButton, preferences != null && preferences.fullScreen ? "全屏" : "窗口");
+            if (scaleModeButton != null)
+                SetButtonLabel(scaleModeButton, preferences != null && preferences.fillScreen ? "铺满屏幕" : "整数像素");
+            if (textSpeedButton != null)
+            {
+                var preset = preferences?.Preset ?? NeonTeahouse.UI.Production.TextSpeedPreset.Normal;
+                var label = preset == NeonTeahouse.UI.Production.TextSpeedPreset.Slow ? "慢"
+                    : preset == NeonTeahouse.UI.Production.TextSpeedPreset.Fast ? "快"
+                    : preset == NeonTeahouse.UI.Production.TextSpeedPreset.Instant ? "立即" : "中";
+                SetButtonLabel(textSpeedButton, label);
+            }
+        }
+
+        private void EnsureDisplayPreferenceControls()
+        {
+            if (settingsPanel == null) return;
+            var font = LoadFont();
+            EnsureDisplayRow("DisplayModeLabel", "DisplayModeButton", "显示模式", "窗口", 32f, 200f, ref displayModeLabel, ref displayModeButton, font);
+            EnsureDisplayRow("ScaleModeLabel", "ScaleModeButton", "画面缩放", "整数像素", 32f, 204f, ref scaleModeLabel, ref scaleModeButton, font);
+            EnsureDisplayRow("TextSpeedLabel", "TextSpeedButton", "文字速度", "中", 32f, 208f, ref textSpeedLabel, ref textSpeedButton, font);
+        }
+
+        private void EnsureDisplayRow(string labelName, string buttonName, string caption, string valueLabel,
+            float x, float y, ref Text labelField, ref Button buttonField, Font font)
+        {
+            if (labelField == null)
+            {
+                var existingLabel = settingsPanel.transform.Find(labelName);
+                if (existingLabel != null) labelField = existingLabel.GetComponent<Text>();
+                else
+                {
+                    labelField = CreateText(labelName, settingsPanel.transform, font, caption, 24, TextAnchor.MiddleLeft, Color.white, Color.clear);
+                    SetTopLeft(labelField.rectTransform, x, y, 160f, 32f);
+                    labelField.gameObject.SetActive(false);
+                }
+            }
+            if (buttonField == null)
+            {
+                var existingButton = settingsPanel.transform.Find(buttonName);
+                if (existingButton != null) buttonField = existingButton.GetComponent<Button>();
+                else
+                {
+                    buttonField = CreateButton(buttonName, settingsPanel.transform, font, valueLabel, 24);
+                    SetTopLeft(buttonField.GetComponent<RectTransform>(), x + 170f, y, 180f, 32f);
+                    buttonField.gameObject.SetActive(false);
+                }
+            }
         }
 
         /// <summary>
@@ -3601,6 +3905,17 @@ namespace NeonTeahouse.UI
             topMenuButton.onClick.AddListener(() => RunControl(topMenuButton, () => MenuOpenRequested?.Invoke()));
             topSaveButton.onClick.AddListener(() => RunControl(topSaveButton, () => ManualSaveRequested?.Invoke()));
             topResetButton.onClick.AddListener(() => RunControl(topResetButton, () => ResetRequested?.Invoke()));
+            EnsureMenuQuitButton();
+            if (menuQuitButton != null) menuQuitButton.onClick.AddListener(() => RunControl(menuQuitButton, () => QuitRequested?.Invoke()));
+        }
+
+        private void EnsureMenuQuitButton()
+        {
+            if (menuPanel == null || menuQuitButton != null) return;
+            var existing = menuPanel.transform.Find("MenuQuitButton");
+            if (existing != null) { menuQuitButton = existing.GetComponent<Button>(); return; }
+            menuQuitButton = CreateButton("MenuQuitButton", menuPanel.transform, LoadFont(), MenuQuitLabel, 24);
+            SetTopLeft(menuQuitButton.GetComponent<RectTransform>(), 780f, 840f, 360f, 56f);
         }
 
         private void RebuildRuntimeButtonLists()
@@ -3946,6 +4261,7 @@ namespace NeonTeahouse.UI
             var choices = postTea ? content.Conversation?.postTeaChoices : content.Conversation?.choices;
 
             choicesPanel.SetActive(showChoices);
+            RecordChoicesShown(showChoices);
             System.Array.Clear(lastChoiceIds, 0, lastChoiceIds.Length);
             if (!showChoices || choices == null)
             {
@@ -4247,7 +4563,7 @@ namespace NeonTeahouse.UI
         /// the enabled buttons of the action row, the verdict's and the brewing page's leaving
         /// button, the backroom's 保存手账, and 继续 for whatever line is being read.
         /// </summary>
-        private Button FindStoryFocus()
+        private Selectable FindStoryFocus()
         {
             if (FormalSummaryVisible && VisibleModal == null) return FirstFocusable(formalSummary.menu, formalSummary.recap);
             if (BackroomHubVisible && VisibleModal == null) return FirstFocusable(backroomHubJournalButton);
@@ -4276,10 +4592,7 @@ namespace NeonTeahouse.UI
 
             if (MenuVisible)
             {
-                // The web has no menu page, so this one is not a port but the same rule applied to
-                // this build's front door: the menu pass sets menuContinueButton.interactable from
-                // whether a resumable save exists, so on a clean machine focus lands on 开始新游戏.
-                return FirstFocusable(newGameButton, menuContinueButton);
+                return FirstFocusable(menuContinueButton, newGameButton);
             }
 
             if (choicesPanel != null && choicesPanel.activeSelf)
@@ -4308,11 +4621,14 @@ namespace NeonTeahouse.UI
                 return FirstFocusable(FeedbackContinueButton);
             }
 
-            // The brewing page's only leaving control, found by the same name lookup Wire binds its
-            // click under.
-            if (teaPanel != null && teaPanel.activeSelf)
+            // The brewing page's controls, including fallback from disabled 动作 button to tea leaves/slider.
+            if (lastPhase == Day1Phase.Brewing && (teaWorkspacePanel != null && teaWorkspacePanel.activeInHierarchy || teaPanel != null && teaPanel.activeSelf))
             {
-                return FirstFocusable(PreferredTeaPreparationControl ?? BrewConfirmButton);
+                var teaFocus = FirstFocusable(PreferredTeaPreparationControl, BrewConfirmButton);
+                if (teaFocus != null)
+                {
+                    return teaFocus;
+                }
             }
 
             // The backroom page. Its 保存手账 is disabled on the read-only ending page, which
@@ -4351,7 +4667,7 @@ namespace NeonTeahouse.UI
         /// Nulls are tolerated because half of these fields are optional by design - the scene can be
         /// built without the tea cabinet and the view keeps working.
         /// </summary>
-        private static Button FirstFocusable(params Button[] candidates)
+        private static Selectable FirstFocusable(params Selectable[] candidates)
         {
             for (var index = 0; index < candidates.Length; index++)
             {
@@ -4744,6 +5060,11 @@ namespace NeonTeahouse.UI
 
         private void OnChoiceClicked(int index)
         {
+            if ((Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter) || Input.GetKeyDown(KeyCode.Space)) &&
+                Time.unscaledTime - choicesShownAtUnscaledTime < 0.25f)
+            {
+                return;
+            }
             if (index < 0 || index >= lastChoiceIds.Length)
             {
                 return;

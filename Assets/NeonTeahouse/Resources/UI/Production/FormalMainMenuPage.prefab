@@ -58,11 +58,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.FormalPixelBorder
   m_Material: {fileID: 0}
-  m_Color: {r: 0.36862746, g: 0.49019608, b: 0.50980395, a: 1}
+  m_Color: {r: 0.22352941, g: 0.43137255, b: 0.47058824, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 0
 --- !u!1 &747418406557811985
 GameObject:
   m_ObjectHideFlags: 0
@@ -95,8 +101,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 36, y: -36}
-  m_SizeDelta: {x: 276, y: 28}
+  m_AnchoredPosition: {x: 36, y: -30}
+  m_SizeDelta: {x: 244, y: 24}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1411323057432728357
 GameObject:
@@ -205,8 +211,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 372, y: -150}
-  m_SizeDelta: {x: 228, y: 32}
+  m_AnchoredPosition: {x: 372, y: -126}
+  m_SizeDelta: {x: 228, y: 26}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &2180150846149954950
 GameObject:
@@ -240,8 +246,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 372, y: -242}
-  m_SizeDelta: {x: 228, y: 32}
+  m_AnchoredPosition: {x: 372, y: -200}
+  m_SizeDelta: {x: 228, y: 30}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &3403561099293751160
 GameObject:
@@ -275,8 +281,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 372, y: -104}
-  m_SizeDelta: {x: 228, y: 36}
+  m_AnchoredPosition: {x: 372, y: -88}
+  m_SizeDelta: {x: 228, y: 34}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &3696743675459994891
 GameObject:
@@ -310,8 +316,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 372, y: -56}
-  m_SizeDelta: {x: 228, y: 36}
+  m_AnchoredPosition: {x: 372, y: -46}
+  m_SizeDelta: {x: 228, y: 34}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &3848280906061332586
 GameObject:
@@ -371,11 +377,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.FormalPixelBorder
   m_Material: {fileID: 0}
-  m_Color: {r: 0.36862746, g: 0.49019608, b: 0.50980395, a: 1}
+  m_Color: {r: 0.22352941, g: 0.43137255, b: 0.47058824, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 1
 --- !u!1 &5468750007527918611
 GameObject:
   m_ObjectHideFlags: 0
@@ -416,6 +428,7 @@ RectTransform:
   - {fileID: 7672079017418016375}
   - {fileID: 7658370115372466762}
   - {fileID: 32956350286150646}
+  - {fileID: 6321324080013194637}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -470,6 +483,10 @@ MonoBehaviour:
     rect: {fileID: 32956350286150646}
     fontSize: 12
     alignment: 3
+  - id: quit
+    rect: {fileID: 6321324080013194637}
+    fontSize: 12
+    alignment: 3
   audioArea: {fileID: 0}
   audioLayout: {fileID: 0}
 --- !u!1 &5602364151439672104
@@ -504,8 +521,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 36, y: -72}
-  m_SizeDelta: {x: 276, y: 32}
+  m_AnchoredPosition: {x: 36, y: -58}
+  m_SizeDelta: {x: 244, y: 24}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &6374779414942517167
 GameObject:
@@ -539,8 +556,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 372, y: -286}
-  m_SizeDelta: {x: 228, y: 32}
+  m_AnchoredPosition: {x: 372, y: -238}
+  m_SizeDelta: {x: 228, y: 30}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &7135566277629926932
 GameObject:
@@ -574,8 +591,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 372, y: -198}
-  m_SizeDelta: {x: 228, y: 32}
+  m_AnchoredPosition: {x: 372, y: -162}
+  m_SizeDelta: {x: 228, y: 30}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &7559138654423630702
 GameObject:
@@ -612,8 +629,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 24, y: -24}
-  m_SizeDelta: {x: 300, y: 92}
+  m_AnchoredPosition: {x: 24, y: -20}
+  m_SizeDelta: {x: 268, y: 76}
   m_Pivot: {x: 0, y: 1}
 --- !u!222 &7054055428397004392
 CanvasRenderer:
@@ -636,7 +653,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 0.9882353}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -653,6 +670,41 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &8166037284617836531
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6321324080013194637}
+  m_Layer: 0
+  m_Name: quit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &6321324080013194637
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8166037284617836531}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8020767652911706071}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 372, y: -292}
+  m_SizeDelta: {x: 228, y: 32}
+  m_Pivot: {x: 0, y: 1}
 --- !u!1 &8254810740037772714
 GameObject:
   m_ObjectHideFlags: 0
@@ -688,8 +740,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 356, y: -40}
-  m_SizeDelta: {x: 260, y: 296}
+  m_AnchoredPosition: {x: 356, y: -32}
+  m_SizeDelta: {x: 260, y: 308}
   m_Pivot: {x: 0, y: 1}
 --- !u!222 &2299286943368030632
 CanvasRenderer:
@@ -712,7 +764,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 0.9882353}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

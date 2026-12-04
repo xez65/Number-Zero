@@ -628,7 +628,104 @@
       "bound": false,
       "playedInUnity": false,
       "listened": false
+    },
+    {
+      "id": "music.title",
+      "file": "music-title.wav",
+      "kind": "music",
+      "loop": true,
+      "title": "霓虹茶舍 · 终南雨夜",
+      "scoreId": "music.title",
+      "source": "project-authored Cyber-Changan Lo-Fi x New Chinese composition and deterministic DSP synthesis (Tools/audio/compose_cyber_changan_bgm.py --mode unity)",
+      "measurement": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "frames": 2880000,
+        "durationSeconds": 60.0,
+        "peakDbfs": -14.894903334878773,
+        "rmsDbfs": -27.71777948624322,
+        "clippedSamples": 0,
+        "loopBoundaryDifference": 0.00054931640625,
+        "sha256": "17f3b6a9a2b05a931bdca8d1292da144340f7eaf948d999ef1a6385ab0ac0c29"
+      },
+      "exists": true,
+      "bound": true,
+      "playedInUnity": false,
+      "listened": true
+    },
+    {
+      "id": "music.brewing",
+      "file": "music-brewing.wav",
+      "kind": "music",
+      "loop": true,
+      "title": "炉火与霓虹 · 慢火点茶",
+      "scoreId": "music.brewing",
+      "source": "project-authored Cyber-Changan Lo-Fi x New Chinese composition and deterministic DSP synthesis (Tools/audio/compose_cyber_changan_bgm.py --mode unity)",
+      "measurement": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "frames": 3005217,
+        "durationSeconds": 62.6086875,
+        "peakDbfs": -14.894903334878773,
+        "rmsDbfs": -28.554211318009898,
+        "clippedSamples": 0,
+        "loopBoundaryDifference": 0.001220703125,
+        "sha256": "e499f85059c5f17d83176e5f50d93e9a92ed1e7a9c0c0572c27ae9c225dd08c8"
+      },
+      "exists": true,
+      "bound": true,
+      "playedInUnity": false,
+      "listened": true
+    },
+    {
+      "id": "music.day2-mist",
+      "file": "music-day2-mist.wav",
+      "kind": "music",
+      "loop": true,
+      "title": "雾色旧路 · 纸灯微明",
+      "scoreId": "music.day2-mist",
+      "source": "project-authored Cyber-Changan Lo-Fi x New Chinese composition and deterministic DSP synthesis (Tools/audio/compose_cyber_changan_bgm.py --mode unity)",
+      "measurement": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "frames": 2490811,
+        "durationSeconds": 51.891895833333336,
+        "peakDbfs": -14.894903334878773,
+        "rmsDbfs": -27.603010761923624,
+        "clippedSamples": 0,
+        "loopBoundaryDifference": 0.00274658203125,
+        "sha256": "dcfc3c32503f26be42918a008acc6adcdc6c2491eecbf4f26f03d8b22109f434"
+      },
+      "exists": true,
+      "bound": true,
+      "playedInUnity": false,
+      "listened": true
+    },
+    {
+      "id": "music.ending",
+      "file": "music-ending.wav",
+      "kind": "music",
+      "loop": true,
+      "title": "留灯与归途 · 下一杯茶",
+      "scoreId": "music.ending",
+      "source": "project-authored Cyber-Changan Lo-Fi x New Chinese composition and deterministic DSP synthesis (Tools/audio/compose_cyber_changan_bgm.py --mode unity)",
+      "measurement": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "frames": 3200000,
+        "durationSeconds": 66.66666666666667,
+        "peakDbfs": -14.894903334878773,
+        "rmsDbfs": -27.512200551625135,
+        "clippedSamples": 0,
+        "loopBoundaryDifference": 0.000762939453125,
+        "sha256": "c4232f04cb46d4850744a94fbbcd433129a185420d84edb1d4e232a7cd5355ca"
+      },
+      "exists": true,
+      "bound": true,
+      "playedInUnity": false,
+      "listened": true
     }
   ],
-  "listeningStatus": "Not listened. Technical waveform checks are not listening approval."
+  "listeningStatus": "Not listened. Technical waveform checks are not listening approval.",
+  "composerSha256": "ad00046b42e2dc6b4675c830ae97b2eb7bd46209473ccac7a1a3e1cd70187a30"
 }

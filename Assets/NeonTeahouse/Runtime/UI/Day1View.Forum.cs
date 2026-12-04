@@ -43,7 +43,7 @@ namespace NeonTeahouse.UI
                     var button = CreateButton("PhoneRecord:" + i, phoneContent, LoadFont(), "", 26);
                     SkinButton(button, "backroom", "secondary");
                     var title = button.GetComponentInChildren<Text>();
-                    title.text = thread.title + " →";
+                    title.text = thread.title + "\u00A0→";
                     title.supportRichText = false;
                     title.alignment = TextAnchor.UpperLeft;
                     title.color = warmInk;
@@ -73,6 +73,7 @@ namespace NeonTeahouse.UI
             Canvas.ForceUpdateCanvases();
             phoneScroll.verticalNormalizedPosition = phoneItem < 0 ? forumListPosition : 1;
             ReflowFormalPhoneRows();
+            FocusPhoneSurface();
         }
 
         private sealed class ForumDisplayReply

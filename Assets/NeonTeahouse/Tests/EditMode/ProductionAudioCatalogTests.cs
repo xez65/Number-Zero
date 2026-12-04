@@ -47,6 +47,15 @@ namespace NeonTeahouse.Tests
                 Assert.That(cue.clip.length, Is.EqualTo((float)entry["measurement"]["durationSeconds"]).Within(.05f));
                 Assert.That(cue.clip.loadType, Is.EqualTo((string)entry["kind"] == "sfx" ? AudioClipLoadType.DecompressOnLoad : AudioClipLoadType.Streaming));
             }
+            foreach (var id in new[] { "music.title", "music.brewing", "music.day2-mist", "music.ending" })
+            {
+                var cue = catalog.Find(id);
+                Assert.That(cue, Is.Not.Null, id);
+                Assert.That(cue.loop, Is.True, id);
+                Assert.That(cue.clip.frequency, Is.EqualTo(48000), id);
+                Assert.That(cue.clip.channels, Is.EqualTo(2), id);
+                Assert.That(cue.clip.loadType, Is.EqualTo(AudioClipLoadType.Streaming), id);
+            }
         }
     }
 }

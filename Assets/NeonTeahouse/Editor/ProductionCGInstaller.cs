@@ -51,8 +51,8 @@ namespace NeonTeahouse.Editor
                 var image = AssetDatabase.LoadAssetAtPath<Sprite>(item.assetPath);
                 if (image == null || image.rect.width != 1920 || image.rect.height != 1080)
                     throw new InvalidOperationException("Invalid imported CG dimensions: " + item.id);
-                if (item.id == "cg-ending-old-aroma-held" || item.id == "cg-ending-old-aroma" || item.id == "cg-ending-quiet-light")
-                    continue; // Retain old artwork on disk; its staging contradicts the current endings.
+                if (item.id == "cg-ending-old-aroma-held")
+                    continue; // Retain unused legacy letter variant on disk.
                 media.cues.Single(x => x.id == item.id).illustration = image;
             }
             CinematicCatalogInstaller.ApplyCurrentStoryIllustrations(media);

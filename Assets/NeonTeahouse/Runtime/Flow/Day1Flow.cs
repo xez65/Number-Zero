@@ -57,6 +57,8 @@ namespace NeonTeahouse.Flow
         private readonly TeaCatalog catalog;
         private readonly Day1Snapshot snapshot;
 
+        public void MarkPlayerStarted() => snapshot.playerStarted = true;
+
         public Day1Flow(Day1Content content, TeaCatalog catalog)
         {
             this.content = content ?? throw new ArgumentNullException(nameof(content));

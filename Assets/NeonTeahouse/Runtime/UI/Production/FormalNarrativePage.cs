@@ -16,10 +16,11 @@ namespace NeonTeahouse.UI.Production
         public ScrollRect choiceScroll;
         public RectTransform toolbarBounds,saveStatusBounds;
         public int toolbarGap=6;
-        private Text body,speaker;
+        private Text body,speaker,titleText,subtitleText,metaText;
         private Image nameplate;
         private Button advance;
-        private GameObject originalDialogue,originalChoices;
+        private GameObject originalHeader,originalDialogue,originalChoices;
+        private RectTransform originalViewport;
         private Button[] choices;
         private Text[] choiceLabels;
         private bool bound,choicesVisible;
@@ -48,9 +49,12 @@ namespace NeonTeahouse.UI.Production
             if(bound)return;
             if(!Validate(out var error))throw new InvalidOperationException(error);
             body=originalBody;speaker=originalSpeaker;nameplate=originalNameplate;advance=originalAdvance;
+            titleText=title;subtitleText=subtitle;metaText=meta;originalHeader=header;originalViewport=viewport;
             originalDialogue=dialogue;originalChoices=choicePanel;choices=originalButtons;choiceLabels=originalLabels;
             Adopt("portrait",viewport);Adopt("header",header.transform);TransferTemplateChildren(Find("header").rect,header.transform);
-            Adopt("title",title);StyleText(title,16);Adopt("subtitle",subtitle);StyleText(subtitle,12);Adopt("meta",meta);StyleText(meta,12);
+            Adopt("title",title);StyleText(title,16);title.color=theme.gold;
+            Adopt("subtitle",subtitle);StyleText(subtitle,12);subtitle.color=theme.neonCyan;
+            Adopt("meta",meta);StyleText(meta,12);
             Plain(header,true);
             Adopt("dialogueOwner",dialogue.transform);TransferTemplateChildren(Find("dialogueOwner").rect,dialogue.transform);Plain(dialogue,false);
             var backdrop=dialogue.transform.Find("NarrativeBackdrop");if(backdrop!=null)backdrop.gameObject.SetActive(false);
@@ -64,9 +68,26 @@ namespace NeonTeahouse.UI.Production
             content.anchorMin=new Vector2(0,1);content.anchorMax=Vector2.one;content.pivot=new Vector2(0,1);
             content.anchoredPosition=Vector2.zero;content.sizeDelta=Vector2.zero;content.localScale=Vector3.one;
             choiceScroll.content=content;Plain(originalChoices,false);
+            Plain(normalReading.scroll.gameObject,false);
+            Plain(promptReading.scroll.gameObject,false);
+            var normalVpImg=normalReading.scroll.viewport.GetComponent<Image>();if(normalVpImg!=null)normalVpImg.raycastTarget=true;
+            var promptVpImg=promptReading.scroll.viewport.GetComponent<Image>();if(promptVpImg!=null)promptVpImg.raycastTarget=true;
+            var choiceVpImg=choiceScroll.viewport.GetComponent<Image>();if(choiceVpImg!=null){choiceVpImg.color=Color.clear;choiceVpImg.raycastTarget=true;}
+            if(choiceGroup!=null)
+            {
+                var cgImg=choiceGroup.GetComponent<Image>()??choiceGroup.AddComponent<Image>();
+                cgImg.sprite=null;cgImg.overrideSprite=null;cgImg.color=theme.panelTranslucent;cgImg.raycastTarget=false;
+                DirectBorder(choiceGroup.transform);
+            }
+            if(saveStatusBounds!=null)
+            {
+                var ssImg=saveStatusBounds.GetComponent<Image>()??saveStatusBounds.gameObject.AddComponent<Image>();
+                ssImg.sprite=null;ssImg.overrideSprite=null;ssImg.color=theme.panelTranslucent;ssImg.raycastTarget=false;
+                DirectBorder(saveStatusBounds);
+            }
             var layout=originalChoices.GetComponent<VerticalLayoutGroup>();
             if(layout==null)layout=originalChoices.AddComponent<VerticalLayoutGroup>();
-            layout.padding=new RectOffset(0,0,0,0);layout.spacing=6;layout.childControlWidth=layout.childControlHeight=true;
+            layout.padding=new RectOffset(6,6,5,5);layout.spacing=5;layout.childControlWidth=layout.childControlHeight=true;
             layout.childForceExpandWidth=true;layout.childForceExpandHeight=false;
             var fitter=originalChoices.GetComponent<ContentSizeFitter>();
             if(fitter==null)fitter=originalChoices.AddComponent<ContentSizeFitter>();
@@ -80,6 +101,7 @@ namespace NeonTeahouse.UI.Production
         public void Present(bool hasChoices,bool legacyEndingChoice,string key)
         {
             if(!bound)return;
+            EnsureLayoutIntegrity();
             if(hasChoices!=choicesVisible)SwitchMode(hasChoices);
             normalGroup.SetActive(!hasChoices);promptGroup.SetActive(hasChoices);choiceGroup.SetActive(hasChoices);
             confirmGroup.SetActive(hasChoices&&legacyEndingChoice);
@@ -89,7 +111,7 @@ namespace NeonTeahouse.UI.Production
             var signature=key+"|"+string.Join("|",choiceLabels.Select(x=>x.text));
             if(signature==choiceSignature)return;
             choiceSignature=signature;
-            var width=Mathf.Max(1,Mathf.FloorToInt(choiceScroll.viewport.rect.width)-12);
+            var width=Mathf.Max(1,Mathf.FloorToInt(choiceScroll.viewport.rect.width)-24);
             for(var i=0;i<choices.Length;i++)
             {
                 var label=choiceLabels[i];
@@ -99,6 +121,25 @@ namespace NeonTeahouse.UI.Production
                 element.minHeight=element.preferredHeight=Mathf.Max(28,height+8);
             }
             LayoutRebuilder.ForceRebuildLayoutImmediate(choiceScroll.content);choiceScroll.StopMovement();choiceScroll.verticalNormalizedPosition=1;
+        }
+
+        private void EnsureLayoutIntegrity()
+        {
+            if(originalViewport!=null)FormalUtilityPage.Fill(originalViewport);
+            if(originalHeader!=null)FormalUtilityPage.Fill((RectTransform)originalHeader.transform);
+            if(titleText!=null){FormalUtilityPage.Fill(titleText.rectTransform);titleText.fontSize=16;titleText.color=theme.gold;}
+            if(subtitleText!=null){FormalUtilityPage.Fill(subtitleText.rectTransform);subtitleText.fontSize=12;subtitleText.color=theme.neonCyan;}
+            if(metaText!=null){FormalUtilityPage.Fill(metaText.rectTransform);metaText.fontSize=12;metaText.color=theme.body;}
+            if(originalDialogue!=null)FormalUtilityPage.Fill((RectTransform)originalDialogue.transform);
+            if(nameplate!=null)FormalUtilityPage.Fill(nameplate.rectTransform);
+            if(speaker!=null){FormalUtilityPage.Fill(speaker.rectTransform);speaker.fontSize=12;speaker.color=theme.gold;}
+            if(body!=null){FormalUtilityPage.Fill(body.rectTransform);body.fontSize=12;body.color=theme.body;}
+            if(advance!=null)
+            {
+                FormalUtilityPage.Fill((RectTransform)advance.transform);
+                var advLabel=advance.GetComponentInChildren<Text>(true);
+                if(advLabel!=null){advLabel.fontSize=12;advLabel.alignment=TextAnchor.MiddleCenter;}
+            }
         }
 
         private void SwitchMode(bool hasChoices)
@@ -131,7 +172,7 @@ namespace NeonTeahouse.UI.Production
             var old=button.transform.Find("GuiMotionBorder");if(old!=null)old.gameObject.SetActive(false);
             button.transition=Selectable.Transition.ColorTint;button.spriteState=default;
             var image=button.GetComponent<Image>();image.sprite=null;image.overrideSprite=null;image.color=Color.white;
-            var colors=button.colors;colors.normalColor=colors.disabledColor=theme.ink;
+            var colors=button.colors;colors.normalColor=theme.ButtonIdleColor;colors.disabledColor=theme.panel;
             colors.highlightedColor=colors.selectedColor=colors.pressedColor=theme.button;colors.colorMultiplier=1;colors.fadeDuration=.1f;button.colors=colors;
             foreach(var icon in button.GetComponentsInChildren<Image>(true))if(icon!=image){icon.enabled=false;icon.raycastTarget=false;}
             var text=button.GetComponentInChildren<Text>(true);StyleText(text,12);
@@ -141,12 +182,19 @@ namespace NeonTeahouse.UI.Production
         }
         private void Plain(GameObject root,bool opaque)
         {
-            var image=root.GetComponent<Image>();if(image!=null){image.enabled=true;image.sprite=null;image.overrideSprite=null;image.color=opaque?theme.ink:Color.clear;image.raycastTarget=false;}
-            if(opaque)Border(root.transform);
+            var image=root.GetComponent<Image>();if(image!=null){image.enabled=true;image.sprite=null;image.overrideSprite=null;image.color=opaque?theme.panelTranslucent:Color.clear;image.raycastTarget=false;}
+            if(opaque)DirectBorder(root.transform);
         }
         private void Border(Transform root)
         {
             var border=root.GetComponentInChildren<FormalPixelBorder>(true);
+            if(border==null){var node=new GameObject("FormalNarrativeBorder",typeof(RectTransform),typeof(CanvasRenderer),typeof(FormalPixelBorder));node.transform.SetParent(root,false);FormalUtilityPage.Fill((RectTransform)node.transform);border=node.GetComponent<FormalPixelBorder>();}
+            border.theme=theme;border.color=theme.border;border.raycastTarget=false;
+        }
+        private void DirectBorder(Transform root)
+        {
+            var existing=root.Find("FormalNarrativeBorder")??root.Find("Border");
+            var border=existing!=null?existing.GetComponent<FormalPixelBorder>():null;
             if(border==null){var node=new GameObject("FormalNarrativeBorder",typeof(RectTransform),typeof(CanvasRenderer),typeof(FormalPixelBorder));node.transform.SetParent(root,false);FormalUtilityPage.Fill((RectTransform)node.transform);border=node.GetComponent<FormalPixelBorder>();}
             border.theme=theme;border.color=theme.border;border.raycastTarget=false;
         }

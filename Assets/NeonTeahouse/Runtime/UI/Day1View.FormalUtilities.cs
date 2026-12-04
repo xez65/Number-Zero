@@ -48,6 +48,8 @@ namespace NeonTeahouse.UI
                 formalMenuPage.Adopt("newGame", newGameButton); formalMenuPage.Adopt("continue", menuContinueButton);
                 formalMenuPage.Adopt("saveHint", menuSaveHintText); formalMenuPage.Adopt("story", menuStoryButton);
                 formalMenuPage.Adopt("cabinet", menuCabinetButton); formalMenuPage.Adopt("settings", menuSettingsButton);
+                if (formalMenuPage.Find("quit") != null) formalMenuPage.Adopt("quit", menuQuitButton);
+                else if (menuQuitButton != null) menuQuitButton.gameObject.SetActive(false);
                 formalMenuPrepared = true;
                 HideLegacyUtilityChildren(menuPanel, formalMenuPage);
             }
@@ -64,8 +66,15 @@ namespace NeonTeahouse.UI
                 formalSettingsPrepared = true;
             }
             // These controls are added by the existing art/motion/audio owners after the view is built.
+            EnsureDisplayPreferenceControls();
             BindSetting("motionLabel", "ReduceGuiMotionLabel");
             formalSettingsPage.Adopt("motionToggle", reducedMotionToggle);
+            if (formalSettingsPage.Find("displayLabel") != null) BindSetting("displayLabel", "DisplayModeLabel");
+            if (formalSettingsPage.Find("displayMode") != null) formalSettingsPage.Adopt("displayMode", displayModeButton);
+            if (formalSettingsPage.Find("scaleLabel") != null) BindSetting("scaleLabel", "ScaleModeLabel");
+            if (formalSettingsPage.Find("scaleMode") != null) formalSettingsPage.Adopt("scaleMode", scaleModeButton);
+            if (formalSettingsPage.Find("speedLabel") != null) BindSetting("speedLabel", "TextSpeedLabel");
+            if (formalSettingsPage.Find("textSpeed") != null) formalSettingsPage.Adopt("textSpeed", textSpeedButton);
             BindSetting("modeCaption", "ModeCaption");
             BindSetting("modeFrame", "PresenterMode:FramePrimary");
             BindSetting("modeCubism", "PresenterMode:CubismPrimary");
@@ -85,6 +94,25 @@ namespace NeonTeahouse.UI
             {
                 var slot = formalSettingsPage.Find(UtilityModeSlots[i]).rect;
                 slot.gameObject.SetActive(!nativeCharacterOptions || UtilityModes[i] != PresenterMode.CubismPrimary);
+                if (nativeCharacterOptions)
+                {
+                    if (UtilityModes[i] == PresenterMode.FramePrimary)
+                    {
+                        slot.anchoredPosition = new Vector2(336, slot.anchoredPosition.y);
+                        slot.sizeDelta = new Vector2(134, slot.sizeDelta.y);
+                    }
+                    else if (UtilityModes[i] == PresenterMode.StaticOnly)
+                    {
+                        slot.anchoredPosition = new Vector2(478, slot.anchoredPosition.y);
+                        slot.sizeDelta = new Vector2(134, slot.sizeDelta.y);
+                    }
+                }
+                else
+                {
+                    var x = i == 0 ? 336 : i == 1 ? 430 : 524;
+                    slot.anchoredPosition = new Vector2(x, slot.anchoredPosition.y);
+                    slot.sizeDelta = new Vector2(88, slot.sizeDelta.y);
+                }
                 var button = slot.GetComponentInChildren<Button>(true);
                 if (button != null)
                     SetButtonLabel(button, nativeCharacterOptions

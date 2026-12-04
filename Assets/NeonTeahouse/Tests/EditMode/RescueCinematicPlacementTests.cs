@@ -31,11 +31,21 @@ namespace NeonTeahouse.Tests
             var cue = media.cues.Single(x => x.id == "film-epilogue-" + branch);
             Assert.That(cue.startNodeId, Is.EqualTo("epilogue." + branch + ".001"));
             Assert.That(cue.illustration.name, Is.EqualTo(background));
-            Assert.That(cue.video, Is.Null);
+            if (branch == "fire")
+            {
+                Assert.That(cue.video, Is.Not.Null);
+                Assert.That(cue.video.name, Is.EqualTo("film-04"));
+            }
+            else
+            {
+                Assert.That(cue.video, Is.Null);
+            }
             Assert.That(cue.illustration.name, Is.Not.EqualTo("cg-05-rescued"));
             // Both catalog and production-CG reinstall call this; neither may resurrect old art.
             CinematicCatalogInstaller.ApplyCurrentStoryIllustrations(media);
             Assert.That(cue.illustration.name, Is.EqualTo(background));
+            if (branch == "fire")
+                Assert.That(cue.video.name, Is.EqualTo("film-04"));
         }
 
         [Test] public void NoNewOutcomeReusesTheOldUnconsciousRescuePictureAtAnyNode()

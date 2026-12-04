@@ -45,11 +45,14 @@ namespace NeonTeahouse.Editor
                 page.meta = Label("Chapter", page.header.transform, "", 0, 22, 412, 14); page.meta.gameObject.SetActive(false);
                 page.description = Label("Description", page.header.transform, "", 0, 0, 1, 1); page.description.gameObject.SetActive(false);
                 page.task = Label("CurrentTask", root.transform, "", 432, 23, 196, 18);
-                // The authored cup base is at page y=237, inside the tabletop's visible depth.
-                // The foreground lip hides only the lower clothing cut, not the hands.
-                Panel("CounterTop", root.transform, 12, 233, 412, 19, true).GetComponent<UnityEngine.UI.Image>().color = theme.button;
+                // Outer frame around the customer stage without a redundant floating slab counter.
+                var stageFrame = Panel("CounterTop", root.transform, 12, 28, 412, 224, false);
+                stageFrame.GetComponent<UnityEngine.UI.Image>().raycastTarget = false;
+                Border(stageFrame.transform);
                 page.characterViewport = Rect("CustomerPortrait", root.transform, 84, 28, 256, 224);
-                Panel("Counter", root.transform, 12, 248, 412, 4, true).GetComponent<UnityEngine.UI.Image>().color = theme.button;
+                var counter = Panel("Counter", root.transform, 12, 248, 412, 4, true);
+                counter.GetComponent<UnityEngine.UI.Image>().color = theme.button;
+                counter.GetComponent<UnityEngine.UI.Image>().raycastTarget = false;
                 page.observationPanel = Panel("ObservationCloseup", root.transform, 432, 44, 196, 304, true);
                 Border(page.observationPanel.transform);
                 page.observationTitle = Label("ObjectTitle", page.observationPanel.transform, "", 8, 8, 180, 44);
@@ -135,8 +138,9 @@ namespace NeonTeahouse.Editor
             page.actionPanel.SetActive(false);
             // Choices use the same reading band; both the prompt and options have their own scroll area.
             page.choicesPanel = Panel("Responses", root, 12, 252, 412, 96, true); Border(page.choicesPanel.transform);
-            page.choicePromptScroll = ScrollText("Prompt", page.choicesPanel.transform, 8, 4, 396, 24, out page.choicePrompt);
-            var choicesViewport = Panel("OptionsViewport", page.choicesPanel.transform, 8, 32, 396, 62, false);
+            page.choicePromptScroll = ScrollText("Prompt", page.choicesPanel.transform, 8, 4, 338, 28, out page.choicePrompt);
+            page.choiceInformation = Button("ChoiceInformation", page.choicesPanel.transform, "线索", 352, 4, 52, 20);
+            var choicesViewport = Panel("OptionsViewport", page.choicesPanel.transform, 8, 34, 396, 58, false);
             choicesViewport.AddComponent<UnityEngine.UI.RectMask2D>();
             page.choiceContent = Rect("Options", choicesViewport.transform, 0, 0, 396, 62);
             page.choiceContent.anchorMin = new Vector2(0, 1); page.choiceContent.anchorMax = Vector2.one;
@@ -166,24 +170,36 @@ namespace NeonTeahouse.Editor
 
         private static void BuildTea(FormalServicePage page, Transform root)
         {
-            page.teaPanel = Panel("TeaWorkspace", root, 432, 44, 196, 304, true); Border(page.teaPanel.transform);
+            page.teaPanel = Panel("TeaWorkspace", root, 432, 48, 196, 300, true); Border(page.teaPanel.transform);
             page.teaControls = page.teaPanel.AddComponent<CanvasGroup>();
-            page.preparationTitle = Label("PreparationTitle", page.teaPanel.transform, "备一盏茶", 8, 6, 180, 20, 16);
-            page.preparationStatus = Label("PreparationStatus", page.teaPanel.transform, "", 8, 32, 180, 44);
-            page.preparationTemperature = Label("TemperatureValue", page.teaPanel.transform, "", 8, 80, 180, 16);
-            page.temperatureSlider = Slider("Temperature", page.teaPanel.transform, 8, 101, 180, 14, 70, 90, 80);
+            page.preparationTitle = Label("PreparationTitle", page.teaPanel.transform, "备一盏茶", 8, 6, 92, 20, 16);
+            Button("TeaGuidanceButton", page.teaPanel.transform, "调茶手记", 108, 4, 80, 22);
+            page.preparationStatus = Label("PreparationStatus", page.teaPanel.transform, "", 8, 28, 180, 30);
+            page.preparationTemperature = Label("TemperatureValue", page.teaPanel.transform, "", 8, 60, 180, 16);
+            page.temperatureSlider = Slider("Temperature", page.teaPanel.transform, 8, 78, 180, 14, 70, 90, 80);
             page.temperatureSlider.wholeNumbers = true;
+            var ticks = Rect("TempTicks", page.teaPanel.transform, 8, 92, 180, 16);
+            Label("Tick70", ticks, "70°", 0, 0, 36, 16, 12).color = theme.secondary;
+            var tick80 = Label("Tick80", ticks, "80°", 72, 0, 36, 16, 12); tick80.alignment = TextAnchor.UpperCenter; tick80.color = theme.gold;
+            var tick90 = Label("Tick90", ticks, "90°", 144, 0, 36, 16, 12); tick90.alignment = TextAnchor.UpperRight; tick90.color = theme.neonCrimson;
             var baseNames = new[] { "白茶", "龙井", "乌龙", "红茶" };
             var addonNames = new[] { "桂花", "蜂蜜", "薄荷", "陈皮" };
+            var addonIds = new[] { "osmanthus", "honey", "mint", "aged-peel" };
+            page.addonIcons = new UnityEngine.UI.Image[4];
             for (var i = 0; i < 4; i++)
             {
-                page.leaves[i] = Button("Leaf" + i, page.teaPanel.transform, baseNames[i], 8 + i * 46, 123, 42, 42);
+                page.leaves[i] = Button("Leaf" + i, page.teaPanel.transform, baseNames[i], 8 + i * 46, 108, 42, 40);
                 var label = page.leaves[i].GetComponentInChildren<UnityEngine.UI.Text>();
-                Place(label.rectTransform, 3, 24, 36, 16); label.alignment = TextAnchor.MiddleCenter;
-                page.leafIcons[i] = Art("Ingredient", page.leaves[i].transform, 13, 4, 16, 16);
-                page.addons[i] = Button("Addon" + i, page.teaPanel.transform, addonNames[i], 8 + i * 46, 171, 42, 22);
+                Place(label.rectTransform, 3, 22, 36, 16); label.alignment = TextAnchor.MiddleCenter;
+                page.leafIcons[i] = Art("Ingredient", page.leaves[i].transform, 13, 3, 16, 16);
+
+                page.addons[i] = Button("Addon" + i, page.teaPanel.transform, addonNames[i], 8 + i * 46, 152, 42, 38);
+                var addonLabel = page.addons[i].GetComponentInChildren<UnityEngine.UI.Text>();
+                Place(addonLabel.rectTransform, 3, 20, 36, 16); addonLabel.alignment = TextAnchor.MiddleCenter;
+                page.addonIcons[i] = Art("AddonIcon", page.addons[i].transform, 13, 3, 16, 16);
+                page.addonIcons[i].sprite = AssetDatabase.LoadAssetAtPath<Sprite>(ProductionTeaArtImporter.Destination + "/addon-" + addonIds[i] + ".png");
             }
-            page.cup = Rect("TeaCup", page.teaPanel.transform, 108, 200, 76, 62);
+            page.cup = Rect("TeaCup", page.teaPanel.transform, 108, 192, 76, 60);
             page.cupArt = Art("CupArt", page.cup, 8, 4, 60, 50);
             page.cupArt.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(ProductionTeaArtImporter.Destination + "/cup-empty.png")
                 ?? AssetDatabase.LoadAssetAtPath<Sprite>("Assets/NeonTeahouse/PageArt/Sprites/operating/icon-brew.png");
@@ -191,13 +207,16 @@ namespace NeonTeahouse.Editor
             page.lid = Art("Lid", page.cup, 8, 4, 60, 50);
             FormalTeaLidArt.Bind(page, AssetDatabase.LoadAssetAtPath<Sprite>(ProductionVisualFixInstaller.LidPath));
             page.lid.gameObject.SetActive(false);
-            page.preparationSelection = Label("TeaSelection", page.teaPanel.transform, "", 8, 201, 96, 58);
-            page.preparationReset = Button("ResetTea", page.teaPanel.transform, "清空", 8, 269, 50, 24);
-            page.preparationAction = Button("PrepareTea", page.teaPanel.transform, "开始备茶", 108, 269, 80, 24);
-            page.infusionProgress = Slider("InfusionProgress", page.teaPanel.transform, 8, 251, 98, 6, 0, 1, 0);
+            page.cupSteamArt = Art("CupSteam", page.cup, 30, -3, 16, 16);
+            page.cupSteamArt.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(ProductionTeaArtImporter.Destination + "/cup-steam.png");
+            page.cupSteamArt.gameObject.SetActive(false);
+            page.preparationSelection = Label("TeaSelection", page.teaPanel.transform, "", 8, 194, 96, 50);
+            page.preparationReset = Button("ResetTea", page.teaPanel.transform, "清空", 8, 270, 56, 24);
+            page.preparationAction = Button("PrepareTea", page.teaPanel.transform, "开始备茶", 100, 270, 88, 24);
+            page.infusionProgress = Slider("InfusionProgress", page.teaPanel.transform, 8, 254, 98, 6, 0, 1, 0);
             page.infusionProgress.interactable = false;
             page.infusionProgress.handleRect.gameObject.SetActive(false);
-            page.infusionTime = Label("InfusionTime", page.teaPanel.transform, "", 110, 247, 78, 16);
+            page.infusionTime = Label("InfusionTime", page.teaPanel.transform, "", 110, 248, 78, 16);
             page.infusionTime.fontSize = 12;
         }
 

@@ -43,10 +43,10 @@ namespace NeonTeahouse.UI
                 if (saveStateText != null)
                 {
                     saveStateText.transform.SetParent(statusBounds, false);
-                    Stretch(saveStateText.rectTransform, 0, 0, 0, 0);
+                    Stretch(saveStateText.rectTransform, 4, 2, 4, 2);
                     saveStateText.rectTransform.localScale = Vector3.one;
                     saveStateText.rectTransform.localRotation = Quaternion.identity;
-                    SetFormalToolbarText(saveStateText, theme, TextAnchor.MiddleRight);
+                    SetFormalToolbarText(saveStateText, theme, TextAnchor.MiddleCenter);
                 }
                 formalToolbarActive = true; formalToolbarTarget = bounds; formalToolbarNarrative = narrative;
                 formalToolbarSize = new Vector2(-1, -1);
@@ -199,8 +199,10 @@ namespace NeonTeahouse.UI
                 Button.transition = UnityEngine.UI.Selectable.Transition.ColorTint;
                 if (image != null) image.overrideSprite = null;
                 var tint = Button.colors;
-                tint.normalColor = theme.ink; tint.highlightedColor = tint.pressedColor = tint.selectedColor = theme.button;
-                tint.disabledColor = theme.ink; tint.fadeDuration = .1f; tint.colorMultiplier = 1; Button.colors = tint;
+                var isReset = Button.name.Contains("Reset");
+                tint.normalColor = isReset ? new Color32(26, 30, 44, 255) : theme.ButtonIdleColor;
+                tint.highlightedColor = tint.pressedColor = tint.selectedColor = theme.button;
+                tint.disabledColor = theme.panel; tint.fadeDuration = .1f; tint.colorMultiplier = 1; Button.colors = tint;
                 if (label != null)
                 {
                     Stretch(label.rectTransform, 4, 4, 4, 4);

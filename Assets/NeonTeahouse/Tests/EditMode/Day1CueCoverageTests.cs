@@ -18,7 +18,6 @@ namespace NeonTeahouse.Tests
     /// presenter mapping capabilities, including conditional branches hidden in one playthrough.
     /// Bootstrap loading and presenter dispatch are exercised by DayNightBootstrapTests.
     /// </summary>
-    [Ignore("Retired pre-Scheme-B external 849 MiB FengChuanXiang _bake/out frame library excluded from portable repository.")]
     public sealed class Day1CueCoverageTests
     {
         private const string Model3RelativePath =

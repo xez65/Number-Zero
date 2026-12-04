@@ -103,6 +103,7 @@ namespace NeonTeahouse.Flow
         public string campaignId;
         public NightClosureState nightClosure;
         public string nightSummary;
+        public bool playerStarted;
 
         public string CampaignId => campaignId;
         public bool NightClosed => Day1JournalState.IsClosed(this);

@@ -31,6 +31,9 @@ namespace NeonTeahouse.UI
         private CinematicCue active;
         private GameObject root, dialogue;
         private Image illustration;
+        private Image fadeCurtain;
+        private float curtainAlpha;
+        private bool curtainFading;
         private RawImage videoImage;
         private Text speaker, body, heading, status;
         private ScrollRect dialogueScroll;
@@ -198,16 +201,60 @@ namespace NeonTeahouse.UI
                 var system = EventSystem.current;
                 previousFocus = system != null ? system.currentSelectedGameObject : null;
                 root.SetActive(true);
+                StartFadeCurtainIn();
                 (playingVideo ? skip : next).Select();
+                if (host != null) host.CinematicInputBlocked = true;
             }
             else if (!visible && root.activeSelf)
             {
                 root.SetActive(false);
+                StopFadeCurtain();
+                if (host != null) host.CinematicInputBlocked = false;
+                if (Application.isPlaying && host != null) host.PlayCinematicExitFade();
                 if (previousFocus != null && previousFocus.activeInHierarchy && !PresentationSuppressed && EventSystem.current != null)
-                    EventSystem.current.SetSelectedGameObject(previousFocus);
+                {
+                    var selectable = previousFocus.GetComponent<Selectable>();
+                    if (selectable != null && selectable.IsInteractable() && (host == null || host.CanRestoreFocusTarget(previousFocus.transform)))
+                        EventSystem.current.SetSelectedGameObject(previousFocus);
+                    else
+                        host?.RestoreFocusAfterCinematic();
+                }
+                else
+                {
+                    host?.RestoreFocusAfterCinematic();
+                }
                 previousFocus = null;
             }
-            if (host != null) host.CinematicInputBlocked = visible;
+            else if (host != null)
+            {
+                host.CinematicInputBlocked = visible;
+            }
+        }
+
+        private void StartFadeCurtainIn()
+        {
+            if (fadeCurtain == null) return;
+            if (!Application.isPlaying)
+            {
+                StopFadeCurtain();
+                return;
+            }
+            curtainAlpha = 1f;
+            curtainFading = true;
+            fadeCurtain.color = new Color(0f, 0f, 0f, curtainAlpha);
+            fadeCurtain.gameObject.SetActive(true);
+            fadeCurtain.transform.SetAsLastSibling();
+        }
+
+        private void StopFadeCurtain()
+        {
+            curtainAlpha = 0f;
+            curtainFading = false;
+            if (fadeCurtain != null)
+            {
+                fadeCurtain.color = Color.clear;
+                fadeCurtain.gameObject.SetActive(false);
+            }
         }
 
         private void StartVideo(VideoClip clip)
@@ -374,6 +421,13 @@ namespace NeonTeahouse.UI
 
         private void Update()
         {
+            if (curtainFading && fadeCurtain != null)
+            {
+                var duration = GuiMotionPreferences.ReducedMotion ? 0.08f : 0.32f;
+                curtainAlpha = Mathf.Max(0f, curtainAlpha - Time.unscaledDeltaTime / duration);
+                fadeCurtain.color = new Color(0f, 0f, 0f, curtainAlpha);
+                if (curtainAlpha <= 0f) StopFadeCurtain();
+            }
             if (host == null) return;
             if (SetModalSuppressed(host.CinematicSuppressed) || modalSuppressed) return;
             if (boundaryFallback)
@@ -480,6 +534,11 @@ namespace NeonTeahouse.UI
             var formalControls = host.GetComponentsInChildren<Production.FormalCinematicControls>(true).FirstOrDefault(x => !x.IsBound);
             if (formalControls != null)
                 formalControls.AdoptOriginal(root.transform, heading, status, dialogue, speaker, body, dialogueScroll, next, skip, pause, save);
+            fadeCurtain = NewImage("CinematicFadeCurtain", canvas.transform);
+            Stretch(fadeCurtain.rectTransform);
+            fadeCurtain.color = Color.clear;
+            fadeCurtain.raycastTarget = false;
+            fadeCurtain.gameObject.SetActive(false);
             voiceAudio = gameObject.AddComponent<AudioSource>(); voiceAudio.playOnAwake = false; voiceAudio.spatialBlend = 0;
             movieAudio = gameObject.AddComponent<AudioSource>(); movieAudio.playOnAwake = false; movieAudio.spatialBlend = 0;
             video = gameObject.AddComponent<VideoPlayer>(); video.playOnAwake = false; video.waitForFirstFrame = true; video.isLooping = false;

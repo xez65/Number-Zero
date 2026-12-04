@@ -67,7 +67,8 @@ namespace NeonTeahouse.Editor
             }
             foreach (var cue in media.cues.Where(x => x.id == "cg-ending-old-aroma" || x.id == "cg-ending-quiet-light"))
             {
-                cue.illustration = Background("bg-teahouse-dawn-shared");
+                cue.illustration = AssetDatabase.LoadAssetAtPath<Sprite>(
+                    "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/" + cue.id + ".png");
                 cue.illustrationVariants = Array.Empty<CinematicIllustrationVariant>();
             }
         }

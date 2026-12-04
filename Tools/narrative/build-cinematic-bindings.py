@@ -99,9 +99,9 @@ def build_bindings(data=None, baseline=None):
             group = sequences[seq][:2]
         add("cg-ending-" + key, title, seq, group[0]["id"], group[-1]["id"], notes="三结局同规格；此槽仅覆盖尾声分支汇合后的结尾三段，信件物件按既定分支保留。")
         if key == "old-aroma":
-            cues[-1]["productionNotes"] = "新版旧香为携证离店继续追索。停用旧版封存CG及保管差分，当前以天亮茶馆背景回退，等待携证出发新CG。"
+            cues[-1]["productionNotes"] = "新版旧香为携证离店继续追索；已接入对应新版正式CG，停用旧版封存CG及保管差分。"
         elif key == "quiet-light":
-            cues[-1]["productionNotes"] = "新版静灯为离开茶馆。停用旧版店内迎客CG，当前以天亮茶馆背景回退，等待离店新CG。"
+            cues[-1]["productionNotes"] = "新版静灯为平静交接离开茶馆；已接入对应新版正式CG，停用旧版店内迎客CG。"
     # New pixel stills append to the 34 existing cue identities; their exact text is reviewed with the image.
     epilogue_images = json.loads((ROOT / "Assets/NeonTeahouse/Cinematics/ProductionCG20261117/import-manifest.json").read_text(encoding="utf-8"))
     assert epilogue_images["narrativeRevision"] == data["revision"]

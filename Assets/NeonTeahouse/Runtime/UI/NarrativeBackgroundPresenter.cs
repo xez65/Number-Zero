@@ -154,6 +154,7 @@ namespace NeonTeahouse.UI
             target.sprite = sprite;
             target.GetPropertyBlock(properties);
             properties.SetTexture("_BaseMap", sprite.texture); properties.SetTexture("_MainTex", sprite.texture);
+            properties.SetFloat("_ReducedMotion", GuiMotionPreferences.ReducedMotion ? 1f : 0f);
             target.SetPropertyBlock(properties);
             CurrentBackgroundId = frame.BackgroundId; CurrentFrame = frame;
             RefreshOverlay(frame.EntryPermitted && !frame.HasCrop);
@@ -179,13 +180,29 @@ namespace NeonTeahouse.UI
             entryOverlay.transform.localScale = Vector3.one * (entryOverlay.sprite.pixelsPerUnit / ppu);
             overlayProperties.SetTexture("_MainTex", entryOverlay.sprite.texture);
             overlayProperties.SetTexture("_BaseMap", entryOverlay.sprite.texture);
+            overlayProperties.SetFloat("_ReducedMotion", GuiMotionPreferences.ReducedMotion ? 1f : 0f);
             entryOverlay.SetPropertyBlock(overlayProperties);
         }
 
         private void LateUpdate()
         {
             FitCamera();
-            if (entryOverlay != null) entryOverlay.enabled = target != null && target.enabled && CurrentFrame.EntryPermitted && !CurrentFrame.HasCrop;
+            var reduced = GuiMotionPreferences.ReducedMotion ? 1f : 0f;
+            if (target != null && properties != null)
+            {
+                target.GetPropertyBlock(properties);
+                properties.SetFloat("_ReducedMotion", reduced);
+                target.SetPropertyBlock(properties);
+            }
+            if (entryOverlay != null)
+            {
+                entryOverlay.enabled = target != null && target.enabled && CurrentFrame.EntryPermitted && !CurrentFrame.HasCrop;
+                if (entryOverlay.enabled && overlayProperties != null)
+                {
+                    overlayProperties.SetFloat("_ReducedMotion", reduced);
+                    entryOverlay.SetPropertyBlock(overlayProperties);
+                }
+            }
         }
         private void FitCamera()
         {

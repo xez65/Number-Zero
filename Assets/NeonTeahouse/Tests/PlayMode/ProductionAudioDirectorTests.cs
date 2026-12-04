@@ -101,7 +101,15 @@ namespace NeonTeahouse.Tests
             director.SetScene(new AudioSceneCue("music.memory", "ambience.room"));
             yield return new WaitForSecondsRealtime(.025f);
             director.SetScene(new AudioSceneCue("music.fire", "ambience.room"));
-            yield return new WaitForSecondsRealtime(.4f);
+            var deadline = Time.realtimeSinceStartup + 2f;
+            while (Time.realtimeSinceStartup < deadline)
+            {
+                var settled = !(director.MusicA.isPlaying && director.MusicB.isPlaying) &&
+                    ((director.MusicA.isPlaying && director.MusicA.clip != null && director.MusicA.clip.name == "music.fire") ||
+                     (director.MusicB.isPlaying && director.MusicB.clip != null && director.MusicB.clip.name == "music.fire"));
+                if (settled) break;
+                yield return null;
+            }
             Assert.That(director.RequestedMusicId, Is.EqualTo("music.fire"));
             var playing = director.MusicA.isPlaying ? director.MusicA : director.MusicB;
             Assert.That(playing.clip.name, Is.EqualTo("music.fire"));

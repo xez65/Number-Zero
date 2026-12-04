@@ -10,6 +10,9 @@ namespace NeonTeahouse.UI
         private GameScreenRouter screenRouter;
         private StageBlackout stageBlackout;
         private GameObject transitionInputShield, phoneTransitionRoot;
+        private UnityEngine.UI.Image cinematicExitVeil;
+        private float cinematicExitAlpha;
+        private bool cinematicExitFading;
         private NarrativeBackgroundPresenter transitionBackground;
         private GameObject focusAfterTransition;
         private bool transitionWasBlocking;
@@ -80,8 +83,41 @@ namespace NeonTeahouse.UI
             RefreshTransitionInteraction();
         }
 
+        internal void PlayCinematicExitFade()
+        {
+            if (!Application.isPlaying || !isActiveAndEnabled) return;
+            if (cinematicExitVeil == null)
+            {
+                var node = new GameObject("CinematicExitVeil", typeof(RectTransform), typeof(UnityEngine.UI.Image));
+                node.transform.SetParent(transform, false);
+                Stretch((RectTransform)node.transform, 0, 0, 0, 0);
+                cinematicExitVeil = node.GetComponent<UnityEngine.UI.Image>();
+                cinematicExitVeil.raycastTarget = false;
+                cinematicExitVeil.color = Color.clear;
+                node.SetActive(false);
+            }
+            cinematicExitAlpha = 1f;
+            cinematicExitFading = true;
+            cinematicExitVeil.color = new Color(0f, 0f, 0f, cinematicExitAlpha);
+            cinematicExitVeil.gameObject.SetActive(true);
+            cinematicExitVeil.transform.SetAsLastSibling();
+            if (noticePanel != null) noticePanel.transform.SetAsLastSibling();
+            if (transitionInputShield != null) transitionInputShield.transform.SetAsLastSibling();
+        }
+
         private void TickScreenTransitions()
         {
+            if (cinematicExitFading && cinematicExitVeil != null)
+            {
+                var duration = GuiMotionPreferences.ReducedMotion ? 0.08f : 0.30f;
+                cinematicExitAlpha = Mathf.Max(0f, cinematicExitAlpha - Time.unscaledDeltaTime / duration);
+                cinematicExitVeil.color = new Color(0f, 0f, 0f, cinematicExitAlpha);
+                if (cinematicExitAlpha <= 0f)
+                {
+                    cinematicExitFading = false;
+                    cinematicExitVeil.gameObject.SetActive(false);
+                }
+            }
             if (stageBlackout != null && stageBlackout.IsAnimating)
             {
                 // A formal/legacy page change may install another viewport during the same
@@ -134,6 +170,9 @@ namespace NeonTeahouse.UI
         {
             if (screenRouter != null) screenRouter.FinishImmediately();
             if (stageBlackout != null) stageBlackout.FinishImmediately(false);
+            cinematicExitFading = false;
+            cinematicExitAlpha = 0f;
+            if (cinematicExitVeil != null) cinematicExitVeil.gameObject.SetActive(false);
             transitionWasBlocking = false; focusAfterTransition = null;
             if (transitionInputShield != null) transitionInputShield.SetActive(false);
         }

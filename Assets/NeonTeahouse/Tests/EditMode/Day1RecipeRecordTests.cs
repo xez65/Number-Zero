@@ -61,7 +61,7 @@ namespace NeonTeahouse.Tests
             Assert.That(
                 snapshot.TodayRecipe.Description,
                 Is.EqualTo(
-                    "第 1 日自行调配，80℃ 水温，浸泡 45 秒。未来茶饮，并非唐代茶法复原。"),
+                    "第 1 日自行调配，80℃ 水温，浸泡 45 秒。今夜新试一盏，记于茶柜留念。"),
                 "the first half of that string is written by hand in the web source, so the note " +
                 "being interpolated from content is checked against a literal as well");
         }

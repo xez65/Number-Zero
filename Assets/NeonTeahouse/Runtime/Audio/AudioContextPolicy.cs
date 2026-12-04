@@ -13,8 +13,11 @@ namespace NeonTeahouse.Audio
 
     public static class AudioContextPolicy
     {
-        public static AudioSceneCue Select(Day1Content content, Day1Snapshot state)
+        public static readonly AudioSceneCue TitleCue = new AudioSceneCue("music.title", "ambience.rain");
+
+        public static AudioSceneCue Select(Day1Content content, Day1Snapshot state, bool menuVisible = false)
         {
+            if (menuVisible) return TitleCue;
             if (state == null) return new AudioSceneCue("music.warm", "ambience.room");
             var node = state.Phase == Day1Phase.Narrative ? NarrativeSequencePlayer.Current(content, state) : null;
             var sequence = state.narrativeCursor?.sequenceId ?? "";
@@ -27,6 +30,8 @@ namespace NeonTeahouse.Audio
                 var music = sequence == "epilogue.fire" || index < threshold ? "music.fire" : Aftermath(state.tomoriOutcome);
                 return new AudioSceneCue(music, EpilogueAmbience(sequence, index));
             }
+            if (sequence.StartsWith("ending.", StringComparison.Ordinal) || state.Phase == Day1Phase.CampaignComplete)
+                return new AudioSceneCue("music.ending", "ambience.room");
             if (CampaignFinale.IsFinaleSequence(sequence) || state.Phase == Day1Phase.CampaignComplete || state.Phase == Day1Phase.FinalChoice)
                 return new AudioSceneCue(Aftermath(state.tomoriOutcome), "ambience.room");
             if (node?.context != null && node.context.StartsWith("过去", StringComparison.Ordinal))
@@ -39,8 +44,10 @@ namespace NeonTeahouse.Audio
             if (state.Phase == Day1Phase.Backroom || state.Phase == Day1Phase.SliceComplete ||
                 sequence.EndsWith(".before-journal", StringComparison.Ordinal) || sequence.EndsWith(".after-journal", StringComparison.Ordinal))
                 return new AudioSceneCue("music.backroom", "ambience.room");
+            if (state.Phase == Day1Phase.Brewing) return new AudioSceneCue("music.brewing", "ambience.room");
             if (state.Day == 4) return new AudioSceneCue("music.revelation", "ambience.room");
             if (state.Day == 3) return new AudioSceneCue("music.undertow", "ambience.room");
+            if (state.Day == 2) return new AudioSceneCue("music.day2-mist", node?.context != null && node.context.Contains("山路") ? "ambience.rain" : "ambience.room");
             return new AudioSceneCue("music.warm", node?.context != null && node.context.Contains("山路") ? "ambience.rain" : "ambience.room");
         }
 

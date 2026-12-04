@@ -293,7 +293,7 @@ namespace NeonTeahouse
                     // is the same claim minus the two cases where a slot is non-empty but
                     // there is nothing to come back to (row D4's opening write, and row D6's
                     // unreadable file that is still on disk).
-                    resumableSaveAvailable = true;
+                    resumableSaveAvailable = HasResumablePlayerProgress(flow.Snapshot);
                     Debug.Log("Day1Bootstrap restored a validated save.");
                 }
             }
@@ -305,6 +305,7 @@ namespace NeonTeahouse
             ConfigureJournalDrafts(saveDirectory);
             view.ConfigureTeaGuidance(catalog);
             RebuildPresenterChain();
+            if (characterStage != null) view.ConfigureNativeCharacterOptions(characterStage.NativePixelCharacters);
             view.CommandRequested += OnCommandRequested;
             view.ForumReplyRequested += OnForumReplyRequested;
             view.SettingsChanged += OnSettingsChanged;
@@ -314,6 +315,10 @@ namespace NeonTeahouse
             view.MenuOpenRequested += OnMenuOpenRequested;
             view.ManualSaveRequested += OnManualSaveRequested;
             view.ResetRequested += OnResetRequested;
+            view.QuitRequested += OnQuitRequested;
+            view.DisplayModeToggleRequested += OnDisplayModeToggleRequested;
+            view.ScaleModeToggleRequested += OnScaleModeToggleRequested;
+            view.TextSpeedCycleRequested += OnTextSpeedCycleRequested;
 
             // Stage 12's 经营 row. The view decides whether a gate is on screen and stops there;
             // which night the commit belongs to, and whether the next content is even deployed, is
@@ -341,8 +346,10 @@ namespace NeonTeahouse
             // restore through SettingsChanged would force a write on every boot.
             EnsureAmbienceSource();
             InitializeProductionAudio(saveDirectory);
+            InitializeDisplayPreferences(saveDirectory);
             view.ApplySettings(flow.Snapshot.Settings);
             SyncAmbienceGain();
+            if (resumableSaveAvailable) view.SetSaveState(Day1SaveState.Saved);
 
             // Row G1: the web's init() loads the save and then calls showMainMenu()
             // (:1283-1291), so the day is never what the player meets first. Asked here
@@ -778,6 +785,10 @@ namespace NeonTeahouse
                 view.MenuOpenRequested -= OnMenuOpenRequested;
                 view.ManualSaveRequested -= OnManualSaveRequested;
                 view.ResetRequested -= OnResetRequested;
+                view.QuitRequested -= OnQuitRequested;
+                view.DisplayModeToggleRequested -= OnDisplayModeToggleRequested;
+                view.ScaleModeToggleRequested -= OnScaleModeToggleRequested;
+                view.TextSpeedCycleRequested -= OnTextSpeedCycleRequested;
                 view.GateAdvanceRequested -= OnGateAdvanceRequested;
                 view.CabinetOpenRequested -= OnCabinetOpenRequested;
                 view.StoryOpenRequested -= OnStoryOpenRequested;
@@ -981,7 +992,106 @@ namespace NeonTeahouse
             // a normal Day 1 session this returns on its first line without touching the chain.
             ApplyPresenterMode();
 
-            TrySave();
+            TrySave(resumableSaveAvailable);
+        }
+
+        private NeonTeahouse.UI.Production.DisplayPreferencesService displayPreferences;
+        private bool appliedFullScreenInitialized;
+        private bool lastAppliedFullScreen;
+        public NeonTeahouse.UI.Production.DisplayPreferencesService DisplayPreferences => displayPreferences;
+
+        private void InitializeDisplayPreferences(string explicitSaveDirectory)
+        {
+            if (displayPreferences == null)
+            {
+                displayPreferences = new NeonTeahouse.UI.Production.DisplayPreferencesService(
+                    new NeonTeahouse.UI.Production.JsonDisplayPreferencesStore(explicitSaveDirectory));
+                displayPreferences.Initialize();
+            }
+            ApplyDisplayPreferencesToRuntime(displayPreferences.Current);
+        }
+
+        private void OnDisplayModeToggleRequested()
+        {
+            if (displayPreferences == null) return;
+            var next = displayPreferences.Current;
+            next.fullScreen = !next.fullScreen;
+            ApplyAndPersistDisplayPreferences(next);
+        }
+
+        private void OnScaleModeToggleRequested()
+        {
+            if (displayPreferences == null) return;
+            var next = displayPreferences.Current;
+            next.fillScreen = !next.fillScreen;
+            ApplyAndPersistDisplayPreferences(next);
+        }
+
+        private void OnTextSpeedCycleRequested()
+        {
+            if (displayPreferences == null) return;
+            var next = displayPreferences.Current;
+            next.Preset = (NeonTeahouse.UI.Production.TextSpeedPreset)(((int)next.Preset + 1) % 4);
+            ApplyAndPersistDisplayPreferences(next);
+        }
+
+        private void ApplyAndPersistDisplayPreferences(NeonTeahouse.UI.Production.DisplayPreferences next)
+        {
+            if (!displayPreferences.TryApply(next, out _) && view != null)
+                view.ShowNotice("显示或阅读偏好暂时未能保存，本次仅在当前运行生效。");
+            ApplyDisplayPreferencesToRuntime(displayPreferences.Current);
+        }
+
+        private void ApplyDisplayPreferencesToRuntime(NeonTeahouse.UI.Production.DisplayPreferences prefs)
+        {
+            if (prefs == null) return;
+#if UNITY_STANDALONE && !UNITY_EDITOR
+            if (prefs.fullScreen)
+            {
+                Screen.fullScreenMode = FullScreenMode.FullScreenWindow;
+                Screen.fullScreen = true;
+            }
+            else if (!appliedFullScreenInitialized || lastAppliedFullScreen)
+            {
+                Screen.fullScreen = false;
+                if (appliedFullScreenInitialized && lastAppliedFullScreen)
+                    Screen.SetResolution(Mathf.Min(1280, Display.main.systemWidth), Mathf.Min(720, Display.main.systemHeight), FullScreenMode.Windowed);
+            }
+#endif
+            appliedFullScreenInitialized = true;
+            lastAppliedFullScreen = prefs.fullScreen;
+            var pixelCanvas = view != null
+                ? view.GetComponentInParent<NeonTeahouse.UI.Production.IntegerPixelCanvas>(true)
+                : FindAnyObjectByType<NeonTeahouse.UI.Production.IntegerPixelCanvas>(FindObjectsInactive.Include);
+            if (pixelCanvas != null)
+            {
+                pixelCanvas.fillScreen = prefs.fillScreen;
+                pixelCanvas.Refresh(true);
+            }
+            if (view != null)
+            {
+                view.ConfigureTextSpeed(prefs.Preset);
+                view.ApplyDisplayPreferences(prefs);
+            }
+        }
+
+        private void OnQuitRequested()
+        {
+            if (view != null && !view.CanLeaveJournalNow(OnQuitRequested)) return;
+            FlushDeviceAudioPreferences();
+            Application.Quit();
+        }
+
+        private static bool HasResumablePlayerProgress(Day1Snapshot state)
+        {
+            if (state == null) return false;
+            return state.playerStarted || Day1Nights.Of(state) > 1 ||
+                (state.CompletedNights != null && state.CompletedNights.Count > 0) ||
+                state.Observed || state.ConversationResolved || state.Brewed || state.JournalSaved ||
+                state.OpeningLineIndex > 0 ||
+                (state.readNarrativeNodes != null && state.readNarrativeNodes.Count > 0) ||
+                (state.Phase != Day1Phase.Intro && state.Phase != Day1Phase.Narrative) ||
+                state.NightClosed;
         }
 
         /// <summary>
@@ -1222,6 +1332,7 @@ namespace NeonTeahouse
 
             characterStage?.SuspendForOverlay();
             view.ShowMenu(resumableSaveAvailable);
+            RefreshProductionAudio(flow?.Snapshot);
         }
 
         /// <summary>
@@ -1263,6 +1374,13 @@ namespace NeonTeahouse
                 return;
             }
             if (!view.CanLeaveJournalNow(OnResetRequested)) return;
+            if (!view.ResetArmed)
+            {
+                view.SetResetArmed(true);
+                view.ShowNotice("再次点击「确认重置」将清空本地存档并重开。");
+                return;
+            }
+            view.SetResetArmed(false);
 
             try
             {
@@ -1508,7 +1626,11 @@ namespace NeonTeahouse
         private void Update()
         {
             view?.TickJournalDraft(Time.unscaledDeltaTime);
-            if (Input.GetKeyDown(KeyCode.Escape) && view != null && view.CancelJournalDeparturePrompt()) return;
+            if (Input.GetKeyDown(KeyCode.Escape) && view != null)
+            {
+                if (view.CancelJournalDeparturePrompt()) return;
+                if (view.HandleEscapeKey()) return;
+            }
             if (characterRegistry != null && characterStage != null && flow != null && view != null &&
                 (stageSnapshotTarget != characterStage || stageLifecycleRevision != characterStage.PresentationLifecycleRevision ||
                  stageSnapshotOwner != flow || stageSnapshotRevision != flow.PresentationRevision ||
@@ -1647,6 +1769,7 @@ namespace NeonTeahouse
 
             try
             {
+                if (countsAsPlayerProgress) flow.MarkPlayerStarted();
                 var state = flow.Snapshot;
                 saveStore.Save(state);
                 recoverableJournalCampaignId = state.CampaignId;

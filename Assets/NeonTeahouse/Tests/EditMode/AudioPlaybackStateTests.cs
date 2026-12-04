@@ -131,5 +131,49 @@ namespace NeonTeahouse.Tests
             Assert.That(AudioContextPolicy.Aftermath("sheltered"), Is.EqualTo("music.aftermath-sheltered"));
             Assert.That(AudioContextPolicy.Aftermath("partner"), Is.EqualTo("music.aftermath"));
         }
+
+        [Test]
+        public void TitleScreenBrewingDay2MistAndEndingSelectDedicatedTracks()
+        {
+            var day1State = new Day1Snapshot { day = 1, phase = Day1Phase.Conversation };
+            var titleCue = AudioContextPolicy.Select(null, day1State, menuVisible: true);
+            Assert.That(titleCue.Music, Is.EqualTo("music.title"));
+            Assert.That(titleCue.Ambience, Is.EqualTo("ambience.rain"));
+
+            foreach (var day in new[] { 1, 2, 3, 4 })
+            {
+                var brewing = AudioContextPolicy.Select(null, new Day1Snapshot { day = day, phase = Day1Phase.Brewing });
+                Assert.That(brewing.Music, Is.EqualTo("music.brewing"));
+                Assert.That(brewing.Ambience, Is.EqualTo("ambience.room"));
+            }
+
+            var day1InGame = AudioContextPolicy.Select(null, day1State);
+            Assert.That(day1InGame.Music, Is.EqualTo("music.warm"));
+
+            var day2InGame = AudioContextPolicy.Select(null, new Day1Snapshot { day = 2, phase = Day1Phase.Conversation });
+            Assert.That(day2InGame.Music, Is.EqualTo("music.day2-mist"));
+            Assert.That(day2InGame.Ambience, Is.EqualTo("ambience.room"));
+
+            var day4Content = Day1ContentLoader.Load(TestFiles.Read("Assets/NeonTeahouse/Data/day4.json"), DayContentShape.ForDay(4));
+            FourDayNarrativeContent.Load(TestFiles.Read("Assets/NeonTeahouse/Data/four-day-narrative.json")).Attach(day4Content, 4);
+            foreach (var seq in new[] { "ending.keep-light", "ending.old-aroma", "ending.quiet-light" })
+            {
+                var nodeId = day4Content.narrative.Find(seq).nodes[0].id;
+                var endCue = AudioContextPolicy.Select(day4Content, new Day1Snapshot
+                {
+                    day = 4,
+                    phase = Day1Phase.Narrative,
+                    finaleFlowVersion = 3,
+                    tomoriOutcome = "partner",
+                    narrativeCursor = new NarrativeCursor { sequenceId = seq, nodeId = nodeId }
+                });
+                Assert.That(endCue.Music, Is.EqualTo("music.ending"));
+                Assert.That(endCue.Ambience, Is.EqualTo("ambience.room"));
+            }
+
+            var completeCue = AudioContextPolicy.Select(day4Content, new Day1Snapshot { day = 4, phase = Day1Phase.CampaignComplete, tomoriOutcome = "partner" });
+            Assert.That(completeCue.Music, Is.EqualTo("music.ending"));
+            Assert.That(completeCue.Ambience, Is.EqualTo("ambience.room"));
+        }
     }
 }

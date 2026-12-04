@@ -1,6 +1,7 @@
 using System;
 using NeonTeahouse.Content;
 using NeonTeahouse.Flow;
+using NeonTeahouse.Tea;
 using NeonTeahouse.UI.Production;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -117,6 +118,8 @@ namespace NeonTeahouse.UI
             page.converse.onClick.AddListener(() => RunFormalControl(page.converse, () => Raise(Day1Command.OpenConversation())));
             page.brew.onClick.AddListener(() => RunFormalControl(page.brew, () => Raise(Day1Command.OpenBrewing())));
             page.information.onClick.AddListener(() => RunFormalControl(page.information, () => OpenTeaGuidance(TeaGuidancePage.TodayNotes)));
+            if (page.choiceInformation != null)
+                page.choiceInformation.onClick.AddListener(() => RunFormalControl(page.choiceInformation, () => OpenTeaGuidance(TeaGuidancePage.TodayNotes)));
             page.feedbackContinue.onClick.AddListener(() => RunFormalControl(page.feedbackContinue, () => Raise(Day1Command.ContinueFeedback())));
             page.feedbackDetailsButton.onClick.AddListener(() => RunFormalControl(page.feedbackDetailsButton, () => {
                 feedbackDetailsExpanded = !feedbackDetailsExpanded; ApplyFeedbackDetails(); ApplyFormalServicePresentation();
@@ -157,6 +160,12 @@ namespace NeonTeahouse.UI
                 preparationLeaves[i] = page.leaves[i]; preparationAddons[i] = page.addons[i];
                 page.leafIcons[i].sprite = FormalTeaLeafSprite(id, page.leafIcons[i].sprite);
                 page.leafIcons[i].overrideSprite = null;
+                if (page.addonIcons != null && i < page.addonIcons.Length && page.addonIcons[i] != null)
+                {
+                    page.addonIcons[i].sprite = FormalTeaAddonSprite(addonId, page.addonIcons[i].sprite);
+                    page.addonIcons[i].overrideSprite = null;
+                    page.addonIcons[i].enabled = page.addonIcons[i].sprite != null;
+                }
                 var drag = page.leaves[i].GetComponent<TeaWorkspaceDrag>();
                 if (drag == null) drag = page.leaves[i].gameObject.AddComponent<TeaWorkspaceDrag>();
                 drag.Configure(CanEditTea, pointer => DropTeaIntoCup("base", id, pointer.position, pointer.pressEventCamera), page.leafIcons[i]);
@@ -177,11 +186,21 @@ namespace NeonTeahouse.UI
             SetLegacyServiceSurfacesSuppressed(true);
             if (contextPanel != null) contextPanel.SetActive(false);
             var hasChoices = choicesPanel.activeSelf;
+            RecordChoicesShown(hasChoices);
             if (lastPhase == Day1Phase.Brewing)
             {
                 dialoguePanel.SetActive(true); actionPanel.SetActive(false); advanceButton.gameObject.SetActive(false);
-                dialogueText.text = string.IsNullOrEmpty(workspaceHeldDialogue) ? "（先把这一盏茶泡好。）" : workspaceHeldDialogue;
-                dialogueSpeakerText.text = string.IsNullOrEmpty(workspaceHeldSpeaker) ? "椎名立希" : workspaceHeldSpeaker;
+                var customerHint = lastContent?.teaProfile?.hint;
+                if (!string.IsNullOrEmpty(customerHint))
+                {
+                    dialogueSpeakerText.text = (lastContent?.customer?.name ?? "来客") + " · 点茶线索";
+                    dialogueText.text = customerHint;
+                }
+                else
+                {
+                    dialogueText.text = string.IsNullOrEmpty(workspaceHeldDialogue) ? "（先把这一盏茶泡好。）" : workspaceHeldDialogue;
+                    dialogueSpeakerText.text = string.IsNullOrEmpty(workspaceHeldSpeaker) ? "椎名立希" : workspaceHeldSpeaker;
+                }
             }
             else if (CurrentDialogueLine != null)
             {
@@ -207,6 +226,19 @@ namespace NeonTeahouse.UI
             }
             dialoguePanel.SetActive(lastPhase != Day1Phase.Feedback);
             page.information.gameObject.SetActive(lastPhase != Day1Phase.Ready && lastPhase != Day1Phase.Feedback && !hasChoices);
+            if (lastPhase == Day1Phase.Ready)
+            {
+                SetButtonLabel(page.observe, state.Observed ? "观察 · 已阅" : "观察");
+                var observeBorder = page.observe.GetComponentInChildren<FormalPixelBorder>(true);
+                if (observeBorder != null) observeBorder.marked = state.Observed;
+                SetButtonLabel(page.converse, state.ConversationResolved ? "交谈 · 已毕" : "交谈");
+                var converseBorder = page.converse.GetComponentInChildren<FormalPixelBorder>(true);
+                if (converseBorder != null) converseBorder.marked = state.ConversationResolved;
+                var brewReady = state.Observed && state.ConversationResolved && !state.Brewed;
+                SetButtonLabel(page.brew, state.Brewed ? "已奉茶" : brewReady ? "开始备茶" : "备茶 · 未就绪");
+                var brewBorder = page.brew.GetComponentInChildren<FormalPixelBorder>(true);
+                if (brewBorder != null) brewBorder.marked = brewReady;
+            }
             page.feedbackPanel.SetActive(lastPhase == Day1Phase.Feedback);
             page.feedbackTitle.text = feedbackTitleText.text;
             page.feedbackBody.text = feedbackBodyText.text + (feedbackDetailsExpanded
@@ -214,15 +246,36 @@ namespace NeonTeahouse.UI
             page.feedbackDetails.gameObject.SetActive(false);
             SetButtonLabel(page.feedbackDetailsButton, feedbackDetailsExpanded ? "收起茶记" : "查看茶记");
             SetButtonLabel(page.feedbackContinue, "继续交谈");
-            page.task.text = state.Brewed ? "茶已奉上" : !state.Observed ? "留意她带来的东西" :
-                !state.ConversationResolved ? "听她把话说完" : lastPhase == Day1Phase.Brewing ? "为她备一盏茶" : "可以开始备茶了";
+            if (lastPhase == Day1Phase.Feedback)
+            {
+                var detailsNav = page.feedbackDetailsButton.navigation;
+                detailsNav.mode = Navigation.Mode.Explicit; detailsNav.selectOnRight = page.feedbackContinue; detailsNav.selectOnLeft = null;
+                page.feedbackDetailsButton.navigation = detailsNav;
+                var contNav = page.feedbackContinue.navigation;
+                contNav.mode = Navigation.Mode.Explicit; contNav.selectOnLeft = page.feedbackDetailsButton; contNav.selectOnRight = null;
+                page.feedbackContinue.navigation = contNav;
+            }
+            page.task.text = state.Brewed ? "已奉茶" :
+                lastPhase == Day1Phase.Brewing ? "备茶中" :
+                lastPhase == Day1Phase.Ready && state.Observed && state.ConversationResolved ? "可备茶" : "茶客在座";
             page.preparationStatus.text = lastPhase == Day1Phase.Brewing ? preparationStatus.text : TeaPreparationPrerequisite(state);
             ApplyTeaGuidanceStatus();
             if (lastPhase != Day1Phase.Brewing) page.preparationSelection.text = "";
-            var temperatureColor = page.temperatureSlider.interactable ? page.theme.gold : page.theme.secondary;
+            ApplyFormalTeaConsoleVisuals(page, state);
+            var currentTemp = displayedPreparation?.temperature ?? 80;
+            var temperatureColor = !page.temperatureSlider.interactable
+                ? (Color)page.theme.secondary
+                : currentTemp <= 75
+                    ? (Color)page.theme.neonCyan
+                    : currentTemp >= 85
+                        ? (Color)new Color32(236, 122, 82, 255)
+                        : (Color)page.theme.gold;
             if (page.temperatureSlider.targetGraphic != null) page.temperatureSlider.targetGraphic.color = temperatureColor;
             if (page.temperatureSlider.fillRect != null)
                 page.temperatureSlider.fillRect.GetComponent<Image>().color = temperatureColor;
+            page.preparationTemperature.color = temperatureColor;
+            page.infusionTime.color = page.theme.neonCyan;
+            page.observationTitle.color = page.theme.neonCyan;
             page.teaControls.alpha = 1; // Opaque palette and readable disabled states; never fade the whole page.
             for (var i = 0; i < 4; i++)
             {
@@ -231,7 +284,7 @@ namespace NeonTeahouse.UI
                 var addonMark = page.addons[i].GetComponentInChildren<FormalPixelBorder>(true);
                 // The flow creates its session lazily on the first input; show the same default before then.
                 var addonId = state.teaPreparation?.version == 1 ? state.teaPreparation.addonId : "osmanthus";
-                if (addonMark != null) addonMark.marked = addonId == AddonIds[i];
+                if (addonMark != null) addonMark.marked = lastPhase == Day1Phase.Brewing && addonId == AddonIds[i];
             }
             page.observationPanel.SetActive(observationCloseup != null && observationCloseup.activeSelf);
             // The evidence occupies the inactive tea workspace; the customer's face and
@@ -242,7 +295,77 @@ namespace NeonTeahouse.UI
                 page.observationTitle.text = observationTitle.text;
                 page.observationArt.sprite = observationObject.sprite;
             }
-            page.RefreshReading(hasChoices, CurrentDialogueLineKey ?? (state.Day + ":" + state.Phase));
+            var readingKey = (CurrentDialogueLineKey ?? (state.Day + ":" + state.Phase)) +
+                (lastPhase == Day1Phase.Feedback && feedbackDetailsExpanded ? ":details" : "");
+            page.RefreshReading(hasChoices, readingKey, workspaceHeldDialogue);
+        }
+
+        private void ApplyFormalTeaConsoleVisuals(FormalServicePage page, Day1Snapshot state)
+        {
+            var theme = page.theme;
+            var brewing = state.Phase == Day1Phase.Brewing;
+            var stage = displayedPreparation?.stage ?? TeaPreparationStage.Preparing;
+            var baseId = displayedPreparation?.baseId;
+            var addonId = displayedPreparation?.addonId ?? "osmanthus";
+
+            var emptySprite = FormalEmptyCupSprite(page.cupArt.sprite);
+            var showBrewedCup = brewing && stage == TeaPreparationStage.Ready;
+            page.cupArt.sprite = showBrewedCup ? FormalBrewedCupSprite(baseId, addonId, emptySprite) : emptySprite;
+            if (!brewing && state.Brewed)
+            {
+                page.leavesInCup.enabled = false;
+                page.lid.gameObject.SetActive(false);
+            }
+            if (page.cupSteamArt != null)
+            {
+                var showSteam = showBrewedCup || (brewing && stage == TeaPreparationStage.Steeping);
+                page.cupSteamArt.gameObject.SetActive(showSteam);
+                if (showSteam && !GuiMotionPreferences.ReducedMotion)
+                {
+                    var pulse = 0.55f + 0.35f * Mathf.Sin(Time.unscaledTime * 3.2f);
+                    page.cupSteamArt.color = new Color(0.86f, 0.94f, 0.95f, pulse);
+                }
+                else if (showSteam)
+                {
+                    page.cupSteamArt.color = new Color(0.86f, 0.94f, 0.95f, 0.65f);
+                }
+            }
+
+            if (page.preparationReset != null)
+            {
+                var rc = page.preparationReset.colors;
+                rc.normalColor = page.preparationReset.interactable ? new Color32(78, 52, 26, 255) : theme.panel;
+                rc.highlightedColor = rc.selectedColor = rc.pressedColor = new Color32(118, 78, 36, 255);
+                rc.disabledColor = theme.panel;
+                page.preparationReset.colors = rc;
+                var rb = page.preparationReset.GetComponentInChildren<FormalPixelBorder>(true);
+                if (rb != null) rb.color = page.preparationReset.interactable ? theme.woodBronze : theme.button;
+            }
+            if (page.preparationAction != null)
+            {
+                var ac = page.preparationAction.colors;
+                var actionBorder = page.preparationAction.GetComponentInChildren<FormalPixelBorder>(true);
+                if (showBrewedCup && page.preparationAction.interactable)
+                {
+                    ac.normalColor = new Color32(30, 108, 86, 255);
+                    ac.highlightedColor = ac.selectedColor = ac.pressedColor = new Color32(46, 146, 114, 255);
+                    if (actionBorder != null) actionBorder.marked = true;
+                }
+                else if (brewing && page.preparationAction.interactable)
+                {
+                    ac.normalColor = new Color32(118, 42, 46, 255);
+                    ac.highlightedColor = ac.selectedColor = ac.pressedColor = new Color32(156, 56, 58, 255);
+                    if (actionBorder != null) actionBorder.marked = stage == TeaPreparationStage.Steeping;
+                }
+                else
+                {
+                    ac.normalColor = theme.ButtonIdleColor;
+                    ac.highlightedColor = ac.selectedColor = ac.pressedColor = theme.button;
+                    if (actionBorder != null) actionBorder.marked = false;
+                }
+                ac.disabledColor = theme.panel;
+                page.preparationAction.colors = ac;
+            }
         }
 
         private static string TeaPreparationPrerequisite(Day1Snapshot state)

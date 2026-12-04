@@ -18,13 +18,29 @@ namespace NeonTeahouse.UI
             if (string.IsNullOrEmpty(resource)) return null;
             if (!Entries.TryGetValue(resource, out var entry))
             {
-                var loaded = Resources.Load<Texture2D>(resource);
+                var loaded = LoadAsset<Texture2D>(resource);
                 if (loaded == null) return null;
                 entry = new Entry { Texture = loaded };
                 Entries.Add(resource, entry);
             }
             entry.References++;
             return new PixelCharacterTextureLease { path = resource, Texture = entry.Texture };
+        }
+
+        internal static T LoadAsset<T>(string resourcePath) where T : UnityEngine.Object
+        {
+            var asset = Resources.Load<T>(resourcePath);
+#if UNITY_EDITOR
+            if (asset == null && !string.IsNullOrEmpty(resourcePath) &&
+                resourcePath.StartsWith("PixelCharacters/", StringComparison.Ordinal))
+            {
+                var relative = resourcePath.Substring("PixelCharacters/".Length);
+                var ext = typeof(T) == typeof(Texture2D) ? ".png" : ".json";
+                asset = UnityEditor.AssetDatabase.LoadAssetAtPath<T>(
+                    "Assets/NeonTeahouse/PixelCharacters/LegacyFullBody/" + relative + ext);
+            }
+#endif
+            return asset;
         }
 
         public void Dispose()

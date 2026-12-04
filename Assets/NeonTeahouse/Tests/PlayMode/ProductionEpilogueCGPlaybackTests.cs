@@ -43,10 +43,12 @@ namespace NeonTeahouse.Tests
         }
         [UnityTest]public IEnumerator PartnerReturnStillKeepsTheDoorOpeningParagraph()=>Check("partner","cg-epilogue-partner-return","epilogue.partner.026");
         [UnityTest]public IEnumerator ShelteredCarryStillKeepsTheFootstepParagraph()=>Check("sheltered","cg-epilogue-sheltered-carry","epilogue.sheltered.017");
+        [UnityTest]public IEnumerator FoxStillKeepsTheCradleParagraph()=>Check("fox","cg-epilogue-fox","epilogue.fox.013");
+        [UnityTest]public IEnumerator AshesStillKeepsTheStretcherClothParagraph()=>Check("ashes","cg-epilogue-ashes","epilogue.ashes.015");
         private IEnumerator Check(string outcome,string cueId,string nodeId)
         {
             var state=new Day1Snapshot{campaignId="new-epilogue-cg",day=4,phase=Day1Phase.Narrative,narrativeRevision=content.narrative.revision,
-                finaleFlowVersion=3,protagonistStatsVersion=1,tomoriOutcome=outcome,memoryProgress=outcome=="partner"?80:79,empathy=50,obsession=40,
+                finaleFlowVersion=3,protagonistStatsVersion=1,tomoriOutcome=outcome,memoryProgress=(outcome=="partner"||outcome=="fox")?80:79,empathy=(outcome=="partner"||outcome=="sheltered")?50:49,obsession=40,
                 journalFlowVersion=1,nightClosure=NightClosureState.Complete,journalSaved=true,nightSummary="四日记录",observed=true,conversationResolved=true,brewed=true,grade="A",
                 completedNights=new List<Day1CompletedNight>{new Day1CompletedNight{day=1},new Day1CompletedNight{day=2},new Day1CompletedNight{day=3}},
                 narrativeCursor=new NarrativeCursor{sequenceId="epilogue."+outcome,nodeId=nodeId,returnPhase=Day1Phase.CampaignComplete}};

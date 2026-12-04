@@ -61,14 +61,14 @@ namespace NeonTeahouse.UI.Production
             var old=button.transform.Find("GuiMotionBorder");if(old!=null)old.gameObject.SetActive(false);
             button.transition=Selectable.Transition.ColorTint;button.spriteState=default;
             var image=button.GetComponent<Image>();image.sprite=null;image.overrideSprite=null;image.color=Color.white;
-            var colors=button.colors;colors.normalColor=colors.disabledColor=theme.ink;colors.selectedColor=colors.pressedColor=colors.highlightedColor=theme.button;
+            var colors=button.colors;colors.normalColor=theme.ButtonIdleColor;colors.disabledColor=theme.panel;colors.selectedColor=colors.pressedColor=colors.highlightedColor=theme.button;
             colors.colorMultiplier=1;colors.fadeDuration=.1f;button.colors=colors;
             var label=button.GetComponentInChildren<Text>(true);Style(label,12);FormalUtilityPage.Fill(label.rectTransform);
             label.rectTransform.offsetMin=new Vector2(4,3);label.rectTransform.offsetMax=new Vector2(-4,-3);label.alignment=TextAnchor.MiddleCenter;Border(button.transform);
         }
         private void Plain(GameObject node,bool opaque)
         {
-            var image=node.GetComponent<Image>();if(image!=null){image.sprite=null;image.overrideSprite=null;image.color=opaque?theme.ink:Color.clear;image.raycastTarget=false;}
+            var image=node.GetComponent<Image>();if(image!=null){image.sprite=null;image.overrideSprite=null;image.color=opaque?theme.panelTranslucent:Color.clear;image.raycastTarget=false;}
             if(opaque)Border(node.transform);
         }
         private void Border(Transform owner)

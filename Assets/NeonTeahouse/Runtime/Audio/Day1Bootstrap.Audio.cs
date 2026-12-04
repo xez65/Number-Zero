@@ -52,7 +52,7 @@ namespace NeonTeahouse
                 view.ShowNotice("音量设置暂时未能读取或保存，本次先使用当前音量。");
         }
         private bool HasProductionAudio => audioDirector != null && audioDirector.IsConfigured;
-        private void RefreshProductionAudio(Day1Snapshot state) { if (HasProductionAudio) audioDirector.Observe(content, state); }
+        private void RefreshProductionAudio(Day1Snapshot state) { if (HasProductionAudio) audioDirector.Observe(content, state, view != null && view.MenuVisible); }
         private void NotifyProductionAudio(Day1Command command, Day1TransitionResult result)
         { if (HasProductionAudio) audioDirector.NotifyAcceptedCommand(command, result); }
         private void OnUiAudioRequested(string cue) { if (HasProductionAudio) audioDirector.PlayEffect(cue); }

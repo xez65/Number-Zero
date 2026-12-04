@@ -25,10 +25,10 @@ namespace NeonTeahouse.Editor
             try
             {
                 var page=root.gameObject.AddComponent<FormalCinematicControls>();page.theme=theme;var slots=new List<FormalUtilitySlot>();
-                var header=Rect("HeadingSurface",root,20,12,600,52);Surface(header,theme);
-                slots.Add(Slot("heading",header,12,6,576,40));
-                var status=Slot("status",root,20,70,400,22);slots.Add(status);
-                var statusSurface=Rect("StatusSurface",status.rect,-8,-3,416,28);Surface(statusSurface,theme);
+                var header=Rect("HeadingSurface",root,20,10,600,30);Surface(header,theme);
+                slots.Add(Slot("heading",header,12,4,576,22));
+                var status=Slot("status",root,20,46,400,20);slots.Add(status);
+                var statusSurface=Rect("StatusSurface",status.rect,-8,-2,416,24);Surface(statusSurface,theme);
                 var dialogue=Slot("dialogue",root,20,242,600,84);slots.Add(dialogue);
                 slots.Add(Slot("speaker",dialogue.rect,12,6,576,18));slots.Add(Slot("reading",dialogue.rect,12,30,576,44));
                 slots.Add(Slot("save",root,20,332,96,24));slots.Add(Slot("skip",root,302,332,92,24));

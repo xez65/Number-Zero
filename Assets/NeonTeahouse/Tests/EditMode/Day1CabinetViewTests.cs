@@ -509,7 +509,7 @@ namespace NeonTeahouse.Tests
             Assert.That(ChildText(card, "RecipeBrewMeta").text, Is.EqualTo("80℃ / 45s"));
             Assert.That(
                 ChildText(card, "RecipeDesc").text,
-                Is.EqualTo("第 1 日自行调配，80℃ 水温，浸泡 45 秒。未来茶饮，并非唐代茶法复原。"));
+                Is.EqualTo("第 1 日自行调配，80℃ 水温，浸泡 45 秒。今夜新试一盏，记于茶柜留念。"));
             Assert.That(EffectTexts(card), Is.EqualTo(new[]
             {
                 "记忆 +50", "冷静 +24", "温暖 +33", "平衡 +15", "安慰 +8"

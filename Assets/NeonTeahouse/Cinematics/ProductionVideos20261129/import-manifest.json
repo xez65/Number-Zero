@@ -1,0 +1,97 @@
+{
+  "narrativeRevision": "rana-four-days-20261019-v1",
+  "items": [
+    {
+      "id": "film-02-A",
+      "sourceFile": "film02_A_清除片段_20261127.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-02-A.mp4",
+      "sha256": "d734ad0bc18f45aaace82ba652bcaf5a77f0af35029a6245ffe159a6da93e1ab",
+      "sourceSha256": "d734ad0bc18f45aaace82ba652bcaf5a77f0af35029a6245ffe159a6da93e1ab",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 36.011,
+      "cueIds": [
+        "film-02-A"
+      ]
+    },
+    {
+      "id": "film-02-B",
+      "sourceFile": "film02_B_清除片段_20261127.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-02-B.mp4",
+      "sha256": "07de3abbcbf18a15ab4fafc274b6e5a83ab622d8664b5152a11bca7ce5d339c4",
+      "sourceSha256": "07de3abbcbf18a15ab4fafc274b6e5a83ab622d8664b5152a11bca7ce5d339c4",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 14.016,
+      "cueIds": [
+        "film-02-B"
+      ]
+    },
+    {
+      "id": "film-02-C",
+      "sourceFile": "film02_C_清除片段_20261127.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-02-C.mp4",
+      "sha256": "f53f88a106914e062e60cf3bc2110eacc2f35c33484c503bdec38e4a5f6ea4fd",
+      "sourceSha256": "f53f88a106914e062e60cf3bc2110eacc2f35c33484c503bdec38e4a5f6ea4fd",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 9.003,
+      "cueIds": [
+        "film-02-C"
+      ]
+    },
+    {
+      "id": "film-03-A",
+      "sourceFile": "film03_A_伏击与分离_20261127.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-03-A.mp4",
+      "sha256": "2e95b29ab3c5627d7b048a91170a61ed705b40f492ef9f1fd01477e67fe723c7",
+      "sourceSha256": "2e95b29ab3c5627d7b048a91170a61ed705b40f492ef9f1fd01477e67fe723c7",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 28.011,
+      "cueIds": [
+        "film-03-A"
+      ]
+    },
+    {
+      "id": "film-03-B",
+      "sourceFile": "film03_B_伏击与分离_20261127.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-03-B.mp4",
+      "sha256": "61dc464f4e74f0ef0c9ddeab20d950a30686b79fc362a3edea403d2c55e45a5f",
+      "sourceSha256": "61dc464f4e74f0ef0c9ddeab20d950a30686b79fc362a3edea403d2c55e45a5f",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 12.011,
+      "cueIds": [
+        "film-03-B"
+      ]
+    },
+    {
+      "id": "film-03-C",
+      "sourceFile": "film03_C_伏击与分离_20261127.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-03-C.mp4",
+      "sha256": "2c9c26f293e50eccf0e52de7c418f4f5badb7680c25c1336fbc11d993c576c57",
+      "sourceSha256": "2c9c26f293e50eccf0e52de7c418f4f5badb7680c25c1336fbc11d993c576c57",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 4.011,
+      "cueIds": [
+        "film-03-C"
+      ]
+    },
+    {
+      "id": "film-04",
+      "sourceFile": "film04_尾声动作_20261127.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-04.mp4",
+      "sha256": "97de0b647372e0160a9348b732c912f4ebea9f644f0ec63b44540e757ce753f5",
+      "sourceSha256": "97de0b647372e0160a9348b732c912f4ebea9f644f0ec63b44540e757ce753f5",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 24.619,
+      "cueIds": [
+        "film-04",
+        "film-epilogue-fire"
+      ]
+    }
+  ]
+}

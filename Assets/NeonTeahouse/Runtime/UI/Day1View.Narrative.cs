@@ -46,6 +46,7 @@ namespace NeonTeahouse.UI
                 ? content.narrative.endings.Where(x => CampaignFinale.CanChooseEnding(state, x.id)).Select(x => new NarrativeOption { id = x.id, label = x.label }).ToArray()
                 : node?.kind == "choice" ? node.options : Array.Empty<NarrativeOption>();
             choicesPanel.SetActive(options.Length > 0);
+            RecordChoicesShown(options.Length > 0);
             Array.Clear(lastChoiceIds, 0, lastChoiceIds.Length);
             for (var i = 0; i < choiceButtons.Count; i++)
             {

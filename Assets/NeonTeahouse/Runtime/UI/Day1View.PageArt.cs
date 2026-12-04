@@ -139,7 +139,7 @@ namespace NeonTeahouse.UI
             Decoration(feedbackPanel.transform, "TeaPanelArt", "feedback", "panel-general", 1132, 100, 724, 920);
             feedbackCup = Decoration(feedbackPanel.transform, "ServedTeaArt", "feedback", "recipe-osmanthus-white", 1320, 215, 340, 340);
             feedbackCup.preserveAspect = true;
-            Caption(feedbackPanel.transform, "FeedbackCaption", "一盏茶后的回应", 116, 142, 860, 54, 38);
+            Caption(feedbackPanel.transform, "FeedbackCaption", "一盏茶后的回应", 116, 142, 860, 54, 36);
             if (!HasFormalSettings)
             {
                 FullPage(settingsPanel, "settings");

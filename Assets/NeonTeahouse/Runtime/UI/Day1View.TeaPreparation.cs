@@ -28,7 +28,31 @@ namespace NeonTeahouse.UI
         public RectTransform PreparationCup => preparationCup;
         public Button PreparationActionButton => preparationAction;
         public Button PreparationResetButton => preparationReset;
-        private Button PreferredTeaPreparationControl => preparationAction;
+        private Selectable PreferredTeaPreparationControl => FindTeaPreparationFocus();
+
+        private Selectable FindTeaPreparationFocus()
+        {
+            if (preparationAction != null && preparationAction.gameObject.activeInHierarchy && preparationAction.IsInteractable())
+                return preparationAction;
+            for (var i = 0; i < preparationLeaves.Length; i++)
+            {
+                var leaf = preparationLeaves[i];
+                if (leaf != null && leaf.gameObject.activeInHierarchy && leaf.IsInteractable())
+                    return leaf;
+            }
+            if (preparationTemperatureSlider != null && preparationTemperatureSlider.gameObject.activeInHierarchy &&
+                preparationTemperatureSlider.IsInteractable())
+                return preparationTemperatureSlider;
+            for (var i = 0; i < preparationAddons.Length; i++)
+            {
+                var addon = preparationAddons[i];
+                if (addon != null && addon.gameObject.activeInHierarchy && addon.IsInteractable())
+                    return addon;
+            }
+            if (preparationReset != null && preparationReset.gameObject.activeInHierarchy && preparationReset.IsInteractable())
+                return preparationReset;
+            return null;
+        }
 
         private void BuildTeaPreparationWorkspace()
         {
@@ -162,9 +186,10 @@ namespace NeonTeahouse.UI
                 stage == TeaPreparationStage.Steeping ? "按回车出汤，也可以点击「出汤」。" :
                 stage == TeaPreparationStage.Ready ? "茶已出汤，请奉给顾客。" : "本日的茶已奉上。";
             var canStart = state.Phase == Day1Phase.Ready && state.Observed && state.ConversationResolved && !state.Brewed;
+            preparationAction.gameObject.SetActive(true);
             preparationAction.interactable = canStart || brewing &&
                 (stage != TeaPreparationStage.Preparing || !string.IsNullOrEmpty(baseId));
-            SetButtonLabel(preparationAction, !brewing ? "开始备茶" :
+            SetButtonLabel(preparationAction, !brewing ? (FormalServiceActive ? (state.Brewed ? "茶已奉上" : canStart ? "进入备茶" : "待前置完成") : "开始备茶") :
                 stage == TeaPreparationStage.Preparing ? "加水" : stage == TeaPreparationStage.WaterAdded ? "盖盖子" :
                 stage == TeaPreparationStage.Lidded ? "浸泡" : stage == TeaPreparationStage.Steeping ? "出汤 ↵" : "奉茶");
             teaWorkspacePanel.SetActive(UsesServiceWorkspace(state, content));
@@ -230,7 +255,8 @@ namespace NeonTeahouse.UI
                 !CanInteract(teaWorkspacePanel.transform) || !teaWorkspacePanel.activeInHierarchy) return false;
             infusionStoppedFrame = Time.frameCount;
             TeaInput("stop");
-            EventSystem.current?.SetSelectedGameObject(null);
+            if (preparationAction != null && preparationAction.gameObject.activeInHierarchy && preparationAction.IsInteractable())
+                EventSystem.current?.SetSelectedGameObject(preparationAction.gameObject);
             return true;
         }
 

@@ -388,7 +388,7 @@
       "endNodeId": "ending.old-aroma.8761eb605c43.1",
       "grade": "",
       "outcome": "",
-      "productionNotes": "新版旧香为携证离店继续追索。停用旧版封存CG及保管差分，当前以天亮茶馆背景回退，等待携证出发新CG。"
+      "productionNotes": "新版旧香为携证离店继续追索；已接入对应新版正式CG，停用旧版封存CG及保管差分。"
     },
     {
       "id": "cg-ending-quiet-light",
@@ -398,7 +398,7 @@
       "endNodeId": "ending.quiet-light.fac1eceee331.1",
       "grade": "",
       "outcome": "",
-      "productionNotes": "新版静灯为离开茶馆。停用旧版店内迎客CG，当前以天亮茶馆背景回退，等待离店新CG。"
+      "productionNotes": "新版静灯为平静交接离开茶馆；已接入对应新版正式CG，停用旧版店内迎客CG。"
     },
     {
       "id": "cg-epilogue-partner-return",
@@ -421,6 +421,30 @@
       "grade": "",
       "outcome": "sheltered",
       "productionNotes": "清醒高松灯的新版像素CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，不提前放到分支开场。",
+      "transitionBeforeDialogue": true,
+      "presentationContext": "深夜 · 曲江地下冷却层"
+    },
+    {
+      "id": "cg-epilogue-fox",
+      "title": "带回来的旧布",
+      "sequenceId": "epilogue.fox",
+      "startNodeId": "epilogue.fox.013",
+      "endNodeId": "epilogue.fox.013",
+      "grade": "",
+      "outcome": "fox",
+      "productionNotes": "狐狸尾声分支正式CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，不确认高松灯死亡。",
+      "transitionBeforeDialogue": true,
+      "presentationContext": "深夜 · 曲江地下冷却层"
+    },
+    {
+      "id": "cg-epilogue-ashes",
+      "title": "没有接过的下一杯",
+      "sequenceId": "epilogue.ashes",
+      "startNodeId": "epilogue.ashes.015",
+      "endNodeId": "epilogue.ashes.015",
+      "grade": "",
+      "outcome": "ashes",
+      "productionNotes": "焚毁尾声分支正式CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，克制呈现不展示猎奇或遗体面容。",
       "transitionBeforeDialogue": true,
       "presentationContext": "深夜 · 曲江地下冷却层"
     }

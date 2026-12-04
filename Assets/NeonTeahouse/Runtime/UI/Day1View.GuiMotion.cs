@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using NeonTeahouse.Flow;
 using NeonTeahouse.Tea;
+using NeonTeahouse.UI.Production;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -12,6 +13,8 @@ namespace NeonTeahouse.UI
         private Toggle reducedMotionToggle;
         private readonly Dictionary<string, GuiMotionAtlas> guiEffects = new Dictionary<string, GuiMotionAtlas>();
         private GuiMotionAtlas cupSteam;
+        private FormalMotionCoordinator formalMotion;
+        private Button[] cachedToolbarButtons;
         private int feedbackDay;
         private string motionPhonePage;
         private readonly HashSet<string> revealedRecipeCards = new HashSet<string>();
@@ -21,6 +24,7 @@ namespace NeonTeahouse.UI
 
         private void EnsureGuiMotion()
         {
+            EnsureFormalMotion();
             if (guiMotionBound || menuPanel == null || settingsPanel == null) return;
             guiMotionBound = true;
             foreach (var button in GetComponentsInChildren<Button>(true))
@@ -46,6 +50,15 @@ namespace NeonTeahouse.UI
             GuiMotionPreferences.Changed += OnGuiMotionPreferenceChanged;
         }
 
+        private void EnsureFormalMotion()
+        {
+            if (formalMotion == null) formalMotion = FormalMotionCoordinator.Attach(this);
+            if (cachedToolbarButtons == null && (topMenuButton != null || topSaveButton != null || topResetButton != null || settingsButton != null))
+                cachedToolbarButtons = new[] { topMenuButton, topSaveButton, topResetButton, settingsButton };
+            if (formalMotion != null)
+                formalMotion.SyncAll(this, backroomSnapshot, displayedPreparation, IsDialogueRevealSettled, CurrentDialogueLineKey, cachedToolbarButtons);
+        }
+
         private void OnGuiMotionPreferenceChanged()
         {
             if (reducedMotionToggle != null) reducedMotionToggle.SetIsOnWithoutNotify(GuiMotionPreferences.ReducedMotion);
@@ -59,6 +72,7 @@ namespace NeonTeahouse.UI
             if (motionPhonePage == next || phoneContent == null) return;
             motionPhonePage = next;
             GuiPanelMotion.Attach(phoneContent.gameObject).PlayEnter();
+            if (formalMotion != null) formalMotion.TriggerPhoneNavigationSheen();
         }
 
         private void RevealCabinetCards(IReadOnlyList<RecipeCardViewData> cards)
@@ -113,6 +127,7 @@ namespace NeonTeahouse.UI
                     // their ink confirmation at the stable nameplate edge of the resulting line.
                     PlayGuiEffect("ink-stroke", dialoguePanel.GetComponent<RectTransform>(), new Vector2(360, 54),
                         new Vector2(0, 1), new Vector2(214, -24));
+                    TriggerFormalBorderSheen(dialoguePanel);
                     break;
                 case Day1CommandType.SaveJournal:
                     if (!before.JournalSaved && after.JournalSaved) pendingJournalStamp = true;
@@ -125,8 +140,11 @@ namespace NeonTeahouse.UI
                     if (command.TeaAction == "stop" || command.TeaAction == "serve")
                         if (cupSteam != null) cupSteam.Stop();
                     if (command.TeaAction == "serve")
+                    {
                         PlayGuiEffect("paper-reveal", feedbackPanel.GetComponent<RectTransform>(), new Vector2(360, 150),
                             new Vector2(.75f, 1), new Vector2(0, -70));
+                        TriggerFormalBorderSheen(feedbackPanel);
+                    }
                     break;
             }
         }
@@ -138,9 +156,28 @@ namespace NeonTeahouse.UI
                 pendingJournalStamp = false;
                 var target = journalEditorOpen ? backroomPanel.transform : backroomHubPanel != null ? backroomHubPanel.transform : transform;
                 PlayGuiEffect("save-seal", target as RectTransform, new Vector2(100, 100), new Vector2(.8f, .2f), Vector2.zero);
+                if (HasFormalJournal && saveJournalButton != null)
+                {
+                    var saveFeel = saveJournalButton.GetComponent<FormalButtonFeel>();
+                    if (saveFeel != null) saveFeel.TriggerFlash();
+                }
             }
             else if (manual)
+            {
                 PlayGuiEffect("save-seal", topSaveButton.GetComponent<RectTransform>(), new Vector2(80, 80), new Vector2(.5f, .5f), new Vector2(0, -40));
+                if (topSaveButton != null && topSaveButton.gameObject.activeInHierarchy)
+                {
+                    var topFeel = topSaveButton.GetComponent<FormalButtonFeel>();
+                    if (topFeel != null) topFeel.TriggerFlash();
+                }
+                if (formalBackroomPage != null && formalBackroomPage.gameObject.activeInHierarchy)
+                {
+                    var saveSlot = formalBackroomPage.Find("save");
+                    var backroomSave = saveSlot != null && saveSlot.rect != null ? saveSlot.rect.GetComponentInChildren<Button>(true) : null;
+                    var backroomFeel = backroomSave != null ? backroomSave.GetComponent<FormalButtonFeel>() : null;
+                    if (backroomFeel != null) backroomFeel.TriggerFlash();
+                }
+            }
         }
 
         private void NotifyForumMotion(bool success)
@@ -148,10 +185,12 @@ namespace NeonTeahouse.UI
             if (!success || phoneContent == null || phoneScroll == null) return;
             GuiPanelMotion.Attach(phoneContent.gameObject).PlayEnter();
             PlayGuiEffect("paper-reveal", phoneScroll.viewport, new Vector2(400, 180), new Vector2(.5f, 0), new Vector2(0, 90));
+            if (formalMotion != null) formalMotion.TriggerPhoneNavigationSheen();
         }
 
         private void TickGuiMotion()
         {
+            EnsureFormalMotion();
             if (VisibleModal != null || CinematicInputBlocked)
             {
                 foreach (var effect in guiEffects.Values)
@@ -163,6 +202,14 @@ namespace NeonTeahouse.UI
                 VisibleModal == null && !CinematicInputBlocked && lastPhase == Day1Phase.Brewing &&
                 displayedPreparation?.stage == TeaPreparationStage.Steeping && preparationCup.gameObject.activeInHierarchy)
                 cupSteam.Play("steam", true);
+        }
+
+        private void TriggerFormalBorderSheen(GameObject target)
+        {
+            if (target == null || !target.activeInHierarchy) return;
+            foreach (var border in target.GetComponentsInChildren<FormalPixelBorder>(true))
+                if (border.gameObject.activeInHierarchy && border.GetComponentInParent<Selectable>() == null)
+                    border.TriggerSheen();
         }
 
         private void ReleaseGuiMotion()

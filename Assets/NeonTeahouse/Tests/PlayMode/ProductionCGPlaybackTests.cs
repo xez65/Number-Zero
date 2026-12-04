@@ -81,8 +81,7 @@ namespace NeonTeahouse.Tests
                 Assert.That(player.IsBlocking, Is.True, cue.id);
                 var image = boot.View.GetComponentsInChildren<Image>(true).Single(x => x.name == "CinematicIllustration" && x.gameObject.activeInHierarchy);
                 Assert.That(image.sprite, Is.SameAs(cue.ResolveIllustration(state)));
-                var expectedName = cue.id == "cg-ending-old-aroma" || cue.id == "cg-ending-quiet-light"
-                    ? "bg-teahouse-dawn-shared" : cue.id;
+                var expectedName = cue.id;
                 Assert.That(image.sprite.name, Is.EqualTo(expectedName));
                 yield return Capture(expectedName); captured++;
                 Press(); yield return null;
@@ -108,8 +107,8 @@ namespace NeonTeahouse.Tests
                     Assert.That(player.CurrentCueId, Is.Not.EqualTo(cue.id), "The old image must leave when its scene ends.");
                 }
             }
-            Assert.That(captured, Is.EqualTo(18));
-            File.WriteAllText(Path.Combine(evidence, "result.json"), "{\"productionImagesRendered\":18,\"rescueTransitionPreservesNode\":true,\"letterVariants\":true,\"rangeExitChecked\":true,\"viewport\":\"1920x1080\"}");
+            Assert.That(captured, Is.EqualTo(20));
+            File.WriteAllText(Path.Combine(evidence, "result.json"), "{\"productionImagesRendered\":20,\"rescueTransitionPreservesNode\":true,\"letterVariants\":true,\"rangeExitChecked\":true,\"viewport\":\"1920x1080\"}");
         }
 
         private void Press()

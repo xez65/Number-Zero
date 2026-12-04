@@ -11,7 +11,7 @@ namespace NeonTeahouse.UI
     [DisallowMultipleComponent, RequireComponent(typeof(RectTransform))]
     public sealed partial class PixelCharacterPortrait : MonoBehaviour
     {
-        [SerializeField] private string outfit = "soyo-casual";
+        [SerializeField] private string outfit = "soyo-bust-candidate";
         [SerializeField] private string direction = "front";
         [SerializeField] private Rect sourceWindow = new Rect(0, 0, 256, 224);
         private PixelCharacterCatalog catalog;
@@ -51,7 +51,7 @@ namespace NeonTeahouse.UI
             tearsWet = false;
             tearElapsed = 0;
             CloseMouth();
-            var text = Resources.Load<TextAsset>("PixelCharacters/" + outfit + "/catalog");
+            var text = PixelCharacterTextureLease.LoadAsset<TextAsset>("PixelCharacters/" + outfit + "/catalog");
             if (text == null) return false;
             try { catalog = JsonUtility.FromJson<PixelCharacterCatalog>(text.text); }
             finally { Resources.UnloadAsset(text); }
@@ -74,7 +74,7 @@ namespace NeonTeahouse.UI
             if (!restart && CurrentAction == action) return Ready;
             var resource = catalog?.Find(direction, action);
             if (string.IsNullOrEmpty(resource)) return false;
-            var text = Resources.Load<TextAsset>(resource);
+            var text = PixelCharacterTextureLease.LoadAsset<TextAsset>(resource);
             if (text == null) return false;
             PixelCharacterClip next;
             try { next = JsonUtility.FromJson<PixelCharacterClip>(text.text); }

@@ -153,7 +153,9 @@ namespace NeonTeahouse.UI
             SetPageVisible(backroomPanel, journalEditorOpen, .18f);
             SetPageVisible(backroomHubPanel, !journalEditorOpen && !nightTeahouseOpen, .2f);
             SetPageVisible(nightTeahousePanel, nightTeahouseOpen, .2f);
-            HubText("chapter").text = "第 " + backroomSnapshot.Day + " 日 / " + lastContent.title;
+            var roomTitle = string.IsNullOrEmpty(lastContent.title) || lastContent.title.Contains("第")
+                ? "歇业后室" : lastContent.title;
+            HubText("chapter").text = "第 " + backroomSnapshot.Day + " 夜 · " + roomTitle;
             HubText("monologue").text = backroomSnapshot.NightClosed
                 ? "这一夜已经收束。还可以看看手账、茶柜和手机。"
                 : lastContent.backroom.journalPrompt;
@@ -231,6 +233,7 @@ namespace NeonTeahouse.UI
             {
                 SetButtonLabel(HubButton("phoneEntry"), "打开手机");
                 ClosePhoneWithTransition();
+                FocusPhoneSurface();
                 return;
             }
             SetPageVisible(phoneTransitionRoot, true);
@@ -247,13 +250,55 @@ namespace NeonTeahouse.UI
             SetButtonLabel(HubButton("phoneEntry"), phoneOpen ? "收起手机" : "打开手机");
             HubText("phoneTitle").text = home ? "今夜掌中信" : phoneApp == "messages" ? "对话记录" : phoneApp == "notes" ? "茶舍便笺" : "街巷论坛";
             if (phoneOpen && !home) RefreshPhoneFeed();
+            else FocusPhoneSurface();
+        }
+
+        private void FocusPhoneSurface()
+        {
+            if (!BackroomHubVisible || VisibleModal != null || BackroomTextInputActive || forumEditing) return;
+            var eventSystem = UnityEngine.EventSystems.EventSystem.current;
+            if (eventSystem == null) return;
+            Selectable target = null;
+            if (!phoneOpen)
+            {
+                target = FirstFocusable(HubButton("phoneEntry"), backroomHubJournalButton);
+            }
+            else if (phoneApp == "home")
+            {
+                target = FirstFocusable(HubButton("phoneMessages"), HubButton("phoneForum"), HubButton("phoneNotes"));
+            }
+            else if (phoneItem < 0)
+            {
+                foreach (var row in phoneRows)
+                {
+                    if (row == null) continue;
+                    var btn = row.GetComponent<Button>();
+                    if (btn != null && btn.gameObject.activeInHierarchy && btn.IsInteractable()) { target = btn; break; }
+                }
+                if (target == null) target = FirstFocusable(HubButton("phoneBack"), HubButton("phoneHome"), HubButton("phoneClose"));
+            }
+            else
+            {
+                var compose = forumReplyBar != null ? forumReplyBar.transform.Find("ForumCompose")?.GetComponent<Button>() : null;
+                target = FirstFocusable(compose, HubButton("phoneBack"), HubButton("phoneHome"), HubButton("phoneClose"));
+            }
+            if (target == null) return;
+            if (DeferFocusDuringTransition(target.gameObject)) return;
+            eventSystem.SetSelectedGameObject(target.gameObject);
         }
 
         private void RefreshPhoneFeed()
         {
             LayoutForumComposer();
             AnimatePhoneNavigation();
-            foreach (var row in phoneRows) if (row != null) DestroyImmediate(row);
+            foreach (var row in phoneRows)
+            {
+                if (row == null) continue;
+                row.transform.SetParent(null, false);
+                row.SetActive(false);
+                if (Application.isPlaying) Destroy(row);
+                else DestroyImmediate(row);
+            }
             phoneRows.Clear();
             if (phoneApp == "forum" && streetForum != null && backroomSnapshot != null)
             {
@@ -296,6 +341,7 @@ namespace NeonTeahouse.UI
             phoneContent.sizeDelta = new Vector2(428, Mathf.Max(470, top));
             phoneScroll.verticalNormalizedPosition = 1;
             ReflowFormalPhoneRows();
+            FocusPhoneSurface();
         }
     }
 }

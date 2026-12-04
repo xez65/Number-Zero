@@ -56,9 +56,31 @@ namespace NeonTeahouse.UI.Production
             if (rect == null) throw new InvalidOperationException("Formal page controls must use RectTransform.");
             rect.SetParent(slot.rect, false); Fill(rect);
             Style(control.gameObject, slot.fontSize, slot.alignment);
+            if (kind == FormalUtilityPageKind.MainMenu)
+            {
+                var txt = control.GetComponent<UnityEngine.UI.Text>();
+                if (txt != null)
+                {
+                    if (id == "title") txt.color = theme.gold;
+                    else if (id == "saveHint") txt.color = Color.Lerp(theme.secondary, theme.body, 0.55f);
+                }
+            }
+            if (id == "clear") ApplyDangerButtonStyle(control.GetComponent<UnityEngine.UI.Button>());
             control.gameObject.SetActive(true);
             adopted.Add(control);
             return true;
+        }
+
+        private static void ApplyDangerButtonStyle(UnityEngine.UI.Button button)
+        {
+            if (button == null) return;
+            var colors = button.colors;
+            colors.normalColor = new Color32(72, 24, 28, 255);
+            colors.highlightedColor = colors.selectedColor = colors.pressedColor = new Color32(118, 36, 40, 255);
+            colors.disabledColor = new Color32(48, 22, 24, 255);
+            button.colors = colors;
+            var border = button.GetComponentInChildren<FormalPixelBorder>(true);
+            if (border != null) border.isDanger = true;
         }
 
         public void ApplyAudioLayout(Component audioPanel)
@@ -104,7 +126,7 @@ namespace NeonTeahouse.UI.Production
                 // Clear it after changing the transition so the new tint uses a plain surface.
                 if (image != null) image.overrideSprite = null;
                 var colors = button.colors;
-                colors.normalColor = colors.disabledColor = theme.ink;
+                colors.normalColor = theme.ButtonIdleColor; colors.disabledColor = theme.panel;
                 colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.button;
                 colors.colorMultiplier = 1; colors.fadeDuration = .1f; button.colors = colors;
                 var label = button.GetComponentInChildren<UnityEngine.UI.Text>(true);
@@ -133,15 +155,26 @@ namespace NeonTeahouse.UI.Production
             {
                 slider.transition = UnityEngine.UI.Selectable.Transition.None;
                 foreach (var image in slider.GetComponentsInChildren<UnityEngine.UI.Image>(true))
-                { image.sprite = null; image.overrideSprite = null; image.type = UnityEngine.UI.Image.Type.Simple; image.color = theme.secondary; }
+                { image.sprite = null; image.overrideSprite = null; image.type = UnityEngine.UI.Image.Type.Simple; image.color = new Color32(30, 56, 66, 255); }
+                if (slider.fillRect != null) slider.fillRect.GetComponent<UnityEngine.UI.Image>().color = theme.gold;
                 if (slider.targetGraphic != null) slider.targetGraphic.color = theme.gold;
-                if (slider.handleRect != null) slider.handleRect.sizeDelta = new Vector2(6, 18);
+                if (slider.handleRect != null)
+                {
+                    if (slider.handleRect.parent is RectTransform area && area != slider.transform)
+                    {
+                        area.anchorMin = new Vector2(0, .5f); area.anchorMax = new Vector2(1, .5f);
+                        area.pivot = new Vector2(.5f, .5f); area.anchoredPosition = Vector2.zero;
+                        area.sizeDelta = new Vector2(-6, 14);
+                    }
+                    slider.handleRect.pivot = new Vector2(.5f, .5f);
+                    slider.handleRect.sizeDelta = new Vector2(6, 0);
+                }
                 var track = slider.transform.Find("Track") as RectTransform;
                 if (track != null)
                 {
                     track.anchorMin = new Vector2(0, .5f); track.anchorMax = new Vector2(1, .5f);
                     track.pivot = new Vector2(.5f, .5f); track.anchoredPosition = Vector2.zero;
-                    track.sizeDelta = new Vector2(0, 2);
+                    track.sizeDelta = new Vector2(0, 3);
                 }
                 AddBorder(slider.transform);
             }

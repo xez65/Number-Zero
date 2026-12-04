@@ -14,7 +14,6 @@ namespace NeonTeahouse.Tests
     /// direct-index rows still Assert.Ignore on a machine without the bake; this gate requires all
     /// eight rows to pass on this machine.
     /// </summary>
-    [Ignore("Retired pre-Scheme-B external 849 MiB FengChuanXiang _bake/out frame library excluded from portable repository.")]
     public sealed class Day1FrameTagRouteTests
     {
         private static readonly string[] Day1MotionTags =

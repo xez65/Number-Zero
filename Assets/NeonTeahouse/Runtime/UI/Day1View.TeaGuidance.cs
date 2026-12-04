@@ -62,8 +62,8 @@ namespace NeonTeahouse.UI
             if (infoPanel == null) return;
             if (!PrepareTeaGuidance()) { OpenOverlay(infoPanel); return; }
             guidancePage = page;
-            RefreshTeaGuidance(true);
             OpenOverlay(infoPanel);
+            RefreshTeaGuidance(true);
         }
 
         private void RefreshTeaGuidance(bool resetScroll = false)

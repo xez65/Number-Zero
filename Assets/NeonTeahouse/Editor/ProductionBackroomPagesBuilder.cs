@@ -102,33 +102,35 @@ namespace NeonTeahouse.Editor
 
         private static void Phone(FormalBackroomPage page, List<FormalUtilitySlot> slots)
         {
-            Panel("PhoneShell", page.transform, page.theme, 294, 12, 330, 336);
-            Add(slots, "phoneStatus", page.transform, 310, 22, 298, 18);
-            Add(slots, "phoneTitle", page.transform, 310, 44, 298, 24, 16);
-            Add(slots, "phoneHomeHeading", page.transform, 310, 86, 298, 22);
-            Add(slots, "phoneMessages", page.transform, 326, 122, 266, 36);
-            Add(slots, "phoneForum", page.transform, 326, 178, 266, 36);
-            Add(slots, "phoneNotes", page.transform, 326, 234, 266, 36);
-            var feed = Add(slots, "phoneFeed", page.transform, 310, 80, 298, 220);
-            page.phoneScrollbar = Scrollbar(feed, page.theme, 292, 0, 6, 220);
-            Add(slots, "phoneBack", page.transform, 310, 312, 92, 26);
-            Add(slots, "phoneHome", page.transform, 412, 312, 92, 26);
-            Add(slots, "phoneClose", page.transform, 514, 312, 94, 26);
-            var bar = Add(slots, "replyBar", page.transform, 310, 272, 298, 28);
-            Add(slots, "ForumReplyBarStatus", bar, 0, 2, 180, 24);
-            Add(slots, "ForumCompose", bar, 190, 0, 108, 28);
-            var composer = Add(slots, "composer", page.transform, 310, 156, 298, 144);
-            Add(slots, "ForumComposerHeading", composer, 6, 0, 286, 18);
-            Add(slots, "ForumReplyInput", composer, 6, 22, 286, 48);
-            Add(slots, "ForumReplyCounter", composer, 210, 76, 82, 18, 12, TextAnchor.UpperRight);
-            Add(slots, "ForumReplyStatus", composer, 6, 76, 198, 34);
-            Add(slots, "ForumReplyCancel", composer, 6, 116, 136, 24);
-            Add(slots, "ForumReplySend", composer, 156, 116, 136, 24);
+            Panel("PhoneShell", page.transform, page.theme, 344, 12, 280, 336);
+            Add(slots, "phoneStatus", page.transform, 356, 22, 256, 18);
+            Add(slots, "phoneTitle", page.transform, 356, 44, 256, 24, 16);
+            Add(slots, "phoneHomeHeading", page.transform, 356, 86, 256, 22);
+            Add(slots, "phoneMessages", page.transform, 368, 122, 232, 36);
+            Add(slots, "phoneForum", page.transform, 368, 178, 232, 36);
+            Add(slots, "phoneNotes", page.transform, 368, 234, 232, 36);
+            var feed = Add(slots, "phoneFeed", page.transform, 356, 80, 256, 220);
+            page.phoneScrollbar = Scrollbar(feed, page.theme, 250, 0, 6, 220);
+            Add(slots, "phoneBack", page.transform, 356, 312, 80, 26);
+            Add(slots, "phoneHome", page.transform, 444, 312, 80, 26);
+            Add(slots, "phoneClose", page.transform, 532, 312, 80, 26);
+            var bar = Add(slots, "replyBar", page.transform, 356, 272, 256, 28);
+            Add(slots, "ForumReplyBarStatus", bar, 0, 2, 152, 24);
+            Add(slots, "ForumCompose", bar, 160, 0, 96, 28);
+            var composer = Add(slots, "composer", page.transform, 356, 156, 256, 144);
+            Add(slots, "ForumComposerHeading", composer, 6, 0, 244, 18);
+            Add(slots, "ForumReplyInput", composer, 6, 22, 244, 48);
+            Add(slots, "ForumReplyCounter", composer, 168, 76, 82, 18, 12, TextAnchor.UpperRight);
+            Add(slots, "ForumReplyStatus", composer, 6, 76, 156, 34);
+            Add(slots, "ForumReplyCancel", composer, 6, 116, 118, 24);
+            Add(slots, "ForumReplySend", composer, 132, 116, 118, 24);
         }
 
         private static void Night(FormalBackroomPage page, List<FormalUtilitySlot> slots)
         {
             Background(page, "Assets/NeonTeahouse/Resources/NarrativeBackgrounds/bg-teahouse-current.png");
+            var bg = page.transform.Find("Background")?.GetComponent<Image>();
+            if (bg != null) bg.color = new Color(0.56f, 0.64f, 0.78f, 1f);
             Panel("QuietTeahouse", page.transform, page.theme, 20, 248, 600, 92);
             Add(slots, "note", page.transform, 36, 260, 440, 44, 16);
             Add(slots, "return", page.transform, 480, 302, 124, 26);

@@ -31,6 +31,7 @@ namespace NeonTeahouse.UI
             if (node == null) return;
             if (FormalNarrativeActive) { ApplyFormalNarrativePresentation(); return; }
             if (FormalServiceActive) { ApplyServiceWorkspaceDialogue(state, node, hasChoices); return; }
+            if (LegacyServiceOwnedByFormal) return;
             if (pageArt == null) return;
             if (!dialogueTypographyActive) dialogueStatusWasVisible = statusText.gameObject.activeSelf;
             dialogueTypographyActive = true;
@@ -145,7 +146,7 @@ namespace NeonTeahouse.UI
 
         private void ResetDialogueTypography()
         {
-            if (FormalServiceActive || !dialogueTypographyActive) return;
+            if (FormalServiceActive || FormalNarrativeActive || LegacyServiceOwnedByFormal || !dialogueTypographyActive) return;
             dialogueTypographyActive = false;
             if (dialogueNameplate != null) dialogueNameplate.gameObject.SetActive(false);
             sceneHeaderPanel.GetComponent<Image>().enabled = true;

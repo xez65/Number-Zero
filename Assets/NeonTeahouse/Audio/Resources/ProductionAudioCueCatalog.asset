@@ -187,3 +187,27 @@ MonoBehaviour:
     loop: 0
     maximumVoices: 2
     minimumInterval: 0.25
+  - id: music.title
+    clip: {fileID: 8300000, guid: 8fb16df378a9a414fbba4b01ae3ceaa0, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.brewing
+    clip: {fileID: 8300000, guid: 817f67c363e560448b42ac60d5edd87d, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.day2-mist
+    clip: {fileID: 8300000, guid: 9cadc062aea3bb241a7691911cd569aa, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09
+  - id: music.ending
+    clip: {fileID: 8300000, guid: cf86d59dff54aa848b2bb85b49cd3a41, type: 3}
+    gain: 0.8
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09

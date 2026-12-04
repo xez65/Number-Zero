@@ -91,7 +91,7 @@ namespace NeonTeahouse.UI.Production
             var old=button.transform.Find("GuiMotionBorder");if(old!=null)old.gameObject.SetActive(false);
             button.transition=Selectable.Transition.ColorTint;button.spriteState=default;
             var image=button.GetComponent<Image>();if(image!=null){image.sprite=null;image.overrideSprite=null;image.color=Color.white;}
-            var colors=button.colors;colors.normalColor=colors.disabledColor=theme.ink;
+            var colors=button.colors;colors.normalColor=theme.ButtonIdleColor;colors.disabledColor=theme.panel;
             colors.highlightedColor=colors.selectedColor=colors.pressedColor=theme.button;colors.fadeDuration=.1f;colors.colorMultiplier=1;button.colors=colors;
             var label=button.GetComponentInChildren<Text>(true);
             if(label!=null){FormalFinalUiPage.Inset(label.rectTransform,6,3);label.alignment=TextAnchor.MiddleCenter;}

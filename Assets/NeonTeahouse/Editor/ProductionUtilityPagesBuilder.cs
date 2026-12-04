@@ -72,15 +72,16 @@ namespace NeonTeahouse.Editor
             background.sprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/NeonTeahouse/Resources/NarrativeBackgrounds/bg-teahouse-current.png");
             background.color = Color.white; background.raycastTarget = false;
             Panel("TitlePanel", page.transform, page.theme, 24, 24, 300, 92);
-            Panel("MenuPanel", page.transform, page.theme, 356, 40, 260, 296);
+            Panel("MenuPanel", page.transform, page.theme, 356, 32, 260, 308);
             Add(slots, "title", page.transform, 36, 36, 276, 28, 16);
             Add(slots, "tagline", page.transform, 36, 72, 276, 32);
-            Add(slots, "newGame", page.transform, 372, 56, 228, 36);
-            Add(slots, "continue", page.transform, 372, 104, 228, 36);
-            Add(slots, "saveHint", page.transform, 372, 150, 228, 32);
-            Add(slots, "story", page.transform, 372, 198, 228, 32);
-            Add(slots, "cabinet", page.transform, 372, 242, 228, 32);
-            Add(slots, "settings", page.transform, 372, 286, 228, 32);
+            Add(slots, "newGame", page.transform, 372, 46, 228, 34);
+            Add(slots, "continue", page.transform, 372, 88, 228, 34);
+            Add(slots, "saveHint", page.transform, 372, 126, 228, 26);
+            Add(slots, "story", page.transform, 372, 162, 228, 30);
+            Add(slots, "cabinet", page.transform, 372, 200, 228, 30);
+            Add(slots, "settings", page.transform, 372, 238, 228, 30);
+            Add(slots, "quit", page.transform, 372, 292, 228, 32);
         }
 
         private static void Settings(FormalUtilityPage page, List<FormalUtilitySlot> slots)
@@ -104,18 +105,24 @@ namespace NeonTeahouse.Editor
             Add(slots, "legacyVolumeLabel", page.transform, 28, 84, 84, 24);
             Add(slots, "legacyVolume", page.transform, 118, 87, 136, 18);
             Add(slots, "legacyVolumeValue", page.transform, 260, 84, 46, 24);
-            Add(slots, "autoLabel", page.transform, 336, 84, 234, 24);
-            Add(slots, "autoToggle", page.transform, 588, 84, 24, 24);
-            Add(slots, "tipsLabel", page.transform, 336, 120, 234, 24);
-            Add(slots, "tipsToggle", page.transform, 588, 120, 24, 24);
-            Add(slots, "motionLabel", page.transform, 336, 156, 234, 24);
-            Add(slots, "motionToggle", page.transform, 588, 156, 24, 24);
-            Add(slots, "modeCaption", page.transform, 336, 192, 276, 24);
-            Add(slots, "modeFrame", page.transform, 336, 222, 88, 28);
-            Add(slots, "modeCubism", page.transform, 430, 222, 88, 28);
-            Add(slots, "modeStatic", page.transform, 524, 222, 88, 28);
-            Add(slots, "danger", page.transform, 336, 274, 276, 20);
-            Add(slots, "clear", page.transform, 336, 304, 276, 28);
+            Add(slots, "autoLabel", page.transform, 336, 80, 234, 20);
+            Add(slots, "autoToggle", page.transform, 592, 80, 20, 20);
+            Add(slots, "tipsLabel", page.transform, 336, 104, 234, 20);
+            Add(slots, "tipsToggle", page.transform, 592, 104, 20, 20);
+            Add(slots, "motionLabel", page.transform, 336, 128, 234, 20);
+            Add(slots, "motionToggle", page.transform, 592, 128, 20, 20);
+            Add(slots, "displayLabel", page.transform, 336, 154, 136, 22);
+            Add(slots, "displayMode", page.transform, 478, 154, 134, 22);
+            Add(slots, "scaleLabel", page.transform, 336, 180, 136, 22);
+            Add(slots, "scaleMode", page.transform, 478, 180, 134, 22);
+            Add(slots, "speedLabel", page.transform, 336, 206, 136, 22);
+            Add(slots, "textSpeed", page.transform, 478, 206, 134, 22);
+            Add(slots, "modeCaption", page.transform, 336, 232, 276, 16);
+            Add(slots, "modeFrame", page.transform, 336, 250, 88, 24);
+            Add(slots, "modeCubism", page.transform, 430, 250, 88, 24);
+            Add(slots, "modeStatic", page.transform, 524, 250, 88, 24);
+            Add(slots, "danger", page.transform, 336, 282, 276, 18);
+            Add(slots, "clear", page.transform, 336, 304, 276, 26);
         }
 
         private static void Add(List<FormalUtilitySlot> slots, string id, Transform parent, int x, int y, int w, int h, int fontSize = 12)

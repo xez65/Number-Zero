@@ -11,6 +11,7 @@ namespace NeonTeahouse.UI
         [SerializeField] private FormalArchivePage formalJournalPage, formalCabinetPage, formalRecapPage;
         private bool formalJournalPrepared, formalCabinetPrepared, formalRecapPrepared;
         private JournalScrollViewport formalJournalScrolling;
+        private Text formalJournalSummaryText;
         public FormalArchivePage FormalJournalPage => formalJournalPage;
         public FormalArchivePage FormalCabinetPage => formalCabinetPage;
         public FormalArchivePage FormalRecapPage => formalRecapPage;
@@ -44,6 +45,11 @@ namespace NeonTeahouse.UI
                     formalJournalPage.Adopt("status", journalState); formalJournalPage.Adopt("count", journalCount);
                     formalJournalPage.Adopt("gate", gateButton);
                     formalJournalPage.AdoptNote(backroomPromptText);
+                    formalJournalSummaryText = CreateText("JournalDaySummary", formalJournalPage.notesContent, LoadFont(), "", 12,
+                        TextAnchor.UpperLeft, formalJournalPage.theme.body, Color.clear);
+                    formalJournalSummaryText.raycastTarget = false;
+                    formalJournalSummaryText.supportRichText = false;
+                    formalJournalPage.AdoptNote(formalJournalSummaryText);
                     var notesScroll = formalJournalPage.notesContent.GetComponentInParent<ScrollRect>();
                     if (notesScroll != null)
                     {
@@ -71,6 +77,7 @@ namespace NeonTeahouse.UI
                 formalJournalPage.Find("end").rect.gameObject.SetActive(HasJournalDraftSession);
                 // Missing draft session is a supported older-scene mode; keep its original gate.
                 HideLegacyArchiveChildren(backroomPanel, formalJournalPage);
+                RefreshFormalJournalSummary();
                 formalJournalScrolling.Refresh();
             }
             if (formalCabinetPage != null && !formalCabinetPrepared)
@@ -129,6 +136,28 @@ namespace NeonTeahouse.UI
             fitter.horizontalFit = ContentSizeFitter.FitMode.Unconstrained; fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
         }
 
+        private void RefreshFormalJournalSummary()
+        {
+            if (formalJournalSummaryText == null) return;
+            var state = backroomSnapshot;
+            var content = lastContent;
+            if (state == null || content == null)
+            {
+                formalJournalSummaryText.gameObject.SetActive(false);
+                return;
+            }
+            var lines = new List<string>();
+            if (content.customer != null && !string.IsNullOrEmpty(content.customer.name))
+                lines.Add("今夜来客：" + content.customer.name);
+            if (state.Observed && !string.IsNullOrEmpty(content.observation?.clue))
+                lines.Add("所见：" + content.observation.clue);
+            if (state.TodayRecipe != null && !string.IsNullOrEmpty(state.TodayRecipe.Name))
+                lines.Add("奉茶：" + state.TodayRecipe.Name + "（" + state.TodayRecipe.Temperature + "℃ · " + state.TodayRecipe.SteepSeconds + " 秒）");
+            formalJournalSummaryText.text = string.Join("\n", lines);
+            formalJournalSummaryText.gameObject.SetActive(lines.Count > 0);
+            formalJournalSummaryText.color = formalJournalPage.theme.neonCyan;
+        }
+
         private bool BuildFormalCabinetCards(IReadOnlyList<RecipeCardViewData> cards)
         {
             RefreshFormalArchivePages();
@@ -137,12 +166,32 @@ namespace NeonTeahouse.UI
             {
                 if (card == null) continue;
                 var entry = Instantiate(formalCabinetPage.entryTemplate, cabinetCardRoot.transform, false);
-                entry.Present(card, FindCabinetSprite(card.ImagePath));
+                var sprite = FindFormalCabinetSprite(card);
+                entry.Present(card, sprite);
                 entry.gameObject.SetActive(true); cabinetCards.Add(entry.gameObject);
             }
             LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)cabinetCardRoot.transform);
             formalCabinetPage.scroll.StopMovement(); formalCabinetPage.scroll.verticalNormalizedPosition = 1;
             return true;
+        }
+
+        private Sprite FindFormalCabinetSprite(RecipeCardViewData card)
+        {
+            if (card != null && card.Kind == Day1RecipeCardKind.Custom)
+            {
+                var ing = card.IngredientText ?? string.Empty;
+                var key = ing.Contains("白茶") && ing.Contains("陈皮") ? "recipe-aged-white"
+                    : ing.Contains("白茶") ? "recipe-osmanthus-white"
+                    : ing.Contains("龙井") ? "recipe-mint-longjing"
+                    : ing.Contains("乌龙") ? "recipe-osmanthus-oolong"
+                    : ing.Contains("红茶") ? "recipe-honey-black" : null;
+                if (!string.IsNullOrEmpty(key))
+                {
+                    var cup = Resources.Load<Sprite>("UI/Production/TeaArt/" + key);
+                    if (cup != null) return cup;
+                }
+            }
+            return FindCabinetSprite(card?.ImagePath);
         }
 
         private bool BuildFormalStoryRows(IReadOnlyList<Day1StoryRow> rows)

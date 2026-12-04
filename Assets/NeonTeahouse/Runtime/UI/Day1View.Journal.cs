@@ -18,6 +18,8 @@ namespace NeonTeahouse.UI
         private Button unsavedJournalSaveButton;
         private Action journalDepartureConfirmed;
         private uint renderedDraftRevision = uint.MaxValue;
+        private string lastJournalTypedText = string.Empty;
+        private bool restoringJournalFromEscape;
 
         public bool HasJournalDraftSession => journalDraftSession != null;
         public bool HasUnsavedJournalDrafts => journalDraftSession != null && journalDraftSession.HasUnsavedChanges;
@@ -41,6 +43,7 @@ namespace NeonTeahouse.UI
             if (journalDraftSession == null || state == null) return;
             journalDraftSession.SetAutoSave(state.Settings == null || state.Settings.AutoSave);
             journalDraftSession.Bind(new JournalDraftKey(journalDraftSlot, state.CampaignId, state.Day), state.JournalText);
+            lastJournalTypedText = journalDraftSession.Text;
             RenderJournalDraftControls();
         }
 
@@ -51,8 +54,15 @@ namespace NeonTeahouse.UI
             {
                 journalInput.onValueChanged.AddListener(text =>
                 {
+                    if (restoringJournalFromEscape) return;
+                    if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKey(KeyCode.Escape))
+                    {
+                        RestoreJournalTextAfterEscape();
+                        return;
+                    }
+                    lastJournalTypedText = text ?? string.Empty;
                     if (journalDraftSession?.Key == null) return;
-                    journalDraftSession.Edit(text);
+                    journalDraftSession.Edit(lastJournalTypedText);
                     RenderJournalDraftControls();
                 });
                 journalDraftInputBound = true;
@@ -70,6 +80,7 @@ namespace NeonTeahouse.UI
             if (journalDraftSession?.Key == null || journalInput == null) return;
             EnsureJournalDraftControls();
             if (journalInput.text != journalDraftSession.Text) journalInput.SetTextWithoutNotify(journalDraftSession.Text);
+            lastJournalTypedText = journalDraftSession.Text ?? string.Empty;
             var resting = lastPhase == Day1Phase.Backroom || lastPhase == Day1Phase.SliceComplete;
             journalInput.interactable = resting;
             saveJournalButton.interactable = resting;
@@ -100,15 +111,39 @@ namespace NeonTeahouse.UI
             if (renderedDraftRevision != journalDraftSession.Revision) RenderJournalDraftControls();
         }
 
+        private void RestoreJournalTextAfterEscape()
+        {
+            if (journalInput == null) return;
+            var target = !string.IsNullOrEmpty(lastJournalTypedText) ? lastJournalTypedText : (journalDraftSession?.Text ?? string.Empty);
+            if (journalInput.text == target && (journalDraftSession?.Key == null || journalDraftSession.Text == target)) return;
+            restoringJournalFromEscape = true;
+            try
+            {
+                journalInput.SetTextWithoutNotify(target);
+                if (journalDraftSession?.Key != null && journalDraftSession.Text != target)
+                    journalDraftSession.Edit(target);
+                RenderJournalDraftControls();
+            }
+            finally { restoringJournalFromEscape = false; }
+        }
+
         // OnSaveJournalClicked calls this first; the legacy command remains available
         // for old callers that do not bind a draft session.
         public bool TryHandleJournalDraftSave()
         {
             if (journalDraftSession == null) return false;
             if (!CanInteract(saveJournalButton.transform)) return true;
+            if (string.IsNullOrWhiteSpace(journalInput?.text))
+            {
+                ShowNotice("手账内容不能为空。");
+                RenderJournalDraftControls();
+                return true;
+            }
             var saved = journalDraftSession.TrySaveCurrent(out _);
-            ShowNotice(saved ? "草稿已保存。" : "草稿没有保存成功，文字仍保留在这里。");
+            if (!saved) ShowNotice("草稿没有保存成功，文字仍保留在这里。");
             RenderJournalDraftControls();
+            if (saved && journalState != null && formalJournalPage?.theme != null)
+                journalState.color = formalJournalPage.theme.gold;
             return true;
         }
 

@@ -59,7 +59,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+  m_Color: {r: 0.078431375, g: 0.101960786, b: 0.16078432, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -301,6 +301,8 @@ MonoBehaviour:
       m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 0
 --- !u!1 &1341120925982457866
 GameObject:
   m_ObjectHideFlags: 0
@@ -400,11 +402,11 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
-    m_HighlightedColor: {r: 0.33333334, g: 0.25490198, b: 0.23137255, a: 1}
-    m_PressedColor: {r: 0.33333334, g: 0.25490198, b: 0.23137255, a: 1}
-    m_SelectedColor: {r: 0.33333334, g: 0.25490198, b: 0.23137255, a: 1}
-    m_DisabledColor: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+    m_NormalColor: {r: 0.09411765, g: 0.12941177, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
+    m_PressedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
+    m_SelectedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
+    m_DisabledColor: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -742,6 +744,8 @@ MonoBehaviour:
       m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 0
 --- !u!1 &3380327522850463543
 GameObject:
   m_ObjectHideFlags: 0
@@ -803,7 +807,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -923,7 +927,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+  m_Color: {r: 0.078431375, g: 0.101960786, b: 0.16078432, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1037,7 +1041,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+  m_Color: {r: 0.078431375, g: 0.101960786, b: 0.16078432, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1467,7 +1471,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1551,6 +1555,8 @@ MonoBehaviour:
       m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 0
 --- !u!1 &6487123278897149250
 GameObject:
   m_ObjectHideFlags: 0
@@ -1650,11 +1656,11 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
-    m_HighlightedColor: {r: 0.33333334, g: 0.25490198, b: 0.23137255, a: 1}
-    m_PressedColor: {r: 0.33333334, g: 0.25490198, b: 0.23137255, a: 1}
-    m_SelectedColor: {r: 0.33333334, g: 0.25490198, b: 0.23137255, a: 1}
-    m_DisabledColor: {r: 0.09019608, g: 0.101960786, b: 0.14117648, a: 1}
+    m_NormalColor: {r: 0.09411765, g: 0.12941177, b: 0.2, a: 1}
+    m_HighlightedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
+    m_PressedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
+    m_SelectedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
+    m_DisabledColor: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1778,6 +1784,8 @@ MonoBehaviour:
       m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 0
 --- !u!1 &7374515357044137826
 GameObject:
   m_ObjectHideFlags: 0
@@ -1924,6 +1932,8 @@ MonoBehaviour:
       m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 0
 --- !u!1 &8623222132550258830
 GameObject:
   m_ObjectHideFlags: 0
@@ -1991,6 +2001,8 @@ MonoBehaviour:
       m_Calls: []
   theme: {fileID: 11400000, guid: a22f36829fb3b624cbd9ed5f9d2f9570, type: 2}
   marked: 0
+  viewfinder: 0
+  plaque: 0
 --- !u!1 &8627948772644001853
 GameObject:
   m_ObjectHideFlags: 0

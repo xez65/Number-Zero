@@ -24,7 +24,7 @@ namespace NeonTeahouse.UI.Production
                 Place(rect, position.x, -position.y + height + 4, size.x - 12, 14);
                 scrollHint = rect.gameObject.AddComponent<Text>();
                 scrollHint.font = theme.font; scrollHint.fontSize = theme.bodySize;
-                scrollHint.color = theme.body; scrollHint.alignment = TextAnchor.MiddleLeft;
+                scrollHint.color = theme.secondary; scrollHint.alignment = TextAnchor.MiddleLeft;
                 scrollHint.lineSpacing = theme.lineSpacing; scrollHint.supportRichText = false;
                 scrollHint.raycastTarget = false;
             }

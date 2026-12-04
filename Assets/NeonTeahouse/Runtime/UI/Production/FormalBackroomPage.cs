@@ -68,7 +68,7 @@ namespace NeonTeahouse.UI.Production
                 PlainImage(button.targetGraphic as Image, Color.white);
                 button.transition = Selectable.Transition.ColorTint;
                 var colors = button.colors;
-                colors.normalColor = colors.disabledColor = theme.ink;
+                colors.normalColor = theme.ButtonIdleColor; colors.disabledColor = theme.panel;
                 colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.button;
                 colors.colorMultiplier = 1; colors.fadeDuration = .1f; button.colors = colors;
                 var image = button.targetGraphic as Image; if (image != null) image.overrideSprite = null;
@@ -92,12 +92,14 @@ namespace NeonTeahouse.UI.Production
                 Inset(input.textComponent.rectTransform, 6, 4); input.textComponent.alignment = TextAnchor.UpperLeft;
                 if (input.placeholder != null)
                 {
-                    Inset(input.placeholder.rectTransform, 6, 4); input.placeholder.color = theme.body;
+                    Inset(input.placeholder.rectTransform, 6, 4); input.placeholder.color = Color.Lerp(theme.secondary, theme.body, 0.35f);
                     var placeholder = input.placeholder as Text; if (placeholder != null) placeholder.fontStyle = FontStyle.Normal;
                 }
                 AddBorder(input.transform);
             }
         }
+
+        public void EnsureBorder(Transform target) => AddBorder(target);
 
         private void AddBorder(Transform target)
         {

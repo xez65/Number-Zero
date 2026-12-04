@@ -1,7 +1,7 @@
 {
   "narrativeRevision": "rana-four-days-20261019-v1",
   "expectedCueCountBefore": 34,
-  "expectedCueCountAfter": 36,
+  "expectedCueCountAfter": 38,
   "preservedCueIds": [
     "film-01",
     "film-day2-transition",
@@ -41,11 +41,11 @@
   "items": [
     {
       "id": "cg-epilogue-partner-return",
-      "sourcePath": "Work/ReleaseReadiness20261113/epilogue-cg-20261117/normalized/partner-return-cg.png",
+      "sourcePath": "Work/Reviews/pureza-full-20261129/staged/Cinematics/ProductionCG20261117/cg-epilogue-partner-return.png",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261117/cg-epilogue-partner-return.png",
-      "sha256": "082e5634f490a61eed8d0a9ffcded8cb451c408aec38b74af2cb9d3c4b73c7fb",
-      "width": 640,
-      "height": 360,
+      "sha256": "88f7a4369722503d100c9093c8fdb7e40bc0cf7766db64d551c6a670c7389b5c",
+      "width": 1920,
+      "height": 1080,
       "expectedText": "茶馆的门从里面打开。素世先接湿外衣，再把靠灶的椅子移远一点，给高松灯留出伸腿的位置。",
       "cue": {
         "id": "cg-epilogue-partner-return",
@@ -62,11 +62,11 @@
     },
     {
       "id": "cg-epilogue-sheltered-carry",
-      "sourcePath": "Work/ReleaseReadiness20261113/epilogue-cg-20261117/normalized/sheltered-carry-cg.png",
+      "sourcePath": "Work/Reviews/pureza-full-20261129/staged/Cinematics/ProductionCG20261117/cg-epilogue-sheltered-carry.png",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261117/cg-epilogue-sheltered-carry.png",
-      "sha256": "23194064d46dcf952c192c26a82ce658d24bace2596964092257814c426eaff4",
-      "width": 640,
-      "height": 360,
+      "sha256": "9716219494874d9e72adc54243e702d1f6bd09bd571ca7d4de18003b2afae4d1",
+      "width": 1920,
+      "height": 1080,
       "expectedText": "立希按她说的落脚。两人的衣服都蹭湿了，脚步慢得能听见每一次鞋底离开地面的声响。",
       "cue": {
         "id": "cg-epilogue-sheltered-carry",
@@ -77,6 +77,48 @@
         "grade": "",
         "outcome": "sheltered",
         "productionNotes": "清醒高松灯的新版像素CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，不提前放到分支开场。",
+        "transitionBeforeDialogue": true,
+        "presentationContext": "深夜 · 曲江地下冷却层"
+      }
+    },
+    {
+      "id": "cg-epilogue-fox",
+      "sourcePath": "Work/GeneratedCG20261129/normalized/cg-epilogue-fox.png",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261117/cg-epilogue-fox.png",
+      "sha256": "b98377a4966bb496f404454cdabd8a3e09f36c04d545df8543755a9cabb7775b",
+      "width": 1920,
+      "height": 1080,
+      "expectedText": "它嗅了嗅布沿，终于把前爪搭上去。立希拢住布的两侧，没有勒紧，等它停住挣动才托起来。",
+      "cue": {
+        "id": "cg-epilogue-fox",
+        "title": "带回来的旧布",
+        "sequenceId": "epilogue.fox",
+        "startNodeId": "epilogue.fox.013",
+        "endNodeId": "epilogue.fox.013",
+        "grade": "",
+        "outcome": "fox",
+        "productionNotes": "狐狸尾声分支正式CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，不确认高松灯死亡。",
+        "transitionBeforeDialogue": true,
+        "presentationContext": "深夜 · 曲江地下冷却层"
+      }
+    },
+    {
+      "id": "cg-epilogue-ashes",
+      "sourcePath": "Work/GeneratedCG20261129/normalized/cg-epilogue-ashes.png",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261117/cg-epilogue-ashes.png",
+      "sha256": "c569a83d11c7e17a41d14fa8181c1c4db7bc41baf4aa6a6be55eeaf7a529f32e",
+      "width": 1920,
+      "height": 1080,
+      "expectedText": "她蹲到担架旁，看见布边露出素世补过的那一小截衣角。手伸过去，停在上方，最终只将滑下的盖布拉平。",
+      "cue": {
+        "id": "cg-epilogue-ashes",
+        "title": "没有接过的下一杯",
+        "sequenceId": "epilogue.ashes",
+        "startNodeId": "epilogue.ashes.015",
+        "endNodeId": "epilogue.ashes.015",
+        "grade": "",
+        "outcome": "ashes",
+        "productionNotes": "焚毁尾声分支正式CG，仅在本段准确时点显示；全图独立呈现，继续后保留该节点原文，克制呈现不展示猎奇或遗体面容。",
         "transitionBeforeDialogue": true,
         "presentationContext": "深夜 · 曲江地下冷却层"
       }

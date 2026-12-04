@@ -28,7 +28,7 @@ namespace NeonTeahouse.UI
             automatic.interactable = canRead;
             readSkip.interactable = canRead && canSkip;
             automaticLabel.text = mode == DialogueReadingMode.Automatic ? "停止自动" : "自动阅读";
-            readSkipLabel.text = mode == DialogueReadingMode.ReadSkip ? "停止快进" : canSkip ? "已读快进" : "未读，不快进";
+            readSkipLabel.text = mode == DialogueReadingMode.ReadSkip ? "停止快进" : "已读快进";
             if (automaticBorder != null) automaticBorder.marked = mode == DialogueReadingMode.Automatic;
             if (readSkipBorder != null) readSkipBorder.marked = mode == DialogueReadingMode.ReadSkip;
         }

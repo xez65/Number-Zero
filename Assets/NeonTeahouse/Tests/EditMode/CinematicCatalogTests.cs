@@ -23,7 +23,7 @@ namespace NeonTeahouse.Tests
         [Test] public void ShippedBindingsAreValidAndPartOfTheSceneCatalog()
         {
             Assert.That(media.Validate(narrative), Is.Empty);
-            Assert.That(media.cues.Length, Is.EqualTo(36));
+            Assert.That(media.cues.Length, Is.EqualTo(38));
             Assert.That(media.voices.Length, Is.EqualTo(36));
             var pages = AssetDatabase.LoadAssetAtPath<UI.PageArtCatalog>(PageArtInstaller.CatalogPath);
             Assert.That(pages.cinematics, Is.Not.Null);
@@ -87,8 +87,8 @@ namespace NeonTeahouse.Tests
             Assert.That(media.Validate(narrative).Any(x => x.Contains("choice")), Is.True);
         }
 
-        [TestCase("kept", "bg-teahouse-dawn-shared")]
-        [TestCase("waiting", "bg-teahouse-dawn-shared")]
+        [TestCase("kept", "cg-ending-old-aroma")]
+        [TestCase("waiting", "cg-ending-old-aroma")]
         public void LetterSelectionAndJsonRestoreChooseTheCorrectProductionImage(string flag, string imageName)
         {
             var state = new Day1Snapshot(); state.flags.letter_status = flag;
@@ -99,7 +99,7 @@ namespace NeonTeahouse.Tests
 
         [Test] public void ProductionImagesCoverAllStaticCuesAndCorrectRescueTiming()
         {
-            Assert.That(media.cues.Count(x => x.id.StartsWith("cg-") && x.illustration != null), Is.EqualTo(17));
+            Assert.That(media.cues.Count(x => x.id.StartsWith("cg-") && x.illustration != null), Is.EqualTo(19));
             Assert.That(media.cues.Sum(x => x.illustrationVariants?.Count(v => v.illustration != null) ?? 0), Is.EqualTo(0));
             var rescue = media.cues.Single(x => x.id == "cg-05-rescued");
             Assert.That(rescue.transitionBeforeDialogue, Is.True);
@@ -108,8 +108,7 @@ namespace NeonTeahouse.Tests
             foreach (var cue in media.cues.Where(x => x.illustration != null))
             {
                 var path = AssetDatabase.GetAssetPath(cue.illustration);
-                var isPixelBackground = path.StartsWith("Assets/NeonTeahouse/Resources/NarrativeBackgrounds/", System.StringComparison.Ordinal) ||
-                    path.StartsWith("Assets/NeonTeahouse/Cinematics/ProductionCG20261117/", System.StringComparison.Ordinal);
+                var isPixelBackground = path.StartsWith("Assets/NeonTeahouse/Resources/NarrativeBackgrounds/", System.StringComparison.Ordinal);
                 Assert.That(cue.illustration.rect.size, Is.EqualTo(isPixelBackground ? new Vector2(640, 360) : new Vector2(1920, 1080)), cue.id);
                 var importer = (TextureImporter)AssetImporter.GetAtPath(path);
                 if (isPixelBackground) Assert.That(importer.filterMode, Is.EqualTo(FilterMode.Point), cue.id);

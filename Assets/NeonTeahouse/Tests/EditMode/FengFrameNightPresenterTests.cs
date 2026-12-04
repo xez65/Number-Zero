@@ -7,7 +7,6 @@ using UnityEngine;
 
 namespace NeonTeahouse.Tests
 {
-    [Ignore("Retired pre-Scheme-B external 849 MiB FengChuanXiang _bake/out frame library excluded from portable repository.")]
     public sealed class FengFrameNightPresenterTests
     {
         private GameObject host;

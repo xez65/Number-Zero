@@ -26,11 +26,11 @@ namespace NeonTeahouse.Editor
             {
                 var page=root.gameObject.AddComponent<FormalNarrativePage>();page.theme=theme;
                 var slots=new List<FormalUtilitySlot>();
-                slots.Add(Slot("portrait",root,33,72,534,180));
-                var header=Slot("header",root,20,8,600,56);slots.Add(header);
-                slots.Add(Slot("title",header.rect,12,5,340,22));
-                slots.Add(Slot("subtitle",header.rect,12,31,392,18));
-                slots.Add(Slot("meta",header.rect,410,31,52,18));
+                slots.Add(Slot("portrait",root,32,12,576,224));
+                var header=Slot("header",root,20,8,368,52);slots.Add(header);
+                slots.Add(Slot("title",header.rect,10,4,348,22));
+                slots.Add(Slot("subtitle",header.rect,10,28,286,18));
+                slots.Add(Slot("meta",header.rect,300,28,58,18));
                 var owner=Slot("dialogueOwner",root,0,0,640,360);slots.Add(owner);
                 page.normalGroup=Rect("NormalDialogue",owner.rect,20,222,600,116).gameObject;Surface(page.normalGroup,theme);
                 page.normalReading=Reading("NormalReading",page.normalGroup.transform,12,14,576,58,theme);
@@ -46,6 +46,8 @@ namespace NeonTeahouse.Editor
                 slots.Add(Slot("choiceAdvance",page.confirmGroup.transform,0,0,108,24));
                 page.toolbarBounds=Rect("ToolbarBounds",root,396,12,224,24);
                 page.saveStatusBounds=Rect("SaveStatusBounds",root,492,40,128,18);
+                var statusScrim=page.saveStatusBounds.gameObject.AddComponent<Image>();
+                var statusTint=theme.ink;statusTint.a=0.86f;statusScrim.color=statusTint;statusScrim.raycastTarget=false;
                 page.slots=slots.ToArray();
                 if(!page.Validate(out var error))throw new InvalidOperationException(error);
                 root.gameObject.SetActive(false);Directory.CreateDirectory(Path.GetDirectoryName(PrefabPath));

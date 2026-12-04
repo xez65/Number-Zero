@@ -29,27 +29,28 @@ namespace NeonTeahouse.Editor
             try
             {
                 var panel = root.gameObject.AddComponent<TeaGuidancePanel>(); panel.theme = theme;
-                var surface = Rect("Surface", root, 20, 20, 600, 320);
+                var surface = Rect("Surface", root, 12, 36, 412, 312);
                 var image = surface.gameObject.AddComponent<Image>(); image.color = theme.ink;
                 Border(surface, theme);
-                panel.title = Label("Title", surface, theme, "调茶手记", 16, 12, 400, 24, 16);
-                panel.closeSlot = Rect("CloseSlot", surface, 504, 12, 80, 24);
+                panel.title = Label("Title", surface, theme, "调茶手记", 12, 10, 300, 22, 16);
+                panel.closeSlot = Rect("CloseSlot", surface, 320, 10, 80, 24);
                 panel.tabs = new Button[3];
                 var names = new[] { "当前动作", "茶材与口味", "今日线索" };
-                for (var i = 0; i < 3; i++) panel.tabs[i] = Button("Tab" + i, surface, theme, names[i], 16 + i * 192, 48, 184, 28);
-                var viewport = Rect("Viewport", surface, 16, 88, 568, 216);
+                for (var i = 0; i < 3; i++) panel.tabs[i] = Button("Tab" + i, surface, theme, names[i], 12 + i * 130, 38, 126, 28);
+                var viewport = Rect("Viewport", surface, 12, 72, 388, 198);
                 viewport.gameObject.AddComponent<RectMask2D>();
                 var hit = viewport.gameObject.AddComponent<Image>(); hit.color = theme.ink;
                 var scroll = viewport.gameObject.AddComponent<ScrollRect>();
                 scroll.viewport = viewport; scroll.horizontal = false; scroll.vertical = true;
                 scroll.movementType = ScrollRect.MovementType.Clamped; scroll.scrollSensitivity = 32;
-                var content = Rect("Content", viewport, 0, 0, 556, 216);
-                content.anchorMax = new Vector2(1, 1); content.sizeDelta = new Vector2(-12, 216);
+                var content = Rect("Content", viewport, 0, 0, 374, 198);
+                content.anchorMax = new Vector2(1, 1); content.sizeDelta = new Vector2(-14, 198);
                 var layout = content.gameObject.AddComponent<VerticalLayoutGroup>();
+                layout.padding = new RectOffset(4, 10, 4, 14);
                 layout.childControlWidth = layout.childControlHeight = true;
                 layout.childForceExpandWidth = true; layout.childForceExpandHeight = false;
                 content.gameObject.AddComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
-                panel.body = Label("Body", content, theme, "", 0, 0, 556, 216, 12);
+                panel.body = Label("Body", content, theme, "", 0, 0, 370, 198, 12);
                 panel.body.horizontalOverflow = HorizontalWrapMode.Wrap; panel.body.verticalOverflow = VerticalWrapMode.Overflow;
                 scroll.content = content; panel.scroll = scroll;
                 panel.EnsureScrollAffordance();
@@ -90,6 +91,8 @@ namespace NeonTeahouse.Editor
             colors.pressedColor = theme.body; colors.disabledColor = theme.secondary; button.colors = colors;
             Border(node, theme);
             var label = Label("Label", node, theme, caption, 4, 2, w - 8, h - 4, 12); label.alignment = TextAnchor.MiddleCenter;
+            label.rectTransform.anchorMin = Vector2.zero; label.rectTransform.anchorMax = Vector2.one;
+            label.rectTransform.offsetMin = new Vector2(4, 2); label.rectTransform.offsetMax = new Vector2(-4, -2);
             return button;
         }
         private static Text Label(string name, Transform parent, GameUITheme theme, string caption, int x, int y, int w, int h, int size)
@@ -101,7 +104,9 @@ namespace NeonTeahouse.Editor
         }
         private static void Border(RectTransform rect, GameUITheme theme)
         {
-            var node = Rect("Border", rect, 0, 0, (int)rect.sizeDelta.x, (int)rect.sizeDelta.y);
+            var node = Rect("Border", rect, 0, 0, 0, 0);
+            node.anchorMin = Vector2.zero; node.anchorMax = Vector2.one;
+            node.offsetMin = node.offsetMax = Vector2.zero;
             var border = node.gameObject.AddComponent<FormalPixelBorder>(); border.theme = theme; border.color = theme.border; border.raycastTarget = false;
         }
         private static RectTransform Rect(string name, Transform parent, int x, int y, int w, int h)

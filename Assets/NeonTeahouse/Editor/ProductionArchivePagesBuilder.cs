@@ -144,7 +144,9 @@ namespace NeonTeahouse.Editor
             var handleImage = handle.gameObject.AddComponent<UnityEngine.UI.Image>(); handleImage.color = theme.gold;
             bar.direction = UnityEngine.UI.Scrollbar.Direction.BottomToTop; bar.handleRect = handle; bar.targetGraphic = handleImage;
             bar.transition = UnityEngine.UI.Selectable.Transition.None;
-            scroll.verticalScrollbar = bar; scroll.verticalScrollbarVisibility = UnityEngine.UI.ScrollRect.ScrollbarVisibility.AutoHide;
+            scroll.verticalScrollbar = bar;
+            scroll.verticalScrollbarVisibility = UnityEngine.UI.ScrollRect.ScrollbarVisibility.AutoHideAndExpandViewport;
+            scroll.verticalScrollbarSpacing = 6;
             return scroll;
         }
 

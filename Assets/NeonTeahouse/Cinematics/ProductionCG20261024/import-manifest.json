@@ -5,91 +5,91 @@
     {
       "id": "cg-01-A",
       "sourceFile": "主画面/cg-01-A.png",
-      "sha256": "2e7604c583227ea9671e0e594d7a6ab13625e28992ed5dd13d789abc242621b9",
+      "sha256": "002df2156ec141be7af4bdeaf193946b46e6fc2bfa2d3cced5a40dd2aca1ff7c",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-01-A.png"
     },
     {
       "id": "cg-02-A",
       "sourceFile": "主画面/cg-02-A.png",
-      "sha256": "5204598f1a858706951b0d3bec0d506ba4cbe0ea052fc206fc693015bdb412c6",
+      "sha256": "9d819617fcdf54886c50a98d9436c94f956230efe3ab486051b6c2a41b7f5eea",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-02-A.png"
     },
     {
       "id": "cg-03",
       "sourceFile": "主画面/cg-03.png",
-      "sha256": "84bd1e8cf458329d756628b149dab02b501035ae500fab2cdb94af489798662c",
+      "sha256": "094b810d314f7169939bcfc7a10bdd7cbd1edc384e75b717c27b7cc53428ed3d",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-03.png"
     },
     {
       "id": "cg-04-A",
       "sourceFile": "主画面/cg-04-A.png",
-      "sha256": "1e74156dc3537bec155acec0a04b585d5b8e1b45f57f44ef8dfaf95b8e8f0374",
+      "sha256": "ca3830d66b86d3b84be5971087c32fa2ec4f834c60e6e7f7c6400e18434d44ee",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-04-A.png"
     },
     {
       "id": "cg-05-rescued",
       "sourceFile": "主画面/cg-05-rescued-v3.png",
-      "sha256": "b32a94a7a86282853a79f03d2be7833d67b295ff70c02f50ba020c759775962e",
+      "sha256": "704bf3146f5c72761ffab0f3c56db847d3f235a50edde491945e867f9467ada6",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-05-rescued.png"
     },
     {
       "id": "cg-05-missing",
       "sourceFile": "主画面/cg-05-missing.png",
-      "sha256": "1fb41052de76a700ea3230953ce0587b09e19ff9a17ec4e1a923aaaeb6b84457",
+      "sha256": "c44073b859eda7aa09929fdf7ae51bf706dc74edafe902382e1d8c0635594f2c",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-05-missing.png"
     },
     {
       "id": "cg-ending-keep-light",
       "sourceFile": "主画面/cg-ending-keep-light.png",
-      "sha256": "cfc3e01888ae149a8152396ab55eb64cfc8302d21f0510f16dfb656fd6255e79",
+      "sha256": "e9bc961de5de06cf427a5ab403f6e534cd074da11db80d5d453efdf40cbd2c6e",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-ending-keep-light.png"
     },
     {
       "id": "cg-ending-old-aroma",
       "sourceFile": "主画面/cg-ending-old-aroma.png",
-      "sha256": "de6101d0a65934e03bb700e40d9ad3e6c136030d3ef13a5a9a3f1fd9e555b1df",
+      "sha256": "97b7aab54009d7a7a8d8a606a625c69d88f510a082fc0e94bf4e35519ac6b75f",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-ending-old-aroma.png"
     },
     {
       "id": "cg-ending-quiet-light",
       "sourceFile": "主画面/cg-ending-quiet-light.png",
-      "sha256": "1c347bb0ed0b08a1d656e82d23116ce48a6c47cf1ec001486d37f1bfa477f9e3",
+      "sha256": "1474b56f3090ded3f58b95be75110d7cfb4032e1ddfffc39e48b1d771de5bb68",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-ending-quiet-light.png"
     },
     {
       "id": "cg-01-B",
       "sourceFile": "等级与物件差分/cg-01-B.png",
-      "sha256": "6cc2698f4195fc15f287c3cea0a569cfeff1ba1a01ad177aca905af0c61883b4",
+      "sha256": "10b2e9c867d10337ecf4b66f71c94941baf7b4a67a74d87b702f8351157cc068",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-01-B.png"
     },
     {
       "id": "cg-01-C",
       "sourceFile": "等级与物件差分/cg-01-C.png",
-      "sha256": "91065ae85db7706831667e2ed5438e2ded3c6f5f437673090e12a159d7f997ee",
+      "sha256": "4d00ed0bc40f49086472996489b093257186195ea3ca4d694b99d95047c32f84",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-01-C.png"
     },
     {
       "id": "cg-02-B",
       "sourceFile": "等级与物件差分/cg-02-B.png",
-      "sha256": "cd85e23f7760dc463232e509b2d999d874abf27a52cce061ae4ddf91d156af59",
+      "sha256": "9be388c8f14667cf106b1b27e3eff4cc2947aaf8e328113d3091e7abb116610d",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-02-B.png"
     },
     {
       "id": "cg-02-C",
       "sourceFile": "等级与物件差分/cg-02-C.png",
-      "sha256": "576829f5af299e7533accf3ff02ccaa7f03ff8cac766f13aa2a456fcf5e560d6",
+      "sha256": "2bfa455b765e57e9adf70dc5a4e62647eef1ce3a31a6dba0d7cb92f50641af95",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-02-C.png"
     },
     {
       "id": "cg-04-B",
       "sourceFile": "等级与物件差分/cg-04-B.png",
-      "sha256": "4e6c21e412c88c42fe71757ed3d039abcc5e75ee9133b145b67e78cacc512878",
+      "sha256": "6082c80f528c7614c0bbc080474c29f0ee01d8b549f2c8c90285fab5f808abac",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-04-B.png"
     },
     {
       "id": "cg-04-C",
       "sourceFile": "等级与物件差分/cg-04-C.png",
-      "sha256": "7a6c9bf93e915cae959847d335425c85cd41e75bcfcfe40e8532d2d44f8a28e7",
+      "sha256": "4302bb43af069b5002eabeba7c367c0277c68cacf21bb82bdac915b1a0fb4391",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/cg-04-C.png"
     },
     {

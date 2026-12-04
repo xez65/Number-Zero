@@ -293,6 +293,13 @@ namespace NeonTeahouse.Tests
 
             var previous = bootstrap;
             view.TopResetButton.onClick.Invoke();
+            yield return null;
+            Assert.That(view.ResetArmed, Is.True, "first click should arm reset confirmation.");
+            Assert.That(view.TopResetButton.GetComponentInChildren<Text>().text, Is.EqualTo(Day1View.TopResetConfirmLabel));
+            Assert.That(previous != null, Is.True, "first click must not reboot before confirmation.");
+            Assert.That(ReadSaveFile().Observed, Is.True, "first click must not wipe the save.");
+
+            view.TopResetButton.onClick.Invoke();
             yield return WaitForReboot(previous);
 
             Assert.That(view.MenuVisible, Is.True, "the reboot must start behind the door.");

@@ -98,7 +98,7 @@ namespace NeonTeahouse.UI.Production
             var image = button.targetGraphic as UnityEngine.UI.Image;
             if (image != null) { image.sprite = null; image.overrideSprite = null; image.type = UnityEngine.UI.Image.Type.Simple; image.color = Color.white; }
             var colors = button.colors;
-            colors.normalColor = colors.disabledColor = theme.ink;
+            colors.normalColor = theme.ButtonIdleColor; colors.disabledColor = theme.panel;
             colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.button;
             colors.colorMultiplier = 1; colors.fadeDuration = .1f; button.colors = colors;
             foreach (var motion in button.GetComponents<GuiButtonMotion>()) motion.enabled = false;

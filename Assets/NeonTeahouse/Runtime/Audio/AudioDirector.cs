@@ -87,10 +87,10 @@ namespace NeonTeahouse.Audio
             return source;
         }
 
-        public void Observe(Day1Content content, Day1Snapshot state)
+        public void Observe(Day1Content content, Day1Snapshot state, bool menuVisible = false)
         {
             if (!IsConfigured) return;
-            var context = AudioContextPolicy.Select(content, state);
+            var context = AudioContextPolicy.Select(content, state, menuVisible);
             SetScene(context);
         }
 

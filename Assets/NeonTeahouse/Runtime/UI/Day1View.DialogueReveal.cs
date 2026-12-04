@@ -6,15 +6,40 @@ namespace NeonTeahouse.UI
     public sealed partial class Day1View
     {
         [SerializeField] private bool revealDialogue;
-        [SerializeField, Range(1, 80)] private float dialogueCharactersPerSecond = 22;
+        [SerializeField, Range(1, 80)] private float dialogueCharactersPerSecond = 24;
+        private bool instantDialogueReveal;
         private readonly DialogueRevealSession dialogueReveal = new DialogueRevealSession();
         private StableDialogueRevealText dialogueRevealMesh;
         private bool revealBound;
         private string revealingKey, revealingText;
         public event Action<DialogueRevealState> DialogueRevealChanged;
         public DialogueRevealState DialogueRevealState => dialogueReveal.State;
+        internal bool IsDialogueRevealSettled => !revealDialogue || dialogueReveal.State.IsComplete;
         public bool DialoguePaused => ScreenTransitionBlocked || VisibleModal != null || CinematicInputBlocked ||
             dialoguePanel == null || !dialoguePanel.activeInHierarchy || !isActiveAndEnabled;
+
+        public void ConfigureTextSpeed(NeonTeahouse.UI.Production.TextSpeedPreset preset)
+        {
+            switch (preset)
+            {
+                case NeonTeahouse.UI.Production.TextSpeedPreset.Slow:
+                    instantDialogueReveal = false;
+                    dialogueCharactersPerSecond = 14f;
+                    break;
+                case NeonTeahouse.UI.Production.TextSpeedPreset.Fast:
+                    instantDialogueReveal = false;
+                    dialogueCharactersPerSecond = 48f;
+                    break;
+                case NeonTeahouse.UI.Production.TextSpeedPreset.Instant:
+                    instantDialogueReveal = true;
+                    if (revealDialogue) dialogueReveal.Complete();
+                    break;
+                default:
+                    instantDialogueReveal = false;
+                    dialogueCharactersPerSecond = 24f;
+                    break;
+            }
+        }
 
         public void EnableDialogueReveal(bool enabled)
         {
@@ -32,8 +57,11 @@ namespace NeonTeahouse.UI
         {
             if (!revealDialogue || dialogueText == null) return;
             if (dialogueRevealMesh == null)
-                dialogueRevealMesh = dialogueText.GetComponent<StableDialogueRevealText>() ??
-                    dialogueText.gameObject.AddComponent<StableDialogueRevealText>();
+            {
+                dialogueRevealMesh = dialogueText.GetComponent<StableDialogueRevealText>();
+                if (dialogueRevealMesh == null)
+                    dialogueRevealMesh = dialogueText.gameObject.AddComponent<StableDialogueRevealText>();
+            }
             dialogueRevealMesh.enabled = true;
             if (!revealBound)
             {
@@ -57,7 +85,11 @@ namespace NeonTeahouse.UI
                 if (string.IsNullOrEmpty(speaker)) speaker = RevealSpeakerId(CurrentDialogueLine?.speaker);
                 dialogueReveal.Begin(key, speaker, text, dialogueCharactersPerSecond, !string.IsNullOrEmpty(speaker));
                 // Choices, prompts and non-dialogue status must be immediately usable.
-                if (CurrentDialogueLine == null) dialogueReveal.Complete();
+                if (CurrentDialogueLine == null || instantDialogueReveal) dialogueReveal.Complete();
+            }
+            else if (instantDialogueReveal && !dialogueReveal.State.IsComplete)
+            {
+                dialogueReveal.Complete();
             }
             dialogueReveal.SetPaused(DialoguePaused);
         }

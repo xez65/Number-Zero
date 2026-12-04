@@ -17,7 +17,6 @@ using Object = UnityEngine.Object;
 
 namespace NeonTeahouse.Tests
 {
-    [Ignore("Requires local DAY1_EVIDENCE_DIR manual acceptance preparation; excluded from default portable EditMode run.")]
     public sealed class InteractionBPreparationTests
     {
         private const string Formal = "Assets/NeonTeahouse/Scenes/Day1VerticalSlice.unity";

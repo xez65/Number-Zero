@@ -23,9 +23,9 @@ namespace NeonTeahouse.Editor
         {
             if(EditorApplication.isPlayingOrWillChangePlaymode)throw new InvalidOperationException("请先退出播放模式。");
             var manifest=JsonUtility.FromJson<Manifest>(File.ReadAllText(ManifestPath));
-            if(manifest==null||manifest.items==null||manifest.items.Length!=2||manifest.preservedCueIds==null||manifest.preservedCueIds.Length!=34||
-                manifest.items.Select(x=>x.id).Distinct().Count()!=2||manifest.expectedCueCountBefore!=34||manifest.expectedCueCountAfter!=36)
-                throw new InvalidOperationException("Expected exactly two reviewed images and 34 retained cue identities.");
+            if(manifest==null||manifest.items==null||manifest.items.Length!=4||manifest.preservedCueIds==null||manifest.preservedCueIds.Length!=34||
+                manifest.items.Select(x=>x.id).Distinct().Count()!=4||manifest.expectedCueCountBefore!=34||manifest.expectedCueCountAfter!=38)
+                throw new InvalidOperationException("Expected exactly four reviewed images and 34 retained cue identities.");
             var media=AssetDatabase.LoadAssetAtPath<CinematicCatalog>(CinematicCatalogInstaller.CatalogPath);
             if(media==null||media.narrativeRevision!=manifest.narrativeRevision)throw new InvalidOperationException("The existing formal cinematic catalog is missing or has a different narrative revision.");
             var newIds=manifest.items.Select(x=>x.id).ToArray();
@@ -34,7 +34,7 @@ namespace NeonTeahouse.Editor
             var before=retained.Select(x=>JsonUtility.ToJson(x)).ToArray();var voicesBefore=media.voices.Select(x=>JsonUtility.ToJson(x)).ToArray();
             var narrative=FourDayNarrativeContent.Load(File.ReadAllText("Assets/NeonTeahouse/Data/four-day-narrative.json"));
             var bindings=JsonUtility.FromJson<BindingManifest>(File.ReadAllText(CinematicCatalogInstaller.ManifestPath));
-            if(bindings.narrativeRevision!=manifest.narrativeRevision||bindings.cues.Length!=36)throw new InvalidOperationException("Apply the synchronized 36-cue source manifest first.");
+            if(bindings.narrativeRevision!=manifest.narrativeRevision||bindings.cues.Length!=38)throw new InvalidOperationException("Apply the synchronized 38-cue source manifest first.");
             foreach(var item in manifest.items)
             {
                 var node=narrative.Find(item.cue.sequenceId)?.nodes.SingleOrDefault(x=>x.id==item.cue.startNodeId);
@@ -53,13 +53,13 @@ namespace NeonTeahouse.Editor
                 var importer=AssetImporter.GetAtPath(item.assetPath) as TextureImporter;
                 if(importer==null)throw new InvalidOperationException("Image importer unavailable: "+item.id);
                 importer.textureType=TextureImporterType.Sprite;importer.spriteImportMode=SpriteImportMode.Single;
-                importer.filterMode=FilterMode.Point;importer.textureCompression=TextureImporterCompression.Uncompressed;
-                importer.mipmapEnabled=false;importer.npotScale=TextureImporterNPOTScale.None;importer.maxTextureSize=1024;
+                importer.filterMode=FilterMode.Bilinear;importer.textureCompression=TextureImporterCompression.Uncompressed;
+                importer.mipmapEnabled=false;importer.npotScale=TextureImporterNPOTScale.None;importer.maxTextureSize=2048;
                 importer.sRGBTexture=true;importer.alphaIsTransparency=true;importer.wrapMode=TextureWrapMode.Clamp;importer.isReadable=false;
                 importer.SaveAndReimport();
                 var sprite=AssetDatabase.LoadAssetAtPath<Sprite>(item.assetPath);
-                if(sprite==null||sprite.rect.size!=new Vector2(item.width,item.height)||item.width!=640||item.height!=360)
-                    throw new InvalidOperationException("The pixel CG must remain exactly 640 x 360: "+item.id);
+                if(sprite==null||sprite.rect.size!=new Vector2(item.width,item.height)||item.width!=1920||item.height!=1080)
+                    throw new InvalidOperationException("The epilogue CG must remain exactly 1920 x 1080: "+item.id);
                 var added=JsonUtility.FromJson<CinematicCue>(JsonUtility.ToJson(item.cue));added.illustration=sprite;additions[i]=added;
             }
             var prepared=UnityEngine.Object.Instantiate(media);
