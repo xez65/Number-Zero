@@ -110,6 +110,28 @@ namespace NeonTeahouse.Editor
         }
         [Serializable] private sealed class Readiness { public int cues, images, videos, voiceSlots, voices; }
 
+        [MenuItem("Neon Teahouse/Cinematics/Sync Fallback Captions Only")]
+        public static void SyncFallbackCaptionsOnly()
+        {
+            var authored = JsonUtility.FromJson<Manifest>(File.ReadAllText(ManifestPath));
+            var media = AssetDatabase.LoadAssetAtPath<CinematicCatalog>(CatalogPath);
+            if (media == null) throw new InvalidOperationException("Install the cinematic catalog first.");
+            var updated = 0;
+            foreach (var cue in media.cues ?? Array.Empty<CinematicCue>())
+            {
+                var src = authored.cues.FirstOrDefault(x => x != null && x.id == cue.id);
+                if (src == null || src.fallbackCaptions == null || src.fallbackCaptions.Length == 0) continue;
+                cue.fallbackCaptions = src.fallbackCaptions;
+                updated++;
+            }
+            var narrative = FourDayNarrativeContent.Load(File.ReadAllText("Assets/NeonTeahouse/Data/four-day-narrative.json"));
+            var errors = media.Validate(narrative);
+            if (errors.Length > 0) throw new InvalidOperationException(string.Join("; ", errors));
+            EditorUtility.SetDirty(media);
+            AssetDatabase.SaveAssets();
+            Debug.Log("Synced fallbackCaptions for " + updated + " cinematic cues without modifying media references.");
+        }
+
         [MenuItem("Neon Teahouse/Cinematics/Open Catalog")]
         private static void OpenCatalog() => Selection.activeObject = AssetDatabase.LoadAssetAtPath<CinematicCatalog>(CatalogPath);
     }

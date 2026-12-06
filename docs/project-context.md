@@ -1,3 +1,13 @@
+## 2026-12-06（v1.1）：像素 UI 重制、全文本精修与过场动画播控整合
+
+本日将三路已完成验证的工作整合为 `v1.1`（`ProjectSettings.asset` 中 `bundleVersion=1.1`）：
+
+1. **像素 UI 重制与环境/角色循环动效**：正式主标题定名为 `代号零  长安茶忆录`；全页采用 16-bit 像素化墨漆嵌铜阶梯边框、统一标题行字号与留白边界；主菜单与前堂加入茶炉火光闪烁、茶烟、窗外雨雾与立绘呼吸待机循环，独立后室加入夜间/黎明窗景、窗外霓虹车流/流星与灯影动态层。
+2. **全文本 1,520 条文学精修**：通过 `Tools/narrative/revisions/relationship-*.json` 编译 `Assets/NeonTeahouse/Data/four-day-narrative.json`（46 段序列、1,268 节点，保持 `rana-four-days-20261019-v1` 兼容版本不变），同步刷新 `Assets/NeonTeahouse/Resources/NarrativeBackgroundMap.json` 原文与 11 处句中切图 UTF-16 偏移、`CinematicCatalog.asset` 12 段过场字幕、`ProductionCG20261117/import-manifest.json` 锚点、`Assets/NeonTeahouse/Data/street-forum.json`（16 主帖、54 回复）及 Unity 专用 `Assets/NeonTeahouse/Resources/Data/day-prose-overlay.json`（158 条四日手记与开场覆写，不改写 `长安夜话demo`）。
+3. **八支 1080p 过场动画接入、台词配音同步与满屏播控重制**：完成 `8` 支 `1920×1080` 过场视频（`film-01.mp4`、`film-02-A/B/C.mp4`、`film-03-A/B/C.mp4`、`film-04.mp4`）在 `Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/` 的校验导入，绑定至 `CinematicCatalog.asset` 的 `9` 个演出槽位（`film-04.mp4` 共用于 `film-04` 与 `film-epilogue-fire`，保留 `19` 张正式静态 CG）；其中含对白的 `film-01`（3 句）、`film-02-A`（1 句）、`film-03-A`（3 句）、`film-04`（3 句）共 10 句变动台词已完成日语配音重配、混音与字幕重渲。同时通过 `CinematicPlayer.cs` 与 `FormalCinematicControls.cs` 将全部过场视频播放页改为全视口满屏无黑窗边展示，顶部标题框起播渐入 `0.30s` / 停留 `1.50s` / 渐出 `0.45s`，底部三按钮缩为 `60×16` 逻辑像素（字号 `8`）并贴底排布于最左（`保存进度`）、正中（`暂停`）、最右下角（`跳过动画`），新增空格键暂停/继续并屏蔽 `Submit` 误触。无源片的 10 个换日与尾声分支边界继续保留静图字幕降级，独立节点配音槽（`36` 槽）仍为空。
+
+2026-12-06 在 Windows 11、Unity `6000.5.8f1`、Python `3.12` 下实测整合回归：`compile-four-day-narrative.py --check`、`build-cinematic-bindings.py --check`、`export-tagged-script.py --check`、`export-street-forum.py --check` 与 `Tools/narrative` 单元测试 `19/19` 全绿；Unity EditMode（`-assemblyNames NeonTeahouse.Tests.EditMode`）常规用例 `1,318/1,318` 通过（仅 2 项依赖外部 `DAY1_EVIDENCE_DIR` 的 `[Explicit]` 辅助预置用例未启用外部目录）；图形模式 PlayMode 23 个核心回归套件 `84/84` 全绿通过。正式可移植仓库已同步至 `xez65/Number-Zero` 并打包发布 Windows x64 `v1.1` 可执行版本。
+
 ## 2026-11-13：人物关系、城市氛围与论坛文本修订
 
 当前正文叠加 `Tools/narrative/revisions/relationship-*.json` 中的改稿，按既有节点编号替换 `text`，并校验替换前原文。兼容版本 `rana-four-days-20261019-v1`、节点、分支和演出条件保持；正文校验值纳入本轮修订源。实际玩家正文由 `Assets/NeonTeahouse/Data/four-day-narrative.json` 提供，不能只看旧 Markdown 或历史尾声增补判断现行台词。

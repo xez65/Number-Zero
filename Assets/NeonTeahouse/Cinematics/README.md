@@ -1,3 +1,18 @@
+# 2026-12-06：八支过场视频接入与台词配音同步
+
+当前正式目录 `Assets/NeonTeahouse/Cinematics/CinematicCatalog.asset` 共含 `38` 个演出位置（含 `19` 张已绑定正式静态插画 CG）与 `36` 个独立配音槽位；已在 `Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/` 导入并校验 `8` 支 `1920×1080` H.264/AAC MP4 过场视频，绑定至 `9` 个过场演出槽位（清单与 SHA-256 见 `Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/import-manifest.json`，安装入口为 `NeonTeahouse.Editor.ProductionVideoInstaller.Install`）：
+
+- **已绑定视频的 9 个槽位**：
+  - `film-01` → `film-01.mp4`（序章场景 2–3，`77.000s`，保留 4 页静图字幕降级与 4 张回退背景；画面左上角保留原样片“制作预览 · 非正式成片”角标）
+  - `film-02-A` / `film-02-B` / `film-02-C` → `film-02-A.mp4`（`36.011s`）/ `film-02-B.mp4`（`14.016s`）/ `film-02-C.mp4`（`9.003s`）（第三日茶后 A/B/C 级分别绑定，互相独立）
+  - `film-03-A` / `film-03-B` / `film-03-C` → `film-03-A.mp4`（`28.011s`）/ `film-03-B.mp4`（`12.011s`）/ `film-03-C.mp4`（`4.011s`）（第四日茶后 A/B/C 级分别绑定，互相独立）
+  - `film-04` 与 `film-epilogue-fire` → 共享 `film-04.mp4`（`26.411s`，尾声共通动作片；保留各自回退插画与降级字幕）
+- **2026-12-06 台词与日语配音同步**：与同日全剧本精修稿（`Tools/narrative/revisions/relationship-*.json` 编译产物 `Assets/NeonTeahouse/Data/four-day-narrative.json`）逐句核对后，对含有对白字幕的 `4` 支视频（`film-01` 3 句、`film-02-A` 爱音 1 句、`film-03-A` 3 句、`film-04` 3 句，共 10 句变动台词）重新合成并逐条听审日语配音、重做混音与口型/字幕重渲；无对白/字幕的 `film-02-B/C`、`film-03-B/C` 保持原片字节不变。
+- **仍保持静图字幕降级的 10 个边界槽位**（当前无对应视频源片）：`film-day2-transition`、`film-day3-transition`、`film-day4-transition`、`film-epilogue-partner`、`film-epilogue-sheltered`、`film-epilogue-fox`、`film-epilogue-ashes`，以及旧存档兼容槽 `film-epilogue-transition`、`film-epilogue-rescued`、`film-epilogue-missing`。
+- **实测证据**（2026-12-06，Windows 11，Unity `6000.5.8f1`，输出目录 `Work/VideoIntegration20261206/`）：`ProductionVideoInstaller.Install` 退出码 `0`（`videos=8, boundCues=9, illustratedCues=19`）；EditMode 关联套件 `69/69` 通过；图形模式（不加 `-nographics`，带独立存档目录 `--neon-save-directory`）PlayMode 关联套件 `30/30` 通过，全部 9 个视频槽位完成 1920×1080 实机解码截帧核验且无绿屏/黑屏。独立节点配音槽位（`voices=0/36`）仍待后续单独补配；本次未重新打包 Windows 独立玩家包或推送 GitHub Release。
+
+---
+
 # 2026-10-28：序章、换日与尾声过场边界
 
 当前目录共 34 个演出位置与 36 个配音绑定，包含为旧存档保留的演出位置。新增的流程规则优先于下文 2026-10-21/24 的历史播放说明；正式视频和配音引用仍未填充。

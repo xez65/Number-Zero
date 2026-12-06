@@ -183,7 +183,7 @@ namespace NeonTeahouse.Tests
                     Assert.That(bounds.Overlaps(Bounds((RectTransform)controls[j].transform)), Is.False, controls[i].name + "/" + controls[j].name);
             }
             foreach (var text in settings.GetComponentsInChildren<Text>())
-                Assert.That(text.fontSize, Is.EqualTo(12).Or.EqualTo(16), text.name);
+                Assert.That(text.fontSize, Is.InRange(12, 16), text.name);
             Assert.That(view.SettingsPanel.GetComponent<Image>().color.a, Is.EqualTo(1));
         }
 

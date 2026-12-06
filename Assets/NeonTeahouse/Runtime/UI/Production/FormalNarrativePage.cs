@@ -52,14 +52,14 @@ namespace NeonTeahouse.UI.Production
             titleText=title;subtitleText=subtitle;metaText=meta;originalHeader=header;originalViewport=viewport;
             originalDialogue=dialogue;originalChoices=choicePanel;choices=originalButtons;choiceLabels=originalLabels;
             Adopt("portrait",viewport);Adopt("header",header.transform);TransferTemplateChildren(Find("header").rect,header.transform);
-            Adopt("title",title);StyleText(title,16);title.color=theme.gold;
-            Adopt("subtitle",subtitle);StyleText(subtitle,12);subtitle.color=theme.neonCyan;
-            Adopt("meta",meta);StyleText(meta,12);
+            Adopt("title",title);StyleText(title,13);title.color=theme.gold;title.alignment=TextAnchor.MiddleLeft;
+            Adopt("subtitle",subtitle);StyleText(subtitle,12);subtitle.color=theme.neonCyan;subtitle.alignment=TextAnchor.MiddleLeft;
+            Adopt("meta",meta);StyleText(meta,12);meta.alignment=TextAnchor.MiddleRight;
             Plain(header,true);
             Adopt("dialogueOwner",dialogue.transform);TransferTemplateChildren(Find("dialogueOwner").rect,dialogue.transform);Plain(dialogue,false);
             var backdrop=dialogue.transform.Find("NarrativeBackdrop");if(backdrop!=null)backdrop.gameObject.SetActive(false);
             Adopt("nameplate",nameplate);TransferTemplateChildren(Find("nameplate").rect,nameplate.transform);Plain(nameplate.gameObject,true);
-            Adopt("speaker",speaker);StyleText(speaker,12);speaker.color=theme.gold;
+            Adopt("speaker",speaker);StyleText(speaker,12);speaker.color=theme.gold;speaker.alignment=TextAnchor.MiddleLeft;
             if(progress!=null)progress.gameObject.SetActive(false);
             StyleText(body,12);normalReading.text=promptReading.text=body;
             var placeholder=choiceScroll.content;if(placeholder!=null)placeholder.gameObject.SetActive(false);
@@ -127,12 +127,12 @@ namespace NeonTeahouse.UI.Production
         {
             if(originalViewport!=null)FormalUtilityPage.Fill(originalViewport);
             if(originalHeader!=null)FormalUtilityPage.Fill((RectTransform)originalHeader.transform);
-            if(titleText!=null){FormalUtilityPage.Fill(titleText.rectTransform);titleText.fontSize=16;titleText.color=theme.gold;}
-            if(subtitleText!=null){FormalUtilityPage.Fill(subtitleText.rectTransform);subtitleText.fontSize=12;subtitleText.color=theme.neonCyan;}
-            if(metaText!=null){FormalUtilityPage.Fill(metaText.rectTransform);metaText.fontSize=12;metaText.color=theme.body;}
+            if(titleText!=null){FormalUtilityPage.Fill(titleText.rectTransform);titleText.fontSize=13;titleText.color=theme.gold;titleText.alignment=TextAnchor.MiddleLeft;}
+            if(subtitleText!=null){FormalUtilityPage.Fill(subtitleText.rectTransform);subtitleText.fontSize=12;subtitleText.color=theme.neonCyan;subtitleText.alignment=TextAnchor.MiddleLeft;}
+            if(metaText!=null){FormalUtilityPage.Fill(metaText.rectTransform);metaText.fontSize=12;metaText.color=theme.body;metaText.alignment=TextAnchor.MiddleRight;}
             if(originalDialogue!=null)FormalUtilityPage.Fill((RectTransform)originalDialogue.transform);
             if(nameplate!=null)FormalUtilityPage.Fill(nameplate.rectTransform);
-            if(speaker!=null){FormalUtilityPage.Fill(speaker.rectTransform);speaker.fontSize=12;speaker.color=theme.gold;}
+            if(speaker!=null){FormalUtilityPage.Fill(speaker.rectTransform);speaker.fontSize=12;speaker.color=theme.gold;speaker.alignment=TextAnchor.MiddleLeft;}
             if(body!=null){FormalUtilityPage.Fill(body.rectTransform);body.fontSize=12;body.color=theme.body;}
             if(advance!=null)
             {
@@ -172,24 +172,31 @@ namespace NeonTeahouse.UI.Production
             var old=button.transform.Find("GuiMotionBorder");if(old!=null)old.gameObject.SetActive(false);
             button.transition=Selectable.Transition.ColorTint;button.spriteState=default;
             var image=button.GetComponent<Image>();image.sprite=null;image.overrideSprite=null;image.color=Color.white;
-            var colors=button.colors;colors.normalColor=theme.ButtonIdleColor;colors.disabledColor=theme.panel;
-            colors.highlightedColor=colors.selectedColor=colors.pressedColor=theme.button;colors.colorMultiplier=1;colors.fadeDuration=.1f;button.colors=colors;
+            var isPrimary=button==advance;
+            var colors=button.colors;
+            colors.normalColor=isPrimary?theme.CinnabarColor:theme.ButtonIdleColor;
+            colors.disabledColor=theme.panel;
+            colors.highlightedColor=colors.selectedColor=colors.pressedColor=isPrimary?theme.CinnabarHoverColor:theme.button;
+            colors.colorMultiplier=1;colors.fadeDuration=.1f;button.colors=colors;
             foreach(var icon in button.GetComponentsInChildren<Image>(true))if(icon!=image){icon.enabled=false;icon.raycastTarget=false;}
             var text=button.GetComponentInChildren<Text>(true);StyleText(text,12);
             FormalUtilityPage.Fill(text.rectTransform);text.rectTransform.offsetMin=new Vector2(6,4);text.rectTransform.offsetMax=new Vector2(-6,-4);
-            text.alignment=button==advance?TextAnchor.MiddleCenter:TextAnchor.MiddleLeft;
-            Border(button.transform);
+            text.alignment=isPrimary?TextAnchor.MiddleCenter:TextAnchor.MiddleLeft;
+            if(isPrimary)text.color=theme.IvoryColor;
+            var border=Border(button.transform);
+            border.tier=isPrimary?FormalButtonTier.PrimaryCta:FormalButtonTier.Secondary;
         }
         private void Plain(GameObject root,bool opaque)
         {
             var image=root.GetComponent<Image>();if(image!=null){image.enabled=true;image.sprite=null;image.overrideSprite=null;image.color=opaque?theme.panelTranslucent:Color.clear;image.raycastTarget=false;}
             if(opaque)DirectBorder(root.transform);
         }
-        private void Border(Transform root)
+        private FormalPixelBorder Border(Transform root)
         {
             var border=root.GetComponentInChildren<FormalPixelBorder>(true);
             if(border==null){var node=new GameObject("FormalNarrativeBorder",typeof(RectTransform),typeof(CanvasRenderer),typeof(FormalPixelBorder));node.transform.SetParent(root,false);FormalUtilityPage.Fill((RectTransform)node.transform);border=node.GetComponent<FormalPixelBorder>();}
             border.theme=theme;border.color=theme.border;border.raycastTarget=false;
+            return border;
         }
         private void DirectBorder(Transform root)
         {

@@ -25,6 +25,7 @@ namespace NeonTeahouse.UI
         public bool IsPlayingVoice => voiceAudio != null && voiceAudio.isPlaying;
         public string CurrentCueId => active?.id;
         public string LastPlaybackError { get; private set; }
+        public float HeadingAlpha { get; private set; } = 1f;
 
         private Day1View host;
         private CinematicCatalog catalog;
@@ -35,9 +36,18 @@ namespace NeonTeahouse.UI
         private float curtainAlpha;
         private bool curtainFading;
         private RawImage videoImage;
+        private AspectRatioFitter videoAspectFitter;
+        private Production.FormalCinematicControls boundFormalControls;
+        private readonly Vector3[] viewportCorners = new Vector3[4];
+        private bool hasViewportLayout;
+        private Vector2 lastViewportCenter;
+        private Vector2 lastViewportSize;
+        private bool lastViewportVideoMode;
+        private float lastControlsScale;
         private Text speaker, body, heading, status;
+        private CanvasGroup legacyHeadingGroup;
         private ScrollRect dialogueScroll;
-        private Button next, skip, pause;
+        private Button next, skip, pause, saveButton;
         private VideoPlayer video;
         private AudioSource voiceAudio, movieAudio;
         private Canvas presentationCanvas;
@@ -57,6 +67,8 @@ namespace NeonTeahouse.UI
         private RenderTexture videoTexture;
         private string currentNode, voiceNode, activeKey;
         private bool playingVideo, paused;
+        private bool titleFadeRunning;
+        private float titleFadeElapsed;
         private bool showingTransition;
         private bool boundaryFallback, boundaryInProgress;
         private int fallbackIndex;
@@ -112,6 +124,13 @@ namespace NeonTeahouse.UI
                 !dismissedTransitions.Contains(active.id) && !state.completedCinematics.Contains(active.id);
             if (active != null && ((resolvedIllustration != null && (!active.transitionBeforeDialogue || showingTransition)) || playingVideo))
             {
+                if (!playingVideo)
+                {
+                    titleFadeRunning = false;
+                    titleFadeElapsed = 0f;
+                    ApplyControlsPresentationMode(false);
+                    SetTitleAlpha(1f);
+                }
                 SetVisible(true);
                 var context = showingTransition ? active.presentationContext : node.context;
                 heading.text = string.IsNullOrWhiteSpace(context) ? active.title : context + " / " + active.title;
@@ -143,6 +162,10 @@ namespace NeonTeahouse.UI
             if (productionAudio != null) productionAudio.SetMoviePlayback(false);
             status.text = "";
             ReleaseTexture(); videoImage.gameObject.SetActive(false);
+            titleFadeRunning = false; titleFadeElapsed = 0f;
+            ApplyControlsPresentationMode(false);
+            SetTitleAlpha(1f);
+            SyncViewportFill(true);
             // RenderBoundary resolves only the visible fallback page; video behavior is unchanged.
         }
 
@@ -173,7 +196,11 @@ namespace NeonTeahouse.UI
             var cue = active;
             boundaryInProgress = false; boundaryFallback = false; playingVideo = false; paused = false;
             if (productionAudio != null) productionAudio.SetMoviePlayback(false);
-            video.Stop(); ReleaseTexture(); videoImage.gameObject.SetActive(false); SetVisible(false);
+            video.Stop(); ReleaseTexture(); videoImage.gameObject.SetActive(false);
+            titleFadeRunning = false; titleFadeElapsed = 0f;
+            ApplyControlsPresentationMode(false);
+            SetTitleAlpha(1f);
+            SetVisible(false);
             BoundaryFinished?.Invoke(cue, skipped);
         }
 
@@ -201,6 +228,7 @@ namespace NeonTeahouse.UI
                 var system = EventSystem.current;
                 previousFocus = system != null ? system.currentSelectedGameObject : null;
                 root.SetActive(true);
+                SyncViewportFill(true);
                 StartFadeCurtainIn();
                 (playingVideo ? skip : next).Select();
                 if (host != null) host.CinematicInputBlocked = true;
@@ -264,7 +292,14 @@ namespace NeonTeahouse.UI
             voiceAudio.Stop();
             videoTexture = new RenderTexture(1920, 1080, 0, RenderTextureFormat.ARGB32);
             videoTexture.Create(); video.targetTexture = videoTexture; videoImage.texture = videoTexture;
+            if (videoAspectFitter != null && clip != null && clip.width > 0 && clip.height > 0)
+                videoAspectFitter.aspectRatio = (float)clip.width / clip.height;
             videoImage.gameObject.SetActive(true);
+            ApplyControlsPresentationMode(true);
+            titleFadeRunning = true;
+            titleFadeElapsed = 0f;
+            SetTitleAlpha(0f);
+            SyncViewportFill(true);
             video.clip = clip; video.Prepare();
             status.text = "正在载入…";
             pause.GetComponentInChildren<Text>().text = "暂停";
@@ -309,6 +344,10 @@ namespace NeonTeahouse.UI
             playingVideo = false; paused = false; video.Stop();
             if (productionAudio != null) productionAudio.SetMoviePlayback(false);
             ReleaseTexture(); videoImage.gameObject.SetActive(false);
+            titleFadeRunning = false; titleFadeElapsed = 0f;
+            ApplyControlsPresentationMode(false);
+            SetTitleAlpha(1f);
+            SyncViewportFill(true);
             skip.gameObject.SetActive(false); pause.gameObject.SetActive(false);
             dialogue.SetActive(true); next.gameObject.SetActive(true);
             illustration.enabled = resolvedIllustration != null;
@@ -335,6 +374,123 @@ namespace NeonTeahouse.UI
             if (paused) video.Pause(); else video.Play();
             UpdateMovieAudioState();
             pause.GetComponentInChildren<Text>().text = paused ? "继续播放" : "暂停";
+        }
+
+        private bool CanHandleSpacePause()
+        {
+            return root != null && root.activeSelf && !PresentationSuppressed &&
+                ((playingVideo && video != null && video.isPrepared) || boundaryFallback);
+        }
+
+        public bool TryTogglePauseByShortcut()
+        {
+            if (!CanHandleSpacePause()) return false;
+            TogglePause();
+            return true;
+        }
+
+        private void SetTitleAlpha(float alpha)
+        {
+            HeadingAlpha = Mathf.Clamp01(alpha);
+            if (boundFormalControls != null)
+            {
+                boundFormalControls.SetHeadingAlpha(HeadingAlpha);
+            }
+            else if (heading != null)
+            {
+                if (legacyHeadingGroup == null)
+                {
+                    legacyHeadingGroup = heading.GetComponent<CanvasGroup>();
+                    if (legacyHeadingGroup == null)
+                        legacyHeadingGroup = heading.gameObject.AddComponent<CanvasGroup>();
+                }
+                legacyHeadingGroup.alpha = HeadingAlpha;
+                legacyHeadingGroup.blocksRaycasts = false;
+                legacyHeadingGroup.interactable = false;
+            }
+        }
+
+        private void UpdateTitleFade()
+        {
+            var reduced = GuiMotionPreferences.ReducedMotion;
+            var fadeIn = reduced ? 0.08f : 0.30f;
+            const float hold = 1.50f;
+            var fadeOut = reduced ? 0.10f : 0.45f;
+            titleFadeElapsed += Time.unscaledDeltaTime;
+            float alpha;
+            if (titleFadeElapsed < fadeIn)
+            {
+                alpha = titleFadeElapsed / fadeIn;
+            }
+            else if (titleFadeElapsed < fadeIn + hold)
+            {
+                alpha = 1f;
+            }
+            else if (titleFadeElapsed < fadeIn + hold + fadeOut)
+            {
+                alpha = 1f - (titleFadeElapsed - fadeIn - hold) / fadeOut;
+            }
+            else
+            {
+                alpha = 0f;
+                titleFadeRunning = false;
+            }
+            SetTitleAlpha(alpha);
+        }
+
+        private void ApplyControlsPresentationMode(bool isVideo)
+        {
+            if (boundFormalControls != null)
+            {
+                boundFormalControls.SetVideoPresentationMode(isVideo);
+                return;
+            }
+            if (isVideo)
+            {
+                ApplyLegacyVideoButton(saveButton, new Vector2(0f, 0f), new Vector2(180f, 48f), 18);
+                ApplyLegacyVideoButton(pause, new Vector2(0.5f, 0f), new Vector2(180f, 48f), 18);
+                ApplyLegacyVideoButton(skip, new Vector2(1f, 0f), new Vector2(180f, 48f), 18);
+            }
+            else
+            {
+                RestoreLegacyButton(saveButton, 52f, 1010f);
+                RestoreLegacyButton(skip, 980f, 1010f);
+                RestoreLegacyButton(pause, 1240f, 1010f);
+            }
+        }
+
+        private static void ApplyLegacyVideoButton(Button button, Vector2 anchorAndPivot, Vector2 size, int fontSize)
+        {
+            if (button == null) return;
+            var rect = button.transform as RectTransform;
+            if (rect != null)
+            {
+                rect.anchorMin = anchorAndPivot;
+                rect.anchorMax = anchorAndPivot;
+                rect.pivot = anchorAndPivot;
+                rect.anchoredPosition = Vector2.zero;
+                rect.sizeDelta = size;
+            }
+            var label = button.GetComponentInChildren<Text>(true);
+            if (label != null)
+            {
+                label.fontSize = fontSize;
+                label.SetAllDirty();
+            }
+        }
+
+        private static void RestoreLegacyButton(Button button, float x, float y)
+        {
+            if (button == null) return;
+            var rect = button.transform as RectTransform;
+            if (rect != null)
+                Box(rect, x, y, 240f, 52f);
+            var label = button.GetComponentInChildren<Text>(true);
+            if (label != null)
+            {
+                label.fontSize = 24;
+                label.SetAllDirty();
+            }
         }
 
         private bool PresentationSuppressed => modalSuppressed || host != null && host.CinematicSuppressed;
@@ -430,6 +586,8 @@ namespace NeonTeahouse.UI
             }
             if (host == null) return;
             if (SetModalSuppressed(host.CinematicSuppressed) || modalSuppressed) return;
+            if (CanHandleSpacePause() && Input.GetKeyDown(KeyCode.Space))
+                TogglePause();
             if (boundaryFallback)
             {
                 if (!paused)
@@ -441,9 +599,93 @@ namespace NeonTeahouse.UI
                 return;
             }
             if (!playingVideo || paused) return;
+            if (video != null && video.isPrepared && titleFadeRunning)
+                UpdateTitleFade();
             elapsed += Time.unscaledDeltaTime;
             if ((!video.isPrepared && elapsed > 12) || (video.isPrepared && elapsed > Math.Max(30, video.length + 15)))
                 FinishVideo(false, "Video preparation or playback timed out.");
+        }
+
+        private void LateUpdate()
+        {
+            if (root != null && root.activeSelf) SyncViewportFill(false);
+        }
+
+        /// <summary>Expands the cutscene canvas to fill the entire root Canvas viewport so videos never appear boxed inside game background or integer margins.</summary>
+        public void SyncViewportLayout()
+        {
+            SyncViewportFill(true);
+        }
+
+        private void SyncViewportFill(bool force)
+        {
+            if (host == null || presentationCanvas == null) return;
+            if (presentationHostCanvas == null)
+            {
+                var gameCanvas = host.GetComponentInParent<Canvas>();
+                presentationHostCanvas = gameCanvas != null ? gameCanvas.rootCanvas : null;
+            }
+            if (presentationHostCanvas == null) return;
+            var hostRect = host.transform as RectTransform;
+            var rootCanvasRect = presentationHostCanvas.transform as RectTransform;
+            var canvasRect = presentationCanvas.transform as RectTransform;
+            if (hostRect == null || rootCanvasRect == null || canvasRect == null) return;
+            if (rootCanvasRect.rect.width <= 0.5f || rootCanvasRect.rect.height <= 0.5f) return;
+            var lossy = hostRect.lossyScale;
+            if (Mathf.Approximately(lossy.x, 0f) || Mathf.Approximately(lossy.y, 0f)) return;
+
+            rootCanvasRect.GetWorldCorners(viewportCorners);
+            var localMin = hostRect.InverseTransformPoint(viewportCorners[0]);
+            var localMax = hostRect.InverseTransformPoint(viewportCorners[2]);
+            var width = Mathf.Abs(localMax.x - localMin.x);
+            var height = Mathf.Abs(localMax.y - localMin.y);
+            if (width <= 1f || height <= 1f) return;
+            var center = new Vector2((localMin.x + localMax.x) * 0.5f, (localMin.y + localMax.y) * 0.5f) - hostRect.rect.center;
+            var controlsScale = playingVideo ? Mathf.Min(width / 640f, height / 360f) : 3f;
+
+            if (!force && hasViewportLayout &&
+                (center - lastViewportCenter).sqrMagnitude < 0.0025f &&
+                Mathf.Abs(width - lastViewportSize.x) < 0.05f &&
+                Mathf.Abs(height - lastViewportSize.y) < 0.05f &&
+                playingVideo == lastViewportVideoMode &&
+                Mathf.Abs(controlsScale - lastControlsScale) < 0.0005f)
+                return;
+
+            hasViewportLayout = true;
+            lastViewportCenter = center;
+            lastViewportSize = new Vector2(width, height);
+            lastViewportVideoMode = playingVideo;
+            lastControlsScale = controlsScale;
+
+            canvasRect.anchorMin = new Vector2(0.5f, 0.5f);
+            canvasRect.anchorMax = new Vector2(0.5f, 0.5f);
+            canvasRect.pivot = new Vector2(0.5f, 0.5f);
+            canvasRect.anchoredPosition = center;
+            canvasRect.sizeDelta = new Vector2(width, height);
+
+            if (boundFormalControls != null)
+            {
+                var controlsRect = boundFormalControls.transform as RectTransform;
+                if (controlsRect != null)
+                {
+                    controlsRect.anchorMin = new Vector2(0.5f, 0.5f);
+                    controlsRect.anchorMax = new Vector2(0.5f, 0.5f);
+                    controlsRect.pivot = new Vector2(0.5f, 0.5f);
+                    controlsRect.anchoredPosition = Vector2.zero;
+                    controlsRect.sizeDelta = new Vector2(640f, 360f);
+                    controlsRect.localScale = Vector3.one * controlsScale;
+                }
+            }
+
+            if (root != null)
+            {
+                var rootRect = root.transform as RectTransform;
+                if (rootRect != null)
+                {
+                    if (force) LayoutRebuilder.ForceRebuildLayoutImmediate(rootRect);
+                    else LayoutRebuilder.MarkLayoutForRebuild(rootRect);
+                }
+            }
         }
 
         public void ResetSession()
@@ -461,6 +703,7 @@ namespace NeonTeahouse.UI
             fallbackBackgroundCache.Clear();
             if (productionAudio != null) productionAudio.ResetMediaState();
             playingVideo = false; paused = false; boundaryFallback = false; boundaryInProgress = false;
+            titleFadeRunning = false; titleFadeElapsed = 0f;
             pendingCompletion = pendingSkipped = modalSuppressed = resumeVoiceAfterModal = syncAfterSuppression = false;
             pendingError = null;
             SetPresentationLayer(false);
@@ -469,6 +712,8 @@ namespace NeonTeahouse.UI
             ReleaseTexture();
             if (videoImage != null) videoImage.gameObject.SetActive(false);
             if (status != null) status.text = "";
+            ApplyControlsPresentationMode(false);
+            SetTitleAlpha(1f);
         }
 
         private void ReleaseTexture()
@@ -510,6 +755,7 @@ namespace NeonTeahouse.UI
             videoImage = new GameObject("CinematicVideo", typeof(RectTransform), typeof(RawImage)).GetComponent<RawImage>();
             videoImage.transform.SetParent(root.transform, false); Stretch(videoImage.rectTransform); videoImage.raycastTarget = false;
             var fit = videoImage.gameObject.AddComponent<AspectRatioFitter>(); fit.aspectMode = AspectRatioFitter.AspectMode.FitInParent; fit.aspectRatio = 16f / 9f;
+            videoAspectFitter = fit;
             var font = host.JournalInput.textComponent.font;
             heading = NewText("CinematicTitle", root.transform, font, 28); Box(heading.rectTransform, 52, 28, 1450, 50);
             status = NewText("CinematicStatus", root.transform, font, 22); Box(status.rectTransform, 52, 96, 1500, 50);
@@ -529,11 +775,15 @@ namespace NeonTeahouse.UI
             var save = NewButton("CinematicSave", "保存进度", font, 52, 1010, () => {
                 status.text = SaveRequested?.Invoke() == true ? "进度已保存。" : "保存失败，请重试。";
             });
+            saveButton = save;
             // A scene-authored template changes only the layout of these same controls.
             // No Resources fallback and no canvas replacement: older scenes keep their UI.
             var formalControls = host.GetComponentsInChildren<Production.FormalCinematicControls>(true).FirstOrDefault(x => !x.IsBound);
             if (formalControls != null)
+            {
                 formalControls.AdoptOriginal(root.transform, heading, status, dialogue, speaker, body, dialogueScroll, next, skip, pause, save);
+                boundFormalControls = formalControls;
+            }
             fadeCurtain = NewImage("CinematicFadeCurtain", canvas.transform);
             Stretch(fadeCurtain.rectTransform);
             fadeCurtain.color = Color.clear;
@@ -546,6 +796,7 @@ namespace NeonTeahouse.UI
             video.controlledAudioTrackCount = 1; video.SetTargetAudioSource(0, movieAudio);
             video.prepareCompleted += Prepared; video.loopPointReached += Finished; video.errorReceived += Failed;
             if (productionAudio != null) productionAudio.BindMediaSources(voiceAudio, movieAudio);
+            SyncViewportFill(true);
             root.SetActive(false);
         }
 
@@ -583,6 +834,7 @@ namespace NeonTeahouse.UI
             button.GetComponent<Image>().color = new Color(.13f, .22f, .24f);
             var text = NewText("Label", button.transform, font, 24); Stretch(text.rectTransform); text.alignment = TextAnchor.MiddleCenter; text.text = label;
             button.onClick.AddListener(() => {
+                if (Input.GetKeyDown(KeyCode.Space) && CanHandleSpacePause()) return;
                 if (!PresentationSuppressed && button.gameObject.activeInHierarchy && button.IsInteractable()) action();
             }); return button;
         }

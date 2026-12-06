@@ -10,7 +10,7 @@ using UnityEngine.Video;
 
 namespace NeonTeahouse.Editor
 {
-    /// <summary>Import and bind the hash-verified 7-video cutscene set while keeping all CGs and voices intact.</summary>
+    /// <summary>Import and bind the hash-verified 8-video cutscene set while keeping all CGs and voices intact.</summary>
     public static class ProductionVideoInstaller
     {
         public const string ManifestPath = "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/import-manifest.json";
@@ -43,16 +43,16 @@ namespace NeonTeahouse.Editor
                 throw new InvalidOperationException("请先退出播放模式。");
 
             var manifest = JsonUtility.FromJson<Manifest>(File.ReadAllText(ManifestPath));
-            if (manifest?.items == null || manifest.items.Length != 7 ||
-                manifest.items.Select(x => x.id).Distinct().Count() != 7)
-                throw new InvalidOperationException("Expected 7 distinct production videos in import-manifest.json.");
+            if (manifest?.items == null || manifest.items.Length != 8 ||
+                manifest.items.Select(x => x.id).Distinct().Count() != 8)
+                throw new InvalidOperationException("Expected 8 distinct production videos in import-manifest.json.");
 
             var distinctCueIds = manifest.items
                 .SelectMany(x => x.cueIds ?? Array.Empty<string>())
                 .Distinct(StringComparer.Ordinal)
                 .ToArray();
-            if (distinctCueIds.Length != 8)
-                throw new InvalidOperationException("Expected 8 distinct cueIds across the 7 production videos.");
+            if (distinctCueIds.Length != 9)
+                throw new InvalidOperationException("Expected 9 distinct cueIds across the 8 production videos.");
 
             foreach (var item in manifest.items)
             {
@@ -124,7 +124,7 @@ namespace NeonTeahouse.Editor
 
             var boundCues = media.cues.Count(x => x.video != null);
             var illustratedCues = media.cues.Count(x => x.id.StartsWith("cg-", StringComparison.Ordinal) && x.illustration != null);
-            if (boundCues != 8 || illustratedCues != 19)
+            if (boundCues != 9 || illustratedCues != 19)
                 throw new InvalidOperationException($"Unexpected counts after video install: boundCues={boundCues}, illustratedCues={illustratedCues}");
 
             EditorUtility.SetDirty(media);

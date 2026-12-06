@@ -50,6 +50,29 @@ namespace NeonTeahouse.UI.Production
             control.transform.SetParent(slot.rect, false);
             FormalUtilityPage.Fill((RectTransform)control.transform);
             Style(control.gameObject, slot.fontSize, slot.alignment);
+            var btn = control.GetComponent<UnityEngine.UI.Button>();
+            if (btn != null && theme != null)
+            {
+                var bdr = btn.GetComponentInChildren<FormalPixelBorder>(true);
+                if (id == "save" || id == "end" || id == "gate")
+                {
+                    if (id == "save")
+                    {
+                        var c = btn.colors;
+                        c.normalColor = theme.CinnabarColor;
+                        c.highlightedColor = c.selectedColor = c.pressedColor = theme.CinnabarHoverColor;
+                        btn.colors = c;
+                        if (bdr != null) bdr.tier = FormalButtonTier.PrimaryCta;
+                    }
+                }
+                else if (id == "back")
+                {
+                    var c = btn.colors;
+                    c.normalColor = theme.UtilityIdleColor;
+                    btn.colors = c;
+                    if (bdr != null) bdr.tier = FormalButtonTier.UtilityChip;
+                }
+            }
             control.gameObject.SetActive(true);
             adopted.Add(control); return true;
         }

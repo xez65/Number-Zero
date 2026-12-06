@@ -61,6 +61,7 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 2
 --- !u!222 &435041446750168209
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -168,11 +169,11 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.09411765, g: 0.12941177, b: 0.2, a: 1}
-    m_HighlightedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_PressedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_SelectedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_DisabledColor: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 1}
+    m_NormalColor: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 0.8784314}
+    m_HighlightedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_PressedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_SelectedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_DisabledColor: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -369,11 +370,11 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.09411765, g: 0.12941177, b: 0.2, a: 1}
-    m_HighlightedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_PressedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_SelectedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_DisabledColor: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 1}
+    m_NormalColor: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 0.8784314}
+    m_HighlightedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_PressedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_SelectedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_DisabledColor: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -453,6 +454,7 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 2
 --- !u!222 &386824830088003744
 CanvasRenderer:
   m_ObjectHideFlags: 0

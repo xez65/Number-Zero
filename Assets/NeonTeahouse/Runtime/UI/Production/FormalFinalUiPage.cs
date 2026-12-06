@@ -59,7 +59,9 @@ namespace NeonTeahouse.UI.Production
             }
             var changed=ending.text!=endingText || outcome.text!=outcomeText || memory.text!=state.Memory+" / 100" ||
                 empathy.text!=state.Empathy+" / 100" || obsession.text!=state.Obsession+" / 100";
-            heading.text="四日之后"; ending.text=endingText; outcome.text=outcomeText;
+            heading.text="四日之后"; heading.fontSize=13; heading.alignment=TextAnchor.MiddleLeft;
+            if(theme!=null)heading.color=theme.gold;
+            ending.text=endingText; ending.fontSize=13; ending.alignment=TextAnchor.MiddleLeft; outcome.text=outcomeText;
             memory.text=state.Memory+" / 100"; empathy.text=state.Empathy+" / 100"; obsession.text=state.Obsession+" / 100";
             LayoutRebuilder.ForceRebuildLayoutImmediate(reading.content); if(changed)reading.verticalNormalizedPosition=1;
             return true;

@@ -163,8 +163,18 @@ namespace NeonTeahouse.UI.Production
                 text.lineSpacing = theme.lineSpacing;
             }
             speaker.color = theme.gold;
+            speaker.alignment = TextAnchor.MiddleLeft;
             title.color = theme.gold;
+            title.fontSize = 13;
+            title.alignment = TextAnchor.MiddleLeft;
             subtitle.color = theme.neonCyan;
+            subtitle.alignment = TextAnchor.MiddleRight;
+            if (preparationTitle != null)
+            {
+                preparationTitle.fontSize = 13;
+                preparationTitle.alignment = TextAnchor.MiddleLeft;
+            }
+            if (feedbackTitle != null) feedbackTitle.alignment = TextAnchor.MiddleLeft;
             preparationTemperature.color = theme.neonCyan;
             infusionTime.color = theme.neonCyan;
             observationTitle.color = theme.neonCyan;
@@ -195,13 +205,36 @@ namespace NeonTeahouse.UI.Production
                 // the shared button palette is not multiplied into an almost black rectangle.
                 if (button.targetGraphic != null) button.targetGraphic.color = Color.white;
                 button.transition = UnityEngine.UI.Selectable.Transition.ColorTint;
+                var isPrimary = button == advance || button == feedbackContinue;
+                var isUtility = button == information || button == choiceInformation ||
+                    button == feedbackDetailsButton || button == preparationReset ||
+                    button.name == "TeaGuidanceButton";
                 var colors = button.colors;
-                colors.normalColor = theme.ButtonIdleColor; colors.highlightedColor = theme.button;
-                colors.pressedColor = theme.button; colors.selectedColor = theme.button;
+                if (isPrimary)
+                {
+                    colors.normalColor = theme.CinnabarColor;
+                    colors.highlightedColor = colors.pressedColor = colors.selectedColor = theme.CinnabarHoverColor;
+                }
+                else if (isUtility)
+                {
+                    colors.normalColor = theme.UtilityIdleColor;
+                    colors.highlightedColor = colors.pressedColor = colors.selectedColor = theme.button;
+                }
+                else
+                {
+                    colors.normalColor = theme.ButtonIdleColor;
+                    colors.highlightedColor = colors.pressedColor = colors.selectedColor = theme.button;
+                }
                 colors.disabledColor = theme.panel; colors.colorMultiplier = 1; colors.fadeDuration = .1f;
                 button.colors = colors;
                 var border = button.GetComponentInChildren<FormalPixelBorder>(true);
-                if (border != null) border.theme = theme;
+                if (border != null)
+                {
+                    border.theme = theme;
+                    border.tier = isPrimary ? FormalButtonTier.PrimaryCta
+                        : isUtility ? FormalButtonTier.UtilityChip
+                        : FormalButtonTier.Secondary;
+                }
             }
         }
 

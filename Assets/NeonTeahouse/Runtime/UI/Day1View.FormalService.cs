@@ -334,12 +334,16 @@ namespace NeonTeahouse.UI
             if (page.preparationReset != null)
             {
                 var rc = page.preparationReset.colors;
-                rc.normalColor = page.preparationReset.interactable ? new Color32(78, 52, 26, 255) : theme.panel;
-                rc.highlightedColor = rc.selectedColor = rc.pressedColor = new Color32(118, 78, 36, 255);
+                rc.normalColor = page.preparationReset.interactable ? theme.UtilityIdleColor : theme.panel;
+                rc.highlightedColor = rc.selectedColor = rc.pressedColor = theme.button;
                 rc.disabledColor = theme.panel;
                 page.preparationReset.colors = rc;
                 var rb = page.preparationReset.GetComponentInChildren<FormalPixelBorder>(true);
-                if (rb != null) rb.color = page.preparationReset.interactable ? theme.woodBronze : theme.button;
+                if (rb != null)
+                {
+                    rb.tier = FormalButtonTier.UtilityChip;
+                    rb.color = page.preparationReset.interactable ? theme.border : theme.button;
+                }
             }
             if (page.preparationAction != null)
             {
@@ -347,21 +351,33 @@ namespace NeonTeahouse.UI
                 var actionBorder = page.preparationAction.GetComponentInChildren<FormalPixelBorder>(true);
                 if (showBrewedCup && page.preparationAction.interactable)
                 {
-                    ac.normalColor = new Color32(30, 108, 86, 255);
-                    ac.highlightedColor = ac.selectedColor = ac.pressedColor = new Color32(46, 146, 114, 255);
-                    if (actionBorder != null) actionBorder.marked = true;
+                    ac.normalColor = new Color32(34, 112, 92, 255);
+                    ac.highlightedColor = ac.selectedColor = ac.pressedColor = new Color32(50, 148, 122, 255);
+                    if (actionBorder != null)
+                    {
+                        actionBorder.tier = FormalButtonTier.PrimaryCta;
+                        actionBorder.marked = true;
+                    }
                 }
                 else if (brewing && page.preparationAction.interactable)
                 {
-                    ac.normalColor = new Color32(118, 42, 46, 255);
-                    ac.highlightedColor = ac.selectedColor = ac.pressedColor = new Color32(156, 56, 58, 255);
-                    if (actionBorder != null) actionBorder.marked = stage == TeaPreparationStage.Steeping;
+                    ac.normalColor = theme.CinnabarColor;
+                    ac.highlightedColor = ac.selectedColor = ac.pressedColor = theme.CinnabarHoverColor;
+                    if (actionBorder != null)
+                    {
+                        actionBorder.tier = FormalButtonTier.PrimaryCta;
+                        actionBorder.marked = stage == TeaPreparationStage.Steeping;
+                    }
                 }
                 else
                 {
-                    ac.normalColor = theme.ButtonIdleColor;
+                    ac.normalColor = theme.UtilityIdleColor;
                     ac.highlightedColor = ac.selectedColor = ac.pressedColor = theme.button;
-                    if (actionBorder != null) actionBorder.marked = false;
+                    if (actionBorder != null)
+                    {
+                        actionBorder.tier = FormalButtonTier.UtilityChip;
+                        actionBorder.marked = false;
+                    }
                 }
                 ac.disabledColor = theme.panel;
                 page.preparationAction.colors = ac;

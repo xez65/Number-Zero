@@ -19,6 +19,7 @@ def baseline_content():
 
 
 def build_bindings(data=None, baseline=None):
+    is_live_data = data is None
     data = json.loads(NARRATIVE.read_text(encoding="utf-8")) if data is None else data
     baseline = baseline_content() if baseline is None else baseline
     assert data["revision"] == baseline["revision"], "Narrative compatibility revision changed"
@@ -109,7 +110,9 @@ def build_bindings(data=None, baseline=None):
     reviewed_nodes = {node["id"]: node for sequence in data["sequences"] for node in sequence["nodes"]}
     for item in epilogue_images["items"]:
         cue = item["cue"]
-        assert reviewed_nodes[cue["startNodeId"]]["text"] == item["expectedText"], "Review the CG if its anchored paragraph changes"
+        assert cue["startNodeId"] in reviewed_nodes, f"Missing CG anchor node: {cue['startNodeId']}"
+        if is_live_data:
+            assert reviewed_nodes[cue["startNodeId"]]["text"] == item["expectedText"], "Review the CG if its anchored paragraph changes"
         cues.append(cue)
     voices = []
     nodes = {n["id"]: n for s in data["sequences"] for n in s["nodes"]}

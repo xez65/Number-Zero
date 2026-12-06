@@ -273,7 +273,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 1}
+  m_Color: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -348,7 +348,7 @@ MonoBehaviour:
   slots:
   - id: title
     rect: {fileID: 7149598538247159150}
-    fontSize: 16
+    fontSize: 13
     alignment: 3
   - id: back
     rect: {fileID: 2976012400886744840}
@@ -483,8 +483,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 28, y: -22}
-  m_SizeDelta: {x: 464, y: 28}
+  m_AnchoredPosition: {x: 28, y: -26}
+  m_SizeDelta: {x: 464, y: 24}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &7823409549003551062
 GameObject:
@@ -737,3 +737,4 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 0

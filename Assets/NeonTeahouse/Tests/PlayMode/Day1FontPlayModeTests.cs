@@ -425,7 +425,7 @@ namespace NeonTeahouse.Tests
 
                 if (isPixelFormal && isFormal)
                 {
-                    if (text.fontSize != 12 && text.fontSize != 16 &&
+                    if (text.fontSize != 12 && text.fontSize != 13 && text.fontSize != 14 && text.fontSize != 16 &&
                         (text.fontSize < MinUiFontSize || text.fontSize % UiFontGridPx != 0))
                     {
                         if (text.fontSize < 12)

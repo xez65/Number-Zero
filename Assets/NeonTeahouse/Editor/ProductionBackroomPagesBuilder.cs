@@ -76,7 +76,8 @@ namespace NeonTeahouse.Editor
 
         private static void Room(FormalBackroomPage page, List<FormalUtilitySlot> slots)
         {
-            Background(page, "Assets/NeonTeahouse/Resources/NarrativeBackgrounds/teahouse-backroom-night.png");
+            Background(page, "Assets/NeonTeahouse/Resources/UI/Production/teahouse-backroom-hub-night.png");
+            FormalBackroomAmbientLoop.Attach(page);
             Panel("RoomHeader", page.transform, page.theme, 16, 12, 262, 56);
             Add(slots, "heading", page.transform, 28, 20, 40, 24, 16);
             Add(slots, "chapter", page.transform, 28, 46, 238, 18);

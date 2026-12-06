@@ -11,6 +11,9 @@ namespace NeonTeahouse.UI.Production
         public GameUITheme theme;
         public FormalUtilitySlot[] slots=Array.Empty<FormalUtilitySlot>();
         private Text boundStatus;
+        private Button boundSave,boundSkip,boundPause,boundNext;
+        private SlotLayout originalSave,originalSkip,originalPause;
+        private CanvasGroup headingSurfaceGroup;
         public bool IsBound{get;private set;}
         public FormalUtilitySlot Find(string id)=>Array.Find(slots,x=>x!=null&&x.id==id);
         public bool Validate(out string error)
@@ -30,7 +33,7 @@ namespace NeonTeahouse.UI.Production
             transform.SetParent(overlay,false);var root=(RectTransform)transform;
             root.anchorMin=root.anchorMax=root.pivot=new Vector2(0,1);root.anchoredPosition=Vector2.zero;
             root.sizeDelta=new Vector2(640,360);root.localScale=Vector3.one*3;root.localRotation=Quaternion.identity;
-            Adopt("heading",heading);Style(heading,16);Adopt("status",status);Style(status,12);boundStatus=status;
+            Adopt("heading",heading);Style(heading,13);heading.alignment=TextAnchor.MiddleLeft;heading.color=theme.gold;Adopt("status",status);Style(status,12);boundStatus=status;
             Adopt("dialogue",dialogue.transform);
             var owner=Find("dialogue").rect;
             for(var i=owner.childCount-1;i>=0;i--){var child=owner.GetChild(i);if(child!=dialogue.transform)child.SetParent(dialogue.transform,false);}
@@ -39,9 +42,95 @@ namespace NeonTeahouse.UI.Production
             var viewport=reading.GetComponent<Image>();if(viewport!=null){viewport.color=Color.clear;viewport.overrideSprite=null;viewport.sprite=null;}
             Style(body,12);var rect=body.rectTransform;rect.anchorMin=new Vector2(0,1);rect.anchorMax=Vector2.one;
             rect.pivot=new Vector2(0,1);rect.anchoredPosition=Vector2.zero;rect.sizeDelta=new Vector2(0,0);rect.localScale=Vector3.one;
+            boundSave=save;boundSkip=skip;boundPause=pause;boundNext=next;
+            originalSave=CaptureSlot(Find("save"));
+            originalSkip=CaptureSlot(Find("skip"));
+            originalPause=CaptureSlot(Find("pause"));
+            var headingSurface=transform.Find("HeadingSurface");
+            if(headingSurface!=null)
+            {
+                headingSurfaceGroup=headingSurface.GetComponent<CanvasGroup>();
+                if(headingSurfaceGroup==null)headingSurfaceGroup=headingSurface.gameObject.AddComponent<CanvasGroup>();
+                headingSurfaceGroup.blocksRaycasts=false;
+                headingSurfaceGroup.interactable=false;
+            }
             foreach(var item in new[]{new Binding("next",next),new Binding("skip",skip),new Binding("pause",pause),new Binding("save",save)})
             {Adopt(item.id,item.button);StyleButton(item.button);}
             IsBound=true;gameObject.SetActive(true);RefreshStatus();
+        }
+        public void SetHeadingAlpha(float alpha)
+        {
+            if(headingSurfaceGroup!=null)
+            {
+                headingSurfaceGroup.alpha=Mathf.Clamp01(alpha);
+                headingSurfaceGroup.blocksRaycasts=false;
+                headingSurfaceGroup.interactable=false;
+            }
+        }
+        public void SetVideoPresentationMode(bool isVideo)
+        {
+            if(!IsBound)return;
+            var saveSlot=Find("save");
+            var pauseSlot=Find("pause");
+            var skipSlot=Find("skip");
+            if(isVideo)
+            {
+                SetSlotTopLeft(saveSlot,new Vector2(0f,-344f),new Vector2(60f,16f));
+                SetSlotTopLeft(pauseSlot,new Vector2(290f,-344f),new Vector2(60f,16f));
+                SetSlotTopLeft(skipSlot,new Vector2(580f,-344f),new Vector2(60f,16f));
+                ApplyButtonPresentation(boundSave,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
+                ApplyButtonPresentation(boundPause,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
+                ApplyButtonPresentation(boundSkip,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
+            }
+            else
+            {
+                RestoreSlot(saveSlot,originalSave);
+                RestoreSlot(pauseSlot,originalPause);
+                RestoreSlot(skipSlot,originalSkip);
+                ApplyButtonPresentation(boundSave,12,new Vector2(4f,3f),new Vector2(-4f,-3f));
+                ApplyButtonPresentation(boundPause,12,new Vector2(4f,3f),new Vector2(-4f,-3f));
+                ApplyButtonPresentation(boundSkip,12,new Vector2(4f,3f),new Vector2(-4f,-3f));
+                RefreshButtonBorders(boundNext);
+                SetHeadingAlpha(1f);
+            }
+        }
+        private static SlotLayout CaptureSlot(FormalUtilitySlot slot)
+        {return slot!=null&&slot.rect!=null?new SlotLayout(slot.rect):default;}
+        private static void SetSlotTopLeft(FormalUtilitySlot slot,Vector2 anchoredPosition,Vector2 sizeDelta)
+        {
+            if(slot==null||slot.rect==null)return;
+            var slotRect=slot.rect;
+            slotRect.anchorMin=new Vector2(0f,1f);
+            slotRect.anchorMax=new Vector2(0f,1f);
+            slotRect.pivot=new Vector2(0f,1f);
+            slotRect.anchoredPosition=anchoredPosition;
+            slotRect.sizeDelta=sizeDelta;
+        }
+        private static void RestoreSlot(FormalUtilitySlot slot,SlotLayout layout)
+        {
+            if(slot==null||slot.rect==null)return;
+            layout.Apply(slot.rect);
+        }
+        private static void ApplyButtonPresentation(Button button,int fontSize,Vector2 offsetMin,Vector2 offsetMax)
+        {
+            if(button==null)return;
+            var label=button.GetComponentInChildren<Text>(true);
+            if(label!=null)
+            {
+                label.fontSize=fontSize;
+                label.rectTransform.offsetMin=offsetMin;
+                label.rectTransform.offsetMax=offsetMax;
+                label.alignment=TextAnchor.MiddleCenter;
+                label.SetAllDirty();
+            }
+            RefreshButtonBorders(button);
+        }
+        private static void RefreshButtonBorders(Button button)
+        {
+            if(button==null)return;
+            var borders=button.GetComponentsInChildren<FormalPixelBorder>(true);
+            for(var i=0;i<borders.Length;i++)
+                if(borders[i]!=null)borders[i].SetVerticesDirty();
         }
         private void LateUpdate(){if(IsBound)RefreshStatus();}
         private void RefreshStatus()=>Find("status").rect.gameObject.SetActive(boundStatus!=null&&!string.IsNullOrEmpty(boundStatus.text));
@@ -78,5 +167,13 @@ namespace NeonTeahouse.UI.Production
         }
         private readonly struct Binding
         {public readonly string id;public readonly Button button;public Binding(string key,Button control){id=key;button=control;}}
+        private readonly struct SlotLayout
+        {
+            public readonly Vector2 anchorMin,anchorMax,pivot,anchoredPosition,sizeDelta;
+            public SlotLayout(RectTransform rect)
+            {anchorMin=rect.anchorMin;anchorMax=rect.anchorMax;pivot=rect.pivot;anchoredPosition=rect.anchoredPosition;sizeDelta=rect.sizeDelta;}
+            public void Apply(RectTransform rect)
+            {rect.anchorMin=anchorMin;rect.anchorMax=anchorMax;rect.pivot=pivot;rect.anchoredPosition=anchoredPosition;rect.sizeDelta=sizeDelta;}
+        }
     }
 }

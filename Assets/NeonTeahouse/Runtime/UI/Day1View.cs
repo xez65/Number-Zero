@@ -334,7 +334,7 @@ namespace NeonTeahouse.UI
         // different function (:369-374) and shipped with this batch. The hint above stays literal
         // for the reason G1's addendum gives - this slice has one day - not for the reason this
         // comment invented.
-        public const string MenuTitle = "霓虹茶舍";
+        public const string MenuTitle = "代号零  长安茶忆录";
         public const string MenuTagline = "灯亮着，就还有回来的人。";
         public const string MenuNewGameLabel = "开始新游戏";
         public const string MenuContinueLabel = "继续游戏";

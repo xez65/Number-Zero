@@ -17,7 +17,6 @@ namespace NeonTeahouse.Tests
                 .FirstOrDefault(t => t != null);
             Assert.That(type, Is.Not.Null);
             var method = type.GetMethod("RotationFromStyle", BindingFlags.Static | BindingFlags.NonPublic);
-            if (method == null) Assert.Ignore("Upstream UPM com.kyrylokuzyk.primetween@1.4.0 does not expose legacy vendored RotationFromStyle helper.");
             Assert.That(method, Is.Not.Null);
             var expected = Quaternion.Euler(x, y, z);
             var style = new UnityEngine.UIElements.Rotate(expected);
@@ -31,7 +30,6 @@ namespace NeonTeahouse.Tests
             var type = AppDomain.CurrentDomain.GetAssemblies()
                 .Select(a => a.GetType("MCPForUnity.Runtime.Helpers.UnityObjectIdCompat"))
                 .FirstOrDefault(t => t != null);
-            if (type == null) Assert.Ignore("External com.coplaydev.unity-mcp package excluded from portable repository.");
             Assert.That(type, Is.Not.Null, "The installed editor integration must expose its object handle adapter.");
             var forward = type.GetMethod("GetInstanceIDCompat", BindingFlags.Public | BindingFlags.Static);
             var reverse = type.GetMethod("InstanceIDToObjectCompat", BindingFlags.Public | BindingFlags.Static);

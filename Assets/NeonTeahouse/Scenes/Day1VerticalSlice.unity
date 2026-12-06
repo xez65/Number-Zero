@@ -6042,7 +6042,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "\u9713\u8679\u8336\u820D"
+  m_Text: "\u4EE3\u53F7\u96F6  \u957F\u5B89\u8336\u5FC6\u5F55"
 --- !u!222 &467821941
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6729,6 +6729,7 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 2
 --- !u!222 &559680772
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -10237,7 +10238,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4776172775433365925, guid: 320972654b4ed434fa9175a88dd921d4, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 92
+      value: 94
       objectReference: {fileID: 0}
     - target: {fileID: 4818431283362547975, guid: 320972654b4ed434fa9175a88dd921d4, type: 3}
       propertyPath: m_AnchorMax.x
@@ -11604,7 +11605,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
   m_Material: {fileID: 0}
-  m_Color: {r: 0.91764706, g: 0.8784314, b: 0.78431374, a: 1}
+  m_Color: {r: 0.9490196, g: 0.91764706, b: 0.8784314, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -13436,6 +13437,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3108295389755464605, guid: cd03c2bfacc13f24eb542d9f5898f9d6, type: 3}
+      propertyPath: windowGraphic
+      value: 
+      objectReference: {fileID: 1160663345}
+    - target: {fileID: 3108295389755464605, guid: cd03c2bfacc13f24eb542d9f5898f9d6, type: 3}
+      propertyPath: interiorGraphic
+      value: 
+      objectReference: {fileID: 1160663344}
     - target: {fileID: 6790400260460644573, guid: cd03c2bfacc13f24eb542d9f5898f9d6, type: 3}
       propertyPath: m_Name
       value: FormalBackroomPage
@@ -13461,6 +13470,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59b1e2ab62d488d4b8040eea335468fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.FormalBackroomPage
+--- !u!114 &1160663344 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8591947898451932883, guid: cd03c2bfacc13f24eb542d9f5898f9d6, type: 3}
+  m_PrefabInstance: {fileID: 1160663341}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b2b5c2a5c82c7a41b22dbdf88a0e007, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.BackroomInteriorAmbientGraphic
+--- !u!114 &1160663345 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7505525348300994578, guid: cd03c2bfacc13f24eb542d9f5898f9d6, type: 3}
+  m_PrefabInstance: {fileID: 1160663341}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ee023aed50dba64483fca01998f7945, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.BackroomWindowAmbientGraphic
 --- !u!1 &1160971866
 GameObject:
   m_ObjectHideFlags: 0
@@ -23379,8 +23410,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 108, y: -4}
-  m_SizeDelta: {x: 80, y: 22}
+  m_AnchoredPosition: {x: 108, y: -5}
+  m_SizeDelta: {x: 80, y: 21}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &2042408713
 MonoBehaviour:
@@ -23403,11 +23434,11 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.09411765, g: 0.12941177, b: 0.2, a: 1}
-    m_HighlightedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_PressedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_SelectedColor: {r: 0.29803923, g: 0.22745098, b: 0.21176471, a: 1}
-    m_DisabledColor: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 1}
+    m_NormalColor: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 0.8784314}
+    m_HighlightedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_PressedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_SelectedColor: {r: 0.18431373, g: 0.15294118, b: 0.17254902, a: 1}
+    m_DisabledColor: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:

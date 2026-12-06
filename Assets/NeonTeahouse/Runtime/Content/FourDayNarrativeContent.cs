@@ -149,6 +149,7 @@ namespace NeonTeahouse.Content
         {
             content.narrative = this;
             content.narrativeDay = day;
+            DayProseOverlay.Apply(content, day);
             if (day == 2) RenameDisplayText(content);
             content.title = days[day - 1].title;
             content.location = "终南山北麓 · 茶舍";

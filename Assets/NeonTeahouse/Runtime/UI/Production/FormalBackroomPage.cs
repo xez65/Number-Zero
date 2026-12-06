@@ -46,9 +46,58 @@ namespace NeonTeahouse.UI.Production
             original.transform.SetParent(slot.rect, false);
             FormalUtilityPage.Fill((RectTransform)original.transform);
             if (style) Style(original.gameObject, slot.fontSize, slot.alignment);
+            ApplySlotSemantics(id, original.gameObject);
             adopted.Add(original);
             if (id == "monologue") monologueScroll.content = (RectTransform)original.transform;
             return true;
+        }
+
+        private void ApplySlotSemantics(string id, GameObject control)
+        {
+            if (control == null || theme == null) return;
+            var text = control.GetComponent<Text>();
+            if (text != null)
+            {
+                if (id == "heading" || id == "phoneTitle")
+                {
+                    text.color = theme.gold;
+                    text.fontSize = 13;
+                    text.alignment = TextAnchor.MiddleLeft;
+                }
+                else if (id == "monologueSpeaker")
+                {
+                    text.color = theme.gold;
+                    text.alignment = TextAnchor.MiddleLeft;
+                }
+                else if (id == "chapter" || id == "phoneStatus")
+                {
+                    text.color = theme.neonCyan;
+                    text.alignment = TextAnchor.MiddleLeft;
+                }
+            }
+            var button = control.GetComponent<Button>();
+            if (button == null) return;
+            var border = button.GetComponentInChildren<FormalBackroomBorder>(true);
+            if (id == "next" || id == "ForumReplySend")
+            {
+                var colors = button.colors;
+                colors.normalColor = theme.CinnabarColor;
+                colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.CinnabarHoverColor;
+                colors.disabledColor = theme.panel;
+                button.colors = colors;
+                if (border != null) border.tier = FormalButtonTier.PrimaryCta;
+                var label = button.GetComponentInChildren<Text>(true);
+                if (label != null) label.color = theme.IvoryColor;
+            }
+            else if (id == "save" || id == "restart" || id == "menu" || id == "phoneBack" || id == "phoneHome" || id == "phoneClose" || id == "ForumReplyCancel")
+            {
+                var colors = button.colors;
+                colors.normalColor = theme.UtilityIdleColor;
+                colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.button;
+                colors.disabledColor = theme.panel;
+                button.colors = colors;
+                if (border != null) border.tier = FormalButtonTier.UtilityChip;
+            }
         }
 
         public void RefreshMonologue(Text text)

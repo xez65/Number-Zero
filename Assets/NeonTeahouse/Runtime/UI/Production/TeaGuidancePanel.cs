@@ -25,6 +25,9 @@ namespace NeonTeahouse.UI.Production
             EnsureModalBackdrop();
             EnsureScrollAffordance();
             title.text = "调茶手记";
+            title.fontSize = 13;
+            title.alignment = TextAnchor.MiddleLeft;
+            if (theme != null) title.color = theme.gold;
             body.text = text;
             for (var i = 0; i < tabs.Length; i++)
             {

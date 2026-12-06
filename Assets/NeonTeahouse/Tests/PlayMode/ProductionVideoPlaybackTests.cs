@@ -30,6 +30,7 @@ namespace NeonTeahouse.Tests
         private Day1Snapshot state;
         private string evidence;
         private float lastMeanLuma, lastStdLuma, lastGreenFraction;
+        private float lastEdgeMeanLuma;
 
         private sealed class VideoCase
         {
@@ -51,6 +52,7 @@ namespace NeonTeahouse.Tests
 
         private static readonly VideoCase[] Cases =
         {
+            new VideoCase("film-01", 1, "A", 15.5, 3),
             new VideoCase("film-02-A", 3, "A", 13.5),
             new VideoCase("film-02-B", 3, "B", 5.2),
             new VideoCase("film-02-C", 3, "C", 5.0),
@@ -62,7 +64,7 @@ namespace NeonTeahouse.Tests
         };
 
         [UnityTest, Timeout(360000)]
-        public IEnumerator AllSevenVideosDecodeWithFormalControlsAndPreserveDialogue()
+        public IEnumerator AllEightVideosDecodeWithFormalControlsAndPreserveDialogue()
         {
             var rootEvidence = Environment.GetEnvironmentVariable("DAY1_EVIDENCE_DIR");
             if (string.IsNullOrWhiteSpace(rootEvidence))
@@ -192,35 +194,75 @@ namespace NeonTeahouse.Tests
                 Assert.That(player.LastPlaybackError, Is.Null, testCase.CueId + ": " + player.LastPlaybackError);
                 Assert.That(vp.isPrepared, Is.True, testCase.CueId + " failed to prepare.");
 
-                var seekDone = false;
-                VideoPlayer.EventHandler onSeek = _ => seekDone = true;
-                vp.seekCompleted += onSeek;
-                try
+                if (testCase.CueId == "film-03-A")
                 {
-                    var clampedSeek = Math.Min(testCase.SeekSeconds, Math.Max(0.5, vp.length - 0.8));
-                    vp.time = clampedSeek;
-                    var seekDeadline = Time.realtimeSinceStartup + 5f;
-                    while ((!seekDone && Math.Abs(vp.time - clampedSeek) > 1.5) && Time.realtimeSinceStartup < seekDeadline)
+                    yield return SeekTo(vp, testCase.SeekSeconds);
+
+                    // Wait until fade-in curtain has completely cleared (>= 0.7s) and frames have presented.
+                    while (Time.realtimeSinceStartup - syncStartTime < 0.7f)
+                        yield return null;
+                    for (var f = 0; f < 4; f++)
+                        yield return null;
+
+                    var visibleDeadline = Time.realtimeSinceStartup + 1.0f;
+                    while (player.HeadingAlpha <= 0.90f && Time.realtimeSinceStartup < visibleDeadline)
+                        yield return null;
+                    Assert.That(player.HeadingAlpha, Is.GreaterThan(0.90f),
+                        testCase.CueId + " title bar should be visible during the 1-2s hold window.");
+                    Assert.That(vp.isPlaying, Is.True, testCase.CueId + " should be actively playing before title-visible capture.");
+                    Assert.That(vp.frame, Is.GreaterThanOrEqualTo(0), testCase.CueId);
+                    yield return CaptureAndCheckPixels("film-03-A-title-visible", expectHeadingHidden: false);
+
+                    var fadeDeadline = Time.realtimeSinceStartup + 4.5f;
+                    while (player.HeadingAlpha > 0.01f && Time.realtimeSinceStartup < fadeDeadline)
+                        yield return null;
+                    Assert.That(player.HeadingAlpha, Is.LessThanOrEqualTo(0.01f),
+                        testCase.CueId + " title bar should fade out after hold.");
+
+                    yield return SeekTo(vp, testCase.SeekSeconds);
+                    for (var f = 0; f < 4; f++)
                         yield return null;
                 }
-                finally
+                else
                 {
-                    vp.seekCompleted -= onSeek;
-                }
+                    while (Time.realtimeSinceStartup - syncStartTime < 0.7f)
+                        yield return null;
+                    var fadeDeadline = Time.realtimeSinceStartup + 4.5f;
+                    while (player.HeadingAlpha > 0.01f && Time.realtimeSinceStartup < fadeDeadline)
+                        yield return null;
+                    Assert.That(player.HeadingAlpha, Is.LessThanOrEqualTo(0.01f),
+                        testCase.CueId + " title bar should fade out after hold.");
 
-                // Wait until fade-in curtain has completely cleared (>= 0.6s) and frames have presented.
-                while (Time.realtimeSinceStartup - syncStartTime < 0.7f)
-                    yield return null;
-                for (var f = 0; f < 4; f++)
-                    yield return null;
+                    yield return SeekTo(vp, testCase.SeekSeconds);
+                    for (var f = 0; f < 4; f++)
+                        yield return null;
+                }
 
                 Assert.That(vp.isPlaying, Is.True, testCase.CueId + " should be actively playing before capture.");
                 Assert.That(vp.frame, Is.GreaterThanOrEqualTo(0), testCase.CueId);
 
-                yield return CaptureAndCheckPixels(testCase.CueId);
+                yield return CaptureAndCheckPixels(testCase.CueId, expectHeadingHidden: true);
                 Assert.That(lastMeanLuma, Is.GreaterThan(0.08f), testCase.CueId + " decoded frame too dark: " + lastMeanLuma);
                 Assert.That(lastStdLuma, Is.GreaterThan(0.04f), testCase.CueId + " decoded frame too flat: " + lastStdLuma);
                 Assert.That(lastGreenFraction, Is.LessThan(0.70f), testCase.CueId + " decoded frame looks green-corrupted.");
+
+                if (testCase.CueId == "film-03-A")
+                {
+                    // Verify Spacebar shortcut toggles pause/resume without skipping playback.
+                    Assert.That(player.TryTogglePauseByShortcut(), Is.True, testCase.CueId + " Space shortcut should pause.");
+                    yield return null;
+                    yield return null;
+                    Assert.That(vp.isPlaying, Is.False, testCase.CueId + " Space shortcut did not pause VideoPlayer.");
+                    Assert.That(player.IsPlayingVideo, Is.True, testCase.CueId + " Space shortcut must not skip video.");
+                    Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("继续播放"));
+
+                    Assert.That(player.TryTogglePauseByShortcut(), Is.True, testCase.CueId + " Space shortcut should resume.");
+                    yield return null;
+                    yield return null;
+                    Assert.That(vp.isPlaying, Is.True, testCase.CueId + " Space shortcut did not resume VideoPlayer.");
+                    Assert.That(player.IsPlayingVideo, Is.True, testCase.CueId + " Space shortcut resume must remain in video.");
+                    Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("暂停"));
+                }
 
                 // Verify Pause button works
                 Press(Find("CinematicPause"));
@@ -272,6 +314,125 @@ namespace NeonTeahouse.Tests
                 "{\"verifiedCues\":" + Cases.Length + ",\"items\":[" + string.Join(",", reportEntries) + "]}");
         }
 
+        [UnityTest, Timeout(120000)]
+        public IEnumerator CutsceneVideoFillsFullViewportEvenUnderIntegerLetterbox()
+        {
+            var rootEvidence = Environment.GetEnvironmentVariable("DAY1_EVIDENCE_DIR");
+            if (string.IsNullOrWhiteSpace(rootEvidence))
+                rootEvidence = Path.Combine(Path.GetTempPath(), "neon-teahouse-video-test");
+            evidence = Path.Combine(rootEvidence, "production-videos");
+            Directory.CreateDirectory(evidence);
+
+            yield return SceneManager.LoadSceneAsync("Assets/NeonTeahouse/Scenes/Day1VerticalSlice.unity");
+            yield return null;
+
+            boot = Object.FindAnyObjectByType<Day1Bootstrap>();
+            Assert.That(boot, Is.Not.Null);
+            var audioDirector = Object.FindAnyObjectByType<AudioDirector>();
+
+            if (boot.Cinematics != null)
+            {
+                boot.Cinematics.ResetSession();
+                var emptyMedia = ScriptableObject.CreateInstance<CinematicCatalog>();
+                boot.ConfigureCinematics(emptyMedia);
+                Object.Destroy(emptyMedia);
+                boot.Cinematics.enabled = false;
+                var oldCanvas = boot.View.GetComponentsInChildren<Canvas>(true)
+                    .FirstOrDefault(x => x.name == "CinematicCanvas");
+                if (oldCanvas != null && oldCanvas.gameObject != boot.View.GetComponentInParent<Canvas>().gameObject)
+                    Object.Destroy(oldCanvas.gameObject);
+            }
+
+            boot.View.CloseMenu();
+            for (var deadline = Time.realtimeSinceStartup + 2f;
+                 boot.View.ScreenTransitionBlocked && Time.realtimeSinceStartup < deadline;)
+                yield return null;
+            yield return null;
+
+            if (boot.View.GetComponentsInChildren<FormalCinematicControls>(true).All(x => x.IsBound))
+            {
+                var prefab = Resources.Load<FormalCinematicControls>(FormalCinematicControls.ResourcePath);
+                Assert.That(prefab, Is.Not.Null);
+                formalControls = Object.Instantiate(prefab, boot.View.transform, false);
+            }
+
+            var catalog = boot.View.ImportedPageArt.cinematics;
+            var narrative = FourDayNarrativeContent.Load(
+                File.ReadAllText("Assets/NeonTeahouse/Data/four-day-narrative.json"));
+            var cue = catalog.cues.Single(x => x.id == "film-03-A");
+
+            content = Day1ContentLoader.Load(
+                File.ReadAllText("Assets/NeonTeahouse/Data/day4.json"),
+                DayContentShape.ForDay(4));
+            narrative.Attach(content, 4);
+
+            state = new Day1Snapshot
+            {
+                campaignId = "productionvideointegerfill",
+                day = 4,
+                phase = Day1Phase.Narrative,
+                grade = "A",
+                finaleFlowVersion = 1,
+                tomoriOutcome = "partner",
+                narrativeRevision = narrative.revision,
+                narrativeCursor = new NarrativeCursor { sequenceId = cue.sequenceId, nodeId = cue.startNodeId }
+            };
+            state = JsonUtility.FromJson<Day1Snapshot>(JsonUtility.ToJson(state));
+
+            boot.View.Render(state, content);
+            for (var deadline = Time.realtimeSinceStartup + 3f;
+                 boot.View.ScreenTransitionBlocked && Time.realtimeSinceStartup < deadline;)
+                yield return null;
+
+            playerHost = new GameObject("Production video integer-letterbox verification");
+            player = playerHost.AddComponent<CinematicPlayer>();
+            player.Configure(boot.View, catalog);
+            if (audioDirector != null) player.BindAudioDirector(audioDirector);
+
+            var vp = player.GetComponent<VideoPlayer>();
+            var syncStartTime = Time.realtimeSinceStartup;
+            player.Sync(content, state);
+            yield return null;
+
+            var prepareDeadline = Time.realtimeSinceStartup + 12f;
+            while (!vp.isPrepared && player.IsPlayingVideo && Time.realtimeSinceStartup < prepareDeadline)
+                yield return null;
+            Assert.That(vp.isPrepared, Is.True, player.LastPlaybackError);
+
+            while (Time.realtimeSinceStartup - syncStartTime < 0.7f)
+                yield return null;
+            var fadeDeadline = Time.realtimeSinceStartup + 4.5f;
+            while (player.HeadingAlpha > 0.01f && Time.realtimeSinceStartup < fadeDeadline)
+                yield return null;
+            Assert.That(player.HeadingAlpha, Is.LessThanOrEqualTo(0.01f),
+                "film-03-A integer-mode title bar should fade out before capture.");
+
+            yield return SeekTo(vp, 11.5);
+            for (var f = 0; f < 4; f++)
+                yield return null;
+
+            // Simulate a 1600x900 display in default integer-pixel mode (Scale = 2 -> Day1View is 1280x720).
+            // The cutscene overlay, video, and controls must expand to fill the entire 1600x900 viewport.
+            yield return CaptureAndCheckPixels("film-03-A-1600x900-integer-mode", 1600, 900, 2f, expectDay1ViewInset: true, expectHeadingHidden: true);
+            Assert.That(lastMeanLuma, Is.GreaterThan(0.08f));
+            Assert.That(lastEdgeMeanLuma, Is.GreaterThan(0.03f), "Outer margin bands outside 1280x720 must display active video rather than black letterbox bars.");
+
+            // Verify Spacebar shortcut toggles pause/resume under integer-letterbox viewport too.
+            Assert.That(player.TryTogglePauseByShortcut(), Is.True, "1600x900 Space shortcut should pause.");
+            yield return null;
+            yield return null;
+            Assert.That(vp.isPlaying, Is.False, "1600x900 Space shortcut did not pause VideoPlayer.");
+            Assert.That(player.IsPlayingVideo, Is.True, "1600x900 Space shortcut must not skip video.");
+            Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("继续播放"));
+
+            Assert.That(player.TryTogglePauseByShortcut(), Is.True, "1600x900 Space shortcut should resume.");
+            yield return null;
+            yield return null;
+            Assert.That(vp.isPlaying, Is.True, "1600x900 Space shortcut did not resume VideoPlayer.");
+            Assert.That(player.IsPlayingVideo, Is.True, "1600x900 Space shortcut resume must remain in video.");
+            Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("暂停"));
+        }
+
         private Button Find(string name) =>
             boot.View.GetComponentsInChildren<Button>(true).Single(x => x.name == name);
 
@@ -289,40 +450,160 @@ namespace NeonTeahouse.Tests
             button.onClick.Invoke();
         }
 
-        private IEnumerator CaptureAndCheckPixels(string name)
+        private static IEnumerator SeekTo(VideoPlayer vp, double targetSeconds)
+        {
+            var seekDone = false;
+            VideoPlayer.EventHandler onSeek = _ => seekDone = true;
+            vp.seekCompleted += onSeek;
+            try
+            {
+                var clampedSeek = Math.Min(targetSeconds, Math.Max(0.5, vp.length - 0.8));
+                vp.time = clampedSeek;
+                var seekDeadline = Time.realtimeSinceStartup + 5f;
+                while ((!seekDone && Math.Abs(vp.time - clampedSeek) > 1.5) && Time.realtimeSinceStartup < seekDeadline)
+                    yield return null;
+            }
+            finally
+            {
+                vp.seekCompleted -= onSeek;
+            }
+        }
+
+        private IEnumerator CaptureAndCheckPixels(string name, bool expectHeadingHidden)
+        {
+            return CaptureAndCheckPixels(name, 1920, 1080, 3f, expectDay1ViewInset: false, expectHeadingHidden: expectHeadingHidden);
+        }
+
+        private IEnumerator CaptureAndCheckPixels(string name, int width, int height, float rootScaleFactor, bool expectDay1ViewInset, bool expectHeadingHidden)
         {
             yield return null;
             var camera = Camera.main;
-            var canvases = boot.View.GetComponentsInChildren<Canvas>(true)
-                .Concat(new[] { boot.View.GetComponentInParent<Canvas>() }).Distinct().ToArray();
-            var modes = canvases.Select(x => x.renderMode).ToArray();
-            var cameras = canvases.Select(x => x.worldCamera).ToArray();
-            var distances = canvases.Select(x => x.planeDistance).ToArray();
-            var target = new RenderTexture(1920, 1080, 24);
-            var texture = new Texture2D(1920, 1080, TextureFormat.RGB24, false);
-            var previousTarget = camera.targetTexture;
-            var previousActive = RenderTexture.active;
+            var hostCanvas = boot.View.GetComponentInParent<Canvas>();
+            var rootCanvas = hostCanvas != null ? hostCanvas.rootCanvas : null;
+            Assert.That(rootCanvas, Is.Not.Null);
+            var pixelCanvas = rootCanvas.GetComponent<IntegerPixelCanvas>();
+            var scaler = rootCanvas.GetComponent<CanvasScaler>();
+            var viewRect = (RectTransform)boot.View.transform;
+
+            var oldPixelEnabled = pixelCanvas != null && pixelCanvas.enabled;
+            var oldScalerEnabled = scaler != null && scaler.enabled;
+            var oldMode = rootCanvas.renderMode;
+            var oldWorldCamera = rootCanvas.worldCamera;
+            var oldPlaneDistance = rootCanvas.planeDistance;
+            var oldScaleFactor = rootCanvas.scaleFactor;
+            var oldViewPos = viewRect.anchoredPosition;
+            var oldTarget = camera.targetTexture;
+            var oldRect = camera.rect;
+            var oldAspect = camera.aspect;
+            var oldActive = RenderTexture.active;
+
+            var target = new RenderTexture(width, height, 24);
+            var texture = new Texture2D(width, height, TextureFormat.RGB24, false);
             try
             {
-                foreach (var canvas in canvases)
-                {
-                    canvas.renderMode = RenderMode.ScreenSpaceCamera;
-                    canvas.worldCamera = camera;
-                    canvas.planeDistance = 5;
-                }
+                if (pixelCanvas != null) pixelCanvas.enabled = false;
+                if (scaler != null) scaler.enabled = false;
                 camera.targetTexture = target;
+                camera.rect = new Rect(0f, 0f, 1f, 1f);
+                camera.aspect = (float)width / height;
+
+                rootCanvas.renderMode = RenderMode.ScreenSpaceCamera;
+                rootCanvas.worldCamera = camera;
+                rootCanvas.planeDistance = 5f;
+                rootCanvas.scaleFactor = rootScaleFactor;
+                viewRect.anchoredPosition = Vector2.zero;
+
+                DirtyAllTexts();
                 Canvas.ForceUpdateCanvases();
+                player.SyncViewportLayout();
+                Canvas.ForceUpdateCanvases();
+
+                var viewBounds = ScreenBounds(viewRect, camera);
+                if (expectDay1ViewInset)
+                {
+                    Assert.That(viewBounds.width, Is.EqualTo(640f * rootScaleFactor).Within(2f), name + " Day1View should remain integer-scaled.");
+                    Assert.That(viewBounds.height, Is.EqualTo(360f * rootScaleFactor).Within(2f), name + " Day1View should remain integer-scaled.");
+                }
+
+                var overlayRect = boot.View.GetComponentsInChildren<RectTransform>(true).Single(x => x.name == "CinematicOverlay");
+                var videoRect = boot.View.GetComponentsInChildren<RawImage>(true).Single(x => x.name == "CinematicVideo").rectTransform;
+                var overlayBounds = ScreenBounds(overlayRect, camera);
+                var videoBounds = ScreenBounds(videoRect, camera);
+                Assert.That(overlayBounds.xMin, Is.EqualTo(0f).Within(2f), name + " overlay xMin");
+                Assert.That(overlayBounds.yMin, Is.EqualTo(0f).Within(2f), name + " overlay yMin");
+                Assert.That(overlayBounds.width, Is.EqualTo(width).Within(2f), name + " overlay width");
+                Assert.That(overlayBounds.height, Is.EqualTo(height).Within(2f), name + " overlay height");
+                Assert.That(videoBounds.xMin, Is.EqualTo(0f).Within(2f), name + " video xMin");
+                Assert.That(videoBounds.yMin, Is.EqualTo(0f).Within(2f), name + " video yMin");
+                Assert.That(videoBounds.width, Is.EqualTo(width).Within(2f), name + " video width");
+                Assert.That(videoBounds.height, Is.EqualTo(height).Within(2f), name + " video height");
+
+                var controls = boot.View.GetComponentsInChildren<FormalCinematicControls>(true).FirstOrDefault(x => x.IsBound);
+                Assert.That(controls, Is.Not.Null, name + " bound FormalCinematicControls missing");
+                var controlsBounds = ScreenBounds((RectTransform)controls.transform, camera);
+                Assert.That(controlsBounds.width, Is.EqualTo(width).Within(2f), name + " formal controls width");
+                Assert.That(controlsBounds.height, Is.EqualTo(height).Within(2f), name + " formal controls height");
+
+                var headingSurface = controls.transform.Find("HeadingSurface");
+                Assert.That(headingSurface, Is.Not.Null, name + " HeadingSurface missing");
+                Assert.That(headingSurface.gameObject.activeInHierarchy, Is.True, name + " HeadingSurface must remain active");
+                var titleText = boot.View.GetComponentsInChildren<Text>(true).Single(x => x.name == "CinematicTitle");
+                Assert.That(titleText.gameObject.activeInHierarchy, Is.True, name + " CinematicTitle must remain active");
+                var headingGroup = headingSurface.GetComponent<CanvasGroup>();
+                Assert.That(headingGroup, Is.Not.Null, name + " HeadingSurface CanvasGroup missing");
+                if (expectHeadingHidden)
+                    Assert.That(headingGroup.alpha, Is.LessThanOrEqualTo(0.01f), name + " HeadingSurface should be hidden");
+                else
+                    Assert.That(headingGroup.alpha, Is.GreaterThan(0.90f), name + " HeadingSurface should be visible");
+
+                var expectedBtnWidth = 60f * width / 640f;
+                var expectedBtnHeight = 16f * height / 360f;
+                var saveButton = Find("CinematicSave");
+                var pauseButton = Find("CinematicPause");
+                var skipButton = Find("CinematicSkip");
+                var saveBounds = ScreenBounds((RectTransform)saveButton.transform, camera);
+                var pauseBounds = ScreenBounds((RectTransform)pauseButton.transform, camera);
+                var skipBounds = ScreenBounds((RectTransform)skipButton.transform, camera);
+
+                Assert.That(saveBounds.xMin, Is.EqualTo(0f).Within(2f), name + " CinematicSave xMin");
+                Assert.That(saveBounds.yMin, Is.EqualTo(0f).Within(2f), name + " CinematicSave yMin");
+                Assert.That(saveBounds.width, Is.EqualTo(expectedBtnWidth).Within(2f), name + " CinematicSave width");
+                Assert.That(saveBounds.height, Is.EqualTo(expectedBtnHeight).Within(2f), name + " CinematicSave height");
+                Assert.That(saveButton.GetComponentInChildren<Text>(true).fontSize, Is.EqualTo(8), name + " CinematicSave fontSize");
+
+                Assert.That(pauseBounds.center.x, Is.EqualTo(width * 0.5f).Within(2f), name + " CinematicPause center.x");
+                Assert.That(pauseBounds.yMin, Is.EqualTo(0f).Within(2f), name + " CinematicPause yMin");
+                Assert.That(pauseBounds.width, Is.EqualTo(expectedBtnWidth).Within(2f), name + " CinematicPause width");
+                Assert.That(pauseBounds.height, Is.EqualTo(expectedBtnHeight).Within(2f), name + " CinematicPause height");
+                Assert.That(pauseButton.GetComponentInChildren<Text>(true).fontSize, Is.EqualTo(8), name + " CinematicPause fontSize");
+
+                Assert.That(skipBounds.xMax, Is.EqualTo(width).Within(2f), name + " CinematicSkip xMax");
+                Assert.That(skipBounds.yMin, Is.EqualTo(0f).Within(2f), name + " CinematicSkip yMin");
+                Assert.That(skipBounds.width, Is.EqualTo(expectedBtnWidth).Within(2f), name + " CinematicSkip width");
+                Assert.That(skipBounds.height, Is.EqualTo(expectedBtnHeight).Within(2f), name + " CinematicSkip height");
+                Assert.That(skipButton.GetComponentInChildren<Text>(true).fontSize, Is.EqualTo(8), name + " CinematicSkip fontSize");
+
+                Assert.That(saveBounds.Overlaps(pauseBounds), Is.False, name + " CinematicSave/CinematicPause overlap");
+                Assert.That(pauseBounds.Overlaps(skipBounds), Is.False, name + " CinematicPause/CinematicSkip overlap");
+                Assert.That(saveBounds.Overlaps(skipBounds), Is.False, name + " CinematicSave/CinematicSkip overlap");
+
                 camera.Render();
                 RenderTexture.active = target;
-                texture.ReadPixels(new Rect(0, 0, 1920, 1080), 0, 0);
+                texture.ReadPixels(new Rect(0, 0, width, height), 0, 0);
                 texture.Apply();
                 File.WriteAllBytes(Path.Combine(evidence, name + ".png"), texture.EncodeToPNG());
 
                 var lumas = new List<float>();
                 var greenCount = 0;
-                for (var y = 108; y < 972; y += 36)
+                var yStart = height / 10;
+                var yEnd = height - yStart;
+                var xStart = width / 10;
+                var xEnd = width - xStart;
+                var yStep = Math.Max(1, height / 30);
+                var xStep = Math.Max(1, width / 50);
+                for (var y = yStart; y < yEnd; y += yStep)
                 {
-                    for (var x = 192; x < 1728; x += 38)
+                    for (var x = xStart; x < xEnd; x += xStep)
                     {
                         var c = texture.GetPixel(x, y);
                         var l = 0.2126f * c.r + 0.7152f * c.g + 0.0722f * c.b;
@@ -335,21 +616,57 @@ namespace NeonTeahouse.Tests
                 lastMeanLuma = mean;
                 lastStdLuma = Mathf.Sqrt(variance);
                 lastGreenFraction = (float)greenCount / lumas.Count;
+
+                var edgeLumas = new List<float>();
+                for (var y = height / 6; y < height - height / 6; y += Math.Max(1, height / 24))
+                {
+                    foreach (var x in new[] { 32, 80, width - 81, width - 33 })
+                    {
+                        var c = texture.GetPixel(x, y);
+                        edgeLumas.Add(0.2126f * c.r + 0.7152f * c.g + 0.0722f * c.b);
+                    }
+                }
+                lastEdgeMeanLuma = edgeLumas.Average();
             }
             finally
             {
-                camera.targetTexture = previousTarget;
-                RenderTexture.active = previousActive;
-                for (var i = 0; i < canvases.Length; i++)
+                camera.targetTexture = oldTarget;
+                camera.rect = oldRect;
+                camera.aspect = oldAspect;
+                RenderTexture.active = oldActive;
+                rootCanvas.renderMode = oldMode;
+                rootCanvas.worldCamera = oldWorldCamera;
+                rootCanvas.planeDistance = oldPlaneDistance;
+                rootCanvas.scaleFactor = oldScaleFactor;
+                viewRect.anchoredPosition = oldViewPos;
+                if (scaler != null) scaler.enabled = oldScalerEnabled;
+                if (pixelCanvas != null)
                 {
-                    canvases[i].renderMode = modes[i];
-                    canvases[i].worldCamera = cameras[i];
-                    canvases[i].planeDistance = distances[i];
+                    pixelCanvas.enabled = oldPixelEnabled;
+                    if (pixelCanvas.enabled) pixelCanvas.Refresh(true);
                 }
+                DirtyAllTexts();
+                Canvas.ForceUpdateCanvases();
+                player.SyncViewportLayout();
+                Canvas.ForceUpdateCanvases();
                 target.Release();
                 Object.Destroy(target);
                 Object.Destroy(texture);
             }
+        }
+
+        private static Rect ScreenBounds(RectTransform rect, Camera camera)
+        {
+            var corners = new Vector3[4];
+            rect.GetWorldCorners(corners);
+            var pts = corners.Select(v => RectTransformUtility.WorldToScreenPoint(camera, v)).ToArray();
+            return Rect.MinMaxRect(pts.Min(p => p.x), pts.Min(p => p.y), pts.Max(p => p.x), pts.Max(p => p.y));
+        }
+
+        private static void DirtyAllTexts()
+        {
+            foreach (var text in Object.FindObjectsByType<Text>(FindObjectsInactive.Include))
+                text.SetAllDirty();
         }
 
         [UnityTearDown]

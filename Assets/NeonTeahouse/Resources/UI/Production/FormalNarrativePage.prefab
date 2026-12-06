@@ -36,7 +36,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 20, y: -8}
-  m_SizeDelta: {x: 368, y: 48}
+  m_SizeDelta: {x: 368, y: 52}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &546739810780277126
 GameObject:
@@ -204,7 +204,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 0.9882353}
+  m_Color: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 0.93333334}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -253,7 +253,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 10, y: -26}
+  m_AnchoredPosition: {x: 10, y: -28}
   m_SizeDelta: {x: 286, y: 18}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1351755611946212856
@@ -288,8 +288,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 300, y: -26}
-  m_SizeDelta: {x: 58, y: 18}
+  m_AnchoredPosition: {x: 298, y: -28}
+  m_SizeDelta: {x: 60, y: 18}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1629791898201716835
 GameObject:
@@ -678,7 +678,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.FormalPixelBorder
   m_Material: {fileID: 0}
-  m_Color: {r: 0.22352941, g: 0.43137255, b: 0.47058824, a: 1}
+  m_Color: {r: 0.42352942, g: 0.32156864, b: 0.23137255, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -689,6 +689,7 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 0
 --- !u!1 &2576309142668544689
 GameObject:
   m_ObjectHideFlags: 0
@@ -752,7 +753,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 0.9882353}
+  m_Color: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 0.93333334}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -827,7 +828,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.FormalPixelBorder
   m_Material: {fileID: 0}
-  m_Color: {r: 0.22352941, g: 0.43137255, b: 0.47058824, a: 1}
+  m_Color: {r: 0.42352942, g: 0.32156864, b: 0.23137255, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -838,6 +839,7 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 0
 --- !u!1 &2810083757136142901
 GameObject:
   m_ObjectHideFlags: 0
@@ -896,7 +898,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.FormalPixelBorder
   m_Material: {fileID: 0}
-  m_Color: {r: 0.22352941, g: 0.43137255, b: 0.47058824, a: 1}
+  m_Color: {r: 0.42352942, g: 0.32156864, b: 0.23137255, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -907,6 +909,7 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 0
 --- !u!1 &3304815720811617687
 GameObject:
   m_ObjectHideFlags: 0
@@ -1007,16 +1010,16 @@ MonoBehaviour:
     alignment: 0
   - id: title
     rect: {fileID: 6705914411933708546}
-    fontSize: 12
-    alignment: 0
+    fontSize: 13
+    alignment: 3
   - id: subtitle
     rect: {fileID: 3088091768548281442}
     fontSize: 12
-    alignment: 0
+    alignment: 3
   - id: meta
     rect: {fileID: 4881922955101574345}
     fontSize: 12
-    alignment: 0
+    alignment: 5
   - id: dialogueOwner
     rect: {fileID: 1921479235872012655}
     fontSize: 12
@@ -1028,7 +1031,7 @@ MonoBehaviour:
   - id: speaker
     rect: {fileID: 3814520026711628753}
     fontSize: 12
-    alignment: 0
+    alignment: 3
   - id: advance
     rect: {fileID: 435629945550517283}
     fontSize: 12
@@ -1083,8 +1086,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 10, y: -3}
-  m_SizeDelta: {x: 348, y: 22}
+  m_AnchoredPosition: {x: 10, y: -6}
+  m_SizeDelta: {x: 348, y: 19}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &4046364864254418620
 GameObject:
@@ -1216,7 +1219,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 0.9882353}
+  m_Color: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 0.93333334}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1292,7 +1295,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.050980393, g: 0.0627451, b: 0.09803922, a: 0.9882353}
+  m_Color: {r: 0.078431375, g: 0.07058824, b: 0.09411765, a: 0.93333334}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1367,7 +1370,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: NeonTeahouse.Runtime::NeonTeahouse.UI.Production.FormalPixelBorder
   m_Material: {fileID: 0}
-  m_Color: {r: 0.22352941, g: 0.43137255, b: 0.47058824, a: 1}
+  m_Color: {r: 0.42352942, g: 0.32156864, b: 0.23137255, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1378,6 +1381,7 @@ MonoBehaviour:
   marked: 0
   viewfinder: 0
   plaque: 0
+  tier: 0
 --- !u!1 &5283564392367286463
 GameObject:
   m_ObjectHideFlags: 0

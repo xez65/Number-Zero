@@ -2,11 +2,24 @@
   "narrativeRevision": "rana-four-days-20261019-v1",
   "items": [
     {
+      "id": "film-01",
+      "sourceFile": "序章_完整版_场景2-3_台词配音同步_20261206.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-01.mp4",
+      "sha256": "044ee6fa767e9f25a10714245abdff21f66f66f2c4d9b5dadeecdf0b8ca10651",
+      "sourceSha256": "044ee6fa767e9f25a10714245abdff21f66f66f2c4d9b5dadeecdf0b8ca10651",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 77.0,
+      "cueIds": [
+        "film-01"
+      ]
+    },
+    {
       "id": "film-02-A",
       "sourceFile": "film02_A_清除片段_20261127.mp4",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-02-A.mp4",
-      "sha256": "d734ad0bc18f45aaace82ba652bcaf5a77f0af35029a6245ffe159a6da93e1ab",
-      "sourceSha256": "d734ad0bc18f45aaace82ba652bcaf5a77f0af35029a6245ffe159a6da93e1ab",
+      "sha256": "518d41a9ffb5503ac828302ac0deb9f4855ec552c5f802e73a8cbe5de745b759",
+      "sourceSha256": "518d41a9ffb5503ac828302ac0deb9f4855ec552c5f802e73a8cbe5de745b759",
       "width": 1920,
       "height": 1080,
       "durationSeconds": 36.011,
@@ -44,8 +57,8 @@
       "id": "film-03-A",
       "sourceFile": "film03_A_伏击与分离_20261127.mp4",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-03-A.mp4",
-      "sha256": "2e95b29ab3c5627d7b048a91170a61ed705b40f492ef9f1fd01477e67fe723c7",
-      "sourceSha256": "2e95b29ab3c5627d7b048a91170a61ed705b40f492ef9f1fd01477e67fe723c7",
+      "sha256": "68568222a0abb6e2a5c640bb2b83dde4b92ad735e575f7daecaef2eda96a2936",
+      "sourceSha256": "68568222a0abb6e2a5c640bb2b83dde4b92ad735e575f7daecaef2eda96a2936",
       "width": 1920,
       "height": 1080,
       "durationSeconds": 28.011,
@@ -83,11 +96,11 @@
       "id": "film-04",
       "sourceFile": "film04_尾声动作_20261127.mp4",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-04.mp4",
-      "sha256": "97de0b647372e0160a9348b732c912f4ebea9f644f0ec63b44540e757ce753f5",
-      "sourceSha256": "97de0b647372e0160a9348b732c912f4ebea9f644f0ec63b44540e757ce753f5",
+      "sha256": "9299a3eaffac1b70a5305801184a3c9ed1eaeac84631c7491289dbab92967de1",
+      "sourceSha256": "9299a3eaffac1b70a5305801184a3c9ed1eaeac84631c7491289dbab92967de1",
       "width": 1920,
       "height": 1080,
-      "durationSeconds": 24.619,
+      "durationSeconds": 26.411,
       "cueIds": [
         "film-04",
         "film-epilogue-fire"

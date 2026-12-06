@@ -14,12 +14,18 @@ namespace NeonTeahouse.Editor
     public static class ProductionGuiPolishInstaller
     {
         private const string ScenePath = "Assets/NeonTeahouse/Scenes/Day1VerticalSlice.unity";
+        private const string TitleZeroPath = "Assets/NeonTeahouse/Resources/UI/Production/TitleArt/title-codename-zero.png";
+        private const string TitleChanganPath = "Assets/NeonTeahouse/Resources/UI/Production/TitleArt/title-changan-tea.png";
 
         [MenuItem("Neon Teahouse/Production UI/Apply GUI Theme Opacity & Layout Polish")]
         public static void ApplyAll()
         {
             if (EditorApplication.isPlayingOrWillChangePlaymode)
                 throw new InvalidOperationException("Exit Play Mode before applying GUI polish.");
+
+            ConfigurePixelSprite(TitleZeroPath);
+            ConfigurePixelSprite(TitleChanganPath);
+            AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
 
             var theme = AssetDatabase.LoadAssetAtPath<GameUITheme>(ProductionServicePageBuilder.ThemePath);
             if (theme == null || theme.font == null)
@@ -60,8 +66,26 @@ namespace NeonTeahouse.Editor
             foreach (var page in Object.FindObjectsByType<FormalUtilityPage>(FindObjectsInactive.Include))
             {
                 if (page.gameObject.scene != scene) continue;
-                if (page.kind == FormalUtilityPageKind.MainMenu) UpgradeMainMenu(page, theme);
+                if (page.kind == FormalUtilityPageKind.MainMenu)
+                {
+                    CleanMainMenuSceneOverrides(page);
+                    UpgradeMainMenu(page, theme);
+                }
                 else UpgradeSettings(page, theme);
+            }
+            var day1View = Object.FindAnyObjectByType<Day1View>(FindObjectsInactive.Include);
+            if (day1View != null && day1View.MenuPanel != null)
+            {
+                var legacyTitle = day1View.MenuPanel.transform.Find("MenuHeroPanel/MenuTitle");
+                if (legacyTitle != null)
+                {
+                    var txt = legacyTitle.GetComponent<Text>();
+                    if (txt != null)
+                    {
+                        txt.text = Day1View.MenuTitle;
+                        Record(txt);
+                    }
+                }
             }
             foreach (var page in Object.FindObjectsByType<FormalServicePage>(FindObjectsInactive.Include))
                 if (page.gameObject.scene == scene) UpgradeServicePage(page, theme);
@@ -98,35 +122,167 @@ namespace NeonTeahouse.Editor
 
         private static void SyncThemeAsset(GameUITheme theme)
         {
-            theme.ink = new Color32(19, 23, 36, 255);
-            theme.body = new Color32(234, 224, 200, 255);
-            theme.gold = new Color32(229, 174, 88, 255);
-            theme.secondary = new Color32(109, 155, 162, 255);
-            theme.panel = new Color32(13, 16, 25, 255);
-            theme.button = new Color32(76, 58, 54, 255);
-            theme.buttonIdle = new Color32(24, 33, 51, 255);
-            theme.selected = new Color32(76, 58, 54, 255);
-            theme.border = new Color32(57, 110, 120, 255);
-            theme.neonCyan = new Color32(66, 212, 206, 255);
+            theme.ink = new Color32(15, 13, 19, 255);
+            theme.body = new Color32(242, 234, 224, 255);
+            theme.gold = new Color32(230, 168, 86, 255);
+            theme.secondary = new Color32(176, 166, 155, 255);
+            theme.panel = new Color32(20, 18, 24, 255);
+            theme.button = new Color32(47, 39, 44, 255);
+            theme.buttonIdle = new Color32(31, 27, 34, 248);
+            theme.selected = new Color32(54, 43, 44, 255);
+            theme.border = new Color32(108, 82, 59, 255);
+            theme.neonCyan = new Color32(99, 199, 193, 255);
             theme.neonCrimson = new Color32(232, 82, 88, 255);
-            theme.woodBronze = new Color32(140, 107, 75, 255);
-            theme.panelTranslucent = new Color32(13, 16, 25, 252);
-            theme.surfaceElevated = new Color32(20, 26, 41, 255);
+            theme.woodBronze = new Color32(154, 119, 82, 255);
+            theme.panelTranslucent = new Color32(20, 18, 24, 238);
+            theme.surfaceElevated = new Color32(31, 27, 34, 255);
+            theme.cinnabar = new Color32(168, 58, 53, 255);
+            theme.cinnabarHover = new Color32(196, 72, 66, 255);
+            theme.ivory = new Color32(247, 240, 226, 255);
+            theme.utilityIdle = new Color32(20, 18, 24, 224);
             EditorUtility.SetDirty(theme);
+        }
+
+        private static void ConfigurePixelSprite(string assetPath)
+        {
+            AssetDatabase.ImportAsset(assetPath, ImportAssetOptions.ForceSynchronousImport);
+            var importer = AssetImporter.GetAtPath(assetPath) as TextureImporter;
+            if (importer == null) throw new InvalidOperationException("Missing TextureImporter for " + assetPath);
+            var changed = false;
+            if (importer.textureType != TextureImporterType.Sprite) { importer.textureType = TextureImporterType.Sprite; changed = true; }
+            if (importer.spriteImportMode != SpriteImportMode.Single) { importer.spriteImportMode = SpriteImportMode.Single; changed = true; }
+            if (importer.filterMode != FilterMode.Point) { importer.filterMode = FilterMode.Point; changed = true; }
+            if (importer.mipmapEnabled) { importer.mipmapEnabled = false; changed = true; }
+            if (importer.npotScale != TextureImporterNPOTScale.None) { importer.npotScale = TextureImporterNPOTScale.None; changed = true; }
+            if (importer.textureCompression != TextureImporterCompression.Uncompressed) { importer.textureCompression = TextureImporterCompression.Uncompressed; changed = true; }
+            if (!Mathf.Approximately(importer.spritePixelsPerUnit, 100f)) { importer.spritePixelsPerUnit = 100f; changed = true; }
+            if (!importer.alphaIsTransparency) { importer.alphaIsTransparency = true; changed = true; }
+            if (importer.wrapMode != TextureWrapMode.Clamp) { importer.wrapMode = TextureWrapMode.Clamp; changed = true; }
+            if (changed) importer.SaveAndReimport();
+        }
+
+        private static void CleanMainMenuSceneOverrides(FormalUtilityPage page)
+        {
+            if (page == null) return;
+            var isPrefabInst = PrefabUtility.IsPartOfPrefabInstance(page.gameObject);
+            if (isPrefabInst)
+            {
+                for (var i = page.transform.childCount - 1; i >= 0; i--)
+                {
+                    var child = page.transform.GetChild(i);
+                    if ((string.Equals(child.name, FormalTitleLogoMotion.RootName, StringComparison.Ordinal) ||
+                         string.Equals(child.name, "MenuDivider", StringComparison.Ordinal)) &&
+                        PrefabUtility.IsAddedGameObjectOverride(child.gameObject))
+                    {
+                        Object.DestroyImmediate(child.gameObject);
+                    }
+                }
+            }
+            foreach (var tr in page.GetComponentsInChildren<Transform>(true))
+                GameObjectUtility.RemoveMonoBehavioursWithMissingScript(tr.gameObject);
         }
 
         private static void UpgradeMainMenu(FormalUtilityPage page, GameUITheme theme)
         {
             if (page == null) return;
-            SetImageColor(page.transform.Find("TitlePanel"), theme.panelTranslucent, false);
-            SetImageColor(page.transform.Find("MenuPanel"), theme.panelTranslucent, false);
+
+            // Remove opaque black TitlePanel box so the warm hanging lantern shines unobstructed
+            var titlePanel = page.transform.Find("TitlePanel") as RectTransform;
+            if (titlePanel != null)
+            {
+                Place(titlePanel, 50, 78, 296, 146);
+                SetImageColor(titlePanel, Color.clear, false);
+                var oldBorder = titlePanel.Find("Border");
+                if (oldBorder != null)
+                {
+                    var borderComp = oldBorder.GetComponent<FormalPixelBorder>();
+                    if (borderComp != null) { borderComp.enabled = false; Record(borderComp); }
+                    oldBorder.gameObject.SetActive(false);
+                }
+                Record(titlePanel);
+            }
+
+            // Attach & wire the animated 16-bit pixel-art dual-theme title logo ("代号零  长安茶忆录", without vermilion seal)
+            var zeroSprite = AssetDatabase.LoadAssetAtPath<Sprite>(TitleZeroPath);
+            var changanSprite = AssetDatabase.LoadAssetAtPath<Sprite>(TitleChanganPath);
+            var logoMotion = FormalTitleLogoMotion.Attach(page, zeroSprite, changanSprite);
+            if (logoMotion != null)
+            {
+                if (logoMotion.ArtRoot != null)
+                {
+                    var legacySeal = logoMotion.ArtRoot.Find("VermilionSealArt");
+                    if (legacySeal != null)
+                    {
+                        if (!PrefabUtility.IsPartOfPrefabInstance(page.gameObject) ||
+                            PrefabUtility.IsAddedGameObjectOverride(legacySeal.gameObject))
+                        {
+                            Object.DestroyImmediate(legacySeal.gameObject);
+                        }
+                        else
+                        {
+                            legacySeal.gameObject.SetActive(false);
+                            Record(legacySeal.gameObject);
+                        }
+                    }
+                    Record(logoMotion.ArtRoot.gameObject);
+                }
+                Record(logoMotion);
+            }
+
+            // Compact, vertically balanced right lacquer command rail (letting ceiling beams & counter breathe)
+            var menuPanel = page.transform.Find("MenuPanel") as RectTransform;
+            if (menuPanel != null)
+            {
+                Place(menuPanel, 380, 42, 236, 276);
+                SetImageColor(menuPanel, theme.panelTranslucent, false);
+                EnsureDirectPixelBorder(menuPanel, theme);
+                Record(menuPanel);
+
+                // Subtle 1px bronze pixel divider + amber center diamond between SaveHint and Secondary menu items
+                var divTr = menuPanel.Find("MenuDivider") as RectTransform;
+                if (divTr == null && !PrefabUtility.IsPartOfPrefabInstance(page.gameObject))
+                {
+                    var divGo = new GameObject("MenuDivider", typeof(RectTransform), typeof(Image));
+                    divGo.transform.SetParent(menuPanel, false);
+                    divTr = (RectTransform)divGo.transform;
+                }
+                if (divTr != null)
+                {
+                    Place(divTr, 14, 108, 208, 1);
+                    SetImageColor(divTr, new Color(theme.woodBronze.r, theme.woodBronze.g, theme.woodBronze.b, 0.45f), false);
+                    Record(divTr);
+                }
+            }
+
+            PlaceUtilitySlot(page, "title", 58, 86, 260, 24, 13, TextAnchor.MiddleLeft);
+            PlaceUtilitySlot(page, "tagline", 58, 195, 224, 20, 12, TextAnchor.MiddleLeft);
+            PlaceUtilitySlot(page, "newGame", 394, 56, 208, 30, 12, TextAnchor.MiddleCenter);
+            PlaceUtilitySlot(page, "continue", 394, 94, 208, 28, 12, TextAnchor.MiddleCenter);
+            PlaceUtilitySlot(page, "saveHint", 394, 125, 208, 20, 12, TextAnchor.MiddleCenter);
+            PlaceUtilitySlot(page, "story", 394, 158, 208, 26, 12, TextAnchor.MiddleCenter);
+            PlaceUtilitySlot(page, "cabinet", 394, 190, 208, 26, 12, TextAnchor.MiddleCenter);
+            PlaceUtilitySlot(page, "settings", 394, 222, 208, 26, 12, TextAnchor.MiddleCenter);
+            PlaceUtilitySlot(page, "quit", 394, 276, 208, 26, 12, TextAnchor.MiddleCenter);
+
             Record(page);
+        }
+
+        private static void PlaceUtilitySlot(
+            FormalUtilityPage page, string id, int x, int y, int w, int h, int fontSize, TextAnchor alignment)
+        {
+            var slot = page.Find(id);
+            if (slot == null || slot.rect == null) return;
+            Place(slot.rect, x, y, w, h);
+            slot.fontSize = fontSize;
+            slot.alignment = alignment;
+            Record(slot.rect);
         }
 
         private static void UpgradeSettings(FormalUtilityPage page, GameUITheme theme)
         {
             if (page == null) return;
             SetImageColor(page.transform.Find("SettingsSurface"), theme.panel, false);
+            PlaceUtilitySlot(page, "title", 28, 26, 240, 24, 13, TextAnchor.MiddleLeft);
             Record(page);
         }
 
@@ -135,29 +291,32 @@ namespace NeonTeahouse.Editor
             if (page == null) return;
             var root = page.transform;
 
-            // Top row: ServiceHeading [12..330], SaveStatusBounds [334..424], ToolbarBounds [432..628]
+            // Top row: ServiceHeading [12..330, h=25], SaveStatusBounds [334..424, h=25], ToolbarBounds [432..628, h=22]
             if (page.header != null)
             {
                 var hRect = (RectTransform)page.header.transform;
-                Place(hRect, 12, 5, 318, 21);
+                Place(hRect, 12, 4, 318, 25);
                 SetImageColor(hRect, theme.panelTranslucent, false);
                 Record(hRect);
             }
             if (page.title != null)
             {
-                Place(page.title.rectTransform, 4, 0, 220, 21);
+                Place(page.title.rectTransform, 8, 3, 214, 19);
+                page.title.fontSize = 13;
+                page.title.alignment = TextAnchor.MiddleLeft;
                 Record(page.title.rectTransform);
+                Record(page.title);
             }
             if (page.subtitle != null)
             {
-                Place(page.subtitle.rectTransform, 226, 1, 88, 19);
+                Place(page.subtitle.rectTransform, 224, 3, 86, 19);
                 page.subtitle.alignment = TextAnchor.MiddleRight;
                 Record(page.subtitle.rectTransform);
                 Record(page.subtitle);
             }
             if (page.saveStatusBounds != null)
             {
-                Place(page.saveStatusBounds, 334, 5, 90, 21);
+                Place(page.saveStatusBounds, 334, 4, 90, 25);
                 Record(page.saveStatusBounds);
                 var scrim = page.saveStatusBounds.Find("SaveStatusScrim") as RectTransform;
                 if (scrim != null)
@@ -170,32 +329,38 @@ namespace NeonTeahouse.Editor
             }
             if (page.toolbarBounds != null)
             {
-                Place(page.toolbarBounds, 432, 5, 196, 22);
+                Place(page.toolbarBounds, 432, 4, 196, 22);
                 Record(page.toolbarBounds);
             }
             var taskScrim = root.Find("TaskScrim") as RectTransform;
             if (taskScrim != null)
             {
-                Place(taskScrim, 432, 29, 196, 17);
+                Place(taskScrim, 432, 28, 196, 18);
                 SetImageColor(taskScrim, theme.panelTranslucent, false);
                 EnsureDirectPixelBorder(taskScrim, theme);
                 Record(taskScrim);
             }
             if (page.task != null)
             {
-                Place(page.task.rectTransform, 438, 30, 184, 15);
+                Place(page.task.rectTransform, 438, 29, 184, 16);
                 page.task.alignment = TextAnchor.MiddleLeft;
                 Record(page.task);
                 Record(page.task.rectTransform);
             }
 
-            // Stage frame, portrait (preserving 256x224 invariant), and separated counter bar
+            // Open portrait viewport without rigid rectangular box lines; preserve bronze counter rail below
             var counterTop = root.Find("CounterTop") as RectTransform;
             if (counterTop != null)
             {
                 Place(counterTop, 12, 28, 412, 214);
                 SetImageColor(counterTop, Color.clear, false);
-                EnsureDirectPixelBorder(counterTop, theme);
+                var ctBorder = counterTop.Find("Border");
+                if (ctBorder != null)
+                {
+                    var b = ctBorder.GetComponent<FormalPixelBorder>();
+                    if (b != null) { b.enabled = false; Record(b); }
+                    ctBorder.gameObject.SetActive(false);
+                }
                 Record(counterTop);
             }
             if (page.characterViewport != null)
@@ -313,9 +478,16 @@ namespace NeonTeahouse.Editor
                 var tea = (RectTransform)page.teaPanel.transform;
                 Place(tea, 432, 48, 196, 300);
                 Record(tea);
-                if (page.preparationTitle != null) { Place(page.preparationTitle.rectTransform, 8, 5, 92, 20); Record(page.preparationTitle.rectTransform); }
+                if (page.preparationTitle != null)
+                {
+                    Place(page.preparationTitle.rectTransform, 8, 6, 94, 19);
+                    page.preparationTitle.fontSize = 13;
+                    page.preparationTitle.alignment = TextAnchor.MiddleLeft;
+                    Record(page.preparationTitle.rectTransform);
+                    Record(page.preparationTitle);
+                }
                 var guideBtn = tea.Find("TeaGuidanceButton") as RectTransform;
-                if (guideBtn != null) { Place(guideBtn, 108, 4, 80, 22); Record(guideBtn); }
+                if (guideBtn != null) { Place(guideBtn, 108, 5, 80, 21); Record(guideBtn); }
                 if (page.preparationStatus != null) { Place(page.preparationStatus.rectTransform, 8, 27, 180, 28); Record(page.preparationStatus.rectTransform); }
                 if (page.preparationTemperature != null) { Place(page.preparationTemperature.rectTransform, 8, 56, 180, 15); Record(page.preparationTemperature.rectTransform); }
                 if (page.temperatureSlider != null)
@@ -357,18 +529,42 @@ namespace NeonTeahouse.Editor
         private static void UpgradeNarrativePage(FormalNarrativePage page, GameUITheme theme)
         {
             if (page == null) return;
-            var headerSlot = page.Find("header")?.rect;
-            if (headerSlot != null)
+            var headerSlot = page.Find("header");
+            if (headerSlot != null && headerSlot.rect != null)
             {
-                Place(headerSlot, 20, 8, 368, 48);
-                Record(headerSlot);
+                Place(headerSlot.rect, 20, 8, 368, 52);
+                Record(headerSlot.rect);
             }
-            var titleSlot = page.Find("title")?.rect;
-            if (titleSlot != null) { Place(titleSlot, 10, 3, 348, 22); Record(titleSlot); }
-            var subSlot = page.Find("subtitle")?.rect;
-            if (subSlot != null) { Place(subSlot, 10, 26, 286, 18); Record(subSlot); }
-            var metaSlot = page.Find("meta")?.rect;
-            if (metaSlot != null) { Place(metaSlot, 300, 26, 58, 18); Record(metaSlot); }
+            var titleSlot = page.Find("title");
+            if (titleSlot != null && titleSlot.rect != null)
+            {
+                Place(titleSlot.rect, 10, 6, 348, 19);
+                titleSlot.fontSize = 13;
+                titleSlot.alignment = TextAnchor.MiddleLeft;
+                Record(titleSlot.rect);
+            }
+            var subSlot = page.Find("subtitle");
+            if (subSlot != null && subSlot.rect != null)
+            {
+                Place(subSlot.rect, 10, 28, 286, 18);
+                subSlot.fontSize = 12;
+                subSlot.alignment = TextAnchor.MiddleLeft;
+                Record(subSlot.rect);
+            }
+            var metaSlot = page.Find("meta");
+            if (metaSlot != null && metaSlot.rect != null)
+            {
+                Place(metaSlot.rect, 298, 28, 60, 18);
+                metaSlot.fontSize = 12;
+                metaSlot.alignment = TextAnchor.MiddleRight;
+                Record(metaSlot.rect);
+            }
+            var speakerSlot = page.Find("speaker");
+            if (speakerSlot != null && speakerSlot.rect != null)
+            {
+                speakerSlot.alignment = TextAnchor.MiddleLeft;
+                Record(speakerSlot.rect);
+            }
 
             if (page.normalGroup != null)
             {
@@ -433,7 +629,7 @@ namespace NeonTeahouse.Editor
             }
             scrim.SetAsFirstSibling();
             Fill(scrim);
-            SetImageColor(scrim, new Color(0.02f, 0.03f, 0.055f, 0.78f), false);
+            SetImageColor(scrim, new Color(0.04f, 0.03f, 0.05f, 0.80f), false);
             Record(scrim);
 
             var surface = panel.transform.Find("Surface") as RectTransform;
@@ -443,7 +639,15 @@ namespace NeonTeahouse.Editor
                 SetImageColor(surface, theme.panel, true);
                 Record(surface);
             }
-            if (panel.title != null) { Place(panel.title.rectTransform, 12, 10, 300, 22); Record(panel.title.rectTransform); }
+            if (panel.title != null)
+            {
+                Place(panel.title.rectTransform, 12, 11, 300, 22);
+                panel.title.fontSize = 13;
+                panel.title.alignment = TextAnchor.MiddleLeft;
+                panel.title.color = theme.gold;
+                Record(panel.title.rectTransform);
+                Record(panel.title);
+            }
             if (panel.closeSlot != null) { Place(panel.closeSlot, 320, 10, 80, 24); Record(panel.closeSlot); }
             if (panel.tabs != null)
             {
@@ -483,10 +687,56 @@ namespace NeonTeahouse.Editor
         private static void UpgradeBackroomHub(FormalBackroomPage page, GameUITheme theme)
         {
             if (page == null) return;
-            SetImageColor(page.transform.Find("RoomHeader"), theme.panelTranslucent, true);
-            SetImageColor(page.transform.Find("NightDesk"), theme.panelTranslucent, true);
-            var mono = page.Find("monologue")?.rect;
-            if (mono != null) SetImageColor(mono, Color.clear, true);
+            var header = page.transform.Find("RoomHeader") as RectTransform;
+            var desk = page.transform.Find("NightDesk") as RectTransform;
+            if (header != null)
+            {
+                Place(header, 16, 12, 262, 58);
+                Record(header);
+            }
+            SetImageColor(header, theme.panelTranslucent, true);
+            SetImageColor(desk, theme.panelTranslucent, true);
+            PlaceBackroomSlot(page, "heading", 28, 20, 42, 22, 13, TextAnchor.MiddleLeft);
+            PlaceBackroomSlot(page, "save", 74, 19, 46, 24, 12, TextAnchor.MiddleCenter);
+            PlaceBackroomSlot(page, "restart", 126, 19, 80, 24, 12, TextAnchor.MiddleCenter);
+            PlaceBackroomSlot(page, "menu", 212, 19, 54, 24, 12, TextAnchor.MiddleCenter);
+            PlaceBackroomSlot(page, "chapter", 28, 46, 238, 18, 12, TextAnchor.MiddleLeft);
+            PlaceBackroomSlot(page, "monologueSpeaker", 32, 88, 226, 18, 12, TextAnchor.MiddleLeft);
+            PlaceBackroomSlot(page, "monologue", 32, 110, 226, 62, 12, TextAnchor.UpperLeft);
+            var monoSlot = page.Find("monologue");
+            if (monoSlot != null && monoSlot.rect != null) SetImageColor(monoSlot.rect, Color.clear, true);
+
+            // Subtle elevated Charcoal Cedar quote card + 2px Lantern Amber left bar behind Taki's reflection
+            if (desk != null)
+            {
+                var card = desk.Find("MonologueCard") as RectTransform;
+                if (card == null && !PrefabUtility.IsPartOfPrefabInstance(page.gameObject))
+                {
+                    var cardGo = new GameObject("MonologueCard", typeof(RectTransform), typeof(Image));
+                    cardGo.transform.SetParent(desk, false);
+                    card = (RectTransform)cardGo.transform;
+                }
+                if (card != null)
+                {
+                    Place(card, 10, 8, 242, 92);
+                    SetImageColor(card, new Color(theme.ElevatedSurfaceColor.r, theme.ElevatedSurfaceColor.g, theme.ElevatedSurfaceColor.b, 0.90f), false);
+                    card.SetAsFirstSibling();
+                    var bar = card.Find("AccentBar") as RectTransform;
+                    if (bar == null && !PrefabUtility.IsPartOfPrefabInstance(page.gameObject))
+                    {
+                        var barGo = new GameObject("AccentBar", typeof(RectTransform), typeof(Image));
+                        barGo.transform.SetParent(card, false);
+                        bar = (RectTransform)barGo.transform;
+                    }
+                    if (bar != null)
+                    {
+                        Place(bar, 0, 0, 2, 92);
+                        SetImageColor(bar, theme.gold, false);
+                        Record(bar);
+                    }
+                    Record(card);
+                }
+            }
             Record(page);
         }
 
@@ -494,6 +744,8 @@ namespace NeonTeahouse.Editor
         {
             if (page == null) return;
             SetImageColor(page.transform.Find("PhoneShell"), theme.panel, true);
+            PlaceBackroomSlot(page, "phoneStatus", 356, 22, 256, 18, 12, TextAnchor.MiddleLeft);
+            PlaceBackroomSlot(page, "phoneTitle", 356, 44, 256, 22, 13, TextAnchor.MiddleLeft);
             Record(page);
         }
 
@@ -501,6 +753,7 @@ namespace NeonTeahouse.Editor
         {
             if (page == null) return;
             SetImageColor(page.transform.Find("QuietTeahouse"), theme.panelTranslucent, true);
+            PlaceBackroomSlot(page, "note", 36, 262, 440, 44, 13, TextAnchor.UpperLeft);
             Record(page);
         }
 
@@ -508,6 +761,7 @@ namespace NeonTeahouse.Editor
         {
             if (page == null) return;
             SetImageColor(page.transform.Find("PageSurface"), theme.panel, false);
+            PlaceArchiveSlot(page, "title", 28, 26, 464, 24, 13, TextAnchor.MiddleLeft);
 
             var notes = page.transform.Find("NightNotes") as RectTransform;
             if (notes != null)
@@ -561,7 +815,8 @@ namespace NeonTeahouse.Editor
         {
             if (page == null) return;
             SetImageColor(page.transform.Find("PageSurface"), theme.panel, false);
-            if (page.scroll?.viewport != null)
+            PlaceArchiveSlot(page, "title", 28, 26, 464, 24, 13, TextAnchor.MiddleLeft);
+            if (page.scroll != null && page.scroll.viewport != null)
                 SetImageColor(page.scroll.viewport, Color.clear, true);
             Record(page);
         }
@@ -570,6 +825,11 @@ namespace NeonTeahouse.Editor
         {
             if (entry == null) return;
             SetImageColor(entry.transform, theme.ElevatedSurfaceColor, false);
+            if (entry.title != null)
+            {
+                entry.title.fontSize = 13;
+                Record(entry.title);
+            }
             Record(entry);
         }
 
@@ -577,8 +837,16 @@ namespace NeonTeahouse.Editor
         {
             if (controls == null) return;
             SetImageColor(controls.transform.Find("HeadingSurface"), theme.panelTranslucent, false);
-            var status = controls.Find("status")?.rect;
-            if (status != null) SetImageColor(status.Find("StatusSurface"), theme.panelTranslucent, false);
+            var heading = controls.Find("heading");
+            if (heading != null && heading.rect != null)
+            {
+                Place(heading.rect, 12, 5, 576, 20);
+                heading.fontSize = 13;
+                heading.alignment = TextAnchor.MiddleLeft;
+                Record(heading.rect);
+            }
+            var status = controls.Find("status");
+            if (status != null && status.rect != null) SetImageColor(status.rect.Find("StatusSurface"), theme.panelTranslucent, false);
             Record(controls);
         }
 
@@ -589,11 +857,47 @@ namespace NeonTeahouse.Editor
             SetImageColor(page.transform.Find("Surface"), surfaceColor, page.kind != FormalFinalUiKind.Notice);
             if (page.kind == FormalFinalUiKind.CampaignSummary)
             {
+                if (page.heading != null)
+                {
+                    Place(page.heading.rectTransform, 28, 22, 584, 24);
+                    page.heading.fontSize = 13;
+                    page.heading.alignment = TextAnchor.MiddleLeft;
+                    page.heading.color = theme.gold;
+                    Record(page.heading.rectTransform);
+                    Record(page.heading);
+                }
+                if (page.ending != null)
+                {
+                    Place(page.ending.rectTransform, 28, 60, 584, 24);
+                    page.ending.fontSize = 13;
+                    page.ending.alignment = TextAnchor.MiddleLeft;
+                    Record(page.ending.rectTransform);
+                    Record(page.ending);
+                }
+                foreach (var statText in new[] { page.memory, page.empathy, page.obsession })
+                {
+                    if (statText == null) continue;
+                    statText.fontSize = 13;
+                    statText.alignment = TextAnchor.MiddleLeft;
+                    Record(statText);
+                }
                 foreach (var stat in new[] { "Memory", "Empathy", "Obsession" })
-                    SetImageColor(page.transform.Find(stat)?.Find("Surface"), theme.ElevatedSurfaceColor, true);
+                {
+                    var statRoot = page.transform.Find(stat);
+                    if (statRoot != null) SetImageColor(statRoot.Find("Surface"), theme.ElevatedSurfaceColor, true);
+                }
                 SetImageColor(page.transform.Find("OutcomeViewport"), Color.clear, true);
                 foreach (var btn in new[] { page.menu, page.recap })
                     ApplyButtonColorBlock(btn, theme);
+            }
+            else if (page.kind == FormalFinalUiKind.JournalDeparture && page.heading != null)
+            {
+                Place(page.heading.rectTransform, 16, 18, 368, 22);
+                page.heading.fontSize = 13;
+                page.heading.alignment = TextAnchor.MiddleLeft;
+                page.heading.color = theme.gold;
+                Record(page.heading.rectTransform);
+                Record(page.heading);
             }
             Record(page);
         }
@@ -601,9 +905,31 @@ namespace NeonTeahouse.Editor
         private static void UpgradeReadingControls(DialogueReadingControlsBar bar, GameUITheme theme)
         {
             if (bar == null) return;
-            ApplyButtonColorBlock(bar.automatic, theme);
-            ApplyButtonColorBlock(bar.readSkip, theme);
+            ApplyUtilityChipButton(bar.automatic, theme);
+            ApplyUtilityChipButton(bar.readSkip, theme);
             Record(bar);
+        }
+
+        private static void ApplyUtilityChipButton(Button button, GameUITheme theme)
+        {
+            if (button == null || theme == null) return;
+            if (button.targetGraphic is Image img) { img.sprite = null; img.overrideSprite = null; img.color = Color.white; Record(img); }
+            button.transition = Selectable.Transition.ColorTint;
+            var colors = button.colors;
+            colors.normalColor = theme.UtilityIdleColor;
+            colors.disabledColor = theme.panel;
+            colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.button;
+            colors.colorMultiplier = 1;
+            colors.fadeDuration = .1f;
+            button.colors = colors;
+            var border = button.GetComponentInChildren<FormalPixelBorder>(true);
+            if (border != null)
+            {
+                border.theme = theme;
+                border.tier = FormalButtonTier.UtilityChip;
+                Record(border);
+            }
+            Record(button);
         }
 
         private static void ApplyButtonColorBlock(Button button, GameUITheme theme)
@@ -636,11 +962,33 @@ namespace NeonTeahouse.Editor
             }
         }
 
+        private static void PlaceBackroomSlot(
+            FormalBackroomPage page, string id, int x, int y, int w, int h, int fontSize, TextAnchor alignment)
+        {
+            var slot = page.Find(id);
+            if (slot == null || slot.rect == null) return;
+            Place(slot.rect, x, y, w, h);
+            slot.fontSize = fontSize;
+            slot.alignment = alignment;
+            Record(slot.rect);
+        }
+
         private static void PlaceArchiveSlot(FormalArchivePage page, string id, int x, int y, int w, int h)
         {
             var slot = page.Find(id);
-            if (slot?.rect == null) return;
+            if (slot == null || slot.rect == null) return;
             Place(slot.rect, x, y, w, h);
+            Record(slot.rect);
+        }
+
+        private static void PlaceArchiveSlot(
+            FormalArchivePage page, string id, int x, int y, int w, int h, int fontSize, TextAnchor alignment)
+        {
+            var slot = page.Find(id);
+            if (slot == null || slot.rect == null) return;
+            Place(slot.rect, x, y, w, h);
+            slot.fontSize = fontSize;
+            slot.alignment = alignment;
             Record(slot.rect);
         }
 

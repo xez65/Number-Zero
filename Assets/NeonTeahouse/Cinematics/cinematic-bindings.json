@@ -9,13 +9,13 @@
       "endNodeId": "day1.opening.72ffd79da804.1",
       "grade": "",
       "outcome": "",
-      "productionNotes": "正式序章过场替换此前逐句序章与两处local选择；完成或跳过后进入顾客敲门。当前使用静图字幕降级，待接入正式完整视频。",
+      "productionNotes": "正式序章过场替换此前逐句序章与两处local选择；完成或跳过后进入顾客敲门。已接入2026-12-06同步台词与日语配音后的场景2–3完整版视频（film-01.mp4），保留4页静图字幕降级。",
       "boundaryMode": "replace",
       "fallbackCaptions": [
-        "雨落在终南山旧路。椎名立希醒来，左手下意识伸向身后，却没有人握住。",
-        "旧灯仍亮着。她避开灯罩的铁刺，跨过翘起的门槛。名字写在衣物内签上，身体比她更早认出了这里。",
-        "炉火燃起来。她舀水、拿杯，将第二只杯子放到对面。热气里传来一句没听全的话，抬头时，座位空着。",
-        "白天从桌面上移过去。她用包茶纸订起薄册，写下椎名立希，又记下第一日。傍晚，有人敲门。"
+        "冷雨浇透终南山废弃的子午道旧支线。椎名立希从昏沉中起身，左手先一步伸向身后，接住的却只有一掌雨雾。",
+        "低檐下的旧纸灯还亮着。她熟门熟路绕开灯沿铁刺，抬脚避过翘起的旧门槛，领口内签写着椎名立希，可四肢比名字更早认出了这间茶舍。",
+        "炭炉里的余火重新烧旺。她舀水、温盏，顺手将第二只粗陶杯搁在对面席上；水汽氤氲间似有一句听不清的笑语掠过，抬眼时，案前却空无一人。",
+        "天光缓缓漫过空荡的茶柜与漆案。她裁了包茶旧纸订成薄册，落笔写下椎名立希，又添上第一日。暮色四合，檐外雨声里忽然响起轻轻的叩门声。"
       ],
       "fallbackBackgroundIds": [
         "bg-zhongnan-old-road",
@@ -35,7 +35,7 @@
       "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "后室的灯熄下。昨夜留下的字迹还在，山路上的雨声延续到第二日傍晚。"
+        "后室那盏纸灯暗了下来，粗纸册页上的新墨尚未散尽炭气。终南山道的冷雨落了一整日，湿漉漉的暮色漫过青石阶，又将茶舍带进第二夜。"
       ]
     },
     {
@@ -49,7 +49,7 @@
       "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "又一夜过去。手账合起时，窗外的雾仍没有散。第三日傍晚，远处飘来很淡的消毒气味。"
+        "又是一夜悄然翻过。合上薄册时，檐外山雾仍压在松梢不肯散去；待第三日暮色渐沉，湿冷的风里竟隐约夹进一缕极淡的消毒药水味。"
       ]
     },
     {
@@ -63,7 +63,7 @@
       "productionNotes": "后室继续下一日后、次日首段对白前播放；缺片时静图字幕降级，不重复次日开场。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "手账停在尚未写完的地方。第四日傍晚，茶馆的炉火再次亮起，门外传来脚步声。"
+        "案上手账停在墨迹未尽的那一页。第四日黄昏将暗，灶下炭火重新燃起一晕暖红，檐外碎瓦间忽然响起克制而沉稳的脚步声。"
       ]
     },
     {
@@ -77,7 +77,7 @@
       "productionNotes": "四日流程结束后、共通尾声开始前的独立动画槽；先看尾声，再由执念确定立希去留。当前静图字幕降级，不替代既有film-04。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "四日的相遇留在茶馆里。同一夜的曲江地下，另一盏灯仍未熄灭。"
+        "四夜茶烟与旧纸暂歇在终南山深处。同一片雨幕之下，曲江池底的冷湿长廊里，另一盏未曾熄灭的灯仍在低声亮着。"
       ]
     },
     {
@@ -91,7 +91,7 @@
       "productionNotes": "由回忆度与共情度确定的获救尾声独立动画槽；播后保留全部分支对白，不提前替代执念结局。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "同一夜，维护出口外的接应灯还亮着。有人沿着确认过的路，向高松灯所在的地方赶去。"
+        "同一夜，曲江维护口外的接应灯在雨雾里稳稳亮着。有人循着反复核对过的暗道折返，逆着风声，朝高松灯滞留的深处疾行。"
       ]
     },
     {
@@ -105,7 +105,7 @@
       "productionNotes": "由回忆度与共情度确定的失联尾声独立动画槽；播后保留全部分支对白，不提前替代执念结局。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "同一夜，雨落进曲江的暗处。茶馆里，水已经烧开，约好的下一杯茶还没有人来喝。"
+        "同一夜，冷雨悄无声息地灌进曲江暗渠。终南山茶舍里铜壶已沸，热汤温在盏中，约好的那一杯茶却迟迟等不来推门的人。"
       ]
     },
     {
@@ -116,10 +116,10 @@
       "endNodeId": "epilogue.fire.001",
       "grade": "",
       "outcome": "",
-      "productionNotes": "新版共通尾声入口。首句在曲江雨中外围接应处，使用对应环境背景降级，不提前展示冷却层起火，不使用大明宫裂隙背景；正式视频待制作。",
+      "productionNotes": "新版共通尾声入口。已复用2026-12-06同步台词与日语配音后的共通尾声视频（film-04.mp4）；缺片或解码失败时保留曲江雨中外围接应处环境背景与字幕降级，不提前展示冷却层起火，不使用大明宫裂隙背景。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "雨落在曲江的隔离带上。游客已经撤到外面，地下随后传来火警。"
+        "冷雨斜打在曲江外围的警戒带上，霓虹倒影碎成一片青灰。滞留游人已尽数疏散至街外，紧接着，地底深处传来一声低沉刺耳的火警长鸣。"
       ]
     },
     {
@@ -133,7 +133,7 @@
       "productionNotes": "双项达到条件的伙伴分支入口。首句仍在茶馆后室，入口仅用后室背景降级。伙伴返回茶馆时已清醒，不能使用横抱昏迷旧图；符合清醒状态的返回新CG与完整分支视频待制作。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "后室里，旧战甲露出灰白的肩扣。立希接上接口，右肩的旧伤疼了起来。"
+        "后室灯影里，柴架底露出的旧战甲泛着冷灰漆色。椎名立希凭骨肉记忆扣紧肩部接口，神经电流刚一接通，右肩深处的旧伤已骤然扯痛。"
       ]
     },
     {
@@ -147,7 +147,7 @@
       "productionNotes": "仅共情达到条件的获救分支入口。首句在茶馆后室，使用后室背景降级；旧甲没有接通，营救采用背负，不使用战甲横抱旧CG。背负营救新CG与完整分支视频待制作，不补入旧事争吵。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "后室里，旧甲的接口没有亮。立希把扣带放回干布，带上水和布。"
+        "茶舍后室一片沉静，旧战甲的接口反复试过仍死暗无声。立希没再耽搁，将冰凉的扣带折回干布里，只顺手抓起清水与干净棉布推门而出。"
       ]
     },
     {
@@ -161,7 +161,7 @@
       "productionNotes": "仅回忆达到条件的狐狸分支入口。首句仍在茶馆后室，使用后室背景降级；正式狐狸CG和视频待制作，不能确认高松灯死亡。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "后室里，旧甲重新接通。素世用布带绕牢不能闭合的肩扣。"
+        "后室暗格里的旧战甲骤然发出低鸣，熄灭许久的接口重新通电。肩扣卡死难合，长崎素世一言不发，扯过粗布条替她一圈圈缠牢。"
       ]
     },
     {
@@ -175,7 +175,7 @@
       "productionNotes": "两项均未达到条件的焚毁分支入口。首句仍在茶馆后室，使用后室背景降级；火灾和死亡由后续正文推进，不能在准备出门时提前显示着火或遗体。正式新CG与视频待制作。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "后室里，立希翻出半截扣带，却记不起接法。联络器也没有新的位置。"
+        "后室木箱被翻得零落，立希攥着半截磨损的甲胄扣带，怎么也想不起线路接法。桌角那台旧联络器屏幕发暗，始终没有跳出新的坐标。"
       ]
     },
     {
@@ -454,217 +454,217 @@
       "id": "voice-d1-anon-wait",
       "nodeId": "day1.post-tea.27c9025b493a.1",
       "speakerId": "anon",
-      "expectedText": "“你先别看。等我念。”"
+      "expectedText": "“手拿开，别偷瞄。等我念完再评价。”"
     },
     {
       "id": "voice-d1-taki-tomorrow",
       "nodeId": "day1.post-tea.e5d2e74e14b3.1",
       "speakerId": "taki",
-      "expectedText": "“我明天还喝。”"
+      "expectedText": "“怕什么，明天我照样喝。”"
     },
     {
       "id": "voice-d1-anon-less-frown",
       "nodeId": "day1.post-tea.89b6eca2f41d.1",
       "speakerId": "anon",
-      "expectedText": "“那明天你少皱一点眉。”"
+      "expectedText": "“行吧，那明天试茶时，你可不许再皱眉了。”"
     },
     {
       "id": "voice-d1-anon-less-frown-variant-2",
       "nodeId": "day1.post-tea.89b6eca2f41d.2",
       "speakerId": "anon",
-      "expectedText": "“那明天你少皱一点眉。”"
+      "expectedText": "“那说好了，明天试茶你少皱点眉。”"
     },
     {
       "id": "voice-d2-anon-willing",
       "nodeId": "day2.post-tea.60e2618441b3.1",
       "speakerId": "anon",
-      "expectedText": "“我问的是你愿不愿意。”"
+      "expectedText": "“别念任务条文。我问的是，你自己愿不愿意。”"
     },
     {
       "id": "voice-d2-anon-willing-variant-2",
       "nodeId": "day2.post-tea.60e2618441b3.2",
       "speakerId": "anon",
-      "expectedText": "“我问你愿不愿意。”"
+      "expectedText": "“听清了，我问的是你愿不愿意。”"
     },
     {
       "id": "voice-d2-taki-choice",
       "nodeId": "day2.post-tea.7f9758145c31.1",
       "speakerId": "taki",
-      "expectedText": "“我护你，不再是因为命令。”"
+      "expectedText": "“我护着你，早就不再是因为命令。”"
     },
     {
       "id": "voice-d2-anon-no",
       "nodeId": "day2.post-tea.effd1b734b69.1",
       "speakerId": "anon",
-      "expectedText": "“那以后我问你茶好不好，你得说真话。”"
+      "expectedText": "“说定了啊。那以后我端新茶试味，你不喜欢就得直说，不准客气。”"
     },
     {
       "id": "voice-d2-anon-rely",
       "nodeId": "day2.post-tea.cfce17ee5e5a.1",
       "speakerId": "anon",
-      "expectedText": "“你也可以靠我一下。”"
+      "expectedText": "“别一个人硬扛，你也可以借我一点力。”"
     },
     {
       "id": "voice-d3-anon-before-door",
       "nodeId": "day3.conversation.e5ba5edfef45.1",
       "speakerId": "anon",
-      "expectedText": "“下次关门前，先跟我说。”"
+      "expectedText": "“下回再要关门改主意，先跟我打一声招呼。”"
     },
     {
       "id": "voice-d3-anon-angry",
       "nodeId": "day3.conversation.82d0b43f2475.1",
       "speakerId": "anon",
-      "expectedText": "“我还是生气。”"
+      "expectedText": "“先说好，我这会儿气还没消呢。”"
     },
     {
       "id": "voice-d3-taki-recipe",
       "nodeId": "day3.post-tea.b1477999e4ef.1",
       "speakerId": "taki",
-      "expectedText": "“龙井……桂花……”"
+      "expectedText": "“龙井……配桂花……”"
     },
     {
       "id": "voice-d3-taki-numbers",
       "nodeId": "day3.post-tea.f0b1b0b0d3cc.1",
       "speakerId": "taki",
-      "expectedText": "“七十度。三十秒。”"
+      "expectedText": "“七十度……三十秒。”"
     },
     {
       "id": "voice-d3-tomori-buckle",
       "nodeId": "day3.post-tea.798ed3a5538e.1",
       "speakerId": "tomori",
-      "expectedText": "“我可以把它解开，放远一点。”"
+      "expectedText": "“如果这枚铜扣触发了您的应激，我可以解下来放远些。”"
     },
     {
       "id": "voice-d3-taki-fear",
       "nodeId": "day3.post-tea.34304ee7309a.1",
       "speakerId": "taki",
-      "expectedText": "“我一松，就什么都没了。我不敢。”"
+      "expectedText": "“可我一松，记得的东西就全没了。我不敢松。”"
     },
     {
       "id": "voice-d4-anon-left",
       "nodeId": "day4.post-tea.307e4af8f13b.1",
       "speakerId": "anon",
-      "expectedText": "“往左！”"
+      "expectedText": "“走左侧暗廊！”"
     },
     {
       "id": "voice-d4-anon-hold",
       "nodeId": "day4.post-tea.a823b2394bb0.1",
       "speakerId": "anon",
-      "expectedText": "“起来。我能撑。”"
+      "expectedText": "“快起来！我还能撑住！”"
     },
     {
       "id": "voice-d4-taki-anon",
       "nodeId": "day4.post-tea.304eead0df87.1",
       "speakerId": "taki",
-      "expectedText": "“爱音！”"
+      "expectedText": "“爱音！抓紧！”"
     },
     {
       "id": "voice-d4-taki-correct",
       "nodeId": "day4.post-tea.eecfb0b2bb2f.1",
       "speakerId": "taki",
-      "expectedText": "“开门那一段，我改。”"
+      "expectedText": "“是谁开的丹凤门，那笔账我改掉。”"
     },
     {
       "id": "voice-d4-taki-keep",
       "nodeId": "day4.post-tea.cfc9fb8441d1.1",
       "speakerId": "taki",
-      "expectedText": "“你低头那一段，我留着。”"
+      "expectedText": "“可你清醒后低下头那几分钟，我原样留着。”"
     },
     {
       "id": "voice-epilogue-tomori-door",
       "nodeId": "epilogue.common.0e5f75738151.1",
       "speakerId": "tomori",
-      "expectedText": "“我来开门。愿意走的，门外有接应。”"
+      "expectedText": "“门由我来开。愿意撤离的现在出门，外廊有接应。”"
     },
     {
       "id": "voice-epilogue-tomori-cloth",
       "nodeId": "epilogue.common.d08e87a16830.1",
       "speakerId": "tomori",
-      "expectedText": "“可以抱着那块布走。”"
+      "expectedText": "“不必放下，可以抱着那块布一起走。”"
     },
     {
       "id": "voice-epilogue-tomori-go",
       "nodeId": "epilogue.common.5a76b8fc2b9e.1",
       "speakerId": "tomori",
-      "expectedText": "“去那里。不要回来找我。”"
+      "expectedText": "“顺着那盏灯出去。不要回头，也不要回来找我。”"
     },
     {
       "id": "voice-rescued-taki-taste",
       "nodeId": "epilogue.rescued.9a36c1a41f3e.1",
       "speakerId": "taki",
-      "expectedText": "“先尝。”"
+      "expectedText": "“别算水温了，先尝。”"
     },
     {
       "id": "voice-rescued-tomori-light",
       "nodeId": "epilogue.rescued.cdcb5a21006a.1",
       "speakerId": "tomori",
-      "expectedText": "“这个淡了。”"
+      "expectedText": "“这杯……确实淡了。”"
     },
     {
       "id": "voice-rescued-taki-request",
       "nodeId": "epilogue.rescued.710c340cb7af.1",
       "speakerId": "taki",
-      "expectedText": "“你自己要的。”"
+      "expectedText": "“前两天你自己要的，说浓了苦。”"
     },
     {
       "id": "voice-missing-tomori-next",
       "nodeId": "epilogue.missing.909c329d6d14.1",
       "speakerId": "tomori",
-      "expectedText": "“还有……茶馆那边，下一杯能不能少放一点陈皮？”"
+      "expectedText": "“还有……如果方便，替我问茶馆一句，下一杯能不能少放一点陈皮？”"
     },
     {
       "id": "voice-missing-suyo-thread",
       "nodeId": "epilogue.missing.9109d12be034.1",
       "speakerId": "suyo",
-      "expectedText": "“她还拉过一次。”"
+      "expectedText": "“这处针脚绷歪了……走之前，她自己还用力拉过一回。”"
     },
     {
       "id": "voice-suyo-lamp",
       "nodeId": "epilogue.rescued.3c8599d360e7.1",
       "speakerId": "suyo",
-      "expectedText": "“灯我看着。你回来敲门。”"
+      "expectedText": "“檐下这盏灯我替你看着。回来时直接敲门。”"
     },
     {
       "id": "voice-eri-write",
       "nodeId": "day2.departure.b44bcbcf3703.1",
       "speakerId": "eri",
-      "expectedText": "“想起什么先写下来。你要是又忘了，我还能拿出来跟你对。”"
+      "expectedText": "“往后不管记起什么，先抓笔落到纸上。省得你哪天又记丢了，我再来好歹有字据跟你对账。”"
     },
     {
       "id": "voice-eri-return",
       "nodeId": "day2.departure.8f1e7cea1118.1",
       "speakerId": "eri",
-      "expectedText": "“得去买点糖。我娘还等着。”"
+      "expectedText": "“得趁西市铺子没彻底上板，绕路买包糖。我娘在家还等着呢。”"
     },
     {
       "id": "voice-sakiko-account",
       "nodeId": "day4.post-tea.99fb494ac1e9.1",
       "speakerId": "sakiko",
-      "expectedText": "“我知道。只要不抬头，她们就还没叫到我。我那时一直在等你别再看我。”"
+      "expectedText": "“我知道。我怕得动弹不得，心里只盼着只要不抬头，她们就还没点到我。我那时……一直在等你别再看我。”"
     },
     {
       "id": "voice-sakiko-choice",
       "nodeId": "day4.post-tea.7d40b89d6ff7.1",
       "speakerId": "sakiko",
-      "expectedText": "“她托我找的就是你。灯在这里。你若不接，我也没有别的话能拿来劝。”"
+      "expectedText": "“她托我寻的人就是你。旧灯在这里，接与不接，我既没资格替你定夺，也没别的话可拿来相劝。”"
     },
     {
       "id": "voice-ending-taki-keep",
       "nodeId": "decision.keep-light.b2d67dd451fa.1",
       "speakerId": "taki",
-      "expectedText": "“我留下。明天有人来，总得有热水。”"
+      "expectedText": "“我留下来守店。明晚再有人冒雨寻着灯过来，灶上总得有滚水。”"
     },
     {
       "id": "voice-ending-taki-aroma",
       "nodeId": "decision.old-aroma.6b4db625a449.1",
       "speakerId": "taki",
-      "expectedText": "“我去找爱音。城南那条线，还能问。”"
+      "expectedText": "“我得亲自去找爱音。城南那条旧线还没断死，先从能问着人的地方查起。”"
     },
     {
       "id": "voice-ending-taki-quiet",
       "nodeId": "decision.quiet-light.d9fab0e23b9d.1",
       "speakerId": "taki",
-      "expectedText": "“我想出去住一阵。店里的事，交代完就走。”"
+      "expectedText": "“我想离开这间茶舍住上一阵。店里的活计和外头的联络，都交代妥帖了再走。”"
     }
   ]
 }

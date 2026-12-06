@@ -58,17 +58,60 @@ namespace NeonTeahouse.UI.Production
             Style(control.gameObject, slot.fontSize, slot.alignment);
             if (kind == FormalUtilityPageKind.MainMenu)
             {
+                var logoMotion = GetComponent<FormalTitleLogoMotion>();
+                if (logoMotion == null) logoMotion = FormalTitleLogoMotion.Attach(this);
                 var txt = control.GetComponent<UnityEngine.UI.Text>();
                 if (txt != null)
                 {
-                    if (id == "title") txt.color = theme.gold;
-                    else if (id == "saveHint") txt.color = Color.Lerp(theme.secondary, theme.body, 0.55f);
+                    if (id == "title")
+                        txt.color = (logoMotion != null && logoMotion.HasLoadedSprites) ? new Color(1f, 1f, 1f, 0f) : theme.gold;
+                    else if (id == "tagline")
+                        txt.color = theme.body;
+                    else if (id == "saveHint")
+                        txt.color = theme.secondary;
                 }
+                var btn = control.GetComponent<UnityEngine.UI.Button>();
+                if (btn != null)
+                {
+                    if (id == "newGame") ApplyPrimaryCtaStyle(btn);
+                    else if (id == "quit") ApplyUtilityChipStyle(btn);
+                }
+            }
+            if (kind == FormalUtilityPageKind.Settings)
+            {
+                var btn = control.GetComponent<UnityEngine.UI.Button>();
+                if (btn != null && id == "close") ApplyUtilityChipStyle(btn);
             }
             if (id == "clear") ApplyDangerButtonStyle(control.GetComponent<UnityEngine.UI.Button>());
             control.gameObject.SetActive(true);
             adopted.Add(control);
             return true;
+        }
+
+        private void ApplyPrimaryCtaStyle(UnityEngine.UI.Button button)
+        {
+            if (button == null || theme == null) return;
+            var colors = button.colors;
+            colors.normalColor = theme.CinnabarColor;
+            colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.CinnabarHoverColor;
+            colors.disabledColor = theme.panel;
+            button.colors = colors;
+            var border = button.GetComponentInChildren<FormalPixelBorder>(true);
+            if (border != null) border.tier = FormalButtonTier.PrimaryCta;
+            var label = button.GetComponentInChildren<UnityEngine.UI.Text>(true);
+            if (label != null) label.color = theme.IvoryColor;
+        }
+
+        private void ApplyUtilityChipStyle(UnityEngine.UI.Button button)
+        {
+            if (button == null || theme == null) return;
+            var colors = button.colors;
+            colors.normalColor = theme.UtilityIdleColor;
+            colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.button;
+            colors.disabledColor = theme.panel;
+            button.colors = colors;
+            var border = button.GetComponentInChildren<FormalPixelBorder>(true);
+            if (border != null) border.tier = FormalButtonTier.UtilityChip;
         }
 
         private static void ApplyDangerButtonStyle(UnityEngine.UI.Button button)
@@ -155,7 +198,7 @@ namespace NeonTeahouse.UI.Production
             {
                 slider.transition = UnityEngine.UI.Selectable.Transition.None;
                 foreach (var image in slider.GetComponentsInChildren<UnityEngine.UI.Image>(true))
-                { image.sprite = null; image.overrideSprite = null; image.type = UnityEngine.UI.Image.Type.Simple; image.color = new Color32(30, 56, 66, 255); }
+                { image.sprite = null; image.overrideSprite = null; image.type = UnityEngine.UI.Image.Type.Simple; image.color = new Color32(54, 42, 36, 255); }
                 if (slider.fillRect != null) slider.fillRect.GetComponent<UnityEngine.UI.Image>().color = theme.gold;
                 if (slider.targetGraphic != null) slider.targetGraphic.color = theme.gold;
                 if (slider.handleRect != null)

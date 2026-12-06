@@ -50,10 +50,10 @@ namespace NeonTeahouse.Tests
             var manifest = JsonUtility.FromJson<Manifest>(File.ReadAllText(ProductionVideoInstaller.ManifestPath));
             Assert.That(manifest, Is.Not.Null);
             Assert.That(manifest.narrativeRevision, Is.EqualTo(narrative.revision));
-            Assert.That(manifest.items.Length, Is.EqualTo(7));
-            Assert.That(manifest.items.Select(x => x.id).Distinct().Count(), Is.EqualTo(7));
+            Assert.That(manifest.items.Length, Is.EqualTo(8));
+            Assert.That(manifest.items.Select(x => x.id).Distinct().Count(), Is.EqualTo(8));
             var allCueIds = manifest.items.SelectMany(x => x.cueIds).ToArray();
-            Assert.That(allCueIds.Distinct().Count(), Is.EqualTo(8));
+            Assert.That(allCueIds.Distinct().Count(), Is.EqualTo(9));
             foreach (var item in manifest.items)
             {
                 Assert.That(File.Exists(item.assetPath), Is.True, item.assetPath);
@@ -67,7 +67,7 @@ namespace NeonTeahouse.Tests
         }
 
         [Test]
-        public void EightCuesHaveValidatedProductionVideosAndUnprovidedCuesKeepFallbacks()
+        public void NineCuesHaveValidatedProductionVideosAndUnprovidedCuesKeepFallbacks()
         {
             Assert.That(media.Validate(narrative), Is.Empty);
             Assert.That(media.cues.Length, Is.EqualTo(38));
@@ -76,6 +76,7 @@ namespace NeonTeahouse.Tests
             var bound = media.cues.Where(x => x.video != null).Select(x => x.id).ToArray();
             var expectedBound = new[]
             {
+                "film-01",
                 "film-02-A", "film-02-B", "film-02-C",
                 "film-03-A", "film-03-B", "film-03-C",
                 "film-04", "film-epilogue-fire"
@@ -91,6 +92,11 @@ namespace NeonTeahouse.Tests
                 Assert.That(cue.video.length, Is.GreaterThan(3.0), cueId);
             }
 
+            // Prologue film-01 binds its video while preserving all 4 fallback captions and backgrounds.
+            var film01 = media.cues.Single(x => x.id == "film-01");
+            Assert.That(film01.fallbackCaptions.Length, Is.EqualTo(4));
+            Assert.That(film01.fallbackBackgroundIds.Length, Is.EqualTo(4));
+
             // Epilogue common legacy cue and new-game epilogue.fire share film-04.mp4 while preserving fallback art.
             var film04 = media.cues.Single(x => x.id == "film-04");
             var fire = media.cues.Single(x => x.id == "film-epilogue-fire");
@@ -99,7 +105,7 @@ namespace NeonTeahouse.Tests
 
             var unprovided = new[]
             {
-                "film-01", "film-day2-transition", "film-day3-transition", "film-day4-transition",
+                "film-day2-transition", "film-day3-transition", "film-day4-transition",
                 "film-epilogue-transition", "film-epilogue-rescued", "film-epilogue-missing",
                 "film-epilogue-partner", "film-epilogue-sheltered", "film-epilogue-fox", "film-epilogue-ashes"
             };
@@ -140,16 +146,16 @@ namespace NeonTeahouse.Tests
         }
 
         [Test]
-        public void CatalogValidationAndPlayableCopyPreserveAllEightBoundVideos()
+        public void CatalogValidationAndPlayableCopyPreserveAllNineBoundVideos()
         {
             var copy = media.CreatePlayableCopy(narrative, out var rejected);
             try
             {
                 Assert.That(rejected, Is.Empty);
-                Assert.That(copy.cues.Count(x => x.video != null), Is.EqualTo(8));
+                Assert.That(copy.cues.Count(x => x.video != null), Is.EqualTo(9));
                 CinematicCatalogInstaller.ValidateBindings();
                 var catalog = AssetDatabase.LoadAssetAtPath<CinematicCatalog>(CinematicCatalogInstaller.CatalogPath);
-                Assert.That(catalog.cues.Count(x => x.video != null), Is.EqualTo(8));
+                Assert.That(catalog.cues.Count(x => x.video != null), Is.EqualTo(9));
             }
             finally
             {

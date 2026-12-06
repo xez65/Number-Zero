@@ -61,6 +61,14 @@ namespace NeonTeahouse.UI
                 if (oldScene != null) oldScene.enabled = false;
                 foreach (var id in new[] { "background", "sceneShade", "roomScene", "roomWindow", "roomShelf", "roomDesk", "roomLamp", "roomSteam", "roomCup", "roomCaption", "monologuePanel", "subtitle", "footer", "actorSlot", "phoneRest", "phoneOpenHint" })
                     HideBackroomDecoration(id);
+                var roomBgTransform = formalBackroomPage.transform.Find("Background");
+                if (roomBgTransform != null)
+                {
+                    var roomBgImage = roomBgTransform.GetComponent<Image>();
+                    var hubSprite = Resources.Load<Sprite>(FormalBackroomAmbientLoop.HubBackgroundResource);
+                    if (roomBgImage != null && hubSprite != null) roomBgImage.sprite = hubSprite;
+                }
+                FormalBackroomAmbientLoop.Attach(formalBackroomPage);
                 formalBackroomBound = true;
             }
             if (formalPhonePage != null && !formalPhoneBound && forumComposer != null)
