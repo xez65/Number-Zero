@@ -8,9 +8,11 @@ namespace NeonTeahouse.UI
     public sealed partial class Day1View
     {
         [SerializeField]private FormalNarrativePage formalNarrativePage;
+        private FormalQujiangAmbientLoop formalQujiangAmbient;
         private bool formalNarrativeBound,formalNarrativeActive;
         public bool FormalNarrativeActive=>formalNarrativeActive&&formalNarrativePage!=null;
         public FormalNarrativePage FormalNarrativePage=>formalNarrativePage;
+        public FormalQujiangAmbientLoop FormalQujiangAmbient=>formalQujiangAmbient;
         private static bool IsFormalNarrativeTransform(Transform target)=>target!=null&&target.GetComponentInParent<FormalNarrativePage>(true)!=null;
 
         private void PrepareFormalNarrativeBindings()
@@ -30,7 +32,16 @@ namespace NeonTeahouse.UI
             rect.sizeDelta=new Vector2(640,360);rect.localScale=Vector3.one*3;
             if(menuPanel!=null)rect.SetSiblingIndex(menuPanel.transform.GetSiblingIndex());
             legacyServiceBindings.AdoptForNarrative(formalNarrativePage);
+            formalQujiangAmbient=FormalQujiangAmbientLoop.AttachToNarrativePage(formalNarrativePage);
+            if(transitionBackground!=null)SyncFormalQujiangAmbient(transitionBackground.CurrentBackgroundId);
             formalNarrativePage.gameObject.SetActive(false);formalNarrativeBound=true;
+        }
+
+        private void SyncFormalQujiangAmbient(string backgroundId)
+        {
+            if(formalQujiangAmbient==null && formalNarrativePage!=null)
+                formalQujiangAmbient=formalNarrativePage.GetComponent<FormalQujiangAmbientLoop>();
+            if(formalQujiangAmbient!=null)formalQujiangAmbient.SetBackgroundId(backgroundId);
         }
 
         private void RefreshFormalNarrativeAvailability(Day1Snapshot state,bool serviceRequested)

@@ -4300,27 +4300,51 @@
     },
     {
       "nodeId": "decision.keep-light.b2d67dd451fa.1",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "decision.keep-light.ebe5fadac919.1",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "cup_hold"
+      }
     },
     {
       "nodeId": "decision.old-aroma.6b4db625a449.1",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "decision.old-aroma.8c6fe50e6823.1",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
     },
     {
       "nodeId": "decision.quiet-light.d9fab0e23b9d.1",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "farewell"
+      }
     },
     {
       "nodeId": "decision.quiet-light.d31b36469f9b.1",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
     },
     {
       "nodeId": "ending.keep-light.cd14e372368a.1",
@@ -4648,595 +4672,1187 @@
     },
     {
       "nodeId": "epilogue.fire.001",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.fire.002",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "surprised"
+      }
     },
     {
       "nodeId": "epilogue.fire.003",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.fire.004",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.fire.005",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "listen"
+      }
     },
     {
       "nodeId": "epilogue.fire.006",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.fire.007",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.fire.008",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.partner.001",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.partner.002",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.partner.003",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.partner.004",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.partner.005",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.partner.006",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.partner.007",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.partner.008",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "freeze"
+      }
     },
     {
       "nodeId": "epilogue.partner.009",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.partner.010",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.partner.011",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.partner.012",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "guilt"
+      }
     },
     {
       "nodeId": "epilogue.partner.013",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.partner.014",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.partner.015",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tears_fall"
+      }
     },
     {
       "nodeId": "epilogue.partner.016",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.partner.017",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.partner.018",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "recover_tears"
+      }
     },
     {
       "nodeId": "epilogue.partner.019",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.partner.020",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.partner.021",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.partner.022",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.partner.023",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.partner.024",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.partner.025",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "wry_smile"
+      }
     },
     {
       "nodeId": "epilogue.partner.026",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.partner.027",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "cup_hold"
+      }
     },
     {
       "nodeId": "epilogue.partner.028",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "guilt"
+      }
     },
     {
       "nodeId": "epilogue.partner.029",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.partner.030",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.partner.031",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.partner.032",
-      "takiOutfit": "armored"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.partner.033",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tired_smile"
+      }
     },
     {
       "nodeId": "epilogue.partner.034",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.partner.035",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.001",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.002",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.003",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.004",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.005",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.006",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.007",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "freeze"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.008",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tears_fall"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.009",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.010",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.011",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.012",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.013",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.014",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.015",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.016",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "recover_tears"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.017",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.018",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.019",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.020",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.021",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.022",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tired_smile"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.023",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.024",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.025",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "listen"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.026",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.027",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "guilt"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.028",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "focus_lost"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.029",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.030",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "focus_return"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.031",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "cup_tremble"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.032",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "tired_smile"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.033",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.034",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.sheltered.035",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.fox.001",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.fox.002",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.fox.003",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.fox.004",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.fox.005",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.fox.006",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.fox.007",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "surprised"
+      }
     },
     {
       "nodeId": "epilogue.fox.008",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "freeze"
+      }
     },
     {
       "nodeId": "epilogue.fox.009",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.fox.010",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.fox.011",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.fox.012",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.fox.013",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "listen"
+      }
     },
     {
       "nodeId": "epilogue.fox.014",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.fox.015",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.fox.016",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.fox.017",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
     },
     {
       "nodeId": "epilogue.fox.018",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.fox.019",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.fox.020",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.fox.021",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
     },
     {
       "nodeId": "epilogue.fox.022",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "surprised"
+      }
     },
     {
       "nodeId": "epilogue.fox.023",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "guilt"
+      }
     },
     {
       "nodeId": "epilogue.fox.024",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "freeze"
+      }
     },
     {
       "nodeId": "epilogue.fox.025",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.fox.026",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.fox.027",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.fox.028",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.fox.029",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.fox.030",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.fox.031",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.fox.032",
-      "takiOutfit": "armored"
+      "takiOutfit": "armored",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tired_smile"
+      }
     },
     {
       "nodeId": "epilogue.fox.033",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.fox.034",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.fox.035",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
     },
     {
       "nodeId": "epilogue.ashes.001",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.ashes.002",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.ashes.003",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.ashes.004",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.ashes.005",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "freeze"
+      }
     },
     {
       "nodeId": "epilogue.ashes.006",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.ashes.007",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.ashes.008",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "tomori",
+        "tag": "farewell"
+      }
     },
     {
       "nodeId": "epilogue.ashes.009",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "breath_catch"
+      }
     },
     {
       "nodeId": "epilogue.ashes.010",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "tense"
+      }
     },
     {
       "nodeId": "epilogue.ashes.011",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.ashes.012",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "freeze"
+      }
     },
     {
       "nodeId": "epilogue.ashes.013",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "focus_lost"
+      }
     },
     {
       "nodeId": "epilogue.ashes.014",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.ashes.015",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.ashes.016",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "guilt"
+      }
     },
     {
       "nodeId": "epilogue.ashes.017",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.ashes.018",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.ashes.019",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "focus_return"
+      }
     },
     {
       "nodeId": "epilogue.ashes.020",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.ashes.021",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "hesitate"
+      }
     },
     {
       "nodeId": "epilogue.ashes.022",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "guilt"
+      }
     },
     {
       "nodeId": "epilogue.ashes.023",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "freeze"
+      }
     },
     {
       "nodeId": "epilogue.ashes.024",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "hand_tremble"
+      }
     },
     {
       "nodeId": "epilogue.ashes.025",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "warm"
+      }
     },
     {
       "nodeId": "epilogue.ashes.026",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "focus_lost"
+      }
     },
     {
       "nodeId": "epilogue.ashes.027",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "cup_tremble"
+      }
     },
     {
       "nodeId": "epilogue.ashes.028",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "focus_return"
+      }
     },
     {
       "nodeId": "epilogue.ashes.029",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.ashes.030",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "think"
+      }
     },
     {
       "nodeId": "epilogue.ashes.031",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "suyo",
+        "tag": "sad"
+      }
     },
     {
       "nodeId": "epilogue.ashes.032",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "pain_restraint"
+      }
     },
     {
       "nodeId": "epilogue.ashes.033",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "guilt"
+      }
     },
     {
       "nodeId": "epilogue.ashes.034",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "resolve"
+      }
     },
     {
       "nodeId": "epilogue.ashes.035",
-      "takiOutfit": "casual"
+      "takiOutfit": "casual",
+      "behavior": {
+        "targetId": "taki",
+        "tag": "look_back"
+      }
     }
   ]
 }

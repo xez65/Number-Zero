@@ -79,7 +79,11 @@ namespace NeonTeahouse.UI
                 icon.sprite = pageArt?.Find("operating", "base-" + id); icon.preserveAspect = true; icon.raycastTarget = false;
                 button.gameObject.AddComponent<TeaWorkspaceDrag>().Configure(CanEditTea,
                     pointer => DropTeaIntoCup("base", id, pointer.position, pointer.pressEventCamera), icon);
-                // Pointer input uses dragging. Keyboard submission places the focused ingredient.
+                button.onClick.AddListener(() => {
+                    if (NeonTeahouse.UI.Production.MobileLayoutRuntime.IsMobileLayout && CanEditTea())
+                        TeaInput("base", id);
+                });
+                // Pointer input uses dragging on desktop, tap-or-drag on mobile. Keyboard submission places the focused ingredient.
                 BindTeaIngredientSubmit(button, id);
                 var addon = AddonIds[i];
                 preparationAddons[i] = CreateButton("TeaAddon:" + addon, teaWorkspacePanel.transform, LoadFont(), AddonName(addon), 24);
@@ -165,7 +169,8 @@ namespace NeonTeahouse.UI
             }
             preparationReset.interactable = editable && !string.IsNullOrEmpty(displayedPreparation?.baseId);
             var baseId = displayedPreparation?.baseId;
-            preparationSelection.text = string.IsNullOrEmpty(baseId) ? "将茶叶拖入茶盏" :
+            var isMobile = NeonTeahouse.UI.Production.MobileLayoutRuntime.IsMobileLayout;
+            preparationSelection.text = string.IsNullOrEmpty(baseId) ? (isMobile ? "轻点或拖入茶盏" : "将茶叶拖入茶盏") :
                 BaseName(baseId) + "\n" + AddonName(displayedPreparation.addonId) +
                 (stage >= TeaPreparationStage.WaterAdded ? "\n本杯已注水" : "\n尚未注水");
             preparationLeafImage.sprite = TeaPreparationLeafSprite(baseId);
@@ -180,10 +185,10 @@ namespace NeonTeahouse.UI
             infusionTime.gameObject.SetActive(infusionProgress.gameObject.activeSelf);
             infusionTime.text = "浸泡 " + Mathf.RoundToInt(30 + progress * 60) + " 秒";
             preparationStatus.text = !brewing ? state.Brewed ? "本日的茶已奉上。" : "先观察顾客，再听她说。" :
-                stage == TeaPreparationStage.Preparing ? "选好水温，将茶叶拖入茶盏。" :
+                stage == TeaPreparationStage.Preparing ? (isMobile ? "选好水温，轻点或将茶叶拖入茶盏。" : "选好水温，将茶叶拖入茶盏。") :
                 stage == TeaPreparationStage.WaterAdded ? "水已入盏，请盖上盖子。" :
                 stage == TeaPreparationStage.Lidded ? "盖子已合上，可以开始浸泡。" :
-                stage == TeaPreparationStage.Steeping ? "按回车出汤，也可以点击「出汤」。" :
+                stage == TeaPreparationStage.Steeping ? (isMobile ? "浸泡完成后点击「出汤」。" : "按回车出汤，也可以点击「出汤」。") :
                 stage == TeaPreparationStage.Ready ? "茶已出汤，请奉给顾客。" : "本日的茶已奉上。";
             var canStart = state.Phase == Day1Phase.Ready && state.Observed && state.ConversationResolved && !state.Brewed;
             preparationAction.gameObject.SetActive(true);
@@ -222,7 +227,9 @@ namespace NeonTeahouse.UI
             if (!CanEditTea()) return false;
             if (!RectTransformUtility.RectangleContainsScreenPoint(preparationCup, position, camera))
             {
-                ShowNotice("茶叶还没入盏。请拖到茶盏中央，或选中茶叶后按回车放入。");
+                ShowNotice(NeonTeahouse.UI.Production.MobileLayoutRuntime.IsMobileLayout
+                    ? "茶叶还没入盏。请拖到茶盏中央，或直接轻点茶叶放入。"
+                    : "茶叶还没入盏。请拖到茶盏中央，或选中茶叶后按回车放入。");
                 return false;
             }
             TeaInput(kind, id); return true;

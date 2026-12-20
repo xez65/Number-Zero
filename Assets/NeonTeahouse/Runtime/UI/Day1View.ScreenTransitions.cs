@@ -60,9 +60,23 @@ namespace NeonTeahouse.UI
         public void BindBackgroundTransitions(NarrativeBackgroundPresenter background)
         {
             if (transitionBackground == background) return;
-            if (transitionBackground != null) transitionBackground.TransitionRequested -= OnStageTransitionRequested;
+            if (transitionBackground != null)
+            {
+                transitionBackground.TransitionRequested -= OnStageTransitionRequested;
+                transitionBackground.BackgroundCommitted -= OnNarrativeBackgroundCommitted;
+            }
             transitionBackground = background;
-            if (background != null) background.TransitionRequested += OnStageTransitionRequested;
+            if (background != null)
+            {
+                background.TransitionRequested += OnStageTransitionRequested;
+                background.BackgroundCommitted += OnNarrativeBackgroundCommitted;
+                OnNarrativeBackgroundCommitted(background.CurrentBackgroundId);
+            }
+        }
+
+        private void OnNarrativeBackgroundCommitted(string backgroundId)
+        {
+            SyncFormalQujiangAmbient(backgroundId);
         }
 
         private void OnStageTransitionRequested(NarrativeBackgroundTransitionRequest request)
@@ -179,7 +193,11 @@ namespace NeonTeahouse.UI
 
         private void ReleaseScreenTransitions()
         {
-            if (transitionBackground != null) transitionBackground.TransitionRequested -= OnStageTransitionRequested;
+            if (transitionBackground != null)
+            {
+                transitionBackground.TransitionRequested -= OnStageTransitionRequested;
+                transitionBackground.BackgroundCommitted -= OnNarrativeBackgroundCommitted;
+            }
             transitionBackground = null;
         }
 

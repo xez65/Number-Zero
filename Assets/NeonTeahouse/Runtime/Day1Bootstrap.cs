@@ -238,8 +238,20 @@ namespace NeonTeahouse
             // for the path it was handed: after a campaign restore the legacy file is a name this
             // boot never reads from, and the clear path would otherwise leave it holding the day
             // the player just agreed to throw away.
-            var saveDirectory = Day1SaveSlots.ResolveDirectory(Application.persistentDataPath, Environment.GetCommandLineArgs());
+            if (Application.isMobilePlatform)
+            {
+                Screen.autorotateToPortrait = false;
+                Screen.autorotateToPortraitUpsideDown = false;
+                Screen.autorotateToLandscapeLeft = true;
+                Screen.autorotateToLandscapeRight = true;
+                Screen.orientation = ScreenOrientation.AutoRotation;
+                Screen.sleepTimeout = SleepTimeout.NeverSleep;
+            }
+            var commandLineArgs = Environment.GetCommandLineArgs();
+            var saveDirectory = Day1SaveSlots.ResolveDirectory(Application.persistentDataPath, commandLineArgs);
             Directory.CreateDirectory(saveDirectory);
+            LegacyWindowsSaveMigrator.TryMigrateDefaultWindowsSave(saveDirectory, commandLineArgs);
+            NeonTeahouse.UI.Production.MobileTouchErgonomics.EnsureAttached(view.gameObject);
             legacySavePath = Path.Combine(saveDirectory, saveFileName);
             campaignSavePath = Path.Combine(
                 saveDirectory,
@@ -347,6 +359,7 @@ namespace NeonTeahouse
             EnsureAmbienceSource();
             InitializeProductionAudio(saveDirectory);
             InitializeDisplayPreferences(saveDirectory);
+            InitializeGalleryStore(saveDirectory);
             view.ApplySettings(flow.Snapshot.Settings);
             SyncAmbienceGain();
             if (resumableSaveAvailable) view.SetSaveState(Day1SaveState.Saved);
@@ -792,6 +805,7 @@ namespace NeonTeahouse
                 view.GateAdvanceRequested -= OnGateAdvanceRequested;
                 view.CabinetOpenRequested -= OnCabinetOpenRequested;
                 view.StoryOpenRequested -= OnStoryOpenRequested;
+                UnbindGalleryViewEvents();
             }
         }
 
@@ -996,8 +1010,10 @@ namespace NeonTeahouse
         }
 
         private NeonTeahouse.UI.Production.DisplayPreferencesService displayPreferences;
+#if UNITY_STANDALONE && !UNITY_EDITOR
         private bool appliedFullScreenInitialized;
         private bool lastAppliedFullScreen;
+#endif
         public NeonTeahouse.UI.Production.DisplayPreferencesService DisplayPreferences => displayPreferences;
 
         private void InitializeDisplayPreferences(string explicitSaveDirectory)
@@ -1057,9 +1073,9 @@ namespace NeonTeahouse
                 if (appliedFullScreenInitialized && lastAppliedFullScreen)
                     Screen.SetResolution(Mathf.Min(1280, Display.main.systemWidth), Mathf.Min(720, Display.main.systemHeight), FullScreenMode.Windowed);
             }
-#endif
             appliedFullScreenInitialized = true;
             lastAppliedFullScreen = prefs.fullScreen;
+#endif
             var pixelCanvas = view != null
                 ? view.GetComponentInParent<NeonTeahouse.UI.Production.IntegerPixelCanvas>(true)
                 : FindAnyObjectByType<NeonTeahouse.UI.Production.IntegerPixelCanvas>(FindObjectsInactive.Include);

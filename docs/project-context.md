@@ -1,3 +1,54 @@
+## 2026-12-19（v1.2 预发布）：Android 手机端全链路适配、双端专属图标与 Windows 安装程序本地验证完成（待确认后推送发布）
+
+在 2026-12-18 收官扩展基础上，完成 `v1.2`（`bundleVersion=1.2`、`AndroidBundleVersionCode=2`、`productName=代号零 长安茶忆录`、`companyName=NeonTeahouse`、包名 `com.neonteahouse.codenamezero`）的手机端（Android ARM64）全量适配与双端正式构建（严守工作区发布红线，当前尚未向 `xez65/Number-Zero` 推送代码或创建公开 Release，等待用户确认本机实机截图后再执行发布与公开直链复验）：
+
+1. **手机端（Android ARM64）全链路适配（确保与电脑端全部剧情、Live2D、18 支过场、19 张 CG、36 句配音、泡茶、后室/手机/论坛/手账、演职员表与画廊内容一致）**：
+   - **安全区与多分辨率适配**：新增 [MobileLayoutRuntime.cs](../Assets/NeonTeahouse/Runtime/UI/Production/MobileLayoutRuntime.cs)，扩展 [IntegerPixelCanvas.cs](../Assets/NeonTeahouse/Runtime/UI/Production/IntegerPixelCanvas.cs) 与 [CinematicPlayer.cs](../Assets/NeonTeahouse/Runtime/UI/CinematicPlayer.cs) 在移动端自动以 `Screen.safeArea` 为边界连续铺满 `640×360` 精确 16:9 画布，避开挖孔摄像头与底部系统手势条（桌面端保持原有整数像素与铺满选项 100% 不变）。
+   - **触控热区、按钮尺寸与交互一致性**：新增 [MobileTouchErgonomics.cs](../Assets/NeonTeahouse/Runtime/UI/Production/MobileTouchErgonomics.cs) 按屏幕 DPI 动态抬升 `EventSystem.pixelDragThreshold` 并对偏窄按钮施加负 `raycastPadding` 隐形热区扩张；[FormalCinematicControls.cs](../Assets/NeonTeahouse/Runtime/UI/Production/FormalCinematicControls.cs) 在移动端将底栏过场播控放大至 `96×28` 逻辑像素（字号 `11`）并上抬避开手势区；[Day1View.TeaPreparation.cs](../Assets/NeonTeahouse/Runtime/UI/Day1View.TeaPreparation.cs)、[Day1View.FormalService.cs](../Assets/NeonTeahouse/Runtime/UI/Day1View.FormalService.cs) 与 [TeaWorkspaceDrag.cs](../Assets/NeonTeahouse/Runtime/UI/TeaWorkspaceDrag.cs) 在保留拖拽的同时新增移动端轻点茶叶直接入盏与触屏提示语；[FormalStaffRollPage.cs](../Assets/NeonTeahouse/Runtime/UI/Production/FormalStaffRollPage.cs) 与 [FormalGalleryPage.cs](../Assets/NeonTeahouse/Runtime/UI/Production/FormalGalleryPage.cs) 支持触控拖拉滚屏与移动端提示；[Day1View.FormalUtilities.cs](../Assets/NeonTeahouse/Runtime/UI/Day1View.FormalUtilities.cs) 在移动端自动隐藏仅 PC 有效的窗口化/全屏开关并收紧右栏间距。
+   - **双端原创像素茶舍风图标、Live2D ARM64 原生库、Android 着色器修复与旧档兼容迁移**：生成原创唐风像素茶舍灯笼与青瓷盖碗应用图标，派生 `512×512` 专属圆角描铜桌面图标及 Android 自适应前景/背景分层图标（`Assets/NeonTeahouse/Resources/UI/Production/AppIcon/`）与 Windows 多尺寸图标 [Tools/release/NeonTeahouse.ico](../Tools/release/NeonTeahouse.ico)；修复 [NarrativeBackground.shader](../Assets/NeonTeahouse/Resources/NarrativeBackground.shader) 在 Android `gles3` 与 `vulkan` 后端因半精度（`half`）比较运算触发的编译错误（改为 `float` 后零报错通过）；在 [ProductionMobileBuildTools.cs](../Assets/NeonTeahouse/Editor/ProductionMobileBuildTools.cs) 中锁定 Android 横屏（`userLandscape`、`maxAspectRatio=2.4`）、`IL2CPP + ARM64`、隔离 `Assets/Live2D/Cubism/Plugins/` 跨平台原生库冲突、为 Android 单独配置 `ASTC_6x6` 纹理压缩覆盖，并将 `ProjectSettings/QualitySettings.asset` 全部画质档统一绑定至含 `CubismRenderPassFeature` 的正式 URP 管线；新增 [LegacyWindowsSaveMigrator.cs](../Assets/NeonTeahouse/Runtime/Save/LegacyWindowsSaveMigrator.cs) 在 Windows 端无损迁移既有 `DefaultCompany/My project (2)` 存档。
+2. **本地双端正式构建与实测验证（2026-12-19，Windows 11，Unity `6000.5.8f1`，Inno Setup `6.7.3`，Android SDK `34` / Build Tools `36.0.0` / NDK `r27c`）**：
+   - **自动化回归**：Python 四项 `--check` 与 `19 / 19` 单元测试通过；全量 Unity EditMode 常规用例 **`1,328 / 1,328`** 通过（含新增 `MobileAdaptationTests`，仅 2 项外部 `DAY1_EVIDENCE_DIR` 预置夹具未启用外部目录）；Direct3D 11 图形模式 PlayMode 全部 `9` 个核心与移动端测试套件 **`38 / 38`** 通过（含 `2400×1080` 20:9 挖孔屏、`1600×720` 与 `2560×1600` 平板多分辨率实机截屏逐图复核）。
+   - **电脑端安装程序与便携包**：`BuildWindowsPlayer` 达成 `result=Succeeded`、`warnings=0`、`errors=0`；通过 Inno Setup 脚本 [Tools/release/NeonTeahouse-Setup.iss](../Tools/release/NeonTeahouse-Setup.iss) 打包生成 `deliverables/v1.2-release/NeonTeahouse-Windows-x64-v1.2-Setup.exe`（`506.58 MB`，SHA-256 `9bb71bc435a09da7cf09c8bf47a8e357f7d563be97e6da523a6a42bb2beff17c`）与便携包 `NeonTeahouse-Windows-x64-v1.2.zip`（`545.82 MB`，SHA-256 `4f41228ca5a251b284ae5cfc1a76b5361c72f2880793fb52d41ecdb5da043757`）。本机静默安装实测确认桌面快捷方式 `代号零 长安茶忆录.lnk` 与开始菜单项正常生成，回抽校验 `Setup.exe` 与安装后的 `NeonTeahouse.exe` 内嵌图标均为新版灯笼茶盏像素图标，实机启动 `1920×1080` 窗口标题栏显示新图标与 `代号零 长安茶忆录`、`player.log` `0` 错误且卸载后完整清理。
+   - **手机端 Android ARM64 已签名安装包**：`BuildAndroidApk` 达成 `result=Succeeded`、`errors=0`，构建生成 `deliverables/v1.2-release/NeonTeahouse-Android-arm64-v1.2.apk`（`475.31 MB`，SHA-256 `a3cfbd2962f9fd2e8e1b59764fdd0d176f36e0d0411f2df6e8981fcbbddc0970`），通过 `aapt2 dump badging`、`aapt2 dump xmltree`、`apksigner verify` 及包内资源 PNG 回抽核验：包名 `com.neonteahouse.codenamezero`、中文桌面名 `代号零 长安茶忆录`、自适应前景/背景图标已编译入包、横屏锁定 `maxAspectRatio=2.4`、完整 `lib/arm64-v8a/libLive2DCubismCore.so` 与 `libil2cpp.so`、APK Signature Scheme v2 签名有效；本机未连接物理安卓手机或模拟器，实体安卓真机安装与硬解播片待实机确认。
+
+## 2026-12-18（收官扩展）：曲江冷却层动效循环与环境音、通关演职员表、防剧透画廊鉴赏及尾声 154 节点精细 Live2D 行为
+
+在 2026-12-17 正式版精修基础上，完成收官扩展四项内容（本次未改动 `effects/`、`长安夜话demo/` 及毕业论文文档，亦未重新打包 Windows 独立发布包或推送至 `xez65/Number-Zero`）：
+
+1. **曲江地下冷却层动态环境循环与专属环境音**：
+   - 在 `Assets/NeonTeahouse/Runtime/UI/Production/QujiangCoolingAmbientGraphic.cs` 与 `FormalQujiangAmbientLoop.cs` 实现 60 帧像素比例动态环境层，随 `NarrativeBackgroundPresenter.BackgroundCommitted` 自动匹配全部 5 张曲江地下与雨夜撤离背景（火场入口烈焰跃动/火星/热烟、火后冷烟与余烬、冷却廊道液位脉动与冷雾、雨夜斜雨与倒影），遵循 `GuiMotionPreferences.ReducedMotion` 且关闭射线遮挡，已装配至 `FormalNarrativePage.prefab` 与 `Day1VerticalSlice.unity`。
+   - 制作并听审 `48 kHz` 立体声无缝循环地下冷却隧道环境音 `ambience.cooling-tunnel`（源文件 `Work/ReleaseReadiness20261113/audio/candidates/ambience-cooling-tunnel.wav`，时长 `16.0s`），经 `ProductionAudioBuilder.Install` 导入 `ProductionAudioCueCatalog.asset`，并在 `Assets/NeonTeahouse/Runtime/Audio/AudioContextPolicy.cs` 中接入曲江地下尾声节点。
+2. **通关演职员表页面（`FormalStaffRollPage`）**：
+   - 新增 `Assets/NeonTeahouse/Runtime/UI/Production/FormalStaffRollPage.cs` 与预制体 `Assets/NeonTeahouse/Resources/UI/Production/FormalStaffRollPage.prefab`（装配于 `Day1VerticalSlice.unity`），采用 `640×360`（3 倍整数缩放）墨漆嵌铜阶梯边框全屏自动滚屏，支持暂停/继续、常速/倍速切换、滚轮手动翻阅与 `Esc` 返回，完整载入用户指定的演职人员名单、工具致谢、当前结局题记及致谢词；`FormalCampaignSummary.prefab` 底部更新为均匀排布的四按钮（`回到主菜单`、`画廊鉴赏`、`演职员表`、`剧情回顾`）。
+3. **CG 与过场动画防剧透鉴赏画廊（`FormalGalleryPage`、`GalleryUnlockStore`、`CinematicPlayer.GalleryPreview`）**：
+   - 新增独立跨周目解锁持久化文件 `neon-teahouse-gallery-unlocks.json`（`Assets/NeonTeahouse/Runtime/Save/GalleryUnlockStore.cs`，遵守 `--neon-save-directory` 参数，不修改 `Day1Snapshot` 存档结构与版本号），自动合并当前存档与历史周目已解锁条目；主菜单 `FormalMainMenuPage.prefab`（与 `newGame` 槽位齐平并完整收拢于 `MenuPanel` 边框内）与通关汇总页 `FormalCampaignSummary.prefab` 均可进入 `FormalGalleryPage`。
+   - 画廊支持 `全部`、`过场动画`、`事件插画` 筛选标签与双列网格；未解锁条目隐藏真实标题与缩略图且不可点击；已解锁条目通过 `CinematicPlayer.GalleryPreview.cs` 进入全屏只读预览（沿用实时 AMD FidelityFX CAS 锐化与自动隐藏播控，隐藏 `保存进度` 并将退出按钮改为 `返回画廊`，不触发任何剧情推进事件或存档写入）。
+4. **尾声 154 节点精细 Live2D 行为标签与战甲服设修正**：
+   - 更新 `Assets/NeonTeahouse/Data/character-presentation.json` 中全部 `154` 个尾声及终局节点（`epilogue.fire` 8 节点、`epilogue.partner` / `sheltered` / `fox` / `ashes` 各 35 节点、`decision.*` 6 节点），使用 27 项已校验 Live2D 行为标签中的 `23` 种动作逐句编排表演，`epilogue.fox` 与 `epilogue.ashes.009–035` 严守不唤出在场高松灯，`tears_fall` / `focus_lost` 均成对回收；同步将 `epilogue.partner.006–035` 的 `takiOutfit` 由 `"armored"` 修正为 `"casual"`（保留 `001–005` 穿甲出发段为 `"armored"`），与 82 秒打戏过场战甲化灰剧情保持一致，未改动 `four-day-narrative.json`、`NarrativeBackgroundMap.json` 或 `CinematicCatalog.asset`。
+5. **实测回归（2026-12-18，Windows 11，Unity `6000.5.8f1`，Python `3.12`）**：
+   - `ProductionAudioBuilder.Install` 与 `ProductionExtrasInstaller.Install` 退出码均为 `0`，新增代码零编译错误、零新增警告；
+   - Python 四项 `--check` 校验及 `Tools/narrative` 单元测试 `19 / 19` 通过；
+   - 全量 Unity EditMode（`-assemblyNames NeonTeahouse.Tests.EditMode`）常规用例 **`1,324 / 1,324`** 通过（含新增 `FormalExtrasTests` 与更新后的 `AudioPlaybackStateTests`，仅 2 项依赖外部 `DAY1_EVIDENCE_DIR` 的既有预置夹具未启用外部目录）；
+   - Direct3D 11 图形模式 PlayMode 全部 8 个核心与新增测试套件（`FormalExtrasPlayModeTests`、`FormalGuiPolishAndMotionPlayModeTests`、`FormalFinalUiPlayModeTests`、`FormalTitleAndPixelRedesignPlayModeTests`、`FormalNarrativePagePlayModeTests`、`FormalArchivePagesPlayModeTests`、`ProductionAudioDirectorTests`、`ProductionVideoPlaybackTests`）共 **`37 / 37`** 通过（`0` 失败、`0` 跳过），并完成 7 张 `1920×1080` 三倍整数缩放实机截图逐张视觉核验（主菜单含 `画廊鉴赏` 对齐、通关汇总四按钮、演职员表全屏滚屏、画廊双列网格、只读视频预览及曲江火场/火后动态环境层）。
+
+## 2026-12-17（正式版精修）：正文与服设统一、全量动画过场与 36 句本地对白配音
+
+在同日接入伙伴尾声 82 秒打戏过场视频的基础上，完成正式版内容与演出全链路收口（注：地下冷却层动效循环、通关演职员表、CG 回看鉴赏与尾声精细行为标签仍按用户指定留待下一批处理，本次未重新打包 Windows 独立发布包或推送至 `xez65/Number-Zero`）：
+
+1. **正文与服设文本统一及青玉吊坠伏笔**：通过 `Tools/narrative/revisions/relationship-*.json` 修订 `32` 个叙事节点并更新 `Assets/NeonTeahouse/Resources/Data/day-prose-overlay.json` 内 `2` 处手记文本——将 `epilogue.partner` 尾声对齐为战甲化灰、长剑折断与清醒高松灯搀扶立希雨中归店，在第二日与第四日 A 级回忆埋入两处青玉吊坠伏笔，并将全文本全部 `23` 处“白袍 / 素白诊袍”统一改写为唐风“青灰医袍 / 青灰外袍”；同步刷新 `four-day-narrative.json`（兼容版本维持 `rana-four-days-20261019-v1`）、`NarrativeBackgroundMap.json`、`ProductionCG20261117/import-manifest.json` 与 `cinematic-bindings.json`。
+2. **正式版视觉去角标与服设统一**：重渲移除左上角“制作预览 · 非正式成片”角标的正式版 `film-01.mp4`（保留 2026-12-06 同步中文字幕与三句日语配音）；将 `film-04.mp4`（共用于 `film-04` 与 `film-epilogue-fire`）中高松灯全部 `7` 套动作立绘由旧白大褂统一重绘为与游戏立绘 `tomori-casual/fallback.png` 一致的唐风青灰外袍并清除门边人物底块。
+3. **全部 9 处换日与尾声静图占位替换为渐入渐出动画过场**：为 `film-day2/3/4-transition`、`film-epilogue-sheltered/fox/ashes` 及旧档兼容槽 `film-epilogue-transition/rescued/missing` 生成 `9` 支 `1920×1080` / `30 fps` / H.264 High Level 4.1 + 48 kHz 立体声环境音渐入渐出过场视频，并导出对应解码失败回退卡片 `Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/TransitionCards/*.png`；至此 `CinematicCatalog.asset` 全部 `38` 个演出槽位中已绑定 **`18` 支正式视频（覆盖全部 `19 / 19` 个视频与边界槽位）+ `19 / 19` 张正式静态 CG**，不再残留占位静图边界。
+4. **36 / 36 独立对白配音本地合成与绑定**：复用 2026-12-06 已听审的 `6` 条过场同源日语对白，另通过本地 `Tools/GPT-SoVITS-v2pro-20250604`（v4，覆盖 6 位角色模型）合成其余 `30` 条日语对白并完成 100% 逐条人工听审与多音字纠偏，规范为 `48 kHz` 单声道 16-bit PCM WAV 存入 `Assets/NeonTeahouse/Cinematics/ProductionVoices20261217/`，通过 `NeonTeahouse.Editor.ProductionVoiceInstaller.Install` 完成 **`36 / 36`** 槽位全量绑定与文本/哈希校验。
+5. **实测回归（2026-12-17，Windows 11，Unity `6000.5.8f1`，Python `3.12`）**：Python 四项 `--check` 校验及 `Tools/narrative` 单元测试 `19 / 19` 通过；Unity `ProductionVideoInstaller.Install` 与 `ProductionVoiceInstaller.Install` 退出码 `0`、编译 `0` 错误 `0` 警告；全量 Unity EditMode（`-assemblyNames NeonTeahouse.Tests.EditMode`）常规用例 `1,320 / 1,320` 通过（含新增 `ProductionVoiceTests`，仅 2 项依赖外部 `DAY1_EVIDENCE_DIR` 的既有预置夹具未启用外部目录）；Direct3D 11 图形模式 PlayMode 6 个核心过场与配音测试类 `21 / 21` 通过，实机验证 `BoundDialogueVoicesPlayAutomaticallyOnMatchingNarrativeNode` 自动播音并人工核验 `1920×1080` 截帧（去角标 `film-01`、唐风青灰袍 `film-04` 与 `film-epilogue-fire`、渐入渐出换日与尾声过场卡片、高锐度自动隐藏控件的 `film-epilogue-partner`）。详见 [Assets/NeonTeahouse/Cinematics/README.md](../Assets/NeonTeahouse/Cinematics/README.md)。
+
+## 2026-12-17（早期记录）：伙伴尾声 82 秒打戏 CG 接入、实时 GPU CAS 锐化与播控自动隐藏
+
+在 `v1.1` 基础上完成结尾打戏 CG（源母版 `effects/打戏一/2D成片制作_Flow/12_v5_flow_seamless_cut/07_deliverables_v5/final_master_v5_fullmix_1080p24.mp4`，`1920×1080` / `24 fps` / `82.000s` / `-16.1 LUFS`）的正式接入与播控升级：
+
+1. **精准位置锚定与占位清除**：将 `film-epilogue-partner` 由 `epilogue.partner.001` 迁移至 **`epilogue.partner.006`**（后室穿旧战甲出发 `001–005` 后切入曲江地下火场的首句），清除原 `001` 重复复述首句的静图字幕占位屏并保持 `sheltered` / `fox` / `ashes` 三分支严格隔离；同步清理 `Tools/narrative/cinematic-boundaries.json` 中 4 条尾声分支已过时的“新 CG 待制作”备注；`CinematicCatalog.asset` 已绑定正式视频增至 **`9` 支文件 / `10` 个演出槽位**（保留 `19` 张正式静态 CG，无源片静图降级边界减至 `9` 处）。
+2. **高锐度 Level 4.1 发行压制 + 实时 GPU CAS 锐化**：以边缘保护 `atadenoise` + 两遍 `11 Mbps` H.264 High Level 4.1（`deblock=-1,-1`、`-movflags +faststart`）+ 原始 AAC 音轨直拷输出 `Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-partner.mp4`（`115.80 MB`，较源母版减重 `63.3%`），并在 `CinematicPlayer.cs` 挂载 `Assets/NeonTeahouse/Resources/UI/CinematicVideoCAS.shader`（AMD FidelityFX CAS 实时边缘锐化，`_Sharpness = 0.45`）在解码后实时恢复 2D 线稿清晰度。
+3. **过场视频 UI 按钮自动隐藏**：通过 `CinematicPlayer.cs` 与 `FormalCinematicControls.cs` 实现全屏视频播放期间底栏三按钮（`保存进度` / `暂停` / `跳过动画`）自动隐藏与无感唤出（起播 `1.80s` 后与标题条同步淡出至透明并关闭射线拦截；鼠标移动、点击、按键或空格暂停时自动唤出，暂停态常亮，恢复或空闲后自动淡出）。
+
 ## 2026-12-06（v1.1）：像素 UI 重制、全文本精修与过场动画播控整合
 
 本日将三路已完成验证的工作整合为 `v1.1`（`ProjectSettings.asset` 中 `bundleVersion=1.1`）：
@@ -229,3 +280,21 @@ Unity 测试主要在 [Tests/EditMode](../Assets/NeonTeahouse/Tests/EditMode) �
 ## 2026年10月29日：空间清理与当前发布入口
 
 本次清理删除了 Unity 可重建 `Library` 缓存和六份已被 `Work/UploadBuild20261028/player/` 替代的旧 Windows player 目录，保留旧阶段的测试、截图和构建摘要。当前玩家包通过 GitHub Releases 发布，源码与正式资产 ZIP 也在同一版本附件中。正文编译、9 项 Python 内容测试、31 项 Node.js 导出器测试和当前玩家包／源码包 CRC 检查已通过。清理具体文件数、字节数、前后磁盘可用空间与例外见 `../../../Work/WorkspaceCleanup20261029/`；本次未重新进行 Unity 图形回归或完整四日人工游玩。
+
+## 2026年12月20日：v1.2 双端适配、画面复查修复与最终本地成包
+
+- **核心修复**：
+  - 修复移动端非 16:9 宽屏与平板屏纯黑边距、刘海屏偏心、视频底部黑边以及左右侧边铜色细线超出内容区角线问题（[IntegerPixelCanvas.cs](../Assets/NeonTeahouse/Runtime/UI/Production/IntegerPixelCanvas.cs)、[CinematicPlayer.cs](../Assets/NeonTeahouse/Runtime/UI/CinematicPlayer.cs)）：在移动端居中显示内容区并自动避让安全区，外延区域改用柔和虚化场景氛围延展边；桌面端保持严格整数缩放与纯黑衬边不变。
+  - 修复设置页旧版音量条 `fillRect.sizeDelta` 溢出覆盖「自动保存」问题（[Day1View.cs](../Assets/NeonTeahouse/Runtime/UI/Day1View.cs)、[FormalUtilityPage.cs](../Assets/NeonTeahouse/Runtime/UI/Production/FormalUtilityPage.cs)）。
+  - 修复移动端小数缩放倍率下像素立绘被额外缩小的问题（[CharacterStagePresenter.Pixel.cs](../Assets/NeonTeahouse/Runtime/UI/CharacterStagePresenter.Pixel.cs)）。
+  - 修复画廊与演职员表按钮被旧版 1920 像素布局循环拉伸至 68 逻辑像素并遮挡提示文字的问题，并接入正式按钮交互动效（[Day1View.cs](../Assets/NeonTeahouse/Runtime/UI/Day1View.cs)、[Day1View.GuiMotion.cs](../Assets/NeonTeahouse/Runtime/UI/Day1View.GuiMotion.cs)、[Day1View.PageArt.cs](../Assets/NeonTeahouse/Runtime/UI/Day1View.PageArt.cs)、[FormalInteractiveMotion.cs](../Assets/NeonTeahouse/Runtime/UI/Production/FormalInteractiveMotion.cs)）。
+  - 修复 `NarrativeBackground.shader` 在 Android OpenGL ES 3 / Vulkan 编译时的半精度类型报错（[NarrativeBackground.shader](../Assets/NeonTeahouse/Resources/NarrativeBackground.shader)），并配置定制 16-bit 像素风应用图标（Windows `.ico` 与 Android 自适应图标）。
+- **验证结果（2026-12-20，Windows 11、Unity 6000.5.8f1、Direct3D 11）**：
+  - Python 剧情/过场/论坛只读校验 `4 / 4` 通过、单元测试 `19 / 19` 通过。
+  - Unity 全量 EditMode 常规用例 `1,329 / 1,329` 通过（其余 2 项为需外部 `DAY1_EVIDENCE_DIR` 目录的前置场景烘焙夹具）；核心 8 组图形 PlayMode 回归 `30 / 30` 通过，并实机核验 13 张多分辨率截图（`2400×1080`、`1600×720`、`2560×1600`、`1920×1080`）。
+  - Windows x64 独立构建 `0` 警告、`0` 错误；安装程序实机静默安装、生成桌面快捷方式、1920×1080 启动截屏（`Player.log` `0` 错误）与静默卸载全闭环通过。
+  - Android ARM64 IL2CPP 签名 APK（`com.neonteahouse.codenamezero`，`versionName=1.2`，`versionCode=2`，`minSdk=26`，`targetSdk=34`）构建 `0` 错误，通过 `aapt2` 清单/自适应图标/ARM64 原生库检查及 `apksigner` v2 签名验证（未接入物理安卓真机实测运行）。
+- **本地待发布成包（[deliverables/v1.2-release](../deliverables/v1.2-release)）**：
+  - `NeonTeahouse-Windows-x64-v1.2-Setup.exe`：`531,184,605` 字节，SHA-256 `776c3f1f7d29c329e23ca6d06c40831f4a811a9c6112410e601a78ce3eee3bee`
+  - `NeonTeahouse-Windows-x64-v1.2.zip`：`572,326,201` 字节，SHA-256 `4a8c517396b55df4bd60c0a729d3d21a988e7a402f8ce6f370f54ec2b5f3a74a`
+  - `NeonTeahouse-Android-arm64-v1.2.apk`：`498,405,624` 字节，SHA-256 `dc887e6c255b6590e1bd44190aa68091cc57e6c854fa4e6e4df97d48b9475822`

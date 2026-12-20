@@ -74,7 +74,12 @@ namespace NeonTeahouse.Tests
             var sequence=content.narrative.Find(cue.sequenceId);var after=sequence.nodes.SkipWhile(x=>x.id!=nodeId).Skip(1).First();
             state.narrativeCursor.nodeId=after.id;view.Render(state,content);player.Sync(content,state);Assert.That(player.CurrentCueId,Is.Not.EqualTo(cueId));
             state.narrativeCursor.nodeId=sequence.nodes[0].id;
-            Assert.That(media.Find(content,state)?.id,Is.EqualTo("film-epilogue-"+outcome),"The branch entrance keeps its prior context instead of revealing this result early.");
+            if(outcome=="partner")
+            {
+                Assert.That(media.Find(content,state),Is.Null,"Partner backroom opening no longer shows a duplicate placeholder boundary.");
+                state.narrativeCursor.nodeId="epilogue.partner.006";
+            }
+            Assert.That(media.Find(content,state)?.id,Is.EqualTo("film-epilogue-"+outcome),"The branch movie anchors at its exact narrative trigger without revealing the result early.");
         }
         private static void Click(Button button)
         {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceSha256": "39b5b19a06c780492206fae7213821c9ad54c58e2d716d7780adf7ff243a2dd1",
+  "sourceSha256": "46546d1bb23756721f0de93f5821043f824715cfe5b911131f76752375cd8176",
   "backgroundIds": [
     "bg-capture-separation-door",
     "bg-danfeng-outer-passage",
@@ -3155,7 +3155,7 @@
     },
     {
       "nodeId": "day2.post-tea.dcd29044d60a.1",
-      "sourceText": "立希垂下眼睫，手指绕着水壶颈间那截浸透雨水的麻绳，慢慢绞紧又松开。",
+      "sourceText": "立希垂下眼睫，手指绕着水壶颈间湿透的麻绳，慢慢绞紧又松开；爱音领口那枚细绳系着的青玉小坠在暗雨里微微晃了一下。",
       "backgroundId": "bg-escort-narrow-eaves",
       "initialEntryPermitted": false,
       "events": [],
@@ -4154,7 +4154,7 @@
     },
     {
       "nodeId": "day3.opening.44f2354eb268.1",
-      "sourceText": "山雾贴着门框涌入一丝凉意。高松灯立在檐影里，垂手抚平白袍胸前拆去徽记的方寸布面；那处织纹比周遭新白一截，细密空针眼整齐排着。",
+      "sourceText": "山雾贴着门框涌入一丝凉意。高松灯立在檐影里，垂手抚平青灰医袍胸前拆去徽记的方寸布面；那处织纹比周遭略新，细密空针眼整齐排着。",
       "backgroundId": "bg-teahouse-current",
       "initialEntryPermitted": false,
       "events": [],
@@ -4418,7 +4418,7 @@
     },
     {
       "nodeId": "day3.conversation.a3ee04c973c2.1",
-      "sourceText": "高松灯苍白的指尖顺着那枚工整签名滑到末笔，白袍袖口沾着若有似无的冷冽消毒水味。墨迹干脆利落，没有半分犹疑，她看清以后便静静将手收进袖中。",
+      "sourceText": "高松灯苍白的指尖顺着那枚工整签名滑到末笔，青灰外袍袖口沾着若有似无的冷冽消毒水味。墨迹干脆利落，没有半分犹疑，她看清以后便静静将手收进袖中。",
       "backgroundId": "bg-teahouse-current",
       "initialEntryPermitted": false,
       "events": [],
@@ -5282,7 +5282,7 @@
     },
     {
       "nodeId": "day3.post-tea.7bf36215a9f2.1",
-      "sourceText": "高松灯垂手重新扣严白袍袖口，腕边冷铜扣又一次轻轻磕上茶盒边缘。",
+      "sourceText": "高松灯垂手重新扣严青灰医袍袖口，腕边冷铜扣又一次轻轻磕上茶盒边缘。",
       "backgroundId": "bg-teahouse-current",
       "initialEntryPermitted": false,
       "events": [],
@@ -5362,7 +5362,7 @@
     },
     {
       "nodeId": "day3.post-tea.031c1a063fb6.1",
-      "sourceText": "颈后冷环骤然收紧。她死活不肯顺从抬头，肩颈却被固定架锁死在无法低垂的角度；白袍脚步近身一瞬，她藏在台下的双拳猛地攥死。",
+      "sourceText": "颈后冷环骤然收紧。她死活不肯顺从抬头，肩颈却被固定架锁死在无法低垂的角度；青灰医袍脚步近身一瞬，她藏在台下的双拳猛地攥死。",
       "backgroundId": "bg-memory-clearing-limited-view",
       "initialEntryPermitted": false,
       "events": [],
@@ -5770,7 +5770,7 @@
     },
     {
       "nodeId": "day3.departure.8be11906795c.1",
-      "sourceText": "高松灯垂眸望向垂在白袍边的一小截散线，又抬眼看向素世安静沉稳的眉目。",
+      "sourceText": "高松灯垂眸望向垂在青灰袍角的一小截散线，又抬眼看向素世安静沉稳的眉目。",
       "backgroundId": "bg-teahouse-current",
       "initialEntryPermitted": false,
       "events": [],
@@ -5786,7 +5786,7 @@
     },
     {
       "nodeId": "day3.departure.51b6b902e35f.1",
-      "sourceText": "素世轻颔首，在门边矮凳坐下替她密密补了几针。白袍残余消毒水味让她微微偏开脸，手中针脚却依旧匀稳无偏；高松灯起初立得笔直，渐渐将重心松到另一条腿上，安静没催。",
+      "sourceText": "素世轻颔首，在门边矮凳坐下替她密密补了几针。青灰医袍残余的消毒水味让她微微偏开脸，手中针脚却依旧匀稳无偏；高松灯起初立得笔直，渐渐松了重心，安静没催。",
       "backgroundId": "bg-teahouse-current",
       "initialEntryPermitted": false,
       "events": [],
@@ -5826,7 +5826,7 @@
     },
     {
       "nodeId": "day3.departure.a82873e50a9b.1",
-      "sourceText": "推门步入夜雨薄雾，高松灯一只手仍按在那处新补好的白袍衣角上。走下湿滑石阶，她忽地停步回首。",
+      "sourceText": "推门步入夜雨薄雾，高松灯一只手仍按在那处新补好的青灰袍角上。走下湿滑石阶，她忽地停步回首。",
       "backgroundId": "bg-teahouse-entrance-night",
       "initialEntryPermitted": false,
       "events": [],
@@ -6633,7 +6633,7 @@
     },
     {
       "nodeId": "day4.post-tea.64b06d297136.1",
-      "sourceText": "临出长安内坊前，暖灯照着狭窄备装间。爱音踮起半寸替立希扣紧护腕袖口，指腹摸到一截磨毛的旧缝线，顺手轻轻按平。",
+      "sourceText": "临出长安内坊前，暖灯照着狭窄备装间。爱音踮起半寸替立希扣紧护腕，又顺手把那枚系着旧绳的青玉吊坠塞进她领口里衬，指腹轻轻按平一截磨毛的缝线。",
       "backgroundId": "bg-danfeng-outer-passage",
       "initialEntryPermitted": false,
       "events": [],
@@ -7640,7 +7640,7 @@
     },
     {
       "nodeId": "epilogue.common.095856b3b447.1",
-      "sourceText": "小妖狐喉间压着极轻的呜咽，圆眼死死盯着她身上那袭沾着消毒水味的素白诊袍，半寸未挪。",
+      "sourceText": "小妖狐喉间压着极轻的呜咽，圆眼死死盯着她身上那袭沾着消毒水味的青灰医袍，半寸未挪。",
       "backgroundId": "bg-qujiang-cooling-corridor",
       "initialEntryPermitted": false,
       "events": [],
@@ -7672,7 +7672,7 @@
     },
     {
       "nodeId": "epilogue.common.7c221b578c90.1",
-      "sourceText": "冷铁门沿廊一扇扇敞开。有人见了她的白袍便惊退回床角，高松灯便避去拐角，换另一路接应者推入担架；直到人影全数清出处置区，她才继续核查余室。",
+      "sourceText": "冷铁门沿廊一扇扇敞开。有人见了她的青灰医袍便惊退回床角，高松灯便避去拐角，换另一路接应者推入担架；直到人影全数清出处置区，她才继续核查余室。",
       "backgroundId": "bg-qujiang-cooling-corridor",
       "initialEntryPermitted": false,
       "events": [],
@@ -7688,7 +7688,7 @@
     },
     {
       "nodeId": "epilogue.common.6443febe8edc.1",
-      "sourceText": "高松灯下意识去摸衣襟内袋，指尖却按了个空。那只旧茶盒早留在山中茶舍，衣衬上只剩一处被盒角日久磨熟的薄痕，她隔着白袍轻轻按了一下。",
+      "sourceText": "高松灯下意识去摸衣襟内袋，指尖却按了个空。那只旧茶盒早留在山中茶舍，衣衬上只剩一处被盒角日久磨熟的薄痕，她隔着青灰外袍轻轻按了一下。",
       "backgroundId": "bg-qujiang-cooling-corridor",
       "initialEntryPermitted": false,
       "events": [],
@@ -7751,7 +7751,7 @@
     },
     {
       "nodeId": "epilogue.common.37642627ce0a.1",
-      "sourceText": "那团小小身影终究奔进了风道。高松灯将武器轻轻搁在脚边，顺着冰凉门框缓缓坐下；炽烈火光自隔间漫来，白袍下摆刮开一道豁口，露出素世替她补过的那截细线。",
+      "sourceText": "那团小小身影终究奔进了风道。高松灯将武器轻轻搁在脚边，顺着冰凉门框缓缓坐下；炽烈火光自隔间漫来，青灰袍摆刮开一道豁口，露出素世替她补过的那截浅线。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -7847,7 +7847,7 @@
     },
     {
       "nodeId": "epilogue.rescued.050cab512f1e.1",
-      "sourceText": "火雾翻涌的走廊拐角，高松灯依旧靠着冷铁门框席地而坐。立希穿过浓烟寻到她时，红光下最先撞入眼帘的，竟是白袍衣角那道浅色新线。",
+      "sourceText": "火雾翻涌的走廊拐角，高松灯依旧靠着冷铁门框席地而坐。立希穿过浓烟寻到她时，红光下最先撞入眼帘的，竟是青灰袍角那道浅色新线。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -8023,7 +8023,7 @@
     },
     {
       "nodeId": "epilogue.rescued.7568b0d30a28.1",
-      "sourceText": "到接应处廊棚下，立希才将怀里人轻轻放稳。接应员忙递来干毛巾裹住湿透的白袍，一人提笔登记姓名，另一人低头录存她亲口核认的证词。",
+      "sourceText": "到接应处廊棚下，立希才将怀里人轻轻放稳。接应员忙递来干毛巾裹住湿透的青灰外袍，一人提笔登记姓名，另一人低头录存她亲口核认的证词。",
       "backgroundId": "bg-refuge-dawn-tea",
       "initialEntryPermitted": false,
       "events": [],
@@ -8119,7 +8119,7 @@
     },
     {
       "nodeId": "epilogue.missing.ecadf3f8ca33.1",
-      "sourceText": "她转道奔向下一处接应棚，逢着浑身湿透的撤离者便急问可见过穿白袍的人。夜雨浇透了掌中路线纸，反复摩挲的折痕渐渐发软透光。",
+      "sourceText": "她转道奔向下一处接应棚，逢着浑身湿透的撤离者便急问可见过穿青灰医袍的人。夜雨浇透了掌中路线纸，反复摩挲的折痕渐渐发软透光。",
       "backgroundId": "bg-qujiang-evacuation-corridor",
       "initialEntryPermitted": false,
       "events": [],
@@ -8239,7 +8239,7 @@
     },
     {
       "nodeId": "epilogue.missing.fa6f215fb3d7.1",
-      "sourceText": "头顶那盏出口灯骤然熄灭，火影瞬间吞没窄廊。高松灯反手扣紧铁框想撑起身体，白袍衣角在烟尘里骤然绷紧，唯有那截浅色新线擦过冰冷地面。",
+      "sourceText": "头顶那盏出口灯骤然熄灭，火影瞬间吞没窄廊。高松灯反手扣紧铁框想撑起身体，青灰袍角在烟尘里骤然绷紧，唯有那截浅色新线擦过冰冷地面。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -8271,7 +8271,7 @@
     },
     {
       "nodeId": "epilogue.missing.b0aca0d0e9ad.1",
-      "sourceText": "接应员递来转移回执与一小片焦痕斑驳的白袍边料，素世补过的浅线已然残缺，只余半截嵌在布纹间。火场未见遗体，也无任何足资确认高松灯下落的记录。",
+      "sourceText": "接应员递来转移回执与一小片焦痕斑驳的青灰袍边料，素世补过的浅线已然残缺，只余半截嵌在布纹间。火场未见遗体，也无任何足资确认高松灯下落的记录。",
       "backgroundId": "bg-refuge-dawn-tea",
       "initialEntryPermitted": false,
       "events": [],
@@ -9293,7 +9293,7 @@
     },
     {
       "nodeId": "epilogue.partner.006",
-      "sourceText": "她在冷却层接应口核过暗灯，逆着仓皇撤离的身影挤进浓烟弥漫的窄廊。应急红灯断续明灭，浸水的金属门框下拖着一道湿脚印，尽头静静伏着一角沾灰的白袍。",
+      "sourceText": "异兽倒下后，残破旧甲随热浪逐片化作冷灰。立希扶着湿墙稳住呼吸，应急红灯在浓烟窄廊里断续明灭，浸水门框尽头，那抹沾灰的青灰外袍仍未肯退步。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -9309,7 +9309,7 @@
     },
     {
       "nodeId": "epilogue.partner.008",
-      "sourceText": "高松灯缓慢抬眼，先越过她确认身后出口未封，目光才落回立希肩侧缠紧的素麻布带。她掌心抵着满是冷凝水的铁地，吃力地往侧边挪开半寸。",
+      "sourceText": "高松灯缓慢抬眼，先越过她确认身后出口未封，目光才落回立希肩侧被火熏黑的素麻布带。她牵紧脚边小妖狐，掌心抵着冷凝水湿壁，却仍未挪脚。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -9357,7 +9357,7 @@
     },
     {
       "nodeId": "epilogue.partner.014",
-      "sourceText": "高松灯苍白的指节瞬间缩回白袍袖底。立希五指死扣着膝侧冷灰甲片，骨节发白，灼人热风裹着烟气在两人之间呼啸卷过，她却半步未退。",
+      "sourceText": "高松灯苍白的指节瞬间缩回青灰袖底。立希五指死扣着腰间断了一半的旧刀鞘，骨节发白，灼人热风裹着烟气在两人之间呼啸卷过，她却半步未退。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -9389,7 +9389,7 @@
     },
     {
       "nodeId": "epilogue.partner.018",
-      "sourceText": "“我双腿发麻……站不起来。”",
+      "sourceText": "“你的甲已经碎尽了……肩头还在抖，别硬撑。”",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -9397,7 +9397,7 @@
     },
     {
       "nodeId": "epilogue.partner.019",
-      "sourceText": "“我抱你出去。别闭眼，替我盯紧前头的灯，哪条路没塌就指哪边。”",
+      "sourceText": "“死不了。少废话，把路看清——前头哪条暗廊没塌，直接指给我。”",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -9405,7 +9405,7 @@
     },
     {
       "nodeId": "epilogue.partner.020",
-      "sourceText": "高松灯极轻地颔首。立希俯身将人揽起，右肩战甲扣件受力发出一声尖锐金属脆响，酸痛直贯锁骨；她咬牙稳住下盘，待那股眩晕退去才迈开第一步。",
+      "sourceText": "高松灯极轻地颔首，上前一步稳稳托住立希失力的左臂，将她半身重量架上自己肩头；右肩旧伤牵动锁骨，立希咬牙稳住下盘，小妖狐已跃到前头探路。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -9413,7 +9413,7 @@
     },
     {
       "nodeId": "epilogue.partner.021",
-      "sourceText": "前方岔口横着坍落的锈铁架，退路半封。高松灯抬指点向偏侧残亮的维护灯，立希压榨旧战甲残余动力硬推开架脚，躬身护着怀里人从低隙疾穿而过。",
+      "sourceText": "前方岔口横着坍落的锈铁架，退路半封。高松灯抬指点向偏侧残亮的维护灯，一手护稳立希重心，和小妖狐前后引路，两人踩着积水从低隙一齐穿了过去。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -9421,7 +9421,7 @@
     },
     {
       "nodeId": "epilogue.partner.022",
-      "sourceText": "冰凉夜雨砸在炽热甲面上，腾起细白水雾。外围接应人急忙上前接过手臂，立希却仍稳稳托着高松灯的膝弯，直待担架四脚落定泥地才缓缓松手。",
+      "sourceText": "冰凉夜雨砸在沾满甲灰的肩头，冲开一道道焦痕。外围接应人急忙撑伞迎上前，高松灯仍稳稳扶着立希手臂，直待两人都踏进廊棚干地才敢喘过一口气。",
       "backgroundId": "bg-qujiang-evacuation-corridor",
       "initialEntryPermitted": false,
       "events": [],
@@ -9461,7 +9461,7 @@
     },
     {
       "nodeId": "epilogue.partner.027",
-      "sourceText": "高松灯双手拢住温热的粗陶茶盏，僵直的指节在水汽里一寸寸放缓。立希在对面落座，肩侧扎紧战甲的麻布带尚未拆下，湿透的袖口仍往下渗着凉意。",
+      "sourceText": "高松灯双手拢住温热的粗陶茶盏，僵直的指节在水汽里一寸寸放缓。立希在对面落座，肩侧固定旧伤的素麻布带早已被雨水烟灰浸透，袖口仍往下渗着凉意。",
       "backgroundId": "bg-teahouse-dawn-shared",
       "initialEntryPermitted": false,
       "events": [],
@@ -9493,7 +9493,7 @@
     },
     {
       "nodeId": "epilogue.partner.031",
-      "sourceText": "立希反手去解右肩扣带，旧伤一扯，小臂僵在半空。高松灯看在眼里，轻轻搁下炭笔走近，站定等立希微不可察地一点头，才伸指替她解开外侧死结。",
+      "sourceText": "立希反手去解右肩勒紧的素麻布带，旧伤一扯，小臂僵在半空。高松灯看在眼里，轻轻搁下炭笔走近，站定等立希微不可察地一点头，才伸指替她解开外侧死结。",
       "backgroundId": "bg-teahouse-dawn-shared",
       "initialEntryPermitted": false,
       "events": [],
@@ -9509,7 +9509,7 @@
     },
     {
       "nodeId": "epilogue.partner.033",
-      "sourceText": "冷灰旧甲卸在墙角，两把木椅搭着微潮的干布。高松灯试着写下致往昔住院者的字句，落笔删改数回，末了只留己名夹入问询袋，随后起身去收案上空盏。",
+      "sourceText": "化灰的旧甲早已留在曲江火场，墙角只靠着那截熏黑断鞘与微潮干布。高松灯试着写下致往昔住院者的字句，删改数回，末了只留己名夹入问询袋，起身去收空盏。",
       "backgroundId": "bg-teahouse-dawn-shared",
       "initialEntryPermitted": false,
       "events": [],
@@ -9588,7 +9588,7 @@
     },
     {
       "nodeId": "epilogue.sheltered.007",
-      "sourceText": "虚掩铁门后忽然响起两下极轻的叩击。立希撞开门扇，见高松灯蜷靠在湿冷水泥墙根，白袍沾满水渍，掌心仍死攥着屏幕早已熄暗的联络器。",
+      "sourceText": "虚掩铁门后忽然响起两下极轻的叩击。立希撞开门扇，见高松灯蜷靠在湿冷水泥墙根，青灰外袍沾满水渍，掌心仍死攥着屏幕早已熄暗的联络器。",
       "backgroundId": "bg-qujiang-cooling-fire",
       "initialEntryPermitted": false,
       "events": [],
@@ -10115,7 +10115,7 @@
     },
     {
       "nodeId": "epilogue.ashes.002",
-      "sourceText": "曲江外围接应处的铁门刚换过一轮漆牌编号。立希急问有无穿白袍的医师脱险，值守人指了指雨布下那沓转移名单，密密麻麻几页纸上，独缺高松灯的去向。",
+      "sourceText": "曲江外围接应处的铁门刚换过一轮漆牌编号。立希急问有无穿青灰医袍的医师脱险，值守人指了指雨布下那沓转移名单，密密麻麻几页纸上，独缺高松灯的去向。",
       "backgroundId": "bg-refuge-dawn-tea",
       "initialEntryPermitted": false,
       "events": [],
@@ -10226,7 +10226,7 @@
     },
     {
       "nodeId": "epilogue.ashes.015",
-      "sourceText": "她屈膝蹲在湿冷担架旁，目光落在白布底沿露出的那一小截白袍旧衣角，上面还留着素世整齐细密的针脚。指尖探出又骤然停在半空，最终只把滑落的盖布轻轻掖平。",
+      "sourceText": "她屈膝蹲在湿冷担架旁，目光落在白布底沿露出的那一小截青灰袍旧衣角，上面还留着素世整齐细密的针脚。指尖探出又骤然停在半空，最终只把滑落的盖布轻轻掖平。",
       "backgroundId": "bg-qujiang-cooling-aftermath",
       "initialEntryPermitted": false,
       "events": [],

@@ -54,8 +54,10 @@ namespace NeonTeahouse.Tests
             foreach(var branch in new[]{"fire","partner","sheltered","fox","ashes"})
             {
                 var entry=media.cues.Single(x=>x.id=="film-epilogue-"+branch);
-                Assert.That(entry.startNodeId,Is.EqualTo("epilogue."+branch+".001"));
-                Assert.That(entry.illustration.name,Is.EqualTo(branch=="fire"?"bg-qujiang-rain-missing":"teahouse-backroom-night"));
+                var expectedNode=branch=="partner"?"epilogue.partner.006":"epilogue."+branch+".001";
+                var expectedBg=branch=="fire"?"bg-qujiang-rain-missing":branch=="partner"?"bg-qujiang-cooling-fire":"film-epilogue-"+branch;
+                Assert.That(entry.startNodeId,Is.EqualTo(expectedNode));
+                Assert.That(entry.illustration.name,Is.EqualTo(expectedBg));
             }
         }
     }

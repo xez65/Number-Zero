@@ -28,7 +28,7 @@ namespace NeonTeahouse.UI
             if (guiMotionBound || menuPanel == null || settingsPanel == null) return;
             guiMotionBound = true;
             foreach (var button in GetComponentsInChildren<Button>(true))
-                if (!IsFormalServiceTransform(button.transform) && !IsFormalNarrativeTransform(button.transform) && !IsFormalUtilityTransform(button.transform) && !IsFormalFinalUiTransform(button.transform) && !IsFormalTeaGuidanceTransform(button.transform) && !IsFormalBackroomTransform(button.transform) && !IsFormalArchiveTransform(button.transform) && !IsFormalCinematicTransform(button.transform)) GuiButtonMotion.Attach(button);
+                if (!IsFormalServiceTransform(button.transform) && !IsFormalNarrativeTransform(button.transform) && !IsFormalUtilityTransform(button.transform) && !IsFormalFinalUiTransform(button.transform) && !IsFormalTeaGuidanceTransform(button.transform) && !IsFormalBackroomTransform(button.transform) && !IsFormalArchiveTransform(button.transform) && !IsFormalCinematicTransform(button.transform) && !IsFormalExtrasTransform(button.transform)) GuiButtonMotion.Attach(button);
             foreach (var panel in new[] { menuPanel, settingsPanel, infoPanel, brewReviewPanel,
                 backroomPanel, cabinetPanel, storyPanel, backroomHubPanel, nightTeahousePanel, forumComposer })
                 if (panel != null) GuiPanelMotion.Attach(panel);
@@ -90,7 +90,7 @@ namespace NeonTeahouse.UI
         public GuiMotionAtlas PlayGuiEffect(string id, RectTransform target, Vector2 size, Vector2 anchor,
             Vector2 offset, bool? loop = null)
         {
-            if (target == null || IsFormalServiceTransform(target) || IsFormalNarrativeTransform(target) || IsFormalFinalUiTransform(target) || IsFormalTeaGuidanceTransform(target) || IsFormalBackroomTransform(target) || IsFormalArchiveTransform(target) || IsFormalCinematicTransform(target) || !target.gameObject.activeInHierarchy || !GuiMotionAtlas.HasClip(id)) return null;
+            if (target == null || IsFormalServiceTransform(target) || IsFormalNarrativeTransform(target) || IsFormalFinalUiTransform(target) || IsFormalTeaGuidanceTransform(target) || IsFormalBackroomTransform(target) || IsFormalArchiveTransform(target) || IsFormalCinematicTransform(target) || IsFormalExtrasTransform(target) || !target.gameObject.activeInHierarchy || !GuiMotionAtlas.HasClip(id)) return null;
             if (GuiMotionPreferences.ReducedMotion && loop == true) return null;
             var key = target.GetHashCode() + ":" + id;
             if (!guiEffects.TryGetValue(key, out var player) || player == null)

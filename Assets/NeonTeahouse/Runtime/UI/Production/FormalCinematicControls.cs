@@ -14,6 +14,8 @@ namespace NeonTeahouse.UI.Production
         private Button boundSave,boundSkip,boundPause,boundNext;
         private SlotLayout originalSave,originalSkip,originalPause;
         private CanvasGroup headingSurfaceGroup;
+        private CanvasGroup saveSlotGroup,pauseSlotGroup,skipSlotGroup;
+        private RectTransform saveSlotRect,pauseSlotRect,skipSlotRect;
         public bool IsBound{get;private set;}
         public FormalUtilitySlot Find(string id)=>Array.Find(slots,x=>x!=null&&x.id==id);
         public bool Validate(out string error)
@@ -56,6 +58,12 @@ namespace NeonTeahouse.UI.Production
             }
             foreach(var item in new[]{new Binding("next",next),new Binding("skip",skip),new Binding("pause",pause),new Binding("save",save)})
             {Adopt(item.id,item.button);StyleButton(item.button);}
+            saveSlotRect=Find("save")?.rect;
+            pauseSlotRect=Find("pause")?.rect;
+            skipSlotRect=Find("skip")?.rect;
+            saveSlotGroup=EnsureCanvasGroup(saveSlotRect);
+            pauseSlotGroup=EnsureCanvasGroup(pauseSlotRect);
+            skipSlotGroup=EnsureCanvasGroup(skipSlotRect);
             IsBound=true;gameObject.SetActive(true);RefreshStatus();
         }
         public void SetHeadingAlpha(float alpha)
@@ -67,6 +75,39 @@ namespace NeonTeahouse.UI.Production
                 headingSurfaceGroup.interactable=false;
             }
         }
+        public void SetVideoControlsAlpha(float alpha,bool interactive)
+        {
+            var clamped=Mathf.Clamp01(alpha);
+            var allowInput=interactive && clamped>0.01f;
+            ApplyGroup(saveSlotGroup,clamped,allowInput);
+            ApplyGroup(pauseSlotGroup,clamped,allowInput);
+            ApplyGroup(skipSlotGroup,clamped,allowInput);
+        }
+        public bool IsPointerOverVideoControls(Vector2 screenPosition,Camera eventCamera)
+        {
+            return ContainsPoint(saveSlotRect,screenPosition,eventCamera) ||
+                ContainsPoint(pauseSlotRect,screenPosition,eventCamera) ||
+                ContainsPoint(skipSlotRect,screenPosition,eventCamera);
+        }
+        private static CanvasGroup EnsureCanvasGroup(RectTransform rect)
+        {
+            if(rect==null)return null;
+            var group=rect.GetComponent<CanvasGroup>();
+            if(group==null)group=rect.gameObject.AddComponent<CanvasGroup>();
+            return group;
+        }
+        private static void ApplyGroup(CanvasGroup group,float alpha,bool allowInput)
+        {
+            if(group==null)return;
+            group.alpha=alpha;
+            group.interactable=allowInput;
+            group.blocksRaycasts=allowInput;
+        }
+        private static bool ContainsPoint(RectTransform rect,Vector2 screenPosition,Camera eventCamera)
+        {
+            return rect!=null && rect.gameObject.activeInHierarchy &&
+                RectTransformUtility.RectangleContainsScreenPoint(rect,screenPosition,eventCamera);
+        }
         public void SetVideoPresentationMode(bool isVideo)
         {
             if(!IsBound)return;
@@ -75,12 +116,25 @@ namespace NeonTeahouse.UI.Production
             var skipSlot=Find("skip");
             if(isVideo)
             {
-                SetSlotTopLeft(saveSlot,new Vector2(0f,-344f),new Vector2(60f,16f));
-                SetSlotTopLeft(pauseSlot,new Vector2(290f,-344f),new Vector2(60f,16f));
-                SetSlotTopLeft(skipSlot,new Vector2(580f,-344f),new Vector2(60f,16f));
-                ApplyButtonPresentation(boundSave,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
-                ApplyButtonPresentation(boundPause,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
-                ApplyButtonPresentation(boundSkip,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
+                if(MobileLayoutRuntime.IsMobileLayout)
+                {
+                    // Finger-sized controls lifted above mobile bottom gesture bar & side camera cutouts.
+                    SetSlotTopLeft(saveSlot,new Vector2(10f,-324f),new Vector2(96f,28f));
+                    SetSlotTopLeft(pauseSlot,new Vector2(272f,-324f),new Vector2(96f,28f));
+                    SetSlotTopLeft(skipSlot,new Vector2(534f,-324f),new Vector2(96f,28f));
+                    ApplyButtonPresentation(boundSave,11,new Vector2(4f,2f),new Vector2(-4f,-2f));
+                    ApplyButtonPresentation(boundPause,11,new Vector2(4f,2f),new Vector2(-4f,-2f));
+                    ApplyButtonPresentation(boundSkip,11,new Vector2(4f,2f),new Vector2(-4f,-2f));
+                }
+                else
+                {
+                    SetSlotTopLeft(saveSlot,new Vector2(0f,-344f),new Vector2(60f,16f));
+                    SetSlotTopLeft(pauseSlot,new Vector2(290f,-344f),new Vector2(60f,16f));
+                    SetSlotTopLeft(skipSlot,new Vector2(580f,-344f),new Vector2(60f,16f));
+                    ApplyButtonPresentation(boundSave,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
+                    ApplyButtonPresentation(boundPause,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
+                    ApplyButtonPresentation(boundSkip,8,new Vector2(3f,1f),new Vector2(-3f,-1f));
+                }
             }
             else
             {
@@ -92,6 +146,7 @@ namespace NeonTeahouse.UI.Production
                 ApplyButtonPresentation(boundSkip,12,new Vector2(4f,3f),new Vector2(-4f,-3f));
                 RefreshButtonBorders(boundNext);
                 SetHeadingAlpha(1f);
+                SetVideoControlsAlpha(1f,true);
             }
         }
         private static SlotLayout CaptureSlot(FormalUtilitySlot slot)

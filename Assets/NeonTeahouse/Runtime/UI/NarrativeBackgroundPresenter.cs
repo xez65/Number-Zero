@@ -40,6 +40,7 @@ namespace NeonTeahouse.UI
         public NarrativeBackgroundFrame CurrentFrame { get; private set; }
         // A single stage-wide mask may consume this. This class adds no background-only fade clock.
         public event Action<NarrativeBackgroundTransitionRequest> TransitionRequested;
+        public event Action<string> BackgroundCommitted;
 
         public static string ResolveId(string context, string sequenceId) => NarrativeBackgroundSelection.ResolveContext(context, sequenceId);
 
@@ -159,6 +160,7 @@ namespace NeonTeahouse.UI
             CurrentBackgroundId = frame.BackgroundId; CurrentFrame = frame;
             RefreshOverlay(frame.EntryPermitted && !frame.HasCrop);
             FitCamera();
+            BackgroundCommitted?.Invoke(CurrentBackgroundId);
         }
 
         private void RefreshOverlay(bool enabled)

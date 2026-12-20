@@ -4,7 +4,8 @@
   "references": [
     "NeonTeahouse.Runtime",
     "Live2D.Cubism",
-    "Live2D.Cubism.Editor"
+    "Live2D.Cubism.Editor",
+    "MCPForUnity.Editor"
   ],
   "includePlatforms": [
     "Editor"

@@ -35,13 +35,32 @@ namespace NeonTeahouse.Tests
             while (flow.Snapshot.narrativeCursor.sequenceId == "epilogue.fire" && limit-- > 0)
                 Assert.That(flow.Dispatch(Day1Command.AdvanceNarrative()).Accepted, Is.True);
             Assert.That(limit, Is.GreaterThan(0));
+            if (outcome == "partner")
+            {
+                Assert.That(media.Find(content, flow.Snapshot), Is.Null, "Partner backroom armor prep (001-005) has no placeholder boundary.");
+                var prepLimit = 10;
+                while (flow.Snapshot.narrativeCursor.nodeId != "epilogue.partner.006" && prepLimit-- > 0)
+                    Assert.That(flow.Dispatch(Day1Command.AdvanceNarrative()).Accepted, Is.True);
+                Assert.That(flow.Snapshot.narrativeCursor.nodeId, Is.EqualTo("epilogue.partner.006"));
+            }
             var cue = media.Find(content, flow.Snapshot);
             Assert.That(cue?.id, Is.EqualTo("film-epilogue-" + outcome));
             foreach (var other in media.cues.Where(x => x.id.StartsWith("film-epilogue-") && x.id != cue.id))
                 Assert.That(other.Matches(content, flow.Snapshot), Is.False, other.id);
-            Assert.That(cue.video, Is.Null, "This position is prepared; no formal branch movie has been supplied.");
-            Assert.That(cue.illustration, Is.Not.Null);
-            Assert.That(cue.illustration.name, Is.EqualTo("teahouse-backroom-night"), "All four branch openings still take place in the backroom.");
+            if (outcome == "partner")
+            {
+                Assert.That(cue.video, Is.Not.Null, "Partner branch now plays the formal 82s fight CG at the underground fire entry.");
+                Assert.That(cue.video.name, Is.EqualTo("film-epilogue-partner"));
+                Assert.That(cue.illustration, Is.Not.Null);
+                Assert.That(cue.illustration.name, Is.EqualTo("bg-qujiang-cooling-fire"));
+            }
+            else
+            {
+                Assert.That(cue.video, Is.Not.Null, "Every epilogue branch now plays a formal animated fade-in/fade-out transition video.");
+                Assert.That(cue.video.name, Is.EqualTo("film-epilogue-" + outcome));
+                Assert.That(cue.illustration, Is.Not.Null);
+                Assert.That(cue.illustration.name, Is.EqualTo("film-epilogue-" + outcome), "Formal transition fallback card replaces the old static placeholder.");
+            }
             CompleteAndRestore(ref flow, content, media, cue, skip);
         }
 

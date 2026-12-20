@@ -3,15 +3,54 @@
   "items": [
     {
       "id": "film-01",
-      "sourceFile": "序章_完整版_场景2-3_台词配音同步_20261206.mp4",
+      "sourceFile": "序章_完整版_场景2-3_正式无角标版_20261217.mp4",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-01.mp4",
-      "sha256": "044ee6fa767e9f25a10714245abdff21f66f66f2c4d9b5dadeecdf0b8ca10651",
-      "sourceSha256": "044ee6fa767e9f25a10714245abdff21f66f66f2c4d9b5dadeecdf0b8ca10651",
+      "sha256": "047bac34500fbccb191bc0d2d817bb64b081f2a11d2a97053a860ff9217e94c0",
+      "sourceSha256": "047bac34500fbccb191bc0d2d817bb64b081f2a11d2a97053a860ff9217e94c0",
       "width": 1920,
       "height": 1080,
       "durationSeconds": 77.0,
       "cueIds": [
         "film-01"
+      ]
+    },
+    {
+      "id": "film-day2-transition",
+      "sourceFile": "film-day2-transition.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-day2-transition.mp4",
+      "sha256": "0e2aa3f0cd5e7c2fc4139df34bf747f5bd9eb029969ac5179b66ed254916c967",
+      "sourceSha256": "0e2aa3f0cd5e7c2fc4139df34bf747f5bd9eb029969ac5179b66ed254916c967",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 6.6,
+      "cueIds": [
+        "film-day2-transition"
+      ]
+    },
+    {
+      "id": "film-day3-transition",
+      "sourceFile": "film-day3-transition.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-day3-transition.mp4",
+      "sha256": "abbb51aa9cf3260ce79e355bcf89628ec47bbc080670449f42e548fd5fe8ed02",
+      "sourceSha256": "abbb51aa9cf3260ce79e355bcf89628ec47bbc080670449f42e548fd5fe8ed02",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 6.6,
+      "cueIds": [
+        "film-day3-transition"
+      ]
+    },
+    {
+      "id": "film-day4-transition",
+      "sourceFile": "film-day4-transition.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-day4-transition.mp4",
+      "sha256": "04a8034f48d9ccd2aae84751725231b280143e646082986f0a5737f7b01be141",
+      "sourceSha256": "04a8034f48d9ccd2aae84751725231b280143e646082986f0a5737f7b01be141",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 6.6,
+      "cueIds": [
+        "film-day4-transition"
       ]
     },
     {
@@ -94,16 +133,107 @@
     },
     {
       "id": "film-04",
-      "sourceFile": "film04_尾声动作_20261127.mp4",
+      "sourceFile": "film04_尾声动作_青灰唐风统一版_20261217.mp4",
       "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-04.mp4",
-      "sha256": "9299a3eaffac1b70a5305801184a3c9ed1eaeac84631c7491289dbab92967de1",
-      "sourceSha256": "9299a3eaffac1b70a5305801184a3c9ed1eaeac84631c7491289dbab92967de1",
+      "sha256": "cfe731edcb899eb87b2c56be364088571e34fc1d0307f7abacd86078dbf3afe1",
+      "sourceSha256": "cfe731edcb899eb87b2c56be364088571e34fc1d0307f7abacd86078dbf3afe1",
       "width": 1920,
       "height": 1080,
       "durationSeconds": 26.411,
       "cueIds": [
         "film-04",
         "film-epilogue-fire"
+      ]
+    },
+    {
+      "id": "film-epilogue-partner",
+      "sourceFile": "final_master_v5_fullmix_1080p24.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-partner.mp4",
+      "sha256": "f02e009b103f90b13bebccebe315f1d3c9812a0db49f45f7a8d80fb1e45454e7",
+      "sourceSha256": "a3e183210e7af4824516053f982971d81b872b722de1e77759544084a4d9516f",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 82.0,
+      "cueIds": [
+        "film-epilogue-partner"
+      ]
+    },
+    {
+      "id": "film-epilogue-sheltered",
+      "sourceFile": "film-epilogue-sheltered.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-sheltered.mp4",
+      "sha256": "68a1dc14a27add1f5e2cfa0b7c9c332ba9e01054174d29a2169111890d77732a",
+      "sourceSha256": "68a1dc14a27add1f5e2cfa0b7c9c332ba9e01054174d29a2169111890d77732a",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 7.2,
+      "cueIds": [
+        "film-epilogue-sheltered"
+      ]
+    },
+    {
+      "id": "film-epilogue-fox",
+      "sourceFile": "film-epilogue-fox.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-fox.mp4",
+      "sha256": "ede2b917768d41302f3186a788f774adbbd5695b1aa84061cfded6d88d494969",
+      "sourceSha256": "ede2b917768d41302f3186a788f774adbbd5695b1aa84061cfded6d88d494969",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 7.2,
+      "cueIds": [
+        "film-epilogue-fox"
+      ]
+    },
+    {
+      "id": "film-epilogue-ashes",
+      "sourceFile": "film-epilogue-ashes.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-ashes.mp4",
+      "sha256": "812875a4564e4a3bbedcfa3da32c278fa4136c7daa62cc790755f0346f4babe7",
+      "sourceSha256": "812875a4564e4a3bbedcfa3da32c278fa4136c7daa62cc790755f0346f4babe7",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 7.2,
+      "cueIds": [
+        "film-epilogue-ashes"
+      ]
+    },
+    {
+      "id": "film-epilogue-transition",
+      "sourceFile": "film-epilogue-transition.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-transition.mp4",
+      "sha256": "8a71b9a4d4efaa3c466da00b368f3e014f6f7899a4a046b653df754c017948f0",
+      "sourceSha256": "8a71b9a4d4efaa3c466da00b368f3e014f6f7899a4a046b653df754c017948f0",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 6.8,
+      "cueIds": [
+        "film-epilogue-transition"
+      ]
+    },
+    {
+      "id": "film-epilogue-rescued",
+      "sourceFile": "film-epilogue-rescued.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-rescued.mp4",
+      "sha256": "5250b4b9be9a3729b8433156b9775698309ec4162f6129a25779af85b32acebe",
+      "sourceSha256": "5250b4b9be9a3729b8433156b9775698309ec4162f6129a25779af85b32acebe",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 6.8,
+      "cueIds": [
+        "film-epilogue-rescued"
+      ]
+    },
+    {
+      "id": "film-epilogue-missing",
+      "sourceFile": "film-epilogue-missing.mp4",
+      "assetPath": "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/film-epilogue-missing.mp4",
+      "sha256": "f9b909eb2f06a3ebba20d7358d9d034ddf199a2a3384f1a9561bb89de9c32000",
+      "sourceSha256": "f9b909eb2f06a3ebba20d7358d9d034ddf199a2a3384f1a9561bb89de9c32000",
+      "width": 1920,
+      "height": 1080,
+      "durationSeconds": 6.8,
+      "cueIds": [
+        "film-epilogue-missing"
       ]
     }
   ]

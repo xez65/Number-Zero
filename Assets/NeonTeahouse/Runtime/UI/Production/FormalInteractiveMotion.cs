@@ -1039,6 +1039,7 @@ namespace NeonTeahouse.UI.Production
             SyncArchivePages();
             SyncBackroomPages();
             SyncFinalUiPages();
+            SyncExtrasPages();
             SyncTeaGuidance();
             SyncServicePage(snapshot, prep, dialogueSettled, dialogueLineKey);
             SyncNarrativePage(dialogueSettled, dialogueLineKey);
@@ -1175,6 +1176,36 @@ namespace NeonTeahouse.UI.Production
                     }
                     AttachButtonsUnder(page.transform);
                 }
+                if (!page.gameObject.activeInHierarchy) continue;
+                var sig = CountDescendants(page.transform);
+                if (!scannedSignatures.TryGetValue(page, out var prev) || prev != sig)
+                {
+                    scannedSignatures[page] = sig;
+                    AttachButtonsUnder(page.transform);
+                }
+            }
+        }
+
+        private void SyncExtrasPages()
+        {
+            foreach (var page in view.GetComponentsInChildren<FormalGalleryPage>(true))
+            {
+                if (page == null) continue;
+                if (boundPages.Add(page))
+                    AttachButtonsUnder(page.transform);
+                if (!page.gameObject.activeInHierarchy) continue;
+                var sig = CountDescendants(page.transform);
+                if (!scannedSignatures.TryGetValue(page, out var prev) || prev != sig)
+                {
+                    scannedSignatures[page] = sig;
+                    AttachButtonsUnder(page.transform);
+                }
+            }
+            foreach (var page in view.GetComponentsInChildren<FormalStaffRollPage>(true))
+            {
+                if (page == null) continue;
+                if (boundPages.Add(page))
+                    AttachButtonsUnder(page.transform);
                 if (!page.gameObject.activeInHierarchy) continue;
                 var sig = CountDescendants(page.transform);
                 if (!scannedSignatures.TryGetValue(page, out var prev) || prev != sig)

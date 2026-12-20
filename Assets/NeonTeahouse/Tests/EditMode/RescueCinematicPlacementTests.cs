@@ -21,31 +21,24 @@ namespace NeonTeahouse.Tests
         }
         [TearDown] public void TearDown() { Object.DestroyImmediate(media); }
 
-        [TestCase("fire", "bg-qujiang-rain-missing")]
-        [TestCase("partner", "teahouse-backroom-night")]
-        [TestCase("sheltered", "teahouse-backroom-night")]
-        [TestCase("fox", "teahouse-backroom-night")]
-        [TestCase("ashes", "teahouse-backroom-night")]
-        public void BranchEntryArtworkMatchesTheCurrentPlaceBeforeRescueOrFire(string branch, string background)
+        [TestCase("fire", "bg-qujiang-rain-missing", "film-04")]
+        [TestCase("partner", "bg-qujiang-cooling-fire", "film-epilogue-partner")]
+        [TestCase("sheltered", "film-epilogue-sheltered", "film-epilogue-sheltered")]
+        [TestCase("fox", "film-epilogue-fox", "film-epilogue-fox")]
+        [TestCase("ashes", "film-epilogue-ashes", "film-epilogue-ashes")]
+        public void BranchEntryArtworkMatchesTheCurrentPlaceBeforeRescueOrFire(string branch, string background, string expectedVideo)
         {
             var cue = media.cues.Single(x => x.id == "film-epilogue-" + branch);
-            Assert.That(cue.startNodeId, Is.EqualTo("epilogue." + branch + ".001"));
+            var expectedNode = branch == "partner" ? "epilogue.partner.006" : "epilogue." + branch + ".001";
+            Assert.That(cue.startNodeId, Is.EqualTo(expectedNode));
             Assert.That(cue.illustration.name, Is.EqualTo(background));
-            if (branch == "fire")
-            {
-                Assert.That(cue.video, Is.Not.Null);
-                Assert.That(cue.video.name, Is.EqualTo("film-04"));
-            }
-            else
-            {
-                Assert.That(cue.video, Is.Null);
-            }
+            Assert.That(cue.video, Is.Not.Null);
+            Assert.That(cue.video.name, Is.EqualTo(expectedVideo));
             Assert.That(cue.illustration.name, Is.Not.EqualTo("cg-05-rescued"));
             // Both catalog and production-CG reinstall call this; neither may resurrect old art.
             CinematicCatalogInstaller.ApplyCurrentStoryIllustrations(media);
             Assert.That(cue.illustration.name, Is.EqualTo(background));
-            if (branch == "fire")
-                Assert.That(cue.video.name, Is.EqualTo("film-04"));
+            Assert.That(cue.video.name, Is.EqualTo(expectedVideo));
         }
 
         [Test] public void NoNewOutcomeReusesTheOldUnconsciousRescuePictureAtAnyNode()

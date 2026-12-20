@@ -169,6 +169,10 @@ namespace NeonTeahouse.UI
                 var drag = page.leaves[i].GetComponent<TeaWorkspaceDrag>();
                 if (drag == null) drag = page.leaves[i].gameObject.AddComponent<TeaWorkspaceDrag>();
                 drag.Configure(CanEditTea, pointer => DropTeaIntoCup("base", id, pointer.position, pointer.pressEventCamera), page.leafIcons[i]);
+                page.leaves[i].onClick.AddListener(() => {
+                    if (MobileLayoutRuntime.IsMobileLayout && CanEditTea())
+                        RunFormalControl(page.leaves[index], () => TeaInput("base", id));
+                });
                 BindTeaIngredientSubmit(page.leaves[i], id);
                 page.addons[i].onClick.AddListener(() => RunFormalControl(page.addons[index], () => TeaInput("addon", addonId)));
             }

@@ -45,11 +45,11 @@ MonoBehaviour:
     endNodeId: day2.opening.32b44846d354.1
     grade: 
     outcome: 
-    illustration: {fileID: 21300000, guid: 837e76ef057946045bae9601b03107c3, type: 3}
+    illustration: {fileID: 21300000, guid: f5297b04f9b67fe46b07d87634d8c388, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
+    video: {fileID: 32900000, guid: 008d801b14a37454984e54fa1f239284, type: 3}
     productionNotes: "\u540E\u5BA4\u7EE7\u7EED\u4E0B\u4E00\u65E5\u540E\u3001\u6B21\u65E5\u9996\u6BB5\u5BF9\u767D\u524D\u64AD\u653E\uFF1B\u7F3A\u7247\u65F6\u9759\u56FE\u5B57\u5E55\u964D\u7EA7\uFF0C\u4E0D\u91CD\u590D\u6B21\u65E5\u5F00\u573A\u3002"
     boundaryMode: transition
     fallbackCaptions:
@@ -62,11 +62,11 @@ MonoBehaviour:
     endNodeId: day3.opening.52df1f69c300.1
     grade: 
     outcome: 
-    illustration: {fileID: 21300000, guid: 837e76ef057946045bae9601b03107c3, type: 3}
+    illustration: {fileID: 21300000, guid: 472f7ab94a82756409cc49372aa8861c, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
+    video: {fileID: 32900000, guid: 1a715ea6dacd4f24eb877bb1139fdba4, type: 3}
     productionNotes: "\u540E\u5BA4\u7EE7\u7EED\u4E0B\u4E00\u65E5\u540E\u3001\u6B21\u65E5\u9996\u6BB5\u5BF9\u767D\u524D\u64AD\u653E\uFF1B\u7F3A\u7247\u65F6\u9759\u56FE\u5B57\u5E55\u964D\u7EA7\uFF0C\u4E0D\u91CD\u590D\u6B21\u65E5\u5F00\u573A\u3002"
     boundaryMode: transition
     fallbackCaptions:
@@ -79,11 +79,11 @@ MonoBehaviour:
     endNodeId: day4.opening.87255a628b8c.1
     grade: 
     outcome: 
-    illustration: {fileID: 21300000, guid: 837e76ef057946045bae9601b03107c3, type: 3}
+    illustration: {fileID: 21300000, guid: 374c4b6423e708a4384abc75e229f1cd, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
+    video: {fileID: 32900000, guid: 2b7b904f6e8617140bfd3db6087ec147, type: 3}
     productionNotes: "\u540E\u5BA4\u7EE7\u7EED\u4E0B\u4E00\u65E5\u540E\u3001\u6B21\u65E5\u9996\u6BB5\u5BF9\u767D\u524D\u64AD\u653E\uFF1B\u7F3A\u7247\u65F6\u9759\u56FE\u5B57\u5E55\u964D\u7EA7\uFF0C\u4E0D\u91CD\u590D\u6B21\u65E5\u5F00\u573A\u3002"
     boundaryMode: transition
     fallbackCaptions:
@@ -96,11 +96,11 @@ MonoBehaviour:
     endNodeId: epilogue.common.110d7722d31a.1
     grade: 
     outcome: 
-    illustration: {fileID: 21300000, guid: 837e76ef057946045bae9601b03107c3, type: 3}
+    illustration: {fileID: 21300000, guid: 2a5c268e208496248b2c4ee66552130c, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
+    video: {fileID: 32900000, guid: f4cbc2ba80ecd9c4f8c879fce761023f, type: 3}
     productionNotes: "\u56DB\u65E5\u6D41\u7A0B\u7ED3\u675F\u540E\u3001\u5171\u901A\u5C3E\u58F0\u5F00\u59CB\u524D\u7684\u72EC\u7ACB\u52A8\u753B\u69FD\uFF1B\u5148\u770B\u5C3E\u58F0\uFF0C\u518D\u7531\u6267\u5FF5\u786E\u5B9A\u7ACB\u5E0C\u53BB\u7559\u3002\u5F53\u524D\u9759\u56FE\u5B57\u5E55\u964D\u7EA7\uFF0C\u4E0D\u66FF\u4EE3\u65E2\u6709film-04\u3002"
     boundaryMode: transition
     fallbackCaptions:
@@ -113,11 +113,11 @@ MonoBehaviour:
     endNodeId: epilogue.rescued.8d84b9f0103a.1
     grade: 
     outcome: rescued
-    illustration: {fileID: 21300000, guid: 1f4e38a8dfc3c4a45bab9f78ef08b985, type: 3}
+    illustration: {fileID: 21300000, guid: 62fe15b0f0bb4654da80516147fa09c6, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
+    video: {fileID: 32900000, guid: 74513d091ada7ef4f8fbd9021d2bd660, type: 3}
     productionNotes: "\u7531\u56DE\u5FC6\u5EA6\u4E0E\u5171\u60C5\u5EA6\u786E\u5B9A\u7684\u83B7\u6551\u5C3E\u58F0\u72EC\u7ACB\u52A8\u753B\u69FD\uFF1B\u64AD\u540E\u4FDD\u7559\u5168\u90E8\u5206\u652F\u5BF9\u767D\uFF0C\u4E0D\u63D0\u524D\u66FF\u4EE3\u6267\u5FF5\u7ED3\u5C40\u3002"
     boundaryMode: transition
     fallbackCaptions:
@@ -130,11 +130,11 @@ MonoBehaviour:
     endNodeId: epilogue.missing.5345a718f91f.1
     grade: 
     outcome: missing
-    illustration: {fileID: 21300000, guid: 86f45066800cea9428536c1e87c5149a, type: 3}
+    illustration: {fileID: 21300000, guid: 63f1f5f1aad055d41b23a0fe5a3a58e5, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
+    video: {fileID: 32900000, guid: 534a2ba063eb46847bd8aa3fe3387b8a, type: 3}
     productionNotes: "\u7531\u56DE\u5FC6\u5EA6\u4E0E\u5171\u60C5\u5EA6\u786E\u5B9A\u7684\u5931\u8054\u5C3E\u58F0\u72EC\u7ACB\u52A8\u753B\u69FD\uFF1B\u64AD\u540E\u4FDD\u7559\u5168\u90E8\u5206\u652F\u5BF9\u767D\uFF0C\u4E0D\u63D0\u524D\u66FF\u4EE3\u6267\u5FF5\u7ED3\u5C40\u3002"
     boundaryMode: transition
     fallbackCaptions:
@@ -160,19 +160,20 @@ MonoBehaviour:
   - id: film-epilogue-partner
     title: "\u5C3E\u58F0 \xB7 \u4E00\u540C\u56DE\u53BB"
     sequenceId: epilogue.partner
-    startNodeId: epilogue.partner.001
-    endNodeId: epilogue.partner.001
+    startNodeId: epilogue.partner.006
+    endNodeId: epilogue.partner.006
     grade: 
     outcome: partner
-    illustration: {fileID: 21300000, guid: 7b937af618a6fa44494806c7af5cc9cd, type: 3}
+    illustration: {fileID: 21300000, guid: 723bc308a8da81e49b0ad0e1b52dad60, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
-    productionNotes: "\u53CC\u9879\u8FBE\u5230\u6761\u4EF6\u7684\u4F19\u4F34\u5206\u652F\u5165\u53E3\u3002\u9996\u53E5\u4ECD\u5728\u8336\u9986\u540E\u5BA4\uFF0C\u5165\u53E3\u4EC5\u7528\u540E\u5BA4\u80CC\u666F\u964D\u7EA7\u3002\u4F19\u4F34\u8FD4\u56DE\u8336\u9986\u65F6\u5DF2\u6E05\u9192\uFF0C\u4E0D\u80FD\u4F7F\u7528\u6A2A\u62B1\u660F\u8FF7\u65E7\u56FE\uFF1B\u7B26\u5408\u6E05\u9192\u72B6\u6001\u7684\u8FD4\u56DE\u65B0CG\u4E0E\u5B8C\u6574\u5206\u652F\u89C6\u9891\u5F85\u5236\u4F5C\u3002"
+    video: {fileID: 32900000, guid: fb178aaebc08f7146ae01e46fdf27079, type: 3}
+    productionNotes: "\u53CC\u9879\u8FBE\u5230\u6761\u4EF6\u7684\u4F19\u4F34\u5206\u652F\u6B63\u5F0F\u6253\u620F\u8FC7\u573A\uFF0C\u951A\u5B9A\u4E8E\u8336\u9986\u540E\u5BA4\u7A7F\u7532\u51FA\u53D1\u540E\u5207\u5165\u66F2\u6C5F\u5730\u4E0B\u706B\u573A\u7684\u9996\u53E5\uFF08epilogue.partner.006\uFF09\uFF0C\u6D88\u9664\u539F\u9996\u53E5\u91CD\u590D\u5360\u4F4D\u63D0\u793A\uFF1B\u5DF2\u63A5\u516582\u79D2\u6B63\u5F0F\u6253\u620FCG\uFF08film-epilogue-partner.mp4\uFF0C1080p24
+      Level 4.1 \u7CBE\u538B\u7248\u5E76\u914D\u5B9E\u65F6GPU\u9510\u5316\uFF09\uFF0C\u4FDD\u7559\u66F2\u6C5F\u51B7\u5374\u5C42\u706B\u573A\u9759\u56FE\u5B57\u5E55\u964D\u7EA7\u4E0E\u6E05\u9192\u8FD4\u56DE\u9759\u6001CG\uFF08cg-epilogue-partner-return\uFF09\u3002"
     boundaryMode: transition
     fallbackCaptions:
-    - "\u540E\u5BA4\u706F\u5F71\u91CC\uFF0C\u67F4\u67B6\u5E95\u9732\u51FA\u7684\u65E7\u6218\u7532\u6CDB\u7740\u51B7\u7070\u6F06\u8272\u3002\u690E\u540D\u7ACB\u5E0C\u51ED\u9AA8\u8089\u8BB0\u5FC6\u6263\u7D27\u80A9\u90E8\u63A5\u53E3\uFF0C\u795E\u7ECF\u7535\u6D41\u521A\u4E00\u63A5\u901A\uFF0C\u53F3\u80A9\u6DF1\u5904\u7684\u65E7\u4F24\u5DF2\u9AA4\u7136\u626F\u75DB\u3002"
+    - "\u6D53\u70DF\u81EA\u66F2\u6C5F\u5730\u4E0B\u51B7\u5374\u5C42\u6DF1\u5904\u7FFB\u6D8C\u800C\u51FA\uFF0C\u706B\u8B66\u7EA2\u5149\u5728\u79EF\u6C34\u77F3\u9053\u95F4\u660E\u706D\u4E0D\u5B9A\u3002\u6263\u7D27\u65E7\u6218\u7532\u7684\u690E\u540D\u7ACB\u5E0C\u9006\u7740\u64A4\u79BB\u4EBA\u6D41\u63A8\u5F00\u6697\u95E8\uFF0C\u5F84\u76F4\u51B2\u5165\u706B\u573A\u3002"
     fallbackBackgroundIds: []
   - id: film-epilogue-sheltered
     title: "\u5C3E\u58F0 \xB7 \u5148\u5E26\u4F60\u51FA\u53BB"
@@ -181,12 +182,12 @@ MonoBehaviour:
     endNodeId: epilogue.sheltered.001
     grade: 
     outcome: sheltered
-    illustration: {fileID: 21300000, guid: 7b937af618a6fa44494806c7af5cc9cd, type: 3}
+    illustration: {fileID: 21300000, guid: 4114d0a444a19bd4780873b8738ca91e, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
-    productionNotes: "\u4EC5\u5171\u60C5\u8FBE\u5230\u6761\u4EF6\u7684\u83B7\u6551\u5206\u652F\u5165\u53E3\u3002\u9996\u53E5\u5728\u8336\u9986\u540E\u5BA4\uFF0C\u4F7F\u7528\u540E\u5BA4\u80CC\u666F\u964D\u7EA7\uFF1B\u65E7\u7532\u6CA1\u6709\u63A5\u901A\uFF0C\u8425\u6551\u91C7\u7528\u80CC\u8D1F\uFF0C\u4E0D\u4F7F\u7528\u6218\u7532\u6A2A\u62B1\u65E7CG\u3002\u80CC\u8D1F\u8425\u6551\u65B0CG\u4E0E\u5B8C\u6574\u5206\u652F\u89C6\u9891\u5F85\u5236\u4F5C\uFF0C\u4E0D\u8865\u5165\u65E7\u4E8B\u4E89\u5435\u3002"
+    video: {fileID: 32900000, guid: 9889b8bc28fcf12499617d2135336d2e, type: 3}
+    productionNotes: "\u4EC5\u5171\u60C5\u8FBE\u5230\u6761\u4EF6\u7684\u83B7\u6551\u5206\u652F\u5165\u53E3\u3002\u5DF2\u63A5\u5165\u6B63\u5F0F\u6E10\u5165\u6E10\u51FA\u52A8\u753B\u8FC7\u573A\u89C6\u9891\uFF08film-epilogue-sheltered.mp4\uFF09\u4E0E\u5BF9\u5E94\u6B63\u5F0F\u964D\u7EA7\u56FE\uFF0C\u6E05\u9664\u65E7\u5360\u4F4D\u80CC\u666F\uFF1B\u65E7\u7532\u6CA1\u6709\u63A5\u901A\uFF0C\u8425\u6551\u91C7\u7528\u80CC\u8D1F\uFF0C\u9759\u6001\u80CC\u8D1F\u8425\u6551CG\uFF08cg-epilogue-sheltered-carry\uFF09\u540C\u6B65\u4FDD\u7559\uFF0C\u4E0D\u8865\u5165\u65E7\u4E8B\u4E89\u5435\u3002"
     boundaryMode: transition
     fallbackCaptions:
     - "\u8336\u820D\u540E\u5BA4\u4E00\u7247\u6C89\u9759\uFF0C\u65E7\u6218\u7532\u7684\u63A5\u53E3\u53CD\u590D\u8BD5\u8FC7\u4ECD\u6B7B\u6697\u65E0\u58F0\u3002\u7ACB\u5E0C\u6CA1\u518D\u803D\u6401\uFF0C\u5C06\u51B0\u51C9\u7684\u6263\u5E26\u6298\u56DE\u5E72\u5E03\u91CC\uFF0C\u53EA\u987A\u624B\u6293\u8D77\u6E05\u6C34\u4E0E\u5E72\u51C0\u68C9\u5E03\u63A8\u95E8\u800C\u51FA\u3002"
@@ -198,12 +199,12 @@ MonoBehaviour:
     endNodeId: epilogue.fox.001
     grade: 
     outcome: fox
-    illustration: {fileID: 21300000, guid: 7b937af618a6fa44494806c7af5cc9cd, type: 3}
+    illustration: {fileID: 21300000, guid: 4e7c51654464a184db134e8ade47b67f, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
-    productionNotes: "\u4EC5\u56DE\u5FC6\u8FBE\u5230\u6761\u4EF6\u7684\u72D0\u72F8\u5206\u652F\u5165\u53E3\u3002\u9996\u53E5\u4ECD\u5728\u8336\u9986\u540E\u5BA4\uFF0C\u4F7F\u7528\u540E\u5BA4\u80CC\u666F\u964D\u7EA7\uFF1B\u6B63\u5F0F\u72D0\u72F8CG\u548C\u89C6\u9891\u5F85\u5236\u4F5C\uFF0C\u4E0D\u80FD\u786E\u8BA4\u9AD8\u677E\u706F\u6B7B\u4EA1\u3002"
+    video: {fileID: 32900000, guid: 078523e433354224780438b55e550fc9, type: 3}
+    productionNotes: "\u4EC5\u56DE\u5FC6\u8FBE\u5230\u6761\u4EF6\u7684\u72D0\u72F8\u5206\u652F\u5165\u53E3\u3002\u5DF2\u63A5\u5165\u6B63\u5F0F\u6E10\u5165\u6E10\u51FA\u52A8\u753B\u8FC7\u573A\u89C6\u9891\uFF08film-epilogue-fox.mp4\uFF09\u4E0E\u5BF9\u5E94\u6B63\u5F0F\u964D\u7EA7\u56FE\uFF0C\u6E05\u9664\u65E7\u5360\u4F4D\u80CC\u666F\uFF1B\u9759\u6001\u72D0\u72F8CG\uFF08cg-epilogue-fox\uFF09\u540C\u6B65\u4FDD\u7559\uFF0C\u4E0D\u80FD\u786E\u8BA4\u9AD8\u677E\u706F\u6B7B\u4EA1\u3002"
     boundaryMode: transition
     fallbackCaptions:
     - "\u540E\u5BA4\u6697\u683C\u91CC\u7684\u65E7\u6218\u7532\u9AA4\u7136\u53D1\u51FA\u4F4E\u9E23\uFF0C\u7184\u706D\u8BB8\u4E45\u7684\u63A5\u53E3\u91CD\u65B0\u901A\u7535\u3002\u80A9\u6263\u5361\u6B7B\u96BE\u5408\uFF0C\u957F\u5D0E\u7D20\u4E16\u4E00\u8A00\u4E0D\u53D1\uFF0C\u626F\u8FC7\u7C97\u5E03\u6761\u66FF\u5979\u4E00\u5708\u5708\u7F20\u7262\u3002"
@@ -215,12 +216,12 @@ MonoBehaviour:
     endNodeId: epilogue.ashes.001
     grade: 
     outcome: ashes
-    illustration: {fileID: 21300000, guid: 7b937af618a6fa44494806c7af5cc9cd, type: 3}
+    illustration: {fileID: 21300000, guid: bf2b3d4052e1e7c449ce12b8c66c855f, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
-    video: {fileID: 0}
-    productionNotes: "\u4E24\u9879\u5747\u672A\u8FBE\u5230\u6761\u4EF6\u7684\u711A\u6BC1\u5206\u652F\u5165\u53E3\u3002\u9996\u53E5\u4ECD\u5728\u8336\u9986\u540E\u5BA4\uFF0C\u4F7F\u7528\u540E\u5BA4\u80CC\u666F\u964D\u7EA7\uFF1B\u706B\u707E\u548C\u6B7B\u4EA1\u7531\u540E\u7EED\u6B63\u6587\u63A8\u8FDB\uFF0C\u4E0D\u80FD\u5728\u51C6\u5907\u51FA\u95E8\u65F6\u63D0\u524D\u663E\u793A\u7740\u706B\u6216\u9057\u4F53\u3002\u6B63\u5F0F\u65B0CG\u4E0E\u89C6\u9891\u5F85\u5236\u4F5C\u3002"
+    video: {fileID: 32900000, guid: 54b5ed00b4b4974448c19a22ad8cf89b, type: 3}
+    productionNotes: "\u4E24\u9879\u5747\u672A\u8FBE\u5230\u6761\u4EF6\u7684\u711A\u6BC1\u5206\u652F\u5165\u53E3\u3002\u5DF2\u63A5\u5165\u6B63\u5F0F\u6E10\u5165\u6E10\u51FA\u52A8\u753B\u8FC7\u573A\u89C6\u9891\uFF08film-epilogue-ashes.mp4\uFF09\u4E0E\u5BF9\u5E94\u6B63\u5F0F\u964D\u7EA7\u56FE\uFF0C\u6E05\u9664\u65E7\u5360\u4F4D\u80CC\u666F\uFF1B\u706B\u707E\u548C\u6B7B\u4EA1\u7531\u540E\u7EED\u6B63\u6587\u63A8\u8FDB\uFF0C\u9759\u6001\u711A\u6BC1CG\uFF08cg-epilogue-ashes\uFF09\u540C\u6B65\u4FDD\u7559\u3002"
     boundaryMode: transition
     fallbackCaptions:
     - "\u540E\u5BA4\u6728\u7BB1\u88AB\u7FFB\u5F97\u96F6\u843D\uFF0C\u7ACB\u5E0C\u6525\u7740\u534A\u622A\u78E8\u635F\u7684\u7532\u80C4\u6263\u5E26\uFF0C\u600E\u4E48\u4E5F\u60F3\u4E0D\u8D77\u7EBF\u8DEF\u63A5\u6CD5\u3002\u684C\u89D2\u90A3\u53F0\u65E7\u8054\u7EDC\u5668\u5C4F\u5E55\u53D1\u6697\uFF0C\u59CB\u7EC8\u6CA1\u6709\u8DF3\u51FA\u65B0\u7684\u5750\u6807\u3002"
@@ -646,179 +647,179 @@ MonoBehaviour:
     nodeId: day1.post-tea.27c9025b493a.1
     speakerId: anon
     expectedText: "\u201C\u624B\u62FF\u5F00\uFF0C\u522B\u5077\u7784\u3002\u7B49\u6211\u5FF5\u5B8C\u518D\u8BC4\u4EF7\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 810d13845f2cfdb4d9997d07ec6e171f, type: 3}
   - id: voice-d1-taki-tomorrow
     nodeId: day1.post-tea.e5d2e74e14b3.1
     speakerId: taki
     expectedText: "\u201C\u6015\u4EC0\u4E48\uFF0C\u660E\u5929\u6211\u7167\u6837\u559D\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 5db2b1f1f90e69f4ca80f4dcce7a4dae, type: 3}
   - id: voice-d1-anon-less-frown
     nodeId: day1.post-tea.89b6eca2f41d.1
     speakerId: anon
     expectedText: "\u201C\u884C\u5427\uFF0C\u90A3\u660E\u5929\u8BD5\u8336\u65F6\uFF0C\u4F60\u53EF\u4E0D\u8BB8\u518D\u76B1\u7709\u4E86\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 04b7d643d125b8d4b972ebeb79bbc2fc, type: 3}
   - id: voice-d1-anon-less-frown-variant-2
     nodeId: day1.post-tea.89b6eca2f41d.2
     speakerId: anon
     expectedText: "\u201C\u90A3\u8BF4\u597D\u4E86\uFF0C\u660E\u5929\u8BD5\u8336\u4F60\u5C11\u76B1\u70B9\u7709\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 0235cd8bcc9ce1c479edd56fea3147a7, type: 3}
   - id: voice-d2-anon-willing
     nodeId: day2.post-tea.60e2618441b3.1
     speakerId: anon
     expectedText: "\u201C\u522B\u5FF5\u4EFB\u52A1\u6761\u6587\u3002\u6211\u95EE\u7684\u662F\uFF0C\u4F60\u81EA\u5DF1\u613F\u4E0D\u613F\u610F\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 81a018c2c78cd4a4a8aacd0a3bf0f4e3, type: 3}
   - id: voice-d2-anon-willing-variant-2
     nodeId: day2.post-tea.60e2618441b3.2
     speakerId: anon
     expectedText: "\u201C\u542C\u6E05\u4E86\uFF0C\u6211\u95EE\u7684\u662F\u4F60\u613F\u4E0D\u613F\u610F\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: c2289b989d6ff014bb199a57790002da, type: 3}
   - id: voice-d2-taki-choice
     nodeId: day2.post-tea.7f9758145c31.1
     speakerId: taki
     expectedText: "\u201C\u6211\u62A4\u7740\u4F60\uFF0C\u65E9\u5C31\u4E0D\u518D\u662F\u56E0\u4E3A\u547D\u4EE4\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 0da37dcd891ae5547988d53ba997725f, type: 3}
   - id: voice-d2-anon-no
     nodeId: day2.post-tea.effd1b734b69.1
     speakerId: anon
     expectedText: "\u201C\u8BF4\u5B9A\u4E86\u554A\u3002\u90A3\u4EE5\u540E\u6211\u7AEF\u65B0\u8336\u8BD5\u5473\uFF0C\u4F60\u4E0D\u559C\u6B22\u5C31\u5F97\u76F4\u8BF4\uFF0C\u4E0D\u51C6\u5BA2\u6C14\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: ea2219a3e30a6c44fa2e34b97d2e9daf, type: 3}
   - id: voice-d2-anon-rely
     nodeId: day2.post-tea.cfce17ee5e5a.1
     speakerId: anon
     expectedText: "\u201C\u522B\u4E00\u4E2A\u4EBA\u786C\u625B\uFF0C\u4F60\u4E5F\u53EF\u4EE5\u501F\u6211\u4E00\u70B9\u529B\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 7b3bc106556713e4db4234b827ce52e5, type: 3}
   - id: voice-d3-anon-before-door
     nodeId: day3.conversation.e5ba5edfef45.1
     speakerId: anon
     expectedText: "\u201C\u4E0B\u56DE\u518D\u8981\u5173\u95E8\u6539\u4E3B\u610F\uFF0C\u5148\u8DDF\u6211\u6253\u4E00\u58F0\u62DB\u547C\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: a27f5032c7d32c04f8e200657107ecd4, type: 3}
   - id: voice-d3-anon-angry
     nodeId: day3.conversation.82d0b43f2475.1
     speakerId: anon
     expectedText: "\u201C\u5148\u8BF4\u597D\uFF0C\u6211\u8FD9\u4F1A\u513F\u6C14\u8FD8\u6CA1\u6D88\u5462\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: d8fb06e598870c74ebe5f5874fce1c10, type: 3}
   - id: voice-d3-taki-recipe
     nodeId: day3.post-tea.b1477999e4ef.1
     speakerId: taki
     expectedText: "\u201C\u9F99\u4E95\u2026\u2026\u914D\u6842\u82B1\u2026\u2026\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: f2f8b2c06523ac64caeca6020512bd4a, type: 3}
   - id: voice-d3-taki-numbers
     nodeId: day3.post-tea.f0b1b0b0d3cc.1
     speakerId: taki
     expectedText: "\u201C\u4E03\u5341\u5EA6\u2026\u2026\u4E09\u5341\u79D2\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 3a4176a58e3323942a7f4a54a7354d4e, type: 3}
   - id: voice-d3-tomori-buckle
     nodeId: day3.post-tea.798ed3a5538e.1
     speakerId: tomori
     expectedText: "\u201C\u5982\u679C\u8FD9\u679A\u94DC\u6263\u89E6\u53D1\u4E86\u60A8\u7684\u5E94\u6FC0\uFF0C\u6211\u53EF\u4EE5\u89E3\u4E0B\u6765\u653E\u8FDC\u4E9B\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: dc9d6df9aa5eefb439f74bf2d3147b75, type: 3}
   - id: voice-d3-taki-fear
     nodeId: day3.post-tea.34304ee7309a.1
     speakerId: taki
     expectedText: "\u201C\u53EF\u6211\u4E00\u677E\uFF0C\u8BB0\u5F97\u7684\u4E1C\u897F\u5C31\u5168\u6CA1\u4E86\u3002\u6211\u4E0D\u6562\u677E\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: f285446217c04ff408c9967cf76fe2f7, type: 3}
   - id: voice-d4-anon-left
     nodeId: day4.post-tea.307e4af8f13b.1
     speakerId: anon
     expectedText: "\u201C\u8D70\u5DE6\u4FA7\u6697\u5ECA\uFF01\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 018ca8d0f4d9daf4abcad09be21c2842, type: 3}
   - id: voice-d4-anon-hold
     nodeId: day4.post-tea.a823b2394bb0.1
     speakerId: anon
     expectedText: "\u201C\u5FEB\u8D77\u6765\uFF01\u6211\u8FD8\u80FD\u6491\u4F4F\uFF01\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: efc5606fdf905c546b8834422d69b0a0, type: 3}
   - id: voice-d4-taki-anon
     nodeId: day4.post-tea.304eead0df87.1
     speakerId: taki
     expectedText: "\u201C\u7231\u97F3\uFF01\u6293\u7D27\uFF01\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: b81b692899739624db2771fa13bfe680, type: 3}
   - id: voice-d4-taki-correct
     nodeId: day4.post-tea.eecfb0b2bb2f.1
     speakerId: taki
     expectedText: "\u201C\u662F\u8C01\u5F00\u7684\u4E39\u51E4\u95E8\uFF0C\u90A3\u7B14\u8D26\u6211\u6539\u6389\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 32153617b1e55df45a1ab2dd7d07dd04, type: 3}
   - id: voice-d4-taki-keep
     nodeId: day4.post-tea.cfc9fb8441d1.1
     speakerId: taki
     expectedText: "\u201C\u53EF\u4F60\u6E05\u9192\u540E\u4F4E\u4E0B\u5934\u90A3\u51E0\u5206\u949F\uFF0C\u6211\u539F\u6837\u7559\u7740\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 238ca4a84fdd50e4eae155677cc1b55d, type: 3}
   - id: voice-epilogue-tomori-door
     nodeId: epilogue.common.0e5f75738151.1
     speakerId: tomori
     expectedText: "\u201C\u95E8\u7531\u6211\u6765\u5F00\u3002\u613F\u610F\u64A4\u79BB\u7684\u73B0\u5728\u51FA\u95E8\uFF0C\u5916\u5ECA\u6709\u63A5\u5E94\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 4d979eff0197b1347accccecb21cd091, type: 3}
   - id: voice-epilogue-tomori-cloth
     nodeId: epilogue.common.d08e87a16830.1
     speakerId: tomori
     expectedText: "\u201C\u4E0D\u5FC5\u653E\u4E0B\uFF0C\u53EF\u4EE5\u62B1\u7740\u90A3\u5757\u5E03\u4E00\u8D77\u8D70\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: f23782e5b8e766140bf44dc9fb301048, type: 3}
   - id: voice-epilogue-tomori-go
     nodeId: epilogue.common.5a76b8fc2b9e.1
     speakerId: tomori
     expectedText: "\u201C\u987A\u7740\u90A3\u76CF\u706F\u51FA\u53BB\u3002\u4E0D\u8981\u56DE\u5934\uFF0C\u4E5F\u4E0D\u8981\u56DE\u6765\u627E\u6211\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 0b89e7f81960c924196176eca0efd3d3, type: 3}
   - id: voice-rescued-taki-taste
     nodeId: epilogue.rescued.9a36c1a41f3e.1
     speakerId: taki
     expectedText: "\u201C\u522B\u7B97\u6C34\u6E29\u4E86\uFF0C\u5148\u5C1D\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 37002bdb107c0c24da1dfb663badc0c9, type: 3}
   - id: voice-rescued-tomori-light
     nodeId: epilogue.rescued.cdcb5a21006a.1
     speakerId: tomori
     expectedText: "\u201C\u8FD9\u676F\u2026\u2026\u786E\u5B9E\u6DE1\u4E86\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: a5ac46e3f8aac8d4d8473c8a61b5517b, type: 3}
   - id: voice-rescued-taki-request
     nodeId: epilogue.rescued.710c340cb7af.1
     speakerId: taki
     expectedText: "\u201C\u524D\u4E24\u5929\u4F60\u81EA\u5DF1\u8981\u7684\uFF0C\u8BF4\u6D53\u4E86\u82E6\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 08326e9d520d1cf4aa81a4f8c7089c3e, type: 3}
   - id: voice-missing-tomori-next
     nodeId: epilogue.missing.909c329d6d14.1
     speakerId: tomori
     expectedText: "\u201C\u8FD8\u6709\u2026\u2026\u5982\u679C\u65B9\u4FBF\uFF0C\u66FF\u6211\u95EE\u8336\u9986\u4E00\u53E5\uFF0C\u4E0B\u4E00\u676F\u80FD\u4E0D\u80FD\u5C11\u653E\u4E00\u70B9\u9648\u76AE\uFF1F\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 87dc5dceded92484ead9d7a5b67fdd26, type: 3}
   - id: voice-missing-suyo-thread
     nodeId: epilogue.missing.9109d12be034.1
     speakerId: suyo
     expectedText: "\u201C\u8FD9\u5904\u9488\u811A\u7EF7\u6B6A\u4E86\u2026\u2026\u8D70\u4E4B\u524D\uFF0C\u5979\u81EA\u5DF1\u8FD8\u7528\u529B\u62C9\u8FC7\u4E00\u56DE\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: d02fc3721c33ecb4ea3a743b5075287f, type: 3}
   - id: voice-suyo-lamp
     nodeId: epilogue.rescued.3c8599d360e7.1
     speakerId: suyo
     expectedText: "\u201C\u6A90\u4E0B\u8FD9\u76CF\u706F\u6211\u66FF\u4F60\u770B\u7740\u3002\u56DE\u6765\u65F6\u76F4\u63A5\u6572\u95E8\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: da58cef7d7d0de04b9327d97d7e3dc87, type: 3}
   - id: voice-eri-write
     nodeId: day2.departure.b44bcbcf3703.1
     speakerId: eri
     expectedText: "\u201C\u5F80\u540E\u4E0D\u7BA1\u8BB0\u8D77\u4EC0\u4E48\uFF0C\u5148\u6293\u7B14\u843D\u5230\u7EB8\u4E0A\u3002\u7701\u5F97\u4F60\u54EA\u5929\u53C8\u8BB0\u4E22\u4E86\uFF0C\u6211\u518D\u6765\u597D\u6B79\u6709\u5B57\u636E\u8DDF\u4F60\u5BF9\u8D26\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: b5ea7a9a03250044dbe5e426a7bebe70, type: 3}
   - id: voice-eri-return
     nodeId: day2.departure.8f1e7cea1118.1
     speakerId: eri
     expectedText: "\u201C\u5F97\u8D81\u897F\u5E02\u94FA\u5B50\u6CA1\u5F7B\u5E95\u4E0A\u677F\uFF0C\u7ED5\u8DEF\u4E70\u5305\u7CD6\u3002\u6211\u5A18\u5728\u5BB6\u8FD8\u7B49\u7740\u5462\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 61fff8d23e6dcdf4bac6fa85bc4834ae, type: 3}
   - id: voice-sakiko-account
     nodeId: day4.post-tea.99fb494ac1e9.1
     speakerId: sakiko
     expectedText: "\u201C\u6211\u77E5\u9053\u3002\u6211\u6015\u5F97\u52A8\u5F39\u4E0D\u5F97\uFF0C\u5FC3\u91CC\u53EA\u76FC\u7740\u53EA\u8981\u4E0D\u62AC\u5934\uFF0C\u5979\u4EEC\u5C31\u8FD8\u6CA1\u70B9\u5230\u6211\u3002\u6211\u90A3\u65F6\u2026\u2026\u4E00\u76F4\u5728\u7B49\u4F60\u522B\u518D\u770B\u6211\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 60434e24db94ce947a370dadbf7a2663, type: 3}
   - id: voice-sakiko-choice
     nodeId: day4.post-tea.7d40b89d6ff7.1
     speakerId: sakiko
     expectedText: "\u201C\u5979\u6258\u6211\u5BFB\u7684\u4EBA\u5C31\u662F\u4F60\u3002\u65E7\u706F\u5728\u8FD9\u91CC\uFF0C\u63A5\u4E0E\u4E0D\u63A5\uFF0C\u6211\u65E2\u6CA1\u8D44\u683C\u66FF\u4F60\u5B9A\u593A\uFF0C\u4E5F\u6CA1\u522B\u7684\u8BDD\u53EF\u62FF\u6765\u76F8\u529D\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 4f282fd570f7bff4ba8dabee2f9d3674, type: 3}
   - id: voice-ending-taki-keep
     nodeId: decision.keep-light.b2d67dd451fa.1
     speakerId: taki
     expectedText: "\u201C\u6211\u7559\u4E0B\u6765\u5B88\u5E97\u3002\u660E\u665A\u518D\u6709\u4EBA\u5192\u96E8\u5BFB\u7740\u706F\u8FC7\u6765\uFF0C\u7076\u4E0A\u603B\u5F97\u6709\u6EDA\u6C34\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: 30f6d2e97c142b449a6272e1bc70a78d, type: 3}
   - id: voice-ending-taki-aroma
     nodeId: decision.old-aroma.6b4db625a449.1
     speakerId: taki
     expectedText: "\u201C\u6211\u5F97\u4EB2\u81EA\u53BB\u627E\u7231\u97F3\u3002\u57CE\u5357\u90A3\u6761\u65E7\u7EBF\u8FD8\u6CA1\u65AD\u6B7B\uFF0C\u5148\u4ECE\u80FD\u95EE\u7740\u4EBA\u7684\u5730\u65B9\u67E5\u8D77\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: be5faf90f05fc094c83b15da68296f6a, type: 3}
   - id: voice-ending-taki-quiet
     nodeId: decision.quiet-light.d9fab0e23b9d.1
     speakerId: taki
     expectedText: "\u201C\u6211\u60F3\u79BB\u5F00\u8FD9\u95F4\u8336\u820D\u4F4F\u4E0A\u4E00\u9635\u3002\u5E97\u91CC\u7684\u6D3B\u8BA1\u548C\u5916\u5934\u7684\u8054\u7EDC\uFF0C\u90FD\u4EA4\u4EE3\u59A5\u5E16\u4E86\u518D\u8D70\u3002\u201D"
-    audio: {fileID: 0}
+    audio: {fileID: 8300000, guid: eadafffaf188a444a9c8436e3282f795, type: 3}

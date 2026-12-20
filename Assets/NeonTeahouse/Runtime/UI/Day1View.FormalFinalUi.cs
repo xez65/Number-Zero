@@ -34,6 +34,10 @@ namespace NeonTeahouse.UI
                 RequireFinalPage(formalSummary);
                 formalSummary.menu.onClick.AddListener(()=>RunControl(formalSummary.menu,()=>MenuOpenRequested?.Invoke()));
                 formalSummary.recap.onClick.AddListener(()=>RunControl(formalSummary.recap,()=>StoryOpenRequested?.Invoke()));
+                if(formalSummary.gallery!=null)
+                    formalSummary.gallery.onClick.AddListener(()=>RunControl(formalSummary.gallery,()=>GalleryOpenRequested?.Invoke()));
+                if(formalSummary.credits!=null)
+                    formalSummary.credits.onClick.AddListener(()=>RunControl(formalSummary.credits,()=>OpenFormalStaffRoll()));
                 formalSummaryBound=true;
             }
             if(state!=null && state.Phase!=Day1Phase.CampaignComplete && formalSummaryBound)
@@ -67,6 +71,8 @@ namespace NeonTeahouse.UI
             var summary=formalSummary.transform;
             var before=transform.childCount;
             foreach(var overlay in new[]{menuPanel,settingsPanel,infoPanel,brewReviewPanel,cabinetPanel,storyPanel,
+                formalStaffRollPage!=null?formalStaffRollPage.gameObject:null,
+                formalGalleryPage!=null?formalGalleryPage.gameObject:null,
                 unsavedJournalPanel,modalBlocker,noticePanel,transitionInputShield})
                 if(overlay!=null && overlay.transform.parent==transform)
                     before=Mathf.Min(before,overlay.transform.GetSiblingIndex());

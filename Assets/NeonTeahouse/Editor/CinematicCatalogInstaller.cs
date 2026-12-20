@@ -52,15 +52,25 @@ namespace NeonTeahouse.Editor
         {
             Sprite Background(string name) => AssetDatabase.LoadAssetAtPath<Sprite>(
                 "Assets/NeonTeahouse/Resources/NarrativeBackgrounds/" + name + ".png");
+            Sprite TransitionCard(string id) => AssetDatabase.LoadAssetAtPath<Sprite>(
+                "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/TransitionCards/" + id + ".png");
             foreach (var cue in media.cues.Where(x => x.IsBoundary))
             {
+                var formalCard = TransitionCard(cue.id);
+                if (formalCard != null)
+                {
+                    cue.illustration = formalCard;
+                    continue;
+                }
                 var path = cue.id == "film-epilogue-rescued" ? "cg-05-rescued" :
                     cue.id == "film-epilogue-missing" ? "cg-05-missing" : null;
                 if (path != null) cue.illustration = AssetDatabase.LoadAssetAtPath<Sprite>(
                     "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/" + path + ".png");
                 else if (cue.id == "film-epilogue-fire")
                     cue.illustration = Background("bg-qujiang-rain-missing");
-                else if (cue.id == "film-epilogue-partner" || cue.id == "film-epilogue-sheltered" ||
+                else if (cue.id == "film-epilogue-partner")
+                    cue.illustration = Background("bg-qujiang-cooling-fire");
+                else if (cue.id == "film-epilogue-sheltered" ||
                     cue.id == "film-epilogue-fox" || cue.id == "film-epilogue-ashes")
                     cue.illustration = Background("teahouse-backroom-night");
                 else if (cue.illustration == null) cue.illustration = Background("bg-teahouse-current");

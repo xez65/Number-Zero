@@ -45,8 +45,10 @@ def build_bindings(data=None, baseline=None):
     boundaries = json.loads((ROOT / "Tools/narrative/cinematic-boundaries.json").read_text(encoding="utf-8"))
     for boundary in boundaries:
         seq = boundary["sequenceId"]
-        last = match(seq, boundary["endTextSnippet"]) if boundary.get("endTextSnippet") else sequences[seq][0]["id"]
-        add(boundary["id"], boundary["title"], seq, sequences[seq][0]["id"], last,
+        first = boundary.get("startNodeId") or sequences[seq][0]["id"]
+        assert any(n["id"] == first for n in sequences[seq]), (seq, first)
+        last = match(seq, boundary["endTextSnippet"]) if boundary.get("endTextSnippet") else first
+        add(boundary["id"], boundary["title"], seq, first, last,
             outcome=boundary.get("outcome", ""), notes=boundary["productionNotes"])
         cues[-1].update(boundaryMode=boundary["boundaryMode"], fallbackCaptions=boundary["fallbackCaptions"])
         if boundary.get("fallbackBackgroundIds"):

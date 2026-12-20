@@ -54,22 +54,22 @@ namespace NeonTeahouse.Audio
         private static string EpilogueAmbience(string sequence, int index)
         {
             // The authored "曲江地下" label also covers perimeter, exits and the
-            // extinguished site. Sound follows the actual action, never that broad label.
-            // Null means no ambient bed: no approved tunnel/water/alarm loop exists yet.
+            // extinguished site. Sound follows the actual action: underground cooling
+            // corridor nodes now play the reviewed ambience.cooling-tunnel loop.
             switch (sequence)
             {
                 case "epilogue.fire":
                     return index == 1 ? "ambience.rain" : index == 8 ? "ambience.fire" : "ambience.room";
                 case "epilogue.partner":
-                    return index < 6 || index >= 24 ? "ambience.room" : index >= 22 ? "ambience.rain" : null;
+                    return index < 6 || index >= 24 ? "ambience.room" : index >= 22 ? "ambience.rain" : "ambience.cooling-tunnel";
                 case "epilogue.sheltered":
-                    return index < 2 || index >= 22 ? "ambience.room" : index < 5 || index >= 18 ? "ambience.rain" : null;
+                    return index < 2 || index >= 22 ? "ambience.room" : index < 5 || index >= 18 ? "ambience.rain" : "ambience.cooling-tunnel";
                 case "epilogue.fox":
-                    return index < 4 || index >= 21 ? "ambience.room" : index == 4 || index >= 18 ? "ambience.rain" : null;
+                    return index < 4 || index >= 21 ? "ambience.room" : index == 4 || index >= 18 ? "ambience.rain" : "ambience.cooling-tunnel";
                 case "epilogue.ashes":
                     if (index < 2 || index >= 20) return "ambience.room";
                     if (index < 5) return "ambience.rain";
-                    return index >= 7 && index <= 11 ? "ambience.fire" : null;
+                    return index >= 7 && index <= 11 ? "ambience.fire" : "ambience.cooling-tunnel";
                 default: return "ambience.room";
             }
         }

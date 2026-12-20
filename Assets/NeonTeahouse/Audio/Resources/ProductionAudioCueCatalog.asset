@@ -211,3 +211,9 @@ MonoBehaviour:
     loop: 1
     maximumVoices: 2
     minimumInterval: 0.09
+  - id: ambience.cooling-tunnel
+    clip: {fileID: 8300000, guid: 04cdf95a97af36947846dcb9a1a75f60, type: 3}
+    gain: 0.7
+    loop: 1
+    maximumVoices: 2
+    minimumInterval: 0.09

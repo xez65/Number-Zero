@@ -85,15 +85,21 @@ namespace NeonTeahouse.UI
             var unit = RectTransformUtility.WorldToScreenPoint(camera, viewport.TransformPoint(Vector3.right));
             var pixelsPerUnit = Mathf.Max(.001f, Vector2.Distance(origin, unit));
             var fit = Mathf.Min(width / 256f, viewport.rect.height / 224f);
-            var scale = Mathf.Max(1f, Mathf.Floor(fit * pixelsPerUnit + .001f)) / pixelsPerUnit;
+            var isMobile = NeonTeahouse.UI.Production.MobileLayoutRuntime.IsMobileLayout;
+            var scale = isMobile
+                ? fit
+                : Mathf.Max(1f, Mathf.Floor(fit * pixelsPerUnit + .001f)) / pixelsPerUnit;
             rect.anchorMin = rect.anchorMax = new Vector2(two ? (slot == protagonist ? .25f : .75f) : .5f, 0f);
             rect.pivot = new Vector2(.5f, 0f);
             rect.anchoredPosition = Vector2.zero;
             rect.sizeDelta = new Vector2(256f, 224f) * scale;
-            var screenPosition = RectTransformUtility.WorldToScreenPoint(camera, rect.position);
-            screenPosition = new Vector2(Mathf.Round(screenPosition.x), Mathf.Round(screenPosition.y));
-            if (RectTransformUtility.ScreenPointToWorldPointInRectangle(viewport, screenPosition, camera, out var position))
-                rect.position = position;
+            if (!isMobile)
+            {
+                var screenPosition = RectTransformUtility.WorldToScreenPoint(camera, rect.position);
+                screenPosition = new Vector2(Mathf.Round(screenPosition.x), Mathf.Round(screenPosition.y));
+                if (RectTransformUtility.ScreenPointToWorldPointInRectangle(viewport, screenPosition, camera, out var position))
+                    rect.position = position;
+            }
         }
     }
 }

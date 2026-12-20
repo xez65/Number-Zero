@@ -199,7 +199,20 @@ namespace NeonTeahouse.UI.Production
                 slider.transition = UnityEngine.UI.Selectable.Transition.None;
                 foreach (var image in slider.GetComponentsInChildren<UnityEngine.UI.Image>(true))
                 { image.sprite = null; image.overrideSprite = null; image.type = UnityEngine.UI.Image.Type.Simple; image.color = new Color32(54, 42, 36, 255); }
-                if (slider.fillRect != null) slider.fillRect.GetComponent<UnityEngine.UI.Image>().color = theme.gold;
+                if (slider.fillRect != null)
+                {
+                    var fillImage = slider.fillRect.GetComponent<UnityEngine.UI.Image>();
+                    if (fillImage != null) fillImage.color = theme.gold;
+                    if (slider.fillRect.parent is RectTransform fillArea && fillArea != slider.transform)
+                        Fill(fillArea);
+                    slider.fillRect.anchorMin = Vector2.zero;
+                    slider.fillRect.anchorMax = new Vector2(slider.normalizedValue, 1f);
+                    slider.fillRect.pivot = new Vector2(0.5f, 0.5f);
+                    slider.fillRect.anchoredPosition = Vector2.zero;
+                    slider.fillRect.offsetMin = Vector2.zero;
+                    slider.fillRect.offsetMax = Vector2.zero;
+                    slider.fillRect.sizeDelta = Vector2.zero;
+                }
                 if (slider.targetGraphic != null) slider.targetGraphic.color = theme.gold;
                 if (slider.handleRect != null)
                 {

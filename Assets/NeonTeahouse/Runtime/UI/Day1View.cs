@@ -3195,6 +3195,8 @@ namespace NeonTeahouse.UI
                 ApplyStoryFocus();
                 return true;
             }
+            if (formalStaffRollPage != null && activeModal == formalStaffRollPage.gameObject && StaffRollVisible) { CloseFormalStaffRoll(); return true; }
+            if (formalGalleryPage != null && activeModal == formalGalleryPage.gameObject && GalleryVisible) { CloseFormalGallery(); return true; }
             if (activeModal == infoPanel && PageVisible(infoPanel)) { CloseEvidenceInfo(); return true; }
             if (activeModal == brewReviewPanel && PageVisible(brewReviewPanel)) { CloseOverlay(brewReviewPanel); return true; }
             if (activeModal == settingsPanel && PageVisible(settingsPanel)) { CloseSettings(); return true; }
@@ -3552,7 +3554,7 @@ namespace NeonTeahouse.UI
             if (!LegacyServiceOwnedByFormal)
             foreach (var button in GetComponentsInChildren<Button>(true))
             {
-                if (IsFormalServiceTransform(button.transform) || IsFormalNarrativeTransform(button.transform) || IsFormalUtilityTransform(button.transform) || IsFormalFinalUiTransform(button.transform) || IsFormalTeaGuidanceTransform(button.transform) || IsFormalBackroomTransform(button.transform) || IsFormalArchiveTransform(button.transform) || IsFormalCinematicTransform(button.transform) || button.GetComponentInParent<DialogueReadingControlsBar>() != null) continue;
+                if (IsFormalServiceTransform(button.transform) || IsFormalNarrativeTransform(button.transform) || IsFormalUtilityTransform(button.transform) || IsFormalFinalUiTransform(button.transform) || IsFormalTeaGuidanceTransform(button.transform) || IsFormalBackroomTransform(button.transform) || IsFormalArchiveTransform(button.transform) || IsFormalCinematicTransform(button.transform) || IsFormalExtrasTransform(button.transform) || button.GetComponentInParent<DialogueReadingControlsBar>() != null) continue;
                 if (button == topMenuButton || button == topSaveButton ||
                     button == topResetButton || button == settingsButton) continue;
                 var rect = button.GetComponent<RectTransform>();
@@ -5399,7 +5401,7 @@ namespace NeonTeahouse.UI
             fillRect.anchorMin = new Vector2(0f, 0f);
             fillRect.anchorMax = new Vector2(0f, 1f);
             fillRect.pivot = new Vector2(0f, 0.5f);
-            fillRect.sizeDelta = new Vector2(200f, 0f);
+            fillRect.sizeDelta = Vector2.zero;
             fillRect.anchoredPosition = Vector2.zero;
 
             var areaObject = new GameObject("Handle Slide Area", typeof(RectTransform));

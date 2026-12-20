@@ -48,6 +48,7 @@ namespace NeonTeahouse.UI
                 formalMenuPage.Adopt("newGame", newGameButton); formalMenuPage.Adopt("continue", menuContinueButton);
                 formalMenuPage.Adopt("saveHint", menuSaveHintText); formalMenuPage.Adopt("story", menuStoryButton);
                 formalMenuPage.Adopt("cabinet", menuCabinetButton); formalMenuPage.Adopt("settings", menuSettingsButton);
+                EnsureMenuGalleryButton(formalMenuPage);
                 if (formalMenuPage.Find("quit") != null) formalMenuPage.Adopt("quit", menuQuitButton);
                 else if (menuQuitButton != null) menuQuitButton.gameObject.SetActive(false);
                 formalMenuPrepared = true;
@@ -69,16 +70,55 @@ namespace NeonTeahouse.UI
             EnsureDisplayPreferenceControls();
             BindSetting("motionLabel", "ReduceGuiMotionLabel");
             formalSettingsPage.Adopt("motionToggle", reducedMotionToggle);
-            if (formalSettingsPage.Find("displayLabel") != null) BindSetting("displayLabel", "DisplayModeLabel");
-            if (formalSettingsPage.Find("displayMode") != null) formalSettingsPage.Adopt("displayMode", displayModeButton);
-            if (formalSettingsPage.Find("scaleLabel") != null) BindSetting("scaleLabel", "ScaleModeLabel");
-            if (formalSettingsPage.Find("scaleMode") != null) formalSettingsPage.Adopt("scaleMode", scaleModeButton);
-            if (formalSettingsPage.Find("speedLabel") != null) BindSetting("speedLabel", "TextSpeedLabel");
-            if (formalSettingsPage.Find("textSpeed") != null) formalSettingsPage.Adopt("textSpeed", textSpeedButton);
+            var hideDesktopWindowControls = MobileLayoutRuntime.IsMobileLayout;
+            if (formalSettingsPage.Find("displayLabel") != null)
+            {
+                BindSetting("displayLabel", "DisplayModeLabel");
+                formalSettingsPage.Find("displayLabel").rect.gameObject.SetActive(!hideDesktopWindowControls);
+            }
+            if (formalSettingsPage.Find("displayMode") != null)
+            {
+                formalSettingsPage.Adopt("displayMode", displayModeButton);
+                formalSettingsPage.Find("displayMode").rect.gameObject.SetActive(!hideDesktopWindowControls);
+            }
+            if (formalSettingsPage.Find("scaleLabel") != null)
+            {
+                BindSetting("scaleLabel", "ScaleModeLabel");
+                formalSettingsPage.Find("scaleLabel").rect.gameObject.SetActive(!hideDesktopWindowControls);
+            }
+            if (formalSettingsPage.Find("scaleMode") != null)
+            {
+                formalSettingsPage.Adopt("scaleMode", scaleModeButton);
+                formalSettingsPage.Find("scaleMode").rect.gameObject.SetActive(!hideDesktopWindowControls);
+            }
+            if (formalSettingsPage.Find("speedLabel") != null)
+            {
+                BindSetting("speedLabel", "TextSpeedLabel");
+                var speedLabelRect = formalSettingsPage.Find("speedLabel").rect;
+                speedLabelRect.anchoredPosition = new Vector2(speedLabelRect.anchoredPosition.x, hideDesktopWindowControls ? -160f : -206f);
+            }
+            if (formalSettingsPage.Find("textSpeed") != null)
+            {
+                formalSettingsPage.Adopt("textSpeed", textSpeedButton);
+                var textSpeedRect = formalSettingsPage.Find("textSpeed").rect;
+                textSpeedRect.anchoredPosition = new Vector2(textSpeedRect.anchoredPosition.x, hideDesktopWindowControls ? -160f : -206f);
+            }
             BindSetting("modeCaption", "ModeCaption");
+            if (formalSettingsPage.Find("modeCaption") != null)
+            {
+                var modeCapRect = formalSettingsPage.Find("modeCaption").rect;
+                modeCapRect.anchoredPosition = new Vector2(modeCapRect.anchoredPosition.x, hideDesktopWindowControls ? -194f : -232f);
+            }
             BindSetting("modeFrame", "PresenterMode:FramePrimary");
             BindSetting("modeCubism", "PresenterMode:CubismPrimary");
             BindSetting("modeStatic", "PresenterMode:StaticOnly");
+            var modeRowY = hideDesktopWindowControls ? -214f : -250f;
+            foreach (var modeSlotId in UtilityModeSlots)
+            {
+                var mSlot = formalSettingsPage.Find(modeSlotId);
+                if (mSlot != null && mSlot.rect != null)
+                    mSlot.rect.anchoredPosition = new Vector2(mSlot.rect.anchoredPosition.x, modeRowY);
+            }
             if (formalDeviceAudio == null)
             {
                 formalDeviceAudio = settingsPanel.GetComponentInChildren<AudioSettingsPanel>(true);

@@ -38,6 +38,7 @@ namespace NeonTeahouse.UI
             RefreshFormalBackroomPages();
             RefreshFormalUtilityPages();
             RefreshFormalArchivePages();
+            RefreshFormalExtrasPages();
             if (dialoguePanel != null) ApplyProductionCopy();
             if (pageArt == null || dialoguePanel == null)
             {
@@ -83,7 +84,7 @@ namespace NeonTeahouse.UI
             if (!HasFormalCabinet) cabinetCardRoot.GetComponent<RectTransform>().sizeDelta = new Vector2(1728, Mathf.Max(662, rows * (CabinetCardHeight + CabinetCardRowGap)));
             foreach (var button in GetComponentsInChildren<Button>(true))
             {
-                if (IsFormalServiceTransform(button.transform) || IsFormalNarrativeTransform(button.transform) || IsFormalUtilityTransform(button.transform) || IsFormalFinalUiTransform(button.transform) || IsFormalTeaGuidanceTransform(button.transform) || IsFormalBackroomTransform(button.transform) || IsFormalArchiveTransform(button.transform) || IsFormalCinematicTransform(button.transform) || !skinnedControls.Add(button)) continue;
+                if (IsFormalServiceTransform(button.transform) || IsFormalNarrativeTransform(button.transform) || IsFormalUtilityTransform(button.transform) || IsFormalFinalUiTransform(button.transform) || IsFormalTeaGuidanceTransform(button.transform) || IsFormalBackroomTransform(button.transform) || IsFormalArchiveTransform(button.transform) || IsFormalCinematicTransform(button.transform) || IsFormalExtrasTransform(button.transform) || !skinnedControls.Add(button)) continue;
                 GuiButtonMotion.Attach(button);
                 SkinButton(button, PageFor(button.transform), button == newGameButton || button == saveJournalButton ||
                     button == BrewConfirmButton || button == FeedbackContinueButton ? "primary" : "secondary");
@@ -112,7 +113,7 @@ namespace NeonTeahouse.UI
         private void BuildImportedPages()
         {
             foreach (var text in GetComponentsInChildren<Text>(true))
-                if (text != announcerText && !IsFormalServiceTransform(text.transform) && !IsFormalNarrativeTransform(text.transform) && !IsFormalUtilityTransform(text.transform) && !IsFormalFinalUiTransform(text.transform) && !IsFormalTeaGuidanceTransform(text.transform) && !IsFormalBackroomTransform(text.transform) && !IsFormalArchiveTransform(text.transform) && !IsFormalCinematicTransform(text.transform)) text.color = warmInk;
+                if (text != announcerText && !IsFormalServiceTransform(text.transform) && !IsFormalNarrativeTransform(text.transform) && !IsFormalUtilityTransform(text.transform) && !IsFormalFinalUiTransform(text.transform) && !IsFormalTeaGuidanceTransform(text.transform) && !IsFormalBackroomTransform(text.transform) && !IsFormalArchiveTransform(text.transform) && !IsFormalCinematicTransform(text.transform) && !IsFormalExtrasTransform(text.transform)) text.color = warmInk;
             Paint(sceneHeaderPanel.GetComponent<Image>(), "operating", "panel-name");
             Paint(contextPanel.GetComponent<Image>(), "operating", "panel-general");
             Paint(dialoguePanel.GetComponent<Image>(), "operating", "panel-dialogue");
@@ -505,7 +506,7 @@ namespace NeonTeahouse.UI
 
         private void Paint(Image image, string page, string asset)
         {
-            if (image == null || IsFormalServiceTransform(image.transform) || IsFormalNarrativeTransform(image.transform) || IsFormalFinalUiTransform(image.transform) || IsFormalCinematicTransform(image.transform) || string.IsNullOrEmpty(asset)) return;
+            if (image == null || IsFormalServiceTransform(image.transform) || IsFormalNarrativeTransform(image.transform) || IsFormalFinalUiTransform(image.transform) || IsFormalCinematicTransform(image.transform) || IsFormalExtrasTransform(image.transform) || string.IsNullOrEmpty(asset)) return;
             var sprite = pageArt.Find(page, asset);
             if (sprite == null) return;
             image.sprite = sprite;
@@ -515,7 +516,7 @@ namespace NeonTeahouse.UI
 
         private void SkinButton(Button button, string page, string family)
         {
-            if (button == null || IsFormalCinematicTransform(button.transform) || IsFormalFinalUiTransform(button.transform) || IsFormalServiceTransform(button.transform) || IsFormalNarrativeTransform(button.transform) || IsFormalUtilityTransform(button.transform) || IsFormalTeaGuidanceTransform(button.transform)) return;
+            if (button == null || IsFormalCinematicTransform(button.transform) || IsFormalFinalUiTransform(button.transform) || IsFormalServiceTransform(button.transform) || IsFormalNarrativeTransform(button.transform) || IsFormalUtilityTransform(button.transform) || IsFormalTeaGuidanceTransform(button.transform) || IsFormalExtrasTransform(button.transform)) return;
             Paint(button.targetGraphic as Image, page, "button-" + family + "-normal");
             button.transition = Selectable.Transition.SpriteSwap;
             button.spriteState = new SpriteState {

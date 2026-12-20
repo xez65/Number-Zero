@@ -24,15 +24,18 @@ namespace NeonTeahouse
                 cinematicPlayer = gameObject.AddComponent<CinematicPlayer>();
                 cinematicPlayer.Started += (id, hasVideo) => {
                     flow.RecordCinematicStart(id, hasVideo);
+                    RecordGalleryUnlock(id);
                     PersistCinematicCheckpoint();
                 };
                 cinematicPlayer.VideoFinished += (id, skipped, failed) => {
                     flow.RecordCinematicEnd(id, skipped, failed);
+                    if (!failed) RecordGalleryUnlock(id);
                     PersistCinematicCheckpoint();
                     Render();
                 };
                 cinematicPlayer.BoundaryFinished += (cue, skipped) => {
                     if (!flow.CompleteBoundaryCinematic(cue, skipped)) return;
+                    if (cue != null) RecordGalleryUnlock(cue.id);
                     // Completion and its destination are persisted together, so loading or
                     // skipping cannot replay a day commit or silently choose a prologue option.
                     PersistCinematicCheckpoint();

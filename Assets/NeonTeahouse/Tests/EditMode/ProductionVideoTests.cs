@@ -50,10 +50,10 @@ namespace NeonTeahouse.Tests
             var manifest = JsonUtility.FromJson<Manifest>(File.ReadAllText(ProductionVideoInstaller.ManifestPath));
             Assert.That(manifest, Is.Not.Null);
             Assert.That(manifest.narrativeRevision, Is.EqualTo(narrative.revision));
-            Assert.That(manifest.items.Length, Is.EqualTo(8));
-            Assert.That(manifest.items.Select(x => x.id).Distinct().Count(), Is.EqualTo(8));
+            Assert.That(manifest.items.Length, Is.EqualTo(18));
+            Assert.That(manifest.items.Select(x => x.id).Distinct().Count(), Is.EqualTo(18));
             var allCueIds = manifest.items.SelectMany(x => x.cueIds).ToArray();
-            Assert.That(allCueIds.Distinct().Count(), Is.EqualTo(9));
+            Assert.That(allCueIds.Distinct().Count(), Is.EqualTo(19));
             foreach (var item in manifest.items)
             {
                 Assert.That(File.Exists(item.assetPath), Is.True, item.assetPath);
@@ -67,7 +67,7 @@ namespace NeonTeahouse.Tests
         }
 
         [Test]
-        public void NineCuesHaveValidatedProductionVideosAndUnprovidedCuesKeepFallbacks()
+        public void AllNineteenFilmAndBoundaryCuesHaveValidatedFormalProductionVideos()
         {
             Assert.That(media.Validate(narrative), Is.Empty);
             Assert.That(media.cues.Length, Is.EqualTo(38));
@@ -77,9 +77,12 @@ namespace NeonTeahouse.Tests
             var expectedBound = new[]
             {
                 "film-01",
+                "film-day2-transition", "film-day3-transition", "film-day4-transition",
+                "film-epilogue-transition", "film-epilogue-rescued", "film-epilogue-missing",
                 "film-02-A", "film-02-B", "film-02-C",
                 "film-03-A", "film-03-B", "film-03-C",
-                "film-04", "film-epilogue-fire"
+                "film-04", "film-epilogue-fire",
+                "film-epilogue-partner", "film-epilogue-sheltered", "film-epilogue-fox", "film-epilogue-ashes"
             };
             Assert.That(bound, Is.EquivalentTo(expectedBound));
 
@@ -92,26 +95,39 @@ namespace NeonTeahouse.Tests
                 Assert.That(cue.video.length, Is.GreaterThan(3.0), cueId);
             }
 
-            // Prologue film-01 binds its video while preserving all 4 fallback captions and backgrounds.
+            // Prologue film-01 binds its formal badge-free video while preserving all 4 fallback captions and backgrounds.
             var film01 = media.cues.Single(x => x.id == "film-01");
             Assert.That(film01.fallbackCaptions.Length, Is.EqualTo(4));
             Assert.That(film01.fallbackBackgroundIds.Length, Is.EqualTo(4));
 
-            // Epilogue common legacy cue and new-game epilogue.fire share film-04.mp4 while preserving fallback art.
+            // Epilogue common legacy cue and new-game epilogue.fire share unified Tang-robe film-04.mp4.
             var film04 = media.cues.Single(x => x.id == "film-04");
             var fire = media.cues.Single(x => x.id == "film-epilogue-fire");
             Assert.That(fire.video, Is.SameAs(film04.video));
             Assert.That(fire.illustration.name, Is.EqualTo("bg-qujiang-rain-missing"));
 
-            var unprovided = new[]
+            // Partner epilogue binds the 82s fight CG at the underground fire entry (epilogue.partner.006).
+            var partner = media.cues.Single(x => x.id == "film-epilogue-partner");
+            Assert.That(partner.startNodeId, Is.EqualTo("epilogue.partner.006"));
+            Assert.That(partner.endNodeId, Is.EqualTo("epilogue.partner.006"));
+            Assert.That(partner.video.name, Is.EqualTo("film-epilogue-partner"));
+            Assert.That(partner.video.length, Is.GreaterThan(80.0));
+            Assert.That(partner.illustration.name, Is.EqualTo("bg-qujiang-cooling-fire"));
+
+            // All 9 animated fade-in/fade-out transitions bind dedicated videos and formal transition cards (zero static placeholders).
+            var animatedTransitions = new[]
             {
                 "film-day2-transition", "film-day3-transition", "film-day4-transition",
                 "film-epilogue-transition", "film-epilogue-rescued", "film-epilogue-missing",
-                "film-epilogue-partner", "film-epilogue-sheltered", "film-epilogue-fox", "film-epilogue-ashes"
+                "film-epilogue-sheltered", "film-epilogue-fox", "film-epilogue-ashes"
             };
-            foreach (var cueId in unprovided)
+            foreach (var cueId in animatedTransitions)
             {
-                Assert.That(media.cues.Single(x => x.id == cueId).video, Is.Null, cueId);
+                var cue = media.cues.Single(x => x.id == cueId);
+                Assert.That(cue.video, Is.Not.Null, cueId);
+                Assert.That(cue.video.name, Is.EqualTo(cueId), cueId);
+                Assert.That(cue.illustration, Is.Not.Null, cueId);
+                Assert.That(cue.illustration.name, Is.EqualTo(cueId), cueId);
             }
         }
 
@@ -146,16 +162,16 @@ namespace NeonTeahouse.Tests
         }
 
         [Test]
-        public void CatalogValidationAndPlayableCopyPreserveAllNineBoundVideos()
+        public void CatalogValidationAndPlayableCopyPreserveAllNineteenBoundVideos()
         {
             var copy = media.CreatePlayableCopy(narrative, out var rejected);
             try
             {
                 Assert.That(rejected, Is.Empty);
-                Assert.That(copy.cues.Count(x => x.video != null), Is.EqualTo(9));
+                Assert.That(copy.cues.Count(x => x.video != null), Is.EqualTo(19));
                 CinematicCatalogInstaller.ValidateBindings();
                 var catalog = AssetDatabase.LoadAssetAtPath<CinematicCatalog>(CinematicCatalogInstaller.CatalogPath);
-                Assert.That(catalog.cues.Count(x => x.video != null), Is.EqualTo(9));
+                Assert.That(catalog.cues.Count(x => x.video != null), Is.EqualTo(19));
             }
             finally
             {

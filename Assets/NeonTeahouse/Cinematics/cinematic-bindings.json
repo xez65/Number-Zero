@@ -126,14 +126,14 @@
       "id": "film-epilogue-partner",
       "title": "尾声 · 一同回去",
       "sequenceId": "epilogue.partner",
-      "startNodeId": "epilogue.partner.001",
-      "endNodeId": "epilogue.partner.001",
+      "startNodeId": "epilogue.partner.006",
+      "endNodeId": "epilogue.partner.006",
       "grade": "",
       "outcome": "partner",
-      "productionNotes": "双项达到条件的伙伴分支入口。首句仍在茶馆后室，入口仅用后室背景降级。伙伴返回茶馆时已清醒，不能使用横抱昏迷旧图；符合清醒状态的返回新CG与完整分支视频待制作。",
+      "productionNotes": "双项达到条件的伙伴分支正式打戏过场，锚定于茶馆后室穿甲出发后切入曲江地下火场的首句（epilogue.partner.006），消除原首句重复占位提示；已接入82秒正式打戏CG（film-epilogue-partner.mp4，1080p24 Level 4.1 精压版并配实时GPU锐化），保留曲江冷却层火场静图字幕降级与清醒返回静态CG（cg-epilogue-partner-return）。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
-        "后室灯影里，柴架底露出的旧战甲泛着冷灰漆色。椎名立希凭骨肉记忆扣紧肩部接口，神经电流刚一接通，右肩深处的旧伤已骤然扯痛。"
+        "浓烟自曲江地下冷却层深处翻涌而出，火警红光在积水石道间明灭不定。扣紧旧战甲的椎名立希逆着撤离人流推开暗门，径直冲入火场。"
       ]
     },
     {
@@ -144,7 +144,7 @@
       "endNodeId": "epilogue.sheltered.001",
       "grade": "",
       "outcome": "sheltered",
-      "productionNotes": "仅共情达到条件的获救分支入口。首句在茶馆后室，使用后室背景降级；旧甲没有接通，营救采用背负，不使用战甲横抱旧CG。背负营救新CG与完整分支视频待制作，不补入旧事争吵。",
+      "productionNotes": "仅共情达到条件的获救分支入口。已接入正式渐入渐出动画过场视频（film-epilogue-sheltered.mp4）与对应正式降级图，清除旧占位背景；旧甲没有接通，营救采用背负，静态背负营救CG（cg-epilogue-sheltered-carry）同步保留，不补入旧事争吵。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
         "茶舍后室一片沉静，旧战甲的接口反复试过仍死暗无声。立希没再耽搁，将冰凉的扣带折回干布里，只顺手抓起清水与干净棉布推门而出。"
@@ -158,7 +158,7 @@
       "endNodeId": "epilogue.fox.001",
       "grade": "",
       "outcome": "fox",
-      "productionNotes": "仅回忆达到条件的狐狸分支入口。首句仍在茶馆后室，使用后室背景降级；正式狐狸CG和视频待制作，不能确认高松灯死亡。",
+      "productionNotes": "仅回忆达到条件的狐狸分支入口。已接入正式渐入渐出动画过场视频（film-epilogue-fox.mp4）与对应正式降级图，清除旧占位背景；静态狐狸CG（cg-epilogue-fox）同步保留，不能确认高松灯死亡。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
         "后室暗格里的旧战甲骤然发出低鸣，熄灭许久的接口重新通电。肩扣卡死难合，长崎素世一言不发，扯过粗布条替她一圈圈缠牢。"
@@ -172,7 +172,7 @@
       "endNodeId": "epilogue.ashes.001",
       "grade": "",
       "outcome": "ashes",
-      "productionNotes": "两项均未达到条件的焚毁分支入口。首句仍在茶馆后室，使用后室背景降级；火灾和死亡由后续正文推进，不能在准备出门时提前显示着火或遗体。正式新CG与视频待制作。",
+      "productionNotes": "两项均未达到条件的焚毁分支入口。已接入正式渐入渐出动画过场视频（film-epilogue-ashes.mp4）与对应正式降级图，清除旧占位背景；火灾和死亡由后续正文推进，静态焚毁CG（cg-epilogue-ashes）同步保留。",
       "boundaryMode": "transition",
       "fallbackCaptions": [
         "后室木箱被翻得零落，立希攥着半截磨损的甲胄扣带，怎么也想不起线路接法。桌角那台旧联络器屏幕发暗，始终没有跳出新的坐标。"

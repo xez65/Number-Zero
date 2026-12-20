@@ -21,6 +21,7 @@ namespace NeonTeahouse.UI
         public void OnBeginDrag(PointerEventData eventData)
         {
             if (eventData.button != PointerEventData.InputButton.Left || allowed?.Invoke() != true) return;
+            eventData.eligibleForClick = false;
             Clear();
             var canvas = GetComponentInParent<Canvas>()?.rootCanvas;
             if (canvas == null) return;

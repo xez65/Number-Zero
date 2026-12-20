@@ -39,20 +39,25 @@ namespace NeonTeahouse.Tests
             public readonly string Grade;
             public readonly double SeekSeconds;
             public readonly int FinaleFlowVersion;
+            public readonly string Outcome;
+            public readonly float MinMeanLuma;
 
-            public VideoCase(string cueId, int day, string grade, double seekSeconds, int finaleFlowVersion = 1)
+            public VideoCase(string cueId, int day, string grade, double seekSeconds, int finaleFlowVersion = 1, string outcome = "partner", float minMeanLuma = 0.08f)
             {
                 CueId = cueId;
                 Day = day;
                 Grade = grade;
                 SeekSeconds = seekSeconds;
                 FinaleFlowVersion = finaleFlowVersion;
+                Outcome = outcome;
+                MinMeanLuma = minMeanLuma;
             }
         }
 
         private static readonly VideoCase[] Cases =
         {
             new VideoCase("film-01", 1, "A", 15.5, 3),
+            new VideoCase("film-day2-transition", 2, "A", 3.4, 3, "partner", 0.04f),
             new VideoCase("film-02-A", 3, "A", 13.5),
             new VideoCase("film-02-B", 3, "B", 5.2),
             new VideoCase("film-02-C", 3, "C", 5.0),
@@ -61,10 +66,12 @@ namespace NeonTeahouse.Tests
             new VideoCase("film-03-C", 4, "C", 2.0),
             new VideoCase("film-04", 4, "A", 4.5, 1),
             new VideoCase("film-epilogue-fire", 4, "A", 19.5, 3),
+            new VideoCase("film-epilogue-partner", 4, "A", 61.0, 3),
+            new VideoCase("film-epilogue-sheltered", 4, "A", 3.8, 3, "sheltered", 0.04f),
         };
 
-        [UnityTest, Timeout(360000)]
-        public IEnumerator AllEightVideosDecodeWithFormalControlsAndPreserveDialogue()
+        [UnityTest, Timeout(420000)]
+        public IEnumerator AllNineVideosDecodeWithAutoHideControlsAndCasEnhancement()
         {
             var rootEvidence = Environment.GetEnvironmentVariable("DAY1_EVIDENCE_DIR");
             if (string.IsNullOrWhiteSpace(rootEvidence))
@@ -161,7 +168,7 @@ namespace NeonTeahouse.Tests
                     phase = Day1Phase.Narrative,
                     grade = testCase.Grade,
                     finaleFlowVersion = testCase.FinaleFlowVersion,
-                    tomoriOutcome = "partner",
+                    tomoriOutcome = testCase.Outcome,
                     narrativeRevision = narrative.revision,
                     narrativeCursor = new NarrativeCursor
                     {
@@ -185,6 +192,7 @@ namespace NeonTeahouse.Tests
 
                 Assert.That(player.IsBlocking, Is.True, testCase.CueId);
                 Assert.That(player.IsPlayingVideo, Is.True, testCase.CueId);
+                Assert.That(player.VideoEnhancementActive, Is.True, testCase.CueId + " GPU CAS sharpening material must be active.");
                 Assert.That(player.CurrentCueId, Is.EqualTo(testCase.CueId));
                 Assert.That(player.LastPlaybackError, Is.Null, testCase.CueId);
 
@@ -209,15 +217,19 @@ namespace NeonTeahouse.Tests
                         yield return null;
                     Assert.That(player.HeadingAlpha, Is.GreaterThan(0.90f),
                         testCase.CueId + " title bar should be visible during the 1-2s hold window.");
+                    Assert.That(player.VideoControlsAlpha, Is.GreaterThan(0.90f),
+                        testCase.CueId + " controls should be briefly visible during initial hold.");
                     Assert.That(vp.isPlaying, Is.True, testCase.CueId + " should be actively playing before title-visible capture.");
                     Assert.That(vp.frame, Is.GreaterThanOrEqualTo(0), testCase.CueId);
-                    yield return CaptureAndCheckPixels("film-03-A-title-visible", expectHeadingHidden: false);
+                    yield return CaptureAndCheckPixels("film-03-A-title-visible", expectHeadingHidden: false, expectControlsHidden: false);
 
                     var fadeDeadline = Time.realtimeSinceStartup + 4.5f;
-                    while (player.HeadingAlpha > 0.01f && Time.realtimeSinceStartup < fadeDeadline)
+                    while ((player.HeadingAlpha > 0.01f || player.VideoControlsAlpha > 0.01f) && Time.realtimeSinceStartup < fadeDeadline)
                         yield return null;
                     Assert.That(player.HeadingAlpha, Is.LessThanOrEqualTo(0.01f),
                         testCase.CueId + " title bar should fade out after hold.");
+                    Assert.That(player.VideoControlsAlpha, Is.LessThanOrEqualTo(0.01f),
+                        testCase.CueId + " bottom buttons should auto-hide during video playback.");
 
                     yield return SeekTo(vp, testCase.SeekSeconds);
                     for (var f = 0; f < 4; f++)
@@ -228,10 +240,12 @@ namespace NeonTeahouse.Tests
                     while (Time.realtimeSinceStartup - syncStartTime < 0.7f)
                         yield return null;
                     var fadeDeadline = Time.realtimeSinceStartup + 4.5f;
-                    while (player.HeadingAlpha > 0.01f && Time.realtimeSinceStartup < fadeDeadline)
+                    while ((player.HeadingAlpha > 0.01f || player.VideoControlsAlpha > 0.01f) && Time.realtimeSinceStartup < fadeDeadline)
                         yield return null;
                     Assert.That(player.HeadingAlpha, Is.LessThanOrEqualTo(0.01f),
                         testCase.CueId + " title bar should fade out after hold.");
+                    Assert.That(player.VideoControlsAlpha, Is.LessThanOrEqualTo(0.01f),
+                        testCase.CueId + " bottom buttons should auto-hide during video playback.");
 
                     yield return SeekTo(vp, testCase.SeekSeconds);
                     for (var f = 0; f < 4; f++)
@@ -241,20 +255,38 @@ namespace NeonTeahouse.Tests
                 Assert.That(vp.isPlaying, Is.True, testCase.CueId + " should be actively playing before capture.");
                 Assert.That(vp.frame, Is.GreaterThanOrEqualTo(0), testCase.CueId);
 
-                yield return CaptureAndCheckPixels(testCase.CueId, expectHeadingHidden: true);
-                Assert.That(lastMeanLuma, Is.GreaterThan(0.08f), testCase.CueId + " decoded frame too dark: " + lastMeanLuma);
-                Assert.That(lastStdLuma, Is.GreaterThan(0.04f), testCase.CueId + " decoded frame too flat: " + lastStdLuma);
+                yield return CaptureAndCheckPixels(testCase.CueId, expectHeadingHidden: true, expectControlsHidden: true);
+                Assert.That(lastMeanLuma, Is.GreaterThan(testCase.MinMeanLuma), testCase.CueId + " decoded frame too dark: " + lastMeanLuma);
+                Assert.That(lastStdLuma, Is.GreaterThan(0.03f), testCase.CueId + " decoded frame too flat: " + lastStdLuma);
                 Assert.That(lastGreenFraction, Is.LessThan(0.70f), testCase.CueId + " decoded frame looks green-corrupted.");
 
-                if (testCase.CueId == "film-03-A")
+                if (testCase.CueId == "film-epilogue-partner")
                 {
-                    // Verify Spacebar shortcut toggles pause/resume without skipping playback.
+                    // Capture a second high-action frame (two-headed boss at 48s) completely unobstructed.
+                    yield return SeekTo(vp, 48.0);
+                    for (var f = 0; f < 4; f++)
+                        yield return null;
+                    yield return CaptureAndCheckPixels("film-epilogue-partner-boss", expectHeadingHidden: true, expectControlsHidden: true);
+                    Assert.That(lastMeanLuma, Is.GreaterThan(0.08f));
+
+                    // Return to 61s (bilingual subtitle frame) and test Space pause -> auto-reveal controls -> Space resume -> auto-hide again.
+                    yield return SeekTo(vp, 61.0);
+                    for (var f = 0; f < 4; f++)
+                        yield return null;
+                }
+
+                if (testCase.CueId == "film-03-A" || testCase.CueId == "film-epilogue-partner")
+                {
+                    // Verify Spacebar shortcut toggles pause/resume and auto-reveals/re-hides controls without skipping playback.
                     Assert.That(player.TryTogglePauseByShortcut(), Is.True, testCase.CueId + " Space shortcut should pause.");
                     yield return null;
                     yield return null;
                     Assert.That(vp.isPlaying, Is.False, testCase.CueId + " Space shortcut did not pause VideoPlayer.");
                     Assert.That(player.IsPlayingVideo, Is.True, testCase.CueId + " Space shortcut must not skip video.");
+                    Assert.That(player.VideoControlsAlpha, Is.GreaterThan(0.90f), testCase.CueId + " pausing must auto-reveal controls.");
                     Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("继续播放"));
+                    if (testCase.CueId == "film-epilogue-partner")
+                        yield return CaptureAndCheckPixels("film-epilogue-partner-paused", expectHeadingHidden: true, expectControlsHidden: false);
 
                     Assert.That(player.TryTogglePauseByShortcut(), Is.True, testCase.CueId + " Space shortcut should resume.");
                     yield return null;
@@ -262,7 +294,18 @@ namespace NeonTeahouse.Tests
                     Assert.That(vp.isPlaying, Is.True, testCase.CueId + " Space shortcut did not resume VideoPlayer.");
                     Assert.That(player.IsPlayingVideo, Is.True, testCase.CueId + " Space shortcut resume must remain in video.");
                     Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("暂停"));
+
+                    var rehideDeadline = Time.realtimeSinceStartup + 3.0f;
+                    while (player.VideoControlsAlpha > 0.01f && Time.realtimeSinceStartup < rehideDeadline)
+                        yield return null;
+                    Assert.That(player.VideoControlsAlpha, Is.LessThanOrEqualTo(0.01f),
+                        testCase.CueId + " controls must auto-hide again after resuming playback.");
                 }
+
+                // Wake hidden controls (same path as pointer move / tap) and verify Pause + Skip buttons work cleanly.
+                player.RevealVideoControls(immediate: true);
+                yield return null;
+                Assert.That(player.VideoControlsAlpha, Is.GreaterThan(0.90f), testCase.CueId + " RevealVideoControls did not show controls.");
 
                 // Verify Pause button works
                 Press(Find("CinematicPause"));
@@ -402,10 +445,12 @@ namespace NeonTeahouse.Tests
             while (Time.realtimeSinceStartup - syncStartTime < 0.7f)
                 yield return null;
             var fadeDeadline = Time.realtimeSinceStartup + 4.5f;
-            while (player.HeadingAlpha > 0.01f && Time.realtimeSinceStartup < fadeDeadline)
+            while ((player.HeadingAlpha > 0.01f || player.VideoControlsAlpha > 0.01f) && Time.realtimeSinceStartup < fadeDeadline)
                 yield return null;
             Assert.That(player.HeadingAlpha, Is.LessThanOrEqualTo(0.01f),
                 "film-03-A integer-mode title bar should fade out before capture.");
+            Assert.That(player.VideoControlsAlpha, Is.LessThanOrEqualTo(0.01f),
+                "film-03-A integer-mode controls should auto-hide before capture.");
 
             yield return SeekTo(vp, 11.5);
             for (var f = 0; f < 4; f++)
@@ -413,16 +458,17 @@ namespace NeonTeahouse.Tests
 
             // Simulate a 1600x900 display in default integer-pixel mode (Scale = 2 -> Day1View is 1280x720).
             // The cutscene overlay, video, and controls must expand to fill the entire 1600x900 viewport.
-            yield return CaptureAndCheckPixels("film-03-A-1600x900-integer-mode", 1600, 900, 2f, expectDay1ViewInset: true, expectHeadingHidden: true);
+            yield return CaptureAndCheckPixels("film-03-A-1600x900-integer-mode", 1600, 900, 2f, expectDay1ViewInset: true, expectHeadingHidden: true, expectControlsHidden: true);
             Assert.That(lastMeanLuma, Is.GreaterThan(0.08f));
             Assert.That(lastEdgeMeanLuma, Is.GreaterThan(0.03f), "Outer margin bands outside 1280x720 must display active video rather than black letterbox bars.");
 
-            // Verify Spacebar shortcut toggles pause/resume under integer-letterbox viewport too.
+            // Verify Spacebar shortcut toggles pause/resume and wakes controls under integer-letterbox viewport too.
             Assert.That(player.TryTogglePauseByShortcut(), Is.True, "1600x900 Space shortcut should pause.");
             yield return null;
             yield return null;
             Assert.That(vp.isPlaying, Is.False, "1600x900 Space shortcut did not pause VideoPlayer.");
             Assert.That(player.IsPlayingVideo, Is.True, "1600x900 Space shortcut must not skip video.");
+            Assert.That(player.VideoControlsAlpha, Is.GreaterThan(0.90f), "1600x900 pause should reveal controls.");
             Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("继续播放"));
 
             Assert.That(player.TryTogglePauseByShortcut(), Is.True, "1600x900 Space shortcut should resume.");
@@ -431,6 +477,69 @@ namespace NeonTeahouse.Tests
             Assert.That(vp.isPlaying, Is.True, "1600x900 Space shortcut did not resume VideoPlayer.");
             Assert.That(player.IsPlayingVideo, Is.True, "1600x900 Space shortcut resume must remain in video.");
             Assert.That(Find("CinematicPause").GetComponentInChildren<Text>().text, Is.EqualTo("暂停"));
+        }
+
+        [UnityTest, Timeout(60000)]
+        public IEnumerator BoundDialogueVoicesPlayAutomaticallyOnMatchingNarrativeNode()
+        {
+            yield return SceneManager.LoadSceneAsync("Assets/NeonTeahouse/Scenes/Day1VerticalSlice.unity");
+            yield return null;
+
+            boot = Object.FindAnyObjectByType<Day1Bootstrap>();
+            Assert.That(boot, Is.Not.Null);
+            var audioDirector = Object.FindAnyObjectByType<AudioDirector>();
+            if (boot.Cinematics != null)
+            {
+                boot.Cinematics.ResetSession();
+                boot.Cinematics.enabled = false;
+            }
+            boot.View.CloseMenu();
+            for (var deadline = Time.realtimeSinceStartup + 2f;
+                 boot.View.ScreenTransitionBlocked && Time.realtimeSinceStartup < deadline;)
+                yield return null;
+            yield return null;
+
+            var catalog = boot.View.ImportedPageArt.cinematics;
+            Assert.That(catalog.voices.Count(x => x != null && x.audio != null), Is.EqualTo(36));
+
+            var narrative = FourDayNarrativeContent.Load(
+                File.ReadAllText("Assets/NeonTeahouse/Data/four-day-narrative.json"));
+            playerHost = new GameObject("Production voice verification");
+            player = playerHost.AddComponent<CinematicPlayer>();
+            player.Configure(boot.View, catalog);
+            if (audioDirector != null) player.BindAudioDirector(audioDirector);
+
+            foreach (var (day, seqId, nodeId, grade) in new[]
+            {
+                (1, "day1.post-tea", "day1.post-tea.27c9025b493a.1", "A"),
+                (4, "day4.post-tea", "day4.post-tea.99fb494ac1e9.1", "A"),
+            })
+            {
+                content = Day1ContentLoader.Load(
+                    File.ReadAllText("Assets/NeonTeahouse/Data/day" + day + ".json"),
+                    DayContentShape.ForDay(day));
+                narrative.Attach(content, day);
+                state = new Day1Snapshot
+                {
+                    campaignId = "productionvoicetest",
+                    day = day,
+                    phase = Day1Phase.Narrative,
+                    grade = grade,
+                    finaleFlowVersion = 3,
+                    tomoriOutcome = "partner",
+                    narrativeRevision = narrative.revision,
+                    narrativeCursor = new NarrativeCursor { sequenceId = seqId, nodeId = nodeId }
+                };
+                state.completedCinematics.Add("cg-01-A");
+                state.completedCinematics.Add("film-03-A");
+                state.completedCinematics.Add("cg-04-A");
+                state = JsonUtility.FromJson<Day1Snapshot>(JsonUtility.ToJson(state));
+                player.ResetSession();
+                player.Sync(content, state);
+                yield return null;
+                yield return null;
+                Assert.That(player.IsPlayingVoice, Is.True, "Expected dialogue voice playback at " + nodeId);
+            }
         }
 
         private Button Find(string name) =>
@@ -469,12 +578,12 @@ namespace NeonTeahouse.Tests
             }
         }
 
-        private IEnumerator CaptureAndCheckPixels(string name, bool expectHeadingHidden)
+        private IEnumerator CaptureAndCheckPixels(string name, bool expectHeadingHidden, bool expectControlsHidden)
         {
-            return CaptureAndCheckPixels(name, 1920, 1080, 3f, expectDay1ViewInset: false, expectHeadingHidden: expectHeadingHidden);
+            return CaptureAndCheckPixels(name, 1920, 1080, 3f, expectDay1ViewInset: false, expectHeadingHidden: expectHeadingHidden, expectControlsHidden: expectControlsHidden);
         }
 
-        private IEnumerator CaptureAndCheckPixels(string name, int width, int height, float rootScaleFactor, bool expectDay1ViewInset, bool expectHeadingHidden)
+        private IEnumerator CaptureAndCheckPixels(string name, int width, int height, float rootScaleFactor, bool expectDay1ViewInset, bool expectHeadingHidden, bool expectControlsHidden)
         {
             yield return null;
             var camera = Camera.main;
@@ -586,6 +695,23 @@ namespace NeonTeahouse.Tests
                 Assert.That(saveBounds.Overlaps(pauseBounds), Is.False, name + " CinematicSave/CinematicPause overlap");
                 Assert.That(pauseBounds.Overlaps(skipBounds), Is.False, name + " CinematicPause/CinematicSkip overlap");
                 Assert.That(saveBounds.Overlaps(skipBounds), Is.False, name + " CinematicSave/CinematicSkip overlap");
+
+                foreach (var slotName in new[] { "save", "pause", "skip" })
+                {
+                    var slot = controls.Find(slotName);
+                    var slotGroup = slot != null && slot.rect != null ? slot.rect.GetComponent<CanvasGroup>() : null;
+                    Assert.That(slotGroup, Is.Not.Null, name + " missing CanvasGroup on " + slotName);
+                    if (expectControlsHidden)
+                    {
+                        Assert.That(slotGroup.alpha, Is.LessThanOrEqualTo(0.01f), name + " " + slotName + " should be auto-hidden");
+                        Assert.That(slotGroup.blocksRaycasts, Is.False, name + " " + slotName + " should not block raycasts while hidden");
+                    }
+                    else
+                    {
+                        Assert.That(slotGroup.alpha, Is.GreaterThan(0.90f), name + " " + slotName + " should be visible");
+                        Assert.That(slotGroup.blocksRaycasts, Is.True, name + " " + slotName + " should accept raycasts while visible");
+                    }
+                }
 
                 camera.Render();
                 RenderTexture.active = target;

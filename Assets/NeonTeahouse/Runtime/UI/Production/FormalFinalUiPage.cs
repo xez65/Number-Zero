@@ -15,7 +15,7 @@ namespace NeonTeahouse.UI.Production
         public GameUITheme theme;
         public FormalUtilitySlot[] slots = Array.Empty<FormalUtilitySlot>();
         public Text heading, ending, outcome, memory, empathy, obsession;
-        public Button menu, recap;
+        public Button menu, recap, gallery, credits;
         public ScrollRect reading;
         public Vector2 noticeOffset = new Vector2(0,24);
         private readonly HashSet<Component> adopted = new HashSet<Component>();

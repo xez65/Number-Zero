@@ -76,7 +76,10 @@ namespace NeonTeahouse.Tests
                 Assert.That(summary.memory.text,Is.EqualTo("88 / 100"));Assert.That(summary.empathy.text,Is.EqualTo("57 / 100"));Assert.That(summary.obsession.text,Is.EqualTo("76 / 100"));
                 Assert.That(view.ChoiceButtons.All(x=>!x.gameObject.activeInHierarchy),Is.True);
                 Assert.That(view.AdvanceButton.gameObject.activeInHierarchy,Is.False);
-                Assert.That(summary.GetComponentsInChildren<Button>(true).Length,Is.EqualTo(2));
+                var buttons=summary.GetComponentsInChildren<Button>(true);
+                Assert.That(buttons.Length,Is.EqualTo(4));
+                var labels=buttons.Select(x=>x.GetComponentInChildren<Text>(true).text).ToArray();
+                Assert.That(labels,Is.EquivalentTo(new[]{"回到主菜单","画廊鉴赏","演职员表","剧情回顾"}));
             }
             state.tomoriOutcome="fox";Assert.That(JsonUtility.ToJson(state),Is.EqualTo(original));
             foreach(var phase in new[]{Day1Phase.Narrative,Day1Phase.FinalChoice,Day1Phase.Ready})

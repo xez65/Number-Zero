@@ -10,11 +10,12 @@ using UnityEngine.Video;
 
 namespace NeonTeahouse.Editor
 {
-    /// <summary>Import and bind the hash-verified 8-video cutscene set while keeping all CGs and voices intact.</summary>
+    /// <summary>Import and bind the hash-verified 18-video formal cutscene set (all 19 film/boundary cues) while keeping all CGs and voices intact.</summary>
     public static class ProductionVideoInstaller
     {
         public const string ManifestPath = "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/import-manifest.json";
         private const string VideoDirectory = "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/";
+        private const string TransitionCardsDirectory = "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/TransitionCards/";
 
         [Serializable] private sealed class Manifest
         {
@@ -43,16 +44,16 @@ namespace NeonTeahouse.Editor
                 throw new InvalidOperationException("请先退出播放模式。");
 
             var manifest = JsonUtility.FromJson<Manifest>(File.ReadAllText(ManifestPath));
-            if (manifest?.items == null || manifest.items.Length != 8 ||
-                manifest.items.Select(x => x.id).Distinct().Count() != 8)
-                throw new InvalidOperationException("Expected 8 distinct production videos in import-manifest.json.");
+            if (manifest?.items == null || manifest.items.Length != 18 ||
+                manifest.items.Select(x => x.id).Distinct().Count() != 18)
+                throw new InvalidOperationException("Expected 18 distinct production videos in import-manifest.json.");
 
             var distinctCueIds = manifest.items
                 .SelectMany(x => x.cueIds ?? Array.Empty<string>())
                 .Distinct(StringComparer.Ordinal)
                 .ToArray();
-            if (distinctCueIds.Length != 9)
-                throw new InvalidOperationException("Expected 9 distinct cueIds across the 8 production videos.");
+            if (distinctCueIds.Length != 19)
+                throw new InvalidOperationException("Expected 19 distinct cueIds across the 18 production videos.");
 
             foreach (var item in manifest.items)
             {
@@ -75,6 +76,33 @@ namespace NeonTeahouse.Editor
             }
 
             AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+
+            if (Directory.Exists(TransitionCardsDirectory))
+            {
+                foreach (var cardFile in Directory.GetFiles(TransitionCardsDirectory, "*.png", SearchOption.TopDirectoryOnly))
+                {
+                    var assetPath = cardFile.Replace('\\', '/');
+                    var texImporter = AssetImporter.GetAtPath(assetPath) as TextureImporter;
+                    if (texImporter == null) continue;
+                    var needsCardReimport = texImporter.textureType != TextureImporterType.Sprite ||
+                        texImporter.spriteImportMode != SpriteImportMode.Single ||
+                        texImporter.mipmapEnabled ||
+                        texImporter.npotScale != TextureImporterNPOTScale.None ||
+                        texImporter.maxTextureSize < 2048 ||
+                        texImporter.filterMode != FilterMode.Bilinear;
+                    if (needsCardReimport)
+                    {
+                        texImporter.textureType = TextureImporterType.Sprite;
+                        texImporter.spriteImportMode = SpriteImportMode.Single;
+                        texImporter.mipmapEnabled = false;
+                        texImporter.npotScale = TextureImporterNPOTScale.None;
+                        texImporter.maxTextureSize = 2048;
+                        texImporter.filterMode = FilterMode.Bilinear;
+                        texImporter.textureCompression = TextureImporterCompression.Uncompressed;
+                        texImporter.SaveAndReimport();
+                    }
+                }
+            }
 
             var clips = new List<(Item item, VideoClip clip)>();
             foreach (var item in manifest.items)
@@ -124,7 +152,7 @@ namespace NeonTeahouse.Editor
 
             var boundCues = media.cues.Count(x => x.video != null);
             var illustratedCues = media.cues.Count(x => x.id.StartsWith("cg-", StringComparison.Ordinal) && x.illustration != null);
-            if (boundCues != 9 || illustratedCues != 19)
+            if (boundCues != 19 || illustratedCues != 19)
                 throw new InvalidOperationException($"Unexpected counts after video install: boundCues={boundCues}, illustratedCues={illustratedCues}");
 
             EditorUtility.SetDirty(media);
