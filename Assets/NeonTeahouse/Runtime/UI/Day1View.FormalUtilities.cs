@@ -81,6 +81,16 @@ namespace NeonTeahouse.UI
                 formalSettingsPage.Adopt("displayMode", displayModeButton);
                 formalSettingsPage.Find("displayMode").rect.gameObject.SetActive(!hideDesktopWindowControls);
             }
+            if (formalSettingsPage.Find("displayModeBorderless") != null)
+            {
+                formalSettingsPage.Adopt("displayModeBorderless", displayModeBorderlessButton);
+                formalSettingsPage.Find("displayModeBorderless").rect.gameObject.SetActive(!hideDesktopWindowControls);
+            }
+            if (formalSettingsPage.Find("displayModeWindowed") != null)
+            {
+                formalSettingsPage.Adopt("displayModeWindowed", displayModeWindowedButton);
+                formalSettingsPage.Find("displayModeWindowed").rect.gameObject.SetActive(!hideDesktopWindowControls);
+            }
             if (formalSettingsPage.Find("scaleLabel") != null)
             {
                 BindSetting("scaleLabel", "ScaleModeLabel");
@@ -91,6 +101,12 @@ namespace NeonTeahouse.UI
                 formalSettingsPage.Adopt("scaleMode", scaleModeButton);
                 formalSettingsPage.Find("scaleMode").rect.gameObject.SetActive(!hideDesktopWindowControls);
             }
+            if (formalSettingsPage.Find("scaleModePixel") != null)
+            {
+                formalSettingsPage.Adopt("scaleModePixel", scaleModePixelButton);
+                formalSettingsPage.Find("scaleModePixel").rect.gameObject.SetActive(!hideDesktopWindowControls);
+            }
+            ApplyDisplayPreferences(lastDisplayPreferences);
             if (formalSettingsPage.Find("speedLabel") != null)
             {
                 BindSetting("speedLabel", "TextSpeedLabel");
@@ -156,12 +172,11 @@ namespace NeonTeahouse.UI
                 var button = slot.GetComponentInChildren<Button>(true);
                 if (button != null)
                     SetButtonLabel(button, nativeCharacterOptions
-                        ? UtilityModes[i] == PresenterMode.StaticOnly ? "静态像素" : "动态像素"
+                        ? UtilityModes[i] == PresenterMode.StaticOnly ? "静态" : "动态"
                         : UtilityModes[i] == PresenterMode.FramePrimary ? "动态立绘" : UtilityModes[i] == PresenterMode.CubismPrimary ? "实时立绘" : "静态立绘");
-                var border = slot.GetComponentInChildren<FormalPixelBorder>(true);
                 var selectedMode = appliedSettings?.PresenterMode ?? PresenterMode.FramePrimary;
                 if (nativeCharacterOptions && selectedMode == PresenterMode.CubismPrimary) selectedMode = PresenterMode.FramePrimary;
-                if (border != null) border.marked = selectedMode == UtilityModes[i];
+                SetOptionButtonSelected(button, selectedMode == UtilityModes[i]);
             }
             HideLegacyUtilityChildren(settingsPanel, formalSettingsPage);
         }

@@ -20,6 +20,14 @@ namespace NeonTeahouse.UI
         {
             if(suspended||direction==null||snapshot?.Phase!=Day1Phase.Feedback||!snapshot.Brewed)return false;
             var slot=FindVisibleSlot(SceneCharacter(direction.targetId));
+            if(slot!=null&&slot.StaticPortrait!=null)
+            {
+                slot.StaticPortrait.ApplyCue(null,direction.tag,Day1ExpressionCue.ForPhase(snapshot.Phase,snapshot.Grade));
+                slot.IdleAccepted=true;
+                var staticKey=NativeTeaFeedbackKey(slot)+"\nstatic";
+                slot.MotionAccepted=staticKey;slot.ExpressionAccepted=staticKey;
+                return true;
+            }
             var action=CharacterBehaviorFeedback.NativeTeaAction(direction.targetId,snapshot.Grade);
             if(slot?.Pixel==null||!slot.Pixel.AnimationEnabled||string.IsNullOrEmpty(action)||!slot.Pixel.CanPlay(action))return false;
             var key=NativeTeaFeedbackKey(slot)+"\nlive";

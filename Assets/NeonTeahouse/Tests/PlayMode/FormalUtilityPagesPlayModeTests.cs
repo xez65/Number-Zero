@@ -134,32 +134,38 @@ namespace NeonTeahouse.Tests
             Assert.That(view.ClearSaveButton.GetComponentInChildren<Text>().text, Is.EqualTo(Day1View.ClearSaveLabel));
         }
 
-        [UnityTest] public IEnumerator FiveDeviceVolumesRetainTheirControllerAndFlushOnSettingsClose()
+        [UnityTest] public IEnumerator FourDeviceVolumesRetainTheirControllerAndFlushOnSettingsClose()
         {
             Install();
             var store = new MemoryStore(); var service = new AudioPreferencesService(store); service.Initialize(.4f);
             var audio = AudioSettingsPanel.Create(view.SettingsPanel.transform, settings.theme.font, service, _ => { });
-            var sliders = Enumerable.Range(0, 5).Select(i => audio.transform.Find("AudioSlider" + i).GetComponent<Slider>()).ToArray();
+            var sliders = Enumerable.Range(0, 4).Select(i => audio.transform.Find("AudioSlider" + i).GetComponent<Slider>()).ToArray();
             view.RefreshFormalUtilityPages(); view.OpenSettings(); yield return Settle();
             Assert.That(audio.transform.parent, Is.SameAs(settings.audioArea));
-            Assert.That(audio.GetComponentsInChildren<Slider>().Length, Is.EqualTo(5));
+            Assert.That(audio.GetComponentsInChildren<Slider>().Length, Is.EqualTo(4));
             Assert.That(view.VolumeSlider.gameObject.activeInHierarchy, Is.False);
-            for (var i = 0; i < 5; i++)
+            for (var i = 0; i < 4; i++)
             {
                 Assert.That(audio.transform.Find("AudioSlider" + i).GetComponent<Slider>(), Is.SameAs(sliders[i]));
                 sliders[i].value = .1f * (i + 1);
-                Assert.That(service.Current.Volume((GameAudioBus)i), Is.EqualTo(.1f * (i + 1)).Within(.00001));
                 AssertReachable(sliders[i]);
             }
+            Assert.That(service.Current.master, Is.EqualTo(.1f).Within(.00001));
+            Assert.That(service.Current.music, Is.EqualTo(.2f).Within(.00001));
+            Assert.That(service.Current.sfx, Is.EqualTo(.3f).Within(.00001));
+            Assert.That(service.Current.ambience, Is.EqualTo(.3f).Within(.00001));
+            Assert.That(service.Current.voice, Is.EqualTo(.4f).Within(.00001));
             Click(audio.transform.Find("AudioBackgroundMute").GetComponent<Button>());
             Assert.That(service.Current.muteInBackground, Is.False);
             Assert.That(store.Writes, Is.EqualTo(1));
             view.CloseSettings(); yield return Settle();
             Assert.That(store.Writes, Is.EqualTo(2));
-            Assert.That(store.Saved.sfx, Is.EqualTo(.4f));
+            Assert.That(store.Saved.sfx, Is.EqualTo(.3f).Within(.00001));
+            Assert.That(store.Saved.ambience, Is.EqualTo(.3f).Within(.00001));
+            Assert.That(store.Saved.voice, Is.EqualTo(.4f).Within(.00001));
             view.OpenSettings(); yield return Settle();
             Assert.That(store.Writes, Is.EqualTo(2));
-            Assert.That(sliders[0].value, Is.EqualTo(.1f));
+            Assert.That(sliders[0].value, Is.EqualTo(.1f).Within(.00001));
         }
 
         [UnityTest] public IEnumerator EditableSlotsSurviveRenderAndEveryControlFitsWithoutOverlap()

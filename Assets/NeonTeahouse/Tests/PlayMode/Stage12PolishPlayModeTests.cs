@@ -95,7 +95,15 @@ namespace NeonTeahouse.Tests
             yield return Settle();
             Canvas.ForceUpdateCanvases();
 
-            var displayControls = new Selectable[] { view.DisplayModeButton, view.ScaleModeButton, view.TextSpeedButton };
+            var displayControls = new Selectable[]
+            {
+                view.DisplayModeExclusiveButton,
+                view.DisplayModeBorderlessButton,
+                view.DisplayModeWindowedButton,
+                view.ScaleModeFillButton,
+                view.ScaleModePixelButton,
+                view.TextSpeedButton
+            };
             foreach (var button in displayControls)
             {
                 Assert.That(button, Is.Not.Null);
@@ -123,7 +131,7 @@ namespace NeonTeahouse.Tests
             yield return Settle();
 
             var sliders = audio.GetComponentsInChildren<Slider>(true);
-            Assert.That(sliders.Length, Is.EqualTo(5));
+            Assert.That(sliders.Length, Is.EqualTo(4));
             foreach (var slider in sliders)
             {
                 Assert.That(slider.fillRect, Is.Not.Null);
@@ -134,9 +142,17 @@ namespace NeonTeahouse.Tests
                 Assert.That(handleRect.yMax, Is.LessThanOrEqualTo(sliderRect.yMax + 1f), slider.name);
             }
 
-            view.ApplyDisplayPreferences(new DisplayPreferences { fullScreen = true, fillScreen = true, Preset = TextSpeedPreset.Fast });
-            Assert.That(view.DisplayModeButton.GetComponentInChildren<Text>().text, Is.EqualTo("全屏"));
-            Assert.That(view.ScaleModeButton.GetComponentInChildren<Text>().text, Is.EqualTo("铺满屏幕"));
+            view.ApplyDisplayPreferences(new DisplayPreferences { WindowMode = DisplayWindowMode.ExclusiveFullScreen, fillScreen = true, Preset = TextSpeedPreset.Fast });
+            Assert.That(view.DisplayModeExclusiveButton.GetComponentInChildren<Text>().text, Is.EqualTo("全屏"));
+            Assert.That(view.DisplayModeBorderlessButton.GetComponentInChildren<Text>().text, Is.EqualTo("全屏窗口"));
+            Assert.That(view.DisplayModeWindowedButton.GetComponentInChildren<Text>().text, Is.EqualTo("窗口"));
+            Assert.That(view.DisplayModeExclusiveButton.GetComponentInChildren<FormalPixelBorder>(true).marked, Is.True);
+            Assert.That(view.DisplayModeBorderlessButton.GetComponentInChildren<FormalPixelBorder>(true).marked, Is.False);
+            Assert.That(view.DisplayModeWindowedButton.GetComponentInChildren<FormalPixelBorder>(true).marked, Is.False);
+            Assert.That(view.ScaleModeFillButton.GetComponentInChildren<Text>().text, Is.EqualTo("铺满画面"));
+            Assert.That(view.ScaleModePixelButton.GetComponentInChildren<Text>().text, Is.EqualTo("原比例像素"));
+            Assert.That(view.ScaleModeFillButton.GetComponentInChildren<FormalPixelBorder>(true).marked, Is.True);
+            Assert.That(view.ScaleModePixelButton.GetComponentInChildren<FormalPixelBorder>(true).marked, Is.False);
             Assert.That(view.TextSpeedButton.GetComponentInChildren<Text>().text, Is.EqualTo("快"));
         }
 

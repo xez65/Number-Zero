@@ -13,17 +13,41 @@ namespace NeonTeahouse.UI.Production
         Instant = 3
     }
 
+    public enum DisplayWindowMode
+    {
+        Windowed = 0,
+        FullScreenWindow = 1,
+        ExclusiveFullScreen = 2
+    }
+
     [Serializable]
     public sealed class DisplayPreferences
     {
         public bool fullScreen;
         public bool fillScreen;
         public int textSpeed = (int)TextSpeedPreset.Normal;
+        public int windowMode = -1;
 
         public TextSpeedPreset Preset
         {
             get => (TextSpeedPreset)Mathf.Clamp(textSpeed, 0, (int)TextSpeedPreset.Instant);
             set => textSpeed = Mathf.Clamp((int)value, 0, (int)TextSpeedPreset.Instant);
+        }
+
+        public DisplayWindowMode WindowMode
+        {
+            get
+            {
+                if (windowMode >= (int)DisplayWindowMode.Windowed && windowMode <= (int)DisplayWindowMode.ExclusiveFullScreen)
+                    return (DisplayWindowMode)windowMode;
+                return fullScreen ? DisplayWindowMode.FullScreenWindow : DisplayWindowMode.Windowed;
+            }
+            set
+            {
+                var clamped = Mathf.Clamp((int)value, (int)DisplayWindowMode.Windowed, (int)DisplayWindowMode.ExclusiveFullScreen);
+                windowMode = clamped;
+                fullScreen = clamped != (int)DisplayWindowMode.Windowed;
+            }
         }
 
         public DisplayPreferences Clone() => (DisplayPreferences)MemberwiseClone();
@@ -33,6 +57,11 @@ namespace NeonTeahouse.UI.Production
             if (textSpeed < (int)TextSpeedPreset.Slow || textSpeed > (int)TextSpeedPreset.Instant)
             {
                 error = "Unsupported text speed preset.";
+                return false;
+            }
+            if (windowMode < -1 || windowMode > (int)DisplayWindowMode.ExclusiveFullScreen)
+            {
+                error = "Unsupported display window mode.";
                 return false;
             }
             error = null;

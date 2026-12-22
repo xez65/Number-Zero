@@ -17,8 +17,8 @@ namespace NeonTeahouse.Editor
     /// </summary>
     public static class ProductionMobileBuildTools
     {
-        public const string ReleaseVersion = "1.2";
-        public const int AndroidVersionCode = 2;
+        public const string ReleaseVersion = "1.3";
+        public const int AndroidVersionCode = 3;
         public const string CompanyName = "NeonTeahouse";
         public const string ProductName = "代号零 长安茶忆录";
         public const string PackageIdentifier = "com.neonteahouse.codenamezero";
@@ -35,7 +35,7 @@ namespace NeonTeahouse.Editor
             "Assets/NeonTeahouse/Cinematics/ProductionVideos20261129/TransitionCards",
         };
 
-        [MenuItem("Neon Teahouse/Release/Configure v1.2 Dual-Platform Settings And Icons")]
+        [MenuItem("Neon Teahouse/Release/Configure v1.3 Dual-Platform Settings And Icons")]
         public static void ConfigureReleaseSettingsAndIcons()
         {
             AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
@@ -102,7 +102,7 @@ namespace NeonTeahouse.Editor
             ConfigureReleaseSettingsAndIcons();
             ConfigureAndroidExternalToolsFromEnvironment();
 
-            var folder = Path.GetFullPath(Environment.GetEnvironmentVariable("NEON_ANDROID_OUTPUT") ?? "deliverables/NeonTeahouse-Android-v1.2");
+            var folder = Path.GetFullPath(Environment.GetEnvironmentVariable("NEON_ANDROID_OUTPUT") ?? "deliverables/NeonTeahouse-Android-v1.3");
             Directory.CreateDirectory(folder);
             var apkName = Environment.GetEnvironmentVariable("NEON_ANDROID_APK_NAME");
             if (string.IsNullOrWhiteSpace(apkName))

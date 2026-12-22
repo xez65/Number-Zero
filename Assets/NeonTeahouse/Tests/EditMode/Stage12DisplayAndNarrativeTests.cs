@@ -29,12 +29,13 @@ namespace NeonTeahouse.Tests
                 var service = new DisplayPreferencesService(new JsonDisplayPreferencesStore(tempDir));
                 var initial = service.Initialize();
                 Assert.That(initial.fullScreen, Is.False);
+                Assert.That(initial.WindowMode, Is.EqualTo(DisplayWindowMode.Windowed));
                 Assert.That(initial.fillScreen, Is.False);
                 Assert.That(initial.Preset, Is.EqualTo(TextSpeedPreset.Normal));
 
                 var requested = new DisplayPreferences
                 {
-                    fullScreen = true,
+                    WindowMode = DisplayWindowMode.ExclusiveFullScreen,
                     fillScreen = true,
                     Preset = TextSpeedPreset.Instant
                 };
@@ -43,8 +44,17 @@ namespace NeonTeahouse.Tests
 
                 var reloaded = new DisplayPreferencesService(new JsonDisplayPreferencesStore(tempDir)).Initialize();
                 Assert.That(reloaded.fullScreen, Is.True);
+                Assert.That(reloaded.WindowMode, Is.EqualTo(DisplayWindowMode.ExclusiveFullScreen));
                 Assert.That(reloaded.fillScreen, Is.True);
                 Assert.That(reloaded.Preset, Is.EqualTo(TextSpeedPreset.Instant));
+
+                // Verify backward compatibility with legacy JSON lacking windowMode.
+                File.WriteAllText(Path.Combine(tempDir, JsonDisplayPreferencesStore.FileName),
+                    "{\"fullScreen\":true,\"fillScreen\":false,\"textSpeed\":2}");
+                var legacy = new DisplayPreferencesService(new JsonDisplayPreferencesStore(tempDir)).Initialize();
+                Assert.That(legacy.WindowMode, Is.EqualTo(DisplayWindowMode.FullScreenWindow));
+                Assert.That(legacy.fillScreen, Is.False);
+                Assert.That(legacy.Preset, Is.EqualTo(TextSpeedPreset.Fast));
             }
             finally
             {

@@ -50,6 +50,62 @@ namespace NeonTeahouse.UI
             return id + "-" + (string.IsNullOrEmpty(profile.outfitId) ? "casual" : profile.outfitId);
         }
 
+        private static string StaticOutfit(CharacterModelProfile profile)
+        {
+            if (profile == null) return null;
+            var id = profile.characterId == "suyo" ? "soyo" : profile.characterId == "eri" ? "rana" : profile.characterId;
+            if (id == "taki" && profile.outfitId == "armor") return "taki-armor";
+            return id + "-casual";
+        }
+
+        private bool CreateStaticPortraitSlot(Slot slot)
+        {
+            if (view == null || view.CharacterViewport == null) return false;
+            var root = new GameObject("Static portrait " + slot.Profile.characterId, typeof(RectTransform));
+            root.transform.SetParent(view.CharacterViewport, false);
+            var actor = root.AddComponent<StaticPortraitActor>();
+            if (!actor.Bind(slot.Profile.characterId, StaticOutfit(slot.Profile)))
+            {
+                if (Application.isPlaying) Destroy(root); else DestroyImmediate(root);
+                return false;
+            }
+            slot.StaticPortrait = actor;
+            slot.Ready = true;
+            return true;
+        }
+
+        private void LayoutStaticPortraitSlot(Slot slot)
+        {
+            if (slot == null || slot.StaticPortrait == null || !slot.Shown) return;
+            var rect = (RectTransform)slot.StaticPortrait.transform;
+            var viewport = view.CharacterViewport;
+            if (rect.parent != viewport) rect.SetParent(viewport, false);
+            var two = protagonist != null && protagonist.Shown && guest != null && guest.Shown;
+            var fraction = two ? .5f : 1f;
+            var width = viewport.rect.width * fraction;
+            var canvas = viewport.GetComponentInParent<Canvas>();
+            var camera = canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay ? canvas.worldCamera : null;
+            var origin = RectTransformUtility.WorldToScreenPoint(camera, viewport.TransformPoint(Vector3.zero));
+            var unit = RectTransformUtility.WorldToScreenPoint(camera, viewport.TransformPoint(Vector3.right));
+            var pixelsPerUnit = Mathf.Max(.001f, Vector2.Distance(origin, unit));
+            var fit = Mathf.Min(width / 256f, viewport.rect.height / 224f);
+            var isMobile = NeonTeahouse.UI.Production.MobileLayoutRuntime.IsMobileLayout;
+            var scale = isMobile
+                ? fit
+                : Mathf.Max(1f, Mathf.Floor(fit * pixelsPerUnit + .001f)) / pixelsPerUnit;
+            rect.anchorMin = rect.anchorMax = new Vector2(two ? (slot == protagonist ? .25f : .75f) : .5f, 0f);
+            rect.pivot = new Vector2(.5f, 0f);
+            rect.anchoredPosition = Vector2.zero;
+            rect.sizeDelta = new Vector2(256f, 224f) * scale;
+            if (!isMobile)
+            {
+                var screenPosition = RectTransformUtility.WorldToScreenPoint(camera, rect.position);
+                screenPosition = new Vector2(Mathf.Round(screenPosition.x), Mathf.Round(screenPosition.y));
+                if (RectTransformUtility.ScreenPointToWorldPointInRectangle(viewport, screenPosition, camera, out var position))
+                    rect.position = position;
+            }
+        }
+
         private bool CreatePixelSlot(Slot slot)
         {
             if (view?.CharacterViewport == null) return false;

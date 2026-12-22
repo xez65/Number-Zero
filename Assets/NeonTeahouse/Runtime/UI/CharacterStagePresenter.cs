@@ -21,6 +21,7 @@ namespace NeonTeahouse.UI
             public SpriteRenderer Sprite;
             public CubismCharacterPresenter Cubism;
             public PixelCharacterPortrait Pixel;
+            public StaticPortraitActor StaticPortrait;
             public Day1Snapshot PersistentSnapshot;
             public string PersistentLineKey, PixelFocusCommand, PixelTearCommand;
             public string PixelRecoveryScene;
@@ -248,10 +249,18 @@ namespace NeonTeahouse.UI
             {
                 slot = new Slot { Profile = profile, Owner = new GameObject("Character " + profile.characterId) };
                 slot.Owner.transform.SetParent(transform, false);
-                if (nativePixelCharacters && CreatePixelSlot(slot))
+                if (nativePixelCharacters)
                 {
-                    slot.Shown = true;
-                    return;
+                    if (mode == PresenterMode.StaticOnly && CreateStaticPortraitSlot(slot))
+                    {
+                        slot.Shown = true;
+                        return;
+                    }
+                    if (CreatePixelSlot(slot))
+                    {
+                        slot.Shown = true;
+                        return;
+                    }
                 }
                 StaticCharacterPresenter fallback = null;
                 if (profile.fallbackSprite != null)
@@ -279,6 +288,12 @@ namespace NeonTeahouse.UI
             if (!slot.Shown)
             {
                 slot.Shown = true;
+                if (slot.StaticPortrait != null)
+                {
+                    slot.StaticPortrait.gameObject.SetActive(true);
+                    slot.Ready = slot.StaticPortrait.Ready;
+                    return;
+                }
                 if (slot.Pixel != null)
                 {
                     slot.Pixel.gameObject.SetActive(true);
@@ -294,7 +309,7 @@ namespace NeonTeahouse.UI
                 }
                 else SelectVisibility(slot);
             }
-            if (slot.Pixel == null && slot.Chain.Presenter == null)
+            if (slot.Pixel == null && slot.StaticPortrait == null && slot.Chain.Presenter == null)
                 Warn(profile.characterId, "model", lineKey, "no model or same-identity fallback is available");
         }
 
@@ -377,6 +392,7 @@ namespace NeonTeahouse.UI
         private void ApplyLayout(Slot slot, Camera camera, Vector2 center, float scale)
         {
             if (slot == null || !slot.Shown) return;
+            if (slot.StaticPortrait != null) { LayoutStaticPortraitSlot(slot); return; }
             if (slot.Pixel != null) { LayoutPixelSlot(slot); return; }
             var profile = slot.Profile;
             var position = page == Page.Dialogue ? profile.dialoguePosition : profile.businessPosition;
@@ -444,6 +460,12 @@ namespace NeonTeahouse.UI
         {
             if (!Application.isPlaying || slot == null || !ModelVisible(slot) || slot.IdleAccepted ||
                 slot == speakerSlot || slot == reactionSlot) return;
+            if (slot.StaticPortrait != null)
+            {
+                slot.StaticPortrait.ApplyCue(DefaultMotion(slot.Profile), null, Day1ExpressionCue.ForPhase(phase, grade));
+                slot.IdleAccepted = true;
+                return;
+            }
             if (slot.Pixel != null) { slot.IdleAccepted = slot.Pixel.PlayDefault(slot.Profile.idleTag); return; }
             var before = slot.Cubism.MotionRequestVersion;
             slot.Cubism.PlayIdle();
@@ -453,6 +475,17 @@ namespace NeonTeahouse.UI
         private void ApplyMotion(Slot slot, string requestedTag = null, string requestKey = null)
         {
             var tag = requestedTag ?? gestureTag;
+            if (slot.StaticPortrait != null)
+            {
+                var staticMotion = string.IsNullOrEmpty(tag) ? DefaultMotion(slot.Profile) : tag;
+                var staticRequest = (requestKey ?? lineKey ?? "<unkeyed>") + "\n" + staticMotion;
+                if (slot.MotionAccepted != staticRequest &&
+                    slot.StaticPortrait.ApplyCue(staticMotion, expressionTag, Day1ExpressionCue.ForPhase(phase, grade)))
+                {
+                    slot.MotionAccepted = staticRequest;
+                }
+                return;
+            }
             if (slot.Pixel != null)
             {
                 var defaultRequest = string.IsNullOrEmpty(tag);
@@ -493,6 +526,16 @@ namespace NeonTeahouse.UI
 
         private void ApplyExpression(Slot slot, string requestedTag = null, string requestKey = null, bool reaction = false)
         {
+            if (slot.StaticPortrait != null)
+            {
+                var staticExpr = reaction ? requestedTag : requestedTag ?? expressionTag;
+                var staticFallback = reaction ? CharacterExpression.Neutral : Day1ExpressionCue.ForPhase(phase, grade);
+                var staticExprRequest = (requestKey ?? lineKey ?? "<unkeyed>") + "\n" + (staticExpr ?? "<default>");
+                if (slot.ExpressionAccepted == staticExprRequest) return;
+                if (slot.StaticPortrait.ApplyCue(gestureTag, staticExpr, staticFallback))
+                    slot.ExpressionAccepted = staticExprRequest;
+                return;
+            }
             if (slot.Pixel != null)
             {
                 if (!reaction && IsNativeTeaTextHandoff(slot, gestureTag))
@@ -560,6 +603,7 @@ namespace NeonTeahouse.UI
             slot.Cubism?.StopAndReset();
             slot.Pixel?.CloseMouth();
             slot.Pixel?.SetExpression(null);
+            if (slot.StaticPortrait != null) slot.StaticPortrait.SetVariant("neutral");
             slot.IdleAccepted = false;
             slot.MotionAccepted = null;
             slot.ExpressionAccepted = null;
@@ -577,12 +621,14 @@ namespace NeonTeahouse.UI
             slot.PixelRecoveryScene = null;
             ResetPlayback(slot);
             slot.Chain?.Presenter?.Hide();
+            if (slot.StaticPortrait != null) slot.StaticPortrait.gameObject.SetActive(false);
             if (slot.Pixel != null) slot.Pixel.gameObject.SetActive(false);
             slot.Shown = false;
         }
 
         private static bool ModelVisible(Slot slot)
         {
+            if (slot.StaticPortrait != null) return slot.Shown && slot.StaticPortrait.Ready && Active(slot.StaticPortrait.gameObject);
             if (slot.Pixel != null) return slot.Shown && slot.Pixel.Ready && Active(slot.Pixel.gameObject);
             return slot.Shown && slot.Cubism != null && slot.Cubism.IsReady && Active(slot.Model) &&
                 slot.Cubism.CanServe(slot.Profile.idleTag);
@@ -601,7 +647,8 @@ namespace NeonTeahouse.UI
             var spriteVisible = slot.Sprite != null && slot.Sprite.sprite != null &&
                 slot.Sprite.enabled && Active(slot.Sprite.gameObject);
             var modelVisible = false;
-            if (slot.Pixel != null) modelVisible = ModelVisible(slot);
+            if (slot.StaticPortrait != null) modelVisible = ModelVisible(slot);
+            else if (slot.Pixel != null) modelVisible = ModelVisible(slot);
             else if (ModelVisible(slot))
             {
                 // Reuse the buffer: newly revived Cubism renderers are observed without
@@ -620,6 +667,12 @@ namespace NeonTeahouse.UI
             Hide(slot);
             ResetPlayback(slot);
             if (speakerSlot == slot) speakerSlot = null;
+            if (slot.StaticPortrait != null)
+            {
+                slot.StaticPortrait.gameObject.SetActive(false);
+                if (Application.isPlaying) Destroy(slot.StaticPortrait.gameObject);
+                else DestroyImmediate(slot.StaticPortrait.gameObject);
+            }
             if (slot.Pixel != null)
             {
                 slot.Pixel.gameObject.SetActive(false);

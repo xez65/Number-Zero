@@ -8,8 +8,8 @@ namespace NeonTeahouse.Audio
     public sealed class AudioSettingsPanel : MonoBehaviour
     {
         private AudioPreferencesService preferences;
-        private readonly Slider[] sliders = new Slider[5];
-        private readonly Text[] values = new Text[5];
+        private readonly Slider[] sliders = new Slider[4];
+        private readonly Text[] values = new Text[4];
         private Text muteLabel, backgroundLabel, saveLabel;
         private float idle;
         private bool waitingToPersist;
@@ -50,8 +50,8 @@ namespace NeonTeahouse.Audio
         }
         private void Build(Font font)
         {
-            var names = new[] { "总音量", "音乐", "环境", "器物", "对白·影片" };
-            for (var index = 0; index < 5; index++)
+            var names = new[] { "总音量", "音乐", "音效", "角色语音" };
+            for (var index = 0; index < 4; index++)
             {
                 var row = index; var y = index * 64;
                 Label("AudioLabel" + index, font, names[index], 0, y, 138, 48);
@@ -72,22 +72,26 @@ namespace NeonTeahouse.Audio
                 slider.minValue = 0; slider.maxValue = 1; sliders[index] = slider;
                 slider.onValueChanged.AddListener(value => Preview(row, value));
             }
-            MakeButton("AudioMute", font, "静音", 328, () =>
+            MakeButton("AudioMute", font, "静音", 264, () =>
             {
                 var next = preferences.Current; next.muted = !next.muted; Preview(next);
             }, out muteLabel);
-            MakeButton("AudioBackgroundMute", font, "切到后台时静音", 392, () =>
+            MakeButton("AudioBackgroundMute", font, "切到后台时静音", 328, () =>
             {
                 var next = preferences.Current; next.muteInBackground = !next.muteInBackground; Preview(next);
             }, out backgroundLabel);
-            saveLabel = Label("AudioSaveState", font, "", 0, 456, 440, 56, 20);
+            saveLabel = Label("AudioSaveState", font, "", 0, 392, 440, 56, 20);
         }
-        private void Preview(int channel, float value)
+        private void Preview(int row, float value)
         {
             var next = preferences.Current;
-            switch ((GameAudioBus)channel)
-            { case GameAudioBus.Master: next.master = value; break; case GameAudioBus.Music: next.music = value; break;
-              case GameAudioBus.Ambience: next.ambience = value; break; case GameAudioBus.Sfx: next.sfx = value; break; case GameAudioBus.Voice: next.voice = value; break; }
+            switch (row)
+            {
+                case 0: next.master = value; break;
+                case 1: next.music = value; break;
+                case 2: next.sfx = value; next.ambience = value; break;
+                case 3: next.voice = value; break;
+            }
             Preview(next);
         }
         private void Preview(AudioPreferences next)
@@ -99,8 +103,13 @@ namespace NeonTeahouse.Audio
         {
             if (preferences == null || !preferences.Initialized) return;
             var current = preferences.Current;
-            for (var index = 0; index < 5; index++)
-            { var value = current.Volume((GameAudioBus)index); sliders[index].SetValueWithoutNotify(value); values[index].text = Mathf.RoundToInt(value * 100) + "%"; }
+            var channelValues = new[] { current.master, current.music, current.sfx, current.voice };
+            for (var index = 0; index < 4; index++)
+            {
+                var value = channelValues[index];
+                sliders[index].SetValueWithoutNotify(value);
+                values[index].text = Mathf.RoundToInt(value * 100) + "%";
+            }
             muteLabel.text = current.muted ? "恢复声音" : "静音";
             backgroundLabel.text = "切到后台时静音：" + (current.muteInBackground ? "开" : "关");
             saveLabel.text = !string.IsNullOrEmpty(preferences.LastError) ? "音量暂未保存，可重试。" : preferences.HasUnsavedChanges ? "正在自动保存…" : "音量已保存";

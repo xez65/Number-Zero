@@ -111,12 +111,15 @@ namespace NeonTeahouse.Tests
             AssertRegionNotPitchBlack(menuImg, 2200, 200, 180, 700, "2400x1080 MainMenu right ambient wing");
             Object.Destroy(menuImg);
 
-            // 3. Settings on 2400x1080 phone (real 3-channel AudioSettingsPanel, desktop display/scale hidden, zero slider overflow)
+            // 3. Settings on 2400x1080 phone (4-channel AudioSettingsPanel, desktop display/scale hidden, zero slider overflow)
             view.OpenSettings();
             pixelCanvas.RefreshAmbientWingsNow();
             yield return Settle(view);
             Assert.That(view.FormalSettingsPage.Find("displayMode").rect.gameObject.activeSelf, Is.False);
+            Assert.That(view.FormalSettingsPage.Find("displayModeBorderless").rect.gameObject.activeSelf, Is.False);
+            Assert.That(view.FormalSettingsPage.Find("displayModeWindowed").rect.gameObject.activeSelf, Is.False);
             Assert.That(view.FormalSettingsPage.Find("scaleMode").rect.gameObject.activeSelf, Is.False);
+            Assert.That(view.FormalSettingsPage.Find("scaleModePixel").rect.gameObject.activeSelf, Is.False);
             Assert.That(view.FormalSettingsPage.Find("textSpeed").rect.gameObject.activeSelf, Is.True);
             var settingsImg = CaptureRealScene(worldCam, rootCanvas, pixelCanvas, view, cinematics, "mobile-2400x1080-settings.png", w, h, false);
             Object.Destroy(settingsImg);

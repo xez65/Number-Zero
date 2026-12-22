@@ -32,7 +32,7 @@ namespace NeonTeahouse.UI
             foreach (var panel in new[] { menuPanel, settingsPanel, infoPanel, brewReviewPanel,
                 backroomPanel, cabinetPanel, storyPanel, backroomHubPanel, nightTeahousePanel, forumComposer })
                 if (panel != null) GuiPanelMotion.Attach(panel);
-            var label = CreateText("ReduceGuiMotionLabel", settingsPanel.transform, LoadFont(), "减少界面动效", 28,
+            var label = CreateText("ReduceGuiMotionLabel", settingsPanel.transform, LoadFont(), "减少画面动效", 28,
                 TextAnchor.MiddleLeft, warmInk, Color.clear);
             Box(label, 722, 510, 620, 56);
             reducedMotionToggle = CreateToggle("ReduceGuiMotion", settingsPanel.transform, GuiMotionPreferences.ReducedMotion);

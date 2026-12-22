@@ -93,15 +93,15 @@ namespace NeonTeahouse.Editor
             Label("PreferencesHeading", page.transform, page.theme, "阅读与显示", 336, 58, 276, 20);
             page.audioArea = Rect("AudioArea", page.transform, 28, 84, 278, 248);
             page.audioLayout = Rect("AudioLayout", page.transform, 28, 84, 278, 248);
-            for (var i = 0; i < 5; i++)
+            for (var i = 0; i < 4; i++)
             {
-                Rect("AudioLabel" + i, page.audioLayout, 0, i * 29, 84, 24);
-                Rect("AudioSlider" + i, page.audioLayout, 90, i * 29 + 3, 136, 18);
-                Rect("AudioValue" + i, page.audioLayout, 232, i * 29, 46, 24);
+                Rect("AudioLabel" + i, page.audioLayout, 0, i * 32, 84, 24);
+                Rect("AudioSlider" + i, page.audioLayout, 90, i * 32 + 3, 136, 18);
+                Rect("AudioValue" + i, page.audioLayout, 232, i * 32, 46, 24);
             }
-            Rect("AudioMute", page.audioLayout, 0, 152, 278, 26);
-            Rect("AudioBackgroundMute", page.audioLayout, 0, 186, 278, 26);
-            Rect("AudioSaveState", page.audioLayout, 0, 220, 278, 28);
+            Rect("AudioMute", page.audioLayout, 0, 136, 278, 26);
+            Rect("AudioBackgroundMute", page.audioLayout, 0, 170, 278, 26);
+            Rect("AudioSaveState", page.audioLayout, 0, 204, 278, 28);
             Add(slots, "legacyVolumeLabel", page.transform, 28, 84, 84, 24);
             Add(slots, "legacyVolume", page.transform, 118, 87, 136, 18);
             Add(slots, "legacyVolumeValue", page.transform, 260, 84, 46, 24);
@@ -111,10 +111,13 @@ namespace NeonTeahouse.Editor
             Add(slots, "tipsToggle", page.transform, 592, 104, 20, 20);
             Add(slots, "motionLabel", page.transform, 336, 128, 234, 20);
             Add(slots, "motionToggle", page.transform, 592, 128, 20, 20);
-            Add(slots, "displayLabel", page.transform, 336, 154, 136, 22);
-            Add(slots, "displayMode", page.transform, 478, 154, 134, 22);
-            Add(slots, "scaleLabel", page.transform, 336, 180, 136, 22);
-            Add(slots, "scaleMode", page.transform, 478, 180, 134, 22);
+            Add(slots, "displayLabel", page.transform, 336, 154, 62, 22);
+            Add(slots, "displayMode", page.transform, 402, 154, 54, 22);
+            Add(slots, "displayModeBorderless", page.transform, 460, 154, 94, 22);
+            Add(slots, "displayModeWindowed", page.transform, 558, 154, 54, 22);
+            Add(slots, "scaleLabel", page.transform, 336, 180, 62, 22);
+            Add(slots, "scaleMode", page.transform, 402, 180, 102, 22);
+            Add(slots, "scaleModePixel", page.transform, 510, 180, 102, 22);
             Add(slots, "speedLabel", page.transform, 336, 206, 136, 22);
             Add(slots, "textSpeed", page.transform, 478, 206, 134, 22);
             Add(slots, "modeCaption", page.transform, 336, 232, 276, 16);
@@ -123,6 +126,122 @@ namespace NeonTeahouse.Editor
             Add(slots, "modeStatic", page.transform, 524, 250, 88, 24);
             Add(slots, "danger", page.transform, 336, 282, 276, 18);
             Add(slots, "clear", page.transform, 336, 304, 276, 26);
+        }
+
+        [MenuItem("Neon Teahouse/Production UI/Migrate Settings Page (2026-12-22)")]
+        public static void MigrateSettingsPage20261222()
+        {
+            var root = PrefabUtility.LoadPrefabContents(SettingsPath);
+            try
+            {
+                var page = root.GetComponent<FormalUtilityPage>();
+                if (page == null) throw new System.InvalidOperationException("FormalSettingsPage missing FormalUtilityPage component.");
+
+                // 1. Update AudioLayout: remove AudioLabel4/Slider4/Value4, space 4 rows evenly.
+                foreach (var oldName in new[] { "AudioLabel4", "AudioSlider4", "AudioValue4" })
+                {
+                    var oldChild = page.audioLayout.Find(oldName);
+                    if (oldChild != null) Object.DestroyImmediate(oldChild.gameObject);
+                }
+                for (var i = 0; i < 4; i++)
+                {
+                    SetAudioRect(page.audioLayout, "AudioLabel" + i, 0, i * 32, 84, 24);
+                    SetAudioRect(page.audioLayout, "AudioSlider" + i, 90, i * 32 + 3, 136, 18);
+                    SetAudioRect(page.audioLayout, "AudioValue" + i, 232, i * 32, 46, 24);
+                }
+                SetAudioRect(page.audioLayout, "AudioMute", 0, 136, 278, 26);
+                SetAudioRect(page.audioLayout, "AudioBackgroundMute", 0, 170, 278, 26);
+                SetAudioRect(page.audioLayout, "AudioSaveState", 0, 204, 278, 28);
+
+                // 2. Update right-column display & scale mode slots.
+                var slots = new List<FormalUtilitySlot>(page.slots);
+                UpsertSlot(slots, page.transform, "displayLabel", 336, 154, 62, 22);
+                UpsertSlot(slots, page.transform, "displayMode", 402, 154, 54, 22);
+                UpsertSlot(slots, page.transform, "displayModeBorderless", 460, 154, 94, 22);
+                UpsertSlot(slots, page.transform, "displayModeWindowed", 558, 154, 54, 22);
+                UpsertSlot(slots, page.transform, "scaleLabel", 336, 180, 62, 22);
+                UpsertSlot(slots, page.transform, "scaleMode", 402, 180, 102, 22);
+                UpsertSlot(slots, page.transform, "scaleModePixel", 510, 180, 102, 22);
+                page.slots = slots.ToArray();
+
+                if (!page.Validate(out var error)) throw new System.InvalidOperationException(error);
+                PrefabUtility.SaveAsPrefabAsset(root, SettingsPath);
+            }
+            finally
+            {
+                PrefabUtility.UnloadPrefabContents(root);
+            }
+            AssetDatabase.SaveAssets();
+            AssetDatabase.Refresh();
+            Debug.Log("Migrated FormalSettingsPage.prefab (4 audio sliders, 3 display mode slots, 2 scale mode slots).");
+        }
+
+        public static void ImportStaticPortraits20261222()
+        {
+            const string folder = "Assets/NeonTeahouse/Resources/StaticPortraits";
+            AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+            var guids = AssetDatabase.FindAssets("t:Texture2D", new[] { folder });
+            var updated = 0;
+            foreach (var guid in guids)
+            {
+                var path = AssetDatabase.GUIDToAssetPath(guid);
+                var importer = AssetImporter.GetAtPath(path) as TextureImporter;
+                if (importer == null) continue;
+                var changed = false;
+                if (importer.textureType != TextureImporterType.Default) { importer.textureType = TextureImporterType.Default; changed = true; }
+                if (!importer.sRGBTexture) { importer.sRGBTexture = true; changed = true; }
+                if (!importer.alphaIsTransparency) { importer.alphaIsTransparency = true; changed = true; }
+                if (importer.mipmapEnabled) { importer.mipmapEnabled = false; changed = true; }
+                if (importer.filterMode != FilterMode.Point) { importer.filterMode = FilterMode.Point; changed = true; }
+                if (importer.npotScale != TextureImporterNPOTScale.None) { importer.npotScale = TextureImporterNPOTScale.None; changed = true; }
+                if (importer.maxTextureSize != 256) { importer.maxTextureSize = 256; changed = true; }
+                if (importer.textureCompression != TextureImporterCompression.Uncompressed) { importer.textureCompression = TextureImporterCompression.Uncompressed; changed = true; }
+                if (importer.wrapMode != TextureWrapMode.Clamp) { importer.wrapMode = TextureWrapMode.Clamp; changed = true; }
+                if (changed) { importer.SaveAndReimport(); updated++; }
+            }
+            Debug.Log("StaticPortraits import check complete: total=" + guids.Length + " updated=" + updated);
+        }
+
+        private static void SetAudioRect(RectTransform layout, string name, int x, int y, int w, int h)
+        {
+            var rect = layout.Find(name) as RectTransform;
+            if (rect == null) rect = Rect(name, layout, x, y, w, h);
+            else
+            {
+                rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0, 1);
+                rect.anchoredPosition = new Vector2(x, -y);
+                rect.sizeDelta = new Vector2(w, h);
+            }
+        }
+
+        private static void UpsertSlot(List<FormalUtilitySlot> slots, Transform parent, string id, int x, int y, int w, int h, int fontSize = 12)
+        {
+            for (var i = 0; i < slots.Count; i++)
+            {
+                if (slots[i] != null && slots[i].id == id)
+                {
+                    var r = slots[i].rect;
+                    if (r == null) r = Rect(id, parent, x, y, w, h);
+                    else
+                    {
+                        r.anchorMin = r.anchorMax = r.pivot = new Vector2(0, 1);
+                        r.anchoredPosition = new Vector2(x, -y);
+                        r.sizeDelta = new Vector2(w, h);
+                    }
+                    slots[i].rect = r;
+                    slots[i].fontSize = fontSize;
+                    return;
+                }
+            }
+            var existing = parent.Find(id) as RectTransform;
+            if (existing == null) existing = Rect(id, parent, x, y, w, h);
+            else
+            {
+                existing.anchorMin = existing.anchorMax = existing.pivot = new Vector2(0, 1);
+                existing.anchoredPosition = new Vector2(x, -y);
+                existing.sizeDelta = new Vector2(w, h);
+            }
+            slots.Add(new FormalUtilitySlot { id = id, rect = existing, fontSize = fontSize, alignment = TextAnchor.MiddleLeft });
         }
 
         private static void Add(List<FormalUtilitySlot> slots, string id, Transform parent, int x, int y, int w, int h, int fontSize = 12)

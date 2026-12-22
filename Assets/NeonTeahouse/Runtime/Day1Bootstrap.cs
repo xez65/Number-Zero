@@ -329,7 +329,9 @@ namespace NeonTeahouse
             view.ResetRequested += OnResetRequested;
             view.QuitRequested += OnQuitRequested;
             view.DisplayModeToggleRequested += OnDisplayModeToggleRequested;
+            view.DisplayWindowModeSelected += OnDisplayWindowModeSelected;
             view.ScaleModeToggleRequested += OnScaleModeToggleRequested;
+            view.ScaleModeSelected += OnScaleModeSelected;
             view.TextSpeedCycleRequested += OnTextSpeedCycleRequested;
 
             // Stage 12's 经营 row. The view decides whether a gate is on screen and stops there;
@@ -800,7 +802,9 @@ namespace NeonTeahouse
                 view.ResetRequested -= OnResetRequested;
                 view.QuitRequested -= OnQuitRequested;
                 view.DisplayModeToggleRequested -= OnDisplayModeToggleRequested;
+                view.DisplayWindowModeSelected -= OnDisplayWindowModeSelected;
                 view.ScaleModeToggleRequested -= OnScaleModeToggleRequested;
+                view.ScaleModeSelected -= OnScaleModeSelected;
                 view.TextSpeedCycleRequested -= OnTextSpeedCycleRequested;
                 view.GateAdvanceRequested -= OnGateAdvanceRequested;
                 view.CabinetOpenRequested -= OnCabinetOpenRequested;
@@ -1012,7 +1016,7 @@ namespace NeonTeahouse
         private NeonTeahouse.UI.Production.DisplayPreferencesService displayPreferences;
 #if UNITY_STANDALONE && !UNITY_EDITOR
         private bool appliedFullScreenInitialized;
-        private bool lastAppliedFullScreen;
+        private NeonTeahouse.UI.Production.DisplayWindowMode lastAppliedWindowMode;
 #endif
         public NeonTeahouse.UI.Production.DisplayPreferencesService DisplayPreferences => displayPreferences;
 
@@ -1031,7 +1035,20 @@ namespace NeonTeahouse
         {
             if (displayPreferences == null) return;
             var next = displayPreferences.Current;
-            next.fullScreen = !next.fullScreen;
+            var mode = next.WindowMode;
+            next.WindowMode = mode == NeonTeahouse.UI.Production.DisplayWindowMode.Windowed
+                ? NeonTeahouse.UI.Production.DisplayWindowMode.FullScreenWindow
+                : mode == NeonTeahouse.UI.Production.DisplayWindowMode.FullScreenWindow
+                    ? NeonTeahouse.UI.Production.DisplayWindowMode.ExclusiveFullScreen
+                    : NeonTeahouse.UI.Production.DisplayWindowMode.Windowed;
+            ApplyAndPersistDisplayPreferences(next);
+        }
+
+        private void OnDisplayWindowModeSelected(NeonTeahouse.UI.Production.DisplayWindowMode targetMode)
+        {
+            if (displayPreferences == null) return;
+            var next = displayPreferences.Current;
+            next.WindowMode = targetMode;
             ApplyAndPersistDisplayPreferences(next);
         }
 
@@ -1040,6 +1057,14 @@ namespace NeonTeahouse
             if (displayPreferences == null) return;
             var next = displayPreferences.Current;
             next.fillScreen = !next.fillScreen;
+            ApplyAndPersistDisplayPreferences(next);
+        }
+
+        private void OnScaleModeSelected(bool fillScreen)
+        {
+            if (displayPreferences == null) return;
+            var next = displayPreferences.Current;
+            next.fillScreen = fillScreen;
             ApplyAndPersistDisplayPreferences(next);
         }
 
@@ -1062,19 +1087,33 @@ namespace NeonTeahouse
         {
             if (prefs == null) return;
 #if UNITY_STANDALONE && !UNITY_EDITOR
-            if (prefs.fullScreen)
+            var targetMode = prefs.WindowMode;
+            var monitorW = Mathf.Max(640, Display.main.systemWidth);
+            var monitorH = Mathf.Max(360, Display.main.systemHeight);
+            if (!appliedFullScreenInitialized || lastAppliedWindowMode != targetMode)
             {
-                Screen.fullScreenMode = FullScreenMode.FullScreenWindow;
-                Screen.fullScreen = true;
+                if (targetMode == NeonTeahouse.UI.Production.DisplayWindowMode.ExclusiveFullScreen)
+                {
+                    Screen.SetResolution(monitorW, monitorH, FullScreenMode.ExclusiveFullScreen);
+                }
+                else if (targetMode == NeonTeahouse.UI.Production.DisplayWindowMode.FullScreenWindow)
+                {
+                    Screen.SetResolution(monitorW, monitorH, FullScreenMode.FullScreenWindow);
+                }
+                else
+                {
+                    var winW = Mathf.Min(1280, Mathf.Max(640, monitorW - 80));
+                    var winH = Mathf.RoundToInt(winW * 9f / 16f);
+                    if (winH > monitorH - 80)
+                    {
+                        winH = Mathf.Max(360, monitorH - 80);
+                        winW = Mathf.RoundToInt(winH * 16f / 9f);
+                    }
+                    Screen.SetResolution(winW, winH, FullScreenMode.Windowed);
+                }
+                appliedFullScreenInitialized = true;
+                lastAppliedWindowMode = targetMode;
             }
-            else if (!appliedFullScreenInitialized || lastAppliedFullScreen)
-            {
-                Screen.fullScreen = false;
-                if (appliedFullScreenInitialized && lastAppliedFullScreen)
-                    Screen.SetResolution(Mathf.Min(1280, Display.main.systemWidth), Mathf.Min(720, Display.main.systemHeight), FullScreenMode.Windowed);
-            }
-            appliedFullScreenInitialized = true;
-            lastAppliedFullScreen = prefs.fullScreen;
 #endif
             var pixelCanvas = view != null
                 ? view.GetComponentInParent<NeonTeahouse.UI.Production.IntegerPixelCanvas>(true)

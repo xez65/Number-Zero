@@ -1,11 +1,11 @@
 ﻿#ifndef AppVersion
-  #define AppVersion "1.2"
+  #define AppVersion "1.3"
 #endif
 #ifndef SourceDir
-  #define SourceDir "..\..\deliverables\NeonTeahouse-Windows-x64-v1.2"
+  #define SourceDir "..\..\deliverables\NeonTeahouse-Windows-x64-v1.3"
 #endif
 #ifndef OutputDir
-  #define OutputDir "..\..\deliverables\v1.2-release"
+  #define OutputDir "..\..\deliverables\v1.3-release"
 #endif
 
 [Setup]

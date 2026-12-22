@@ -69,7 +69,9 @@ namespace NeonTeahouse.UI
 
         public event Action QuitRequested;
         public event Action DisplayModeToggleRequested;
+        public event Action<NeonTeahouse.UI.Production.DisplayWindowMode> DisplayWindowModeSelected;
         public event Action ScaleModeToggleRequested;
+        public event Action<bool> ScaleModeSelected;
         public event Action TextSpeedCycleRequested;
 
         /// <summary>
@@ -195,10 +197,14 @@ namespace NeonTeahouse.UI
         [SerializeField] private Button clearSaveButton;
         [NonSerialized] private Text displayModeLabel;
         [NonSerialized] private Button displayModeButton;
+        [NonSerialized] private Button displayModeBorderlessButton;
+        [NonSerialized] private Button displayModeWindowedButton;
         [NonSerialized] private Text scaleModeLabel;
         [NonSerialized] private Button scaleModeButton;
+        [NonSerialized] private Button scaleModePixelButton;
         [NonSerialized] private Text textSpeedLabel;
         [NonSerialized] private Button textSpeedButton;
+        [NonSerialized] private NeonTeahouse.UI.Production.DisplayPreferences lastDisplayPreferences;
         [SerializeField] private Text saveStateText;
         [SerializeField] private Text tipActionLabel;
         [SerializeField] private Text tipHiddenLabel;
@@ -855,7 +861,12 @@ namespace NeonTeahouse.UI
         public Button MenuQuitButton => menuQuitButton;
 
         public Button DisplayModeButton => displayModeButton;
+        public Button DisplayModeExclusiveButton => displayModeButton;
+        public Button DisplayModeBorderlessButton => displayModeBorderlessButton;
+        public Button DisplayModeWindowedButton => displayModeWindowedButton;
         public Button ScaleModeButton => scaleModeButton;
+        public Button ScaleModeFillButton => scaleModeButton;
+        public Button ScaleModePixelButton => scaleModePixelButton;
         public Button TextSpeedButton => textSpeedButton;
 
         public bool ResetArmed => resetArmed;
@@ -3821,20 +3832,72 @@ namespace NeonTeahouse.UI
             }
             EnsureDisplayPreferenceControls();
             if (displayModeButton != null)
-                displayModeButton.onClick.AddListener(() => RunControl(displayModeButton, () => DisplayModeToggleRequested?.Invoke()));
+                displayModeButton.onClick.AddListener(() => RunControl(displayModeButton, () =>
+                {
+                    if (HasFormalSettings) DisplayWindowModeSelected?.Invoke(NeonTeahouse.UI.Production.DisplayWindowMode.ExclusiveFullScreen);
+                    else DisplayModeToggleRequested?.Invoke();
+                }));
+            if (displayModeBorderlessButton != null)
+                displayModeBorderlessButton.onClick.AddListener(() => RunControl(displayModeBorderlessButton, () => DisplayWindowModeSelected?.Invoke(NeonTeahouse.UI.Production.DisplayWindowMode.FullScreenWindow)));
+            if (displayModeWindowedButton != null)
+                displayModeWindowedButton.onClick.AddListener(() => RunControl(displayModeWindowedButton, () => DisplayWindowModeSelected?.Invoke(NeonTeahouse.UI.Production.DisplayWindowMode.Windowed)));
             if (scaleModeButton != null)
-                scaleModeButton.onClick.AddListener(() => RunControl(scaleModeButton, () => ScaleModeToggleRequested?.Invoke()));
+                scaleModeButton.onClick.AddListener(() => RunControl(scaleModeButton, () =>
+                {
+                    if (HasFormalSettings) ScaleModeSelected?.Invoke(true);
+                    else ScaleModeToggleRequested?.Invoke();
+                }));
+            if (scaleModePixelButton != null)
+                scaleModePixelButton.onClick.AddListener(() => RunControl(scaleModePixelButton, () => ScaleModeSelected?.Invoke(false)));
             if (textSpeedButton != null)
                 textSpeedButton.onClick.AddListener(() => RunControl(textSpeedButton, () => TextSpeedCycleRequested?.Invoke()));
         }
 
         public void ApplyDisplayPreferences(NeonTeahouse.UI.Production.DisplayPreferences preferences)
         {
+            lastDisplayPreferences = preferences != null ? preferences.Clone() : null;
             EnsureDisplayPreferenceControls();
-            if (displayModeButton != null)
-                SetButtonLabel(displayModeButton, preferences != null && preferences.fullScreen ? "全屏" : "窗口");
-            if (scaleModeButton != null)
-                SetButtonLabel(scaleModeButton, preferences != null && preferences.fillScreen ? "铺满屏幕" : "整数像素");
+            var windowMode = preferences != null ? preferences.WindowMode : NeonTeahouse.UI.Production.DisplayWindowMode.Windowed;
+            var fillScreen = preferences != null && preferences.fillScreen;
+            if (HasFormalSettings)
+            {
+                if (displayModeButton != null)
+                {
+                    SetButtonLabel(displayModeButton, "全屏");
+                    SetOptionButtonSelected(displayModeButton, windowMode == NeonTeahouse.UI.Production.DisplayWindowMode.ExclusiveFullScreen);
+                }
+                if (displayModeBorderlessButton != null)
+                {
+                    SetButtonLabel(displayModeBorderlessButton, "全屏窗口");
+                    SetOptionButtonSelected(displayModeBorderlessButton, windowMode == NeonTeahouse.UI.Production.DisplayWindowMode.FullScreenWindow);
+                }
+                if (displayModeWindowedButton != null)
+                {
+                    SetButtonLabel(displayModeWindowedButton, "窗口");
+                    SetOptionButtonSelected(displayModeWindowedButton, windowMode == NeonTeahouse.UI.Production.DisplayWindowMode.Windowed);
+                }
+                if (scaleModeButton != null)
+                {
+                    SetButtonLabel(scaleModeButton, "铺满画面");
+                    SetOptionButtonSelected(scaleModeButton, fillScreen);
+                }
+                if (scaleModePixelButton != null)
+                {
+                    SetButtonLabel(scaleModePixelButton, "原比例像素");
+                    SetOptionButtonSelected(scaleModePixelButton, !fillScreen);
+                }
+            }
+            else
+            {
+                if (displayModeButton != null)
+                {
+                    var modeLabel = windowMode == NeonTeahouse.UI.Production.DisplayWindowMode.ExclusiveFullScreen ? "全屏"
+                        : windowMode == NeonTeahouse.UI.Production.DisplayWindowMode.FullScreenWindow ? "全屏窗口" : "窗口";
+                    SetButtonLabel(displayModeButton, modeLabel);
+                }
+                if (scaleModeButton != null)
+                    SetButtonLabel(scaleModeButton, fillScreen ? "铺满画面" : "原比例像素");
+            }
             if (textSpeedButton != null)
             {
                 var preset = preferences?.Preset ?? NeonTeahouse.UI.Production.TextSpeedPreset.Normal;
@@ -3845,13 +3908,52 @@ namespace NeonTeahouse.UI
             }
         }
 
+        private void SetOptionButtonSelected(Button button, bool selected)
+        {
+            if (button == null) return;
+            var border = button.GetComponentInChildren<NeonTeahouse.UI.Production.FormalPixelBorder>(true);
+            if (border != null)
+            {
+                border.marked = selected;
+                border.SetVerticesDirty();
+            }
+            var theme = formalSettingsPage != null ? formalSettingsPage.theme : null;
+            if (theme != null)
+            {
+                var colors = button.colors;
+                colors.normalColor = selected ? theme.button : theme.ButtonIdleColor;
+                button.colors = colors;
+                var txt = button.GetComponentInChildren<Text>(true);
+                if (txt != null) txt.color = selected ? theme.gold : theme.body;
+            }
+        }
+
         private void EnsureDisplayPreferenceControls()
         {
             if (settingsPanel == null) return;
             var font = LoadFont();
-            EnsureDisplayRow("DisplayModeLabel", "DisplayModeButton", "显示模式", "窗口", 32f, 200f, ref displayModeLabel, ref displayModeButton, font);
-            EnsureDisplayRow("ScaleModeLabel", "ScaleModeButton", "画面缩放", "整数像素", 32f, 204f, ref scaleModeLabel, ref scaleModeButton, font);
+            EnsureDisplayRow("DisplayModeLabel", "DisplayModeButton", "显示模式", "全屏", 32f, 200f, ref displayModeLabel, ref displayModeButton, font);
+            EnsureDisplayButton("DisplayModeBorderlessButton", "全屏窗口", 202f, 200f, ref displayModeBorderlessButton, font);
+            EnsureDisplayButton("DisplayModeWindowedButton", "窗口", 386f, 200f, ref displayModeWindowedButton, font);
+            EnsureDisplayRow("ScaleModeLabel", "ScaleModeButton", "画面缩放", "铺满画面", 32f, 204f, ref scaleModeLabel, ref scaleModeButton, font);
+            EnsureDisplayButton("ScaleModePixelButton", "原比例像素", 202f, 204f, ref scaleModePixelButton, font);
             EnsureDisplayRow("TextSpeedLabel", "TextSpeedButton", "文字速度", "中", 32f, 208f, ref textSpeedLabel, ref textSpeedButton, font);
+        }
+
+        private void EnsureDisplayButton(string buttonName, string valueLabel, float x, float y, ref Button buttonField, Font font)
+        {
+            if (buttonField != null) return;
+            var existingButton = settingsPanel.transform.Find(buttonName);
+            if (existingButton != null)
+            {
+                buttonField = existingButton.GetComponent<Button>();
+            }
+            else
+            {
+                buttonField = CreateButton(buttonName, settingsPanel.transform, font, valueLabel, 24);
+                SetTopLeft(buttonField.GetComponent<RectTransform>(), x, y, 180f, 32f);
+                buttonField.gameObject.SetActive(false);
+            }
         }
 
         private void EnsureDisplayRow(string labelName, string buttonName, string caption, string valueLabel,

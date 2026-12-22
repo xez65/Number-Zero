@@ -94,6 +94,13 @@ namespace NeonTeahouse.UI.Production
             if (viewport.childCount != lastChildCount || HasMissingEffect())
                 RefreshTargets();
 
+            if (activeEffects.Count == 0)
+            {
+                CurrentBreathStretch = 0f;
+                CurrentSwayX = 0f;
+                return;
+            }
+
             if (GuiMotionPreferences.ReducedMotion)
             {
                 if (!reducedCleared)
@@ -143,7 +150,7 @@ namespace NeonTeahouse.UI.Production
 
         private void ApplyBreath(float time)
         {
-            if (GuiMotionPreferences.ReducedMotion)
+            if (activeEffects.Count == 0 || GuiMotionPreferences.ReducedMotion)
             {
                 ClearAllEffects();
                 return;
