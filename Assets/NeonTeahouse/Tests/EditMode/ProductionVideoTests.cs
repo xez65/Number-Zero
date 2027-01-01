@@ -71,7 +71,7 @@ namespace NeonTeahouse.Tests
         {
             Assert.That(media.Validate(narrative), Is.Empty);
             Assert.That(media.cues.Length, Is.EqualTo(38));
-            Assert.That(media.voices.Length, Is.EqualTo(36));
+            Assert.That(media.voices.Length, Is.EqualTo(225));
 
             var bound = media.cues.Where(x => x.video != null).Select(x => x.id).ToArray();
             var expectedBound = new[]

@@ -15,7 +15,7 @@ namespace NeonTeahouse.UI
         }
         // A modal temporarily covers a presentation; it must not discard the current cue,
         // movie time, voice position, fallback caption, or explicit user-pause state.
-        public bool CinematicSuppressed => VisibleModal != null || ScreenTransitionBlocked;
+        public bool CinematicSuppressed => VisibleModal != null || ScreenTransitionBlocked || OpeningRitualActive;
 
         internal bool CanRestoreFocusTarget(UnityEngine.Transform target) => CanInteract(target);
     }

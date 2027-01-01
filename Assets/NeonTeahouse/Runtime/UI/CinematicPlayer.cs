@@ -23,6 +23,8 @@ namespace NeonTeahouse.UI
         public bool IsBlocking => root != null && root.activeSelf;
         public bool IsPlayingVideo => playingVideo;
         public bool IsPlayingVoice => voiceAudio != null && voiceAudio.isPlaying;
+        public AudioSource VoiceAudioSource => voiceAudio;
+        public string ActiveVoiceSpeakerId { get; private set; }
         public string CurrentCueId => active?.id;
         public string LastPlaybackError { get; private set; }
         public float HeadingAlpha { get; private set; } = 1f;
@@ -233,10 +235,19 @@ namespace NeonTeahouse.UI
         private void SyncVoice(NarrativeNode node, float volume)
         {
             voiceAudio.volume = productionAudio != null ? 1 : volume;
-            if (voiceNode == node.id) return;
-            voiceAudio.Stop(); voiceNode = node.id;
-            var clip = catalog?.voices.FirstOrDefault(x => x.nodeId == node.id && x.expectedText == node.text)?.audio;
-            if (clip != null) { voiceAudio.clip = clip; voiceAudio.Play(); }
+            if (voiceNode == node.id)
+            {
+                if (!voiceAudio.isPlaying) ActiveVoiceSpeakerId = null;
+                return;
+            }
+            voiceAudio.Stop(); voiceNode = node.id; ActiveVoiceSpeakerId = null;
+            var match = catalog?.voices.FirstOrDefault(x => x != null && x.nodeId == node.id && x.expectedText == node.text);
+            if (match?.audio != null)
+            {
+                ActiveVoiceSpeakerId = match.speakerId;
+                voiceAudio.clip = match.audio;
+                voiceAudio.Play();
+            }
         }
 
         private void SetVisible(bool visible)
@@ -953,6 +964,7 @@ namespace NeonTeahouse.UI
             SetPresentationLayer(false);
             if (video != null) video.Stop();
             if (voiceAudio != null) voiceAudio.Stop();
+            ActiveVoiceSpeakerId = null;
             ReleaseTexture();
             if (videoImage != null) videoImage.gameObject.SetActive(false);
             if (status != null) status.text = "";

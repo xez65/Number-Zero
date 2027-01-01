@@ -158,6 +158,8 @@ namespace NeonTeahouse.Tests
             boot = Object.FindAnyObjectByType<Day1Bootstrap>();
             Assert.That(boot, Is.Not.Null);
             boot.View.NewGameButton.onClick.Invoke();
+            yield return null;
+            if (boot.View.OpeningRitualActive) boot.View.OpeningRitual.Skip();
             yield return ReadUntilReady();
         }
 

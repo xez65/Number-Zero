@@ -46,7 +46,7 @@ namespace NeonTeahouse.Tests
         }
         [Test]public void PriorCueOrderLegacyRescueAndFiveEntryBackgroundsStayIntact()
         {
-            Assert.That(media.cues.Length,Is.EqualTo(38));Assert.That(media.voices.Length,Is.EqualTo(36));
+            Assert.That(media.cues.Length,Is.EqualTo(38));Assert.That(media.voices.Length,Is.EqualTo(225));
             CollectionAssert.AreEqual(source.preservedCueIds,media.cues.Take(34).Select(x=>x.id).ToArray());
             var rescue=media.cues.Single(x=>x.id=="cg-05-rescued");
             Assert.That(rescue.sequenceId,Is.EqualTo("epilogue.rescued"));Assert.That(rescue.startNodeId,Is.EqualTo("epilogue.rescued.7568b0d30a28.1"));

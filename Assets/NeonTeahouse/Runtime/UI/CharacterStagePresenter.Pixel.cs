@@ -6,7 +6,41 @@ namespace NeonTeahouse.UI
     {
         [SerializeField] private bool nativePixelCharacters;
         private Day1View pixelDialogueView;
+        private NeonTeahouse.UI.Production.VoiceLipSyncEnvelope voiceLipSync;
+        private bool wasVoiceLipSyncActive;
         public bool NativePixelCharacters => nativePixelCharacters;
+
+        public void SetVoiceLipSync(NeonTeahouse.UI.Production.VoiceLipSyncEnvelope envelope)
+        {
+            voiceLipSync = envelope;
+        }
+
+        private void UpdateVoiceLipSyncMouth()
+        {
+            if (!nativePixelCharacters || snapshot != null && snapshot.Phase == NeonTeahouse.Flow.Day1Phase.Feedback)
+                return;
+            if (voiceLipSync != null && voiceLipSync.IsVoiceActive)
+            {
+                wasVoiceLipSyncActive = true;
+                ApplyVoiceMouth(protagonist, voiceLipSync.ActiveSpeakerId, voiceLipSync.MouthState);
+                ApplyVoiceMouth(guest, voiceLipSync.ActiveSpeakerId, voiceLipSync.MouthState);
+            }
+            else if (wasVoiceLipSyncActive)
+            {
+                wasVoiceLipSyncActive = false;
+                if (pixelDialogueView != null)
+                {
+                    ApplyPixelSpeech(protagonist, pixelDialogueView.DialogueRevealState);
+                    ApplyPixelSpeech(guest, pixelDialogueView.DialogueRevealState);
+                }
+            }
+        }
+
+        private static void ApplyVoiceMouth(Slot slot, string speakerId, int mouthState)
+        {
+            if (slot == null || slot.Pixel == null) return;
+            slot.Pixel.SetMouth(slot.Shown && slot.Profile.characterId == speakerId ? mouthState : 0);
+        }
 
         public void EnableNativePixelCharacters(bool enabled)
         {

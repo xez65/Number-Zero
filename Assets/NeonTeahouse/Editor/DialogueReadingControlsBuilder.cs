@@ -65,7 +65,8 @@ namespace NeonTeahouse.Editor
             var image = node.GetComponent<UnityEngine.UI.Image>(); image.color = Color.white;
             var button = node.GetComponent<UnityEngine.UI.Button>(); button.targetGraphic = image;
             var colors = button.colors;
-            colors.normalColor = colors.disabledColor = theme.ink;
+            colors.normalColor = theme.ink;
+            colors.disabledColor = new Color(theme.panel.r * 0.65f, theme.panel.g * 0.65f, theme.panel.b * 0.65f, 0.55f);
             colors.highlightedColor = colors.selectedColor = colors.pressedColor = theme.button;
             colors.fadeDuration = .1f; button.colors = colors;
             var textNode = new GameObject("Label", typeof(RectTransform), typeof(UnityEngine.UI.Text));

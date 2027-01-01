@@ -3208,6 +3208,7 @@ namespace NeonTeahouse.UI
             }
             if (formalStaffRollPage != null && activeModal == formalStaffRollPage.gameObject && StaffRollVisible) { CloseFormalStaffRoll(); return true; }
             if (formalGalleryPage != null && activeModal == formalGalleryPage.gameObject && GalleryVisible) { CloseFormalGallery(); return true; }
+            if (CloseV2WorkshopsIfOpen()) return true;
             if (activeModal == infoPanel && PageVisible(infoPanel)) { CloseEvidenceInfo(); return true; }
             if (activeModal == brewReviewPanel && PageVisible(brewReviewPanel)) { CloseOverlay(brewReviewPanel); return true; }
             if (activeModal == settingsPanel && PageVisible(settingsPanel)) { CloseSettings(); return true; }
@@ -4990,6 +4991,7 @@ namespace NeonTeahouse.UI
 
         private void OnAdvanceClicked()
         {
+            if (openingRitual != null && openingRitual.IsActive) { openingRitual.Skip(); return; }
             if (!CanInteract(advanceButton.transform) || !advanceButton.gameObject.activeSelf ||
                 !advanceButton.interactable || conversationPreviewComplete) return;
             if (!AcceptReadingAdvanceInput()) return;

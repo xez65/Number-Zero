@@ -70,6 +70,7 @@ namespace NeonTeahouse.UI
                 }
                 FormalBackroomAmbientLoop.Attach(formalBackroomPage);
                 formalBackroomBound = true;
+                EnsureBackroomWorkshopButtons();
             }
             if (formalPhonePage != null && !formalPhoneBound && forumComposer != null)
             {

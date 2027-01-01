@@ -197,10 +197,20 @@ namespace NeonTeahouse.UI.Production
             }
             var headerBorder = header != null ? header.GetComponentInChildren<FormalPixelBorder>(true) : null;
             if (headerBorder != null) headerBorder.theme = theme;
+            if (actionPanel != null)
+            {
+                var actionBg = actionPanel.GetComponent<UnityEngine.UI.Image>();
+                if (actionBg != null) actionBg.raycastTarget = false;
+            }
             var observationBorder = observationPanel != null ? observationPanel.GetComponentInChildren<FormalPixelBorder>(true) : null;
             if (observationBorder != null) { observationBorder.theme = theme; observationBorder.viewfinder = true; }
             foreach (var button in GetComponentsInChildren<UnityEngine.UI.Button>(true))
             {
+                if (button.name.StartsWith("Hotspot_", System.StringComparison.Ordinal) ||
+                    button.name == "HotspotBanterBubble" ||
+                    button.name == "ThermalHeatUp" ||
+                    button.name == "ThermalCoolDown")
+                    continue;
                 // ColorTint multiplies the graphic's base color. Keep that base white so
                 // the shared button palette is not multiplied into an almost black rectangle.
                 if (button.targetGraphic != null) button.targetGraphic.color = Color.white;

@@ -169,6 +169,8 @@ namespace NeonTeahouse.Tests
                     grade = testCase.Grade,
                     finaleFlowVersion = testCase.FinaleFlowVersion,
                     tomoriOutcome = testCase.Outcome,
+                    openingRitualCompleted = true,
+                    seenModuleIntros = new List<string> { "hotspots" },
                     narrativeRevision = narrative.revision,
                     narrativeCursor = new NarrativeCursor
                     {
@@ -500,7 +502,7 @@ namespace NeonTeahouse.Tests
             yield return null;
 
             var catalog = boot.View.ImportedPageArt.cinematics;
-            Assert.That(catalog.voices.Count(x => x != null && x.audio != null), Is.EqualTo(36));
+            Assert.That(catalog.voices.Count(x => x != null && x.audio != null), Is.EqualTo(225));
 
             var narrative = FourDayNarrativeContent.Load(
                 File.ReadAllText("Assets/NeonTeahouse/Data/four-day-narrative.json"));
@@ -527,6 +529,8 @@ namespace NeonTeahouse.Tests
                     grade = grade,
                     finaleFlowVersion = 3,
                     tomoriOutcome = "partner",
+                    openingRitualCompleted = true,
+                    seenModuleIntros = new List<string> { "hotspots" },
                     narrativeRevision = narrative.revision,
                     narrativeCursor = new NarrativeCursor { sequenceId = seqId, nodeId = nodeId }
                 };

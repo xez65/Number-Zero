@@ -14,7 +14,14 @@ namespace NeonTeahouse.UI
         public DialogueReadingMode Mode { get; private set; }
         public bool CanRead { get; private set; }
         public bool WasReadBeforeVisit { get; private set; }
+        public bool AllowSkipUnread { get; set; }
+        public bool CanSkip => CanRead && (AllowSkipUnread || WasReadBeforeVisit);
+        public bool HoldFastForward { get; set; }
         public double DelaySeconds { get; private set; }
+        public float CountdownProgress01 =>
+            Mode == DialogueReadingMode.Automatic && DelaySeconds > 0
+                ? (float)Math.Min(1.0, Math.Max(0.0, elapsed / DelaySeconds))
+                : 0f;
         public string LineId { get; private set; }
         private string campaign, text;
         private double elapsed;
@@ -33,20 +40,22 @@ namespace NeonTeahouse.UI
             {
                 WasReadBeforeVisit = previouslyRead;
                 elapsed = 0; completedOnPriorTick = false; advanceIssued = false;
-                if (newCampaign || Mode == DialogueReadingMode.ReadSkip && !previouslyRead) Stop();
+                if (newCampaign || (Mode == DialogueReadingMode.ReadSkip && !AllowSkipUnread && !previouslyRead)) Stop();
             }
             else if (WasReadBeforeVisit && !previouslyRead)
             {
                 // Media reconciliation may revoke a previously imported read record.
                 // Revocation is immediate; a later rerender cannot promote this visit again.
                 WasReadBeforeVisit = false;
-                if (Mode == DialogueReadingMode.ReadSkip) Stop();
+                if (Mode == DialogueReadingMode.ReadSkip && !AllowSkipUnread) Stop();
             }
             if (!CanRead) Stop();
-            // Match the configured text rate, but keep a Chinese paragraph readable at fast reveal speeds.
-            var rate = double.IsNaN(charactersPerSecond) || double.IsInfinity(charactersPerSecond)
-                ? 12 : Math.Max(4, Math.Min(12, charactersPerSecond));
-            DelaySeconds = Math.Max(1.2, Math.Max(0, pageCharacterCount) / rate);
+            // Scale smoothly with user text speed while keeping auto-read responsive (1.35s-3.0s normal, up to 4.2s on Slow).
+            var cps = double.IsNaN(charactersPerSecond) || double.IsInfinity(charactersPerSecond)
+                ? 24.0 : Math.Max(6.0, Math.Min(80.0, charactersPerSecond));
+            var effectiveRate = Math.Max(8.0, Math.Min(40.0, cps * 1.15));
+            var rawDelay = 1.15 + Math.Max(0, pageCharacterCount) / effectiveRate;
+            DelaySeconds = Math.Max(1.35, Math.Min(cps <= 14.0 ? 4.2 : 3.0, rawDelay));
         }
 
         public bool ToggleAutomatic()
@@ -59,7 +68,7 @@ namespace NeonTeahouse.UI
         public bool ToggleReadSkip()
         {
             if (Mode == DialogueReadingMode.ReadSkip) { Stop(); return false; }
-            if (!CanRead || !WasReadBeforeVisit || advanceIssued) return false;
+            if (!CanSkip || advanceIssued) return false;
             Mode = DialogueReadingMode.ReadSkip; ResetClock(); return true;
         }
 
@@ -80,14 +89,23 @@ namespace NeonTeahouse.UI
             if (double.IsNaN(seconds) || double.IsInfinity(seconds) || seconds < 0)
                 throw new ArgumentOutOfRangeException(nameof(seconds));
             if (blocked || !CanRead) { Stop(); return DialogueReadingAction.None; }
-            if (Mode == DialogueReadingMode.Manual || advanceIssued || frame == lastAutomationFrame)
+            if (advanceIssued || frame == lastAutomationFrame)
+                return DialogueReadingAction.None;
+            if (HoldFastForward)
+            {
+                if (!complete) return Claim(DialogueReadingAction.RevealLine, frame);
+                elapsed += Math.Min(seconds, .25);
+                if (elapsed < (reducedMotion ? .18 : .08)) return DialogueReadingAction.None;
+                return Claim(DialogueReadingAction.AdvanceLine, frame);
+            }
+            if (Mode == DialogueReadingMode.Manual)
                 return DialogueReadingAction.None;
             if (Mode == DialogueReadingMode.ReadSkip)
             {
-                if (!WasReadBeforeVisit) { Stop(); return DialogueReadingAction.None; }
+                if (!AllowSkipUnread && !WasReadBeforeVisit) { Stop(); return DialogueReadingAction.None; }
                 if (!complete) return Claim(DialogueReadingAction.RevealLine, frame);
                 elapsed += Math.Min(seconds, .25);
-                if (elapsed < (reducedMotion ? .3 : .15)) return DialogueReadingAction.None;
+                if (elapsed < (reducedMotion ? .25 : .10)) return DialogueReadingAction.None;
                 return Claim(DialogueReadingAction.AdvanceLine, frame);
             }
             if (!complete) { ResetClock(); return DialogueReadingAction.None; }

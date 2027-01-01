@@ -75,17 +75,38 @@ def build_bindings(data=None, baseline=None):
     for grade in "ABC":
         seq = "day3.post-tea"
         nodes = [n for n in sequences[seq] if n.get("grades") == grade and n.get("title", "").startswith("第六场")]
-        add(f"film-02-{grade}", "没有把名字交出去", seq, nodes[0]["id"], grade=grade, notes=f"清除片段{grade}级视频。播后回到原节点文字，低等级不配完整茶方。")
+        film02_end = nodes[-1]["id"]
+        film02_captions = {
+            "A": ["冷白无影灯压在眼前。束缚带下，立希反复默念龙井配桂花与七十度三十秒的茶方，借爱音递茶的记忆撑住神智，最终挣开腕带冲出设施。"],
+            "B": ["冷光里只剩束缚带反光的铜扣与零星茶杯碎片。立希在紧绷皮带下攥紧拳头，挣脱拘束推门冲进夜色。"],
+            "C": ["颈后冷环骤然收紧。她死活不肯抬头顺从，攥死双拳挣开束缚，仓促离开惨白设施。"],
+        }[grade]
+        add(f"film-02-{grade}", "没有把名字交出去", seq, nodes[0]["id"], film02_end, grade=grade, notes=f"清除片段{grade}级视频。播后或跳过直接进入茶舍暖影，不重读已演出的清除设施回忆，低等级不配完整茶方。")
+        cues[-1].update(boundaryMode="replace", fallbackCaptions=film02_captions)
         seq = "day4.post-tea"
         nodes = [n for n in sequences[seq] if n.get("grades") == grade and n.get("title", "").startswith("第六场")]
-        add(f"film-03-{grade}", "门开以后", seq, nodes[0]["id"], grade=grade, notes=f"伏击、分离、裂隙分段剪辑的{grade}级版本；不跟随镜头穿入裂隙。")
+        if grade == "A":
+            film03_end = nodes[-1]["id"]
+            film03_captions = [
+                "临行前爱音替立希掖好袖口松线。丹凤门权限翻绿后伏兵骤出，爱音以咒光撑住闸门，高台冷光下的祥子却移开视线缓缓低头。",
+                "两人被强行拆向相反通道，指尖堪堪擦过松线又被迫分开。大明宫深处裂隙冷光前，爱音拼命伸出的手最终没入空处。",
+            ]
+        elif grade == "B":
+            film03_end = match(seq, "画面断开，只有被分开时", "B")
+            film03_captions = ["权限门亮灯旋即落锁，爱音紧拉住她的手腕，高台上的祥子却低下了头。记忆断在被拆散的袖口与冷光前渐隐的手。"]
+        else:
+            film03_end = nodes[0]["id"]
+            film03_captions = ["沉重战甲紧压肩骨，每闪过一道冷光，腕上铜扣便收紧一格，她拼命探出的五指终究脱力垂落。"]
+        add(f"film-03-{grade}", "门开以后", seq, nodes[0]["id"], film03_end, grade=grade, notes=f"伏击、分离、裂隙分段剪辑的{grade}级版本。播后或跳过直达对应茶舍回神/核查节点，不重读已演出的闪回。")
+        cues[-1].update(boundaryMode="replace", fallbackCaptions=film03_captions)
         if grade == "A":
             first = match(seq, "立希的手被扣住，只能往前探一点", grade)
             last = match(seq, "爱音的嘴动了。声音被门压住", grade)
         else:
             first = last = match(seq, "画面断开，只有被分开时" if grade == "B" else "她知道自己等过一个人帮忙", grade)
         add(f"cg-04-{grade}", "差一点握住的手", seq, first, last, grade=grade, notes=f"分离走廊的{grade}级静态画面，和裂隙设施分开。")
-    add("film-04", "火起来以前", "epilogue.common", sequences["epilogue.common"][0]["id"], notes="共通动作短视频，长对白继续在原文字节点读；已经完成转移和水系隔离的顺序不可颠倒。")
+    add("film-04", "火起来以前", "epilogue.common", sequences["epilogue.common"][0]["id"], sequences["epilogue.common"][-1]["id"], notes="旧档共通尾声动态漫画，替换旧epilogue.common整段纯文本；新版epilogue.fire保持transition以保留茶馆后室接警剧情。")
+    cues[-1].update(boundaryMode="replace", fallbackCaptions=["高松灯沿曲江冷却层逐扇打开铁门协助撤离，安抚抱着旧布的小妖狐核对回执与水系隔离，最后指向出口暗灯让小狐狸离开，独自留在门框边。"])
     for outcome, snippet in [("rescued", "到接应处，立希才把她放下"), ("missing", "水烧开，她先把壶移下来")]:
         seq = "epilogue." + outcome
         add("cg-05-" + outcome, "战后归来" if outcome == "rescued" else "下一杯茶", seq,
@@ -117,6 +138,7 @@ def build_bindings(data=None, baseline=None):
             assert reviewed_nodes[cue["startNodeId"]]["text"] == item["expectedText"], "Review the CG if its anchored paragraph changes"
         cues.append(cue)
     voices = []
+    seen_voice_nodes = set()
     nodes = {n["id"]: n for s in data["sequences"] for n in s["nodes"]}
     source = ROOT / "docs/narrative/过场与CG素材提示词_20261021/05_配音台词与表演提示.jsonl"
     for line in source.read_text(encoding="utf-8").splitlines():
@@ -124,6 +146,17 @@ def build_bindings(data=None, baseline=None):
         for i, node_id in enumerate(clip["equivalentSourceNodeIds"]):
             voices.append(dict(id=clip["id"] + (f"-variant-{i + 1}" if i else ""), nodeId=node_id,
                                speakerId=clip["speakerId"], expectedText=nodes[node_id]["text"]))
+            seen_voice_nodes.add(node_id)
+    expansion = ROOT / "Assets/NeonTeahouse/Cinematics/ProductionVoices20261229/import-manifest.json"
+    if expansion.exists():
+        exp_data = json.loads(expansion.read_text(encoding="utf-8"))
+        for item in exp_data.get("items", []):
+            node_id = item["nodeId"]
+            if node_id in seen_voice_nodes or node_id not in nodes:
+                continue
+            voices.append(dict(id=item["id"], nodeId=node_id,
+                               speakerId=item["speakerId"], expectedText=nodes[node_id]["text"]))
+            seen_voice_nodes.add(node_id)
     return dict(narrativeRevision=data["revision"], cues=cues, voices=voices)
 
 

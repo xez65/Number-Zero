@@ -353,6 +353,12 @@ namespace NeonTeahouse
             // renderStoryRecap() on every visit (main_extended.js:384) and this build rebuilds the
             // rows at exactly the same moment.
             view.StoryOpenRequested += OnStoryOpenRequested;
+            view.OpeningRitualCompleted += OnOpeningRitualCompleted;
+            view.HotspotClueDiscovered += OnHotspotClueDiscovered;
+            view.RadioDecoded += OnRadioDecoded;
+            view.DeductionSolved += OnDeductionSolved;
+            view.ModuleIntroSeen += OnModuleIntroSeen;
+            view.TeaMicroReactionChanged += OnTeaMicroReactionChanged;
 
             // D8: the settings travel with the day, so the controls - and the audio
             // graph - are read from the session that was just built, whether it was
@@ -809,6 +815,12 @@ namespace NeonTeahouse
                 view.GateAdvanceRequested -= OnGateAdvanceRequested;
                 view.CabinetOpenRequested -= OnCabinetOpenRequested;
                 view.StoryOpenRequested -= OnStoryOpenRequested;
+                view.OpeningRitualCompleted -= OnOpeningRitualCompleted;
+                view.HotspotClueDiscovered -= OnHotspotClueDiscovered;
+                view.RadioDecoded -= OnRadioDecoded;
+                view.DeductionSolved -= OnDeductionSolved;
+                view.ModuleIntroSeen -= OnModuleIntroSeen;
+                view.TeaMicroReactionChanged -= OnTeaMicroReactionChanged;
                 UnbindGalleryViewEvents();
             }
         }
@@ -1126,6 +1138,7 @@ namespace NeonTeahouse
             if (view != null)
             {
                 view.ConfigureTextSpeed(prefs.Preset);
+                view.ConfigureSkipUnread(prefs.SkipUnreadDialogue);
                 view.ApplyDisplayPreferences(prefs);
             }
         }
@@ -1322,7 +1335,11 @@ namespace NeonTeahouse
             audioDirector?.ResetSession();
 
             view.CloseMenu();
+            if (view.FormalServicePage != null && !flow.Snapshot.openingRitualCompleted)
+                view.TriggerOpeningRitual();
             Render();
+            if (view.OpeningRitualActive)
+                view.OpeningRitual.BringToFront();
             RefreshPresenterGesture();
 
             // Forced, for the same reason a night change forces it: the cache still names the cue
@@ -1495,6 +1512,48 @@ namespace NeonTeahouse
 
             view.OpenStoryRecap(Day1StoryRecap.Rows(content, flow.Snapshot));
             if (HasProductionAudio) audioDirector.PlayEffect("sfx.paper");
+        }
+
+        private void OnOpeningRitualCompleted()
+        {
+            if (flow == null) return;
+            flow.MarkOpeningRitualCompleted();
+            RefreshCinematicPresentation();
+            if (Day1SavePolicy.ShouldAutoPersist(flow.Snapshot.Settings)) TrySave();
+        }
+
+        private void OnHotspotClueDiscovered(string clueId)
+        {
+            if (flow == null) return;
+            if (flow.RecordHotspotClue(clueId) && Day1SavePolicy.ShouldAutoPersist(flow.Snapshot.Settings))
+                TrySave();
+        }
+
+        private void OnRadioDecoded(int day)
+        {
+            if (flow == null) return;
+            if (flow.RecordRadioDecoded(day) && Day1SavePolicy.ShouldAutoPersist(flow.Snapshot.Settings))
+                TrySave();
+        }
+
+        private void OnDeductionSolved(int day)
+        {
+            if (flow == null) return;
+            if (flow.RecordDeductionSolved(day) && Day1SavePolicy.ShouldAutoPersist(flow.Snapshot.Settings))
+                TrySave();
+        }
+
+        private void OnModuleIntroSeen(string moduleId)
+        {
+            if (flow == null) return;
+            if (flow.RecordModuleIntroSeen(moduleId) && Day1SavePolicy.ShouldAutoPersist(flow.Snapshot.Settings))
+                TrySave();
+        }
+
+        private void OnTeaMicroReactionChanged(NeonTeahouse.UI.Production.TeaAromaZone zone, int temperature)
+        {
+            if (characterStage != null)
+                characterStage.ApplyTeaPreparationMicroReaction(zone, temperature);
         }
 
         private void BindNightArt(Day1Snapshot snapshot)

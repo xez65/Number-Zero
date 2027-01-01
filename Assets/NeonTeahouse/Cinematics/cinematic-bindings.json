@@ -253,20 +253,29 @@
       "title": "没有把名字交出去",
       "sequenceId": "day3.post-tea",
       "startNodeId": "day3.post-tea.ce5716f1b359.1",
-      "endNodeId": "day3.post-tea.ce5716f1b359.1",
+      "endNodeId": "day3.post-tea.58498c5cd277.1",
       "grade": "A",
       "outcome": "",
-      "productionNotes": "清除片段A级视频。播后回到原节点文字，低等级不配完整茶方。"
+      "productionNotes": "清除片段A级视频。播后或跳过直接进入茶舍暖影，不重读已演出的清除设施回忆，低等级不配完整茶方。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "冷白无影灯压在眼前。束缚带下，立希反复默念龙井配桂花与七十度三十秒的茶方，借爱音递茶的记忆撑住神智，最终挣开腕带冲出设施。"
+      ]
     },
     {
       "id": "film-03-A",
       "title": "门开以后",
       "sequenceId": "day4.post-tea",
       "startNodeId": "day4.post-tea.64b06d297136.1",
-      "endNodeId": "day4.post-tea.64b06d297136.1",
+      "endNodeId": "day4.post-tea.928067db3078.1",
       "grade": "A",
       "outcome": "",
-      "productionNotes": "伏击、分离、裂隙分段剪辑的A级版本；不跟随镜头穿入裂隙。"
+      "productionNotes": "伏击、分离、裂隙分段剪辑的A级版本。播后或跳过直达对应茶舍回神/核查节点，不重读已演出的闪回。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "临行前爱音替立希掖好袖口松线。丹凤门权限翻绿后伏兵骤出，爱音以咒光撑住闸门，高台冷光下的祥子却移开视线缓缓低头。",
+        "两人被强行拆向相反通道，指尖堪堪擦过松线又被迫分开。大明宫深处裂隙冷光前，爱音拼命伸出的手最终没入空处。"
+      ]
     },
     {
       "id": "cg-04-A",
@@ -286,17 +295,25 @@
       "endNodeId": "day3.post-tea.741fdfa1abad.1",
       "grade": "B",
       "outcome": "",
-      "productionNotes": "清除片段B级视频。播后回到原节点文字，低等级不配完整茶方。"
+      "productionNotes": "清除片段B级视频。播后或跳过直接进入茶舍暖影，不重读已演出的清除设施回忆，低等级不配完整茶方。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "冷光里只剩束缚带反光的铜扣与零星茶杯碎片。立希在紧绷皮带下攥紧拳头，挣脱拘束推门冲进夜色。"
+      ]
     },
     {
       "id": "film-03-B",
       "title": "门开以后",
       "sequenceId": "day4.post-tea",
       "startNodeId": "day4.post-tea.79a3aca48983.1",
-      "endNodeId": "day4.post-tea.79a3aca48983.1",
+      "endNodeId": "day4.post-tea.84be29f4b701.1",
       "grade": "B",
       "outcome": "",
-      "productionNotes": "伏击、分离、裂隙分段剪辑的B级版本；不跟随镜头穿入裂隙。"
+      "productionNotes": "伏击、分离、裂隙分段剪辑的B级版本。播后或跳过直达对应茶舍回神/核查节点，不重读已演出的闪回。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "权限门亮灯旋即落锁，爱音紧拉住她的手腕，高台上的祥子却低下了头。记忆断在被拆散的袖口与冷光前渐隐的手。"
+      ]
     },
     {
       "id": "cg-04-B",
@@ -316,7 +333,11 @@
       "endNodeId": "day3.post-tea.031c1a063fb6.1",
       "grade": "C",
       "outcome": "",
-      "productionNotes": "清除片段C级视频。播后回到原节点文字，低等级不配完整茶方。"
+      "productionNotes": "清除片段C级视频。播后或跳过直接进入茶舍暖影，不重读已演出的清除设施回忆，低等级不配完整茶方。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "颈后冷环骤然收紧。她死活不肯抬头顺从，攥死双拳挣开束缚，仓促离开惨白设施。"
+      ]
     },
     {
       "id": "film-03-C",
@@ -326,7 +347,11 @@
       "endNodeId": "day4.post-tea.47dfc0f62dfd.1",
       "grade": "C",
       "outcome": "",
-      "productionNotes": "伏击、分离、裂隙分段剪辑的C级版本；不跟随镜头穿入裂隙。"
+      "productionNotes": "伏击、分离、裂隙分段剪辑的C级版本。播后或跳过直达对应茶舍回神/核查节点，不重读已演出的闪回。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "沉重战甲紧压肩骨，每闪过一道冷光，腕上铜扣便收紧一格，她拼命探出的五指终究脱力垂落。"
+      ]
     },
     {
       "id": "cg-04-C",
@@ -343,10 +368,14 @@
       "title": "火起来以前",
       "sequenceId": "epilogue.common",
       "startNodeId": "epilogue.common.110d7722d31a.1",
-      "endNodeId": "epilogue.common.110d7722d31a.1",
+      "endNodeId": "epilogue.common.6f3ed2aa38f0.1",
       "grade": "",
       "outcome": "",
-      "productionNotes": "共通动作短视频，长对白继续在原文字节点读；已经完成转移和水系隔离的顺序不可颠倒。"
+      "productionNotes": "旧档共通尾声动态漫画，替换旧epilogue.common整段纯文本；新版epilogue.fire保持transition以保留茶馆后室接警剧情。",
+      "boundaryMode": "replace",
+      "fallbackCaptions": [
+        "高松灯沿曲江冷却层逐扇打开铁门协助撤离，安抚抱着旧布的小妖狐核对回执与水系隔离，最后指向出口暗灯让小狐狸离开，独自留在门框边。"
+      ]
     },
     {
       "id": "cg-05-rescued",
@@ -665,6 +694,1140 @@
       "nodeId": "decision.quiet-light.d9fab0e23b9d.1",
       "speakerId": "taki",
       "expectedText": "“我想离开这间茶舍住上一阵。店里的活计和外头的联络，都交代妥帖了再走。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-92f20d4ffa01-1",
+      "nodeId": "day1.opening.92f20d4ffa01.1",
+      "speakerId": "taki",
+      "expectedText": "“……走岔了？”"
+    },
+    {
+      "id": "voice-v20-day1-opening-335dc0203343-1",
+      "nodeId": "day1.opening.335dc0203343.1",
+      "speakerId": "taki",
+      "expectedText": "“……谁在那儿？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-4ec0bf928ea4-1",
+      "nodeId": "day3.opening.4ec0bf928ea4.1",
+      "speakerId": "taki",
+      "expectedText": "“手拿开，别碰我。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-fc4b2fff9c80-1",
+      "nodeId": "day4.opening.fc4b2fff9c80.1",
+      "speakerId": "taki",
+      "expectedText": "“别看刀。看着我。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-7811cfd18b84-1",
+      "nodeId": "day1.opening.7811cfd18b84.1",
+      "speakerId": "taki",
+      "expectedText": "“椎名……立希么。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-a6f339f04ada-1",
+      "nodeId": "day1.opening.a6f339f04ada.1",
+      "speakerId": "taki",
+      "expectedText": "“……等天亮再说。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-44804770531e-1",
+      "nodeId": "day1.opening.44804770531e.1",
+      "speakerId": "taki",
+      "expectedText": "“后头还有条退路。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-1c9e0831e055-1",
+      "nodeId": "day1.opening.1c9e0831e055.1",
+      "speakerId": "taki",
+      "expectedText": "“这炭……谁藏这儿的？”"
+    },
+    {
+      "id": "voice-v20-day1-opening-b1b88d391afb-1",
+      "nodeId": "day1.opening.b1b88d391afb.1",
+      "speakerId": "taki",
+      "expectedText": "“炉火正旺。先进屋避避风吧。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-604e8f956eb0-1",
+      "nodeId": "day1.opening.604e8f956eb0.1",
+      "speakerId": "taki",
+      "expectedText": "“随便挑一张坐吧。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-7e6d9d4cf557-1",
+      "nodeId": "day1.opening.7e6d9d4cf557.1",
+      "speakerId": "taki",
+      "expectedText": "“想用什么茶底？”"
+    },
+    {
+      "id": "voice-v20-day1-opening-69f730a4037d-1",
+      "nodeId": "day1.opening.69f730a4037d.1",
+      "speakerId": "taki",
+      "expectedText": "“这铺子今天才重新开张。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-252b802a3abf-1",
+      "nodeId": "day1.opening.252b802a3abf.1",
+      "speakerId": "taki",
+      "expectedText": "“加不加糖？”"
+    },
+    {
+      "id": "voice-v20-day1-opening-35fe912d18c4-1",
+      "nodeId": "day1.opening.35fe912d18c4.1",
+      "speakerId": "taki",
+      "expectedText": "“罐子先留你手边。想放的时候自己放。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-b96c219bf204-1",
+      "nodeId": "day1.opening.b96c219bf204.1",
+      "speakerId": "taki",
+      "expectedText": "“真没用，你按得指节发白干什么？”"
+    },
+    {
+      "id": "voice-v20-day1-opening-9a8637ea61b9-1",
+      "nodeId": "day1.opening.9a8637ea61b9.1",
+      "speakerId": "taki",
+      "expectedText": "“这块原本……要更厚实些？”"
+    },
+    {
+      "id": "voice-v20-day1-observation-0783d1e0342a-1",
+      "nodeId": "day1.observation.0783d1e0342a.1",
+      "speakerId": "taki",
+      "expectedText": "“你下不去手删？”"
+    },
+    {
+      "id": "voice-v20-day1-observation-5d356d539d03-1",
+      "nodeId": "day1.observation.5d356d539d03.1",
+      "speakerId": "taki",
+      "expectedText": "“千把年前的事，你怎么断定？”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-67e6ca9cf774-1",
+      "nodeId": "day1.conversation.67e6ca9cf774.1",
+      "speakerId": "taki",
+      "expectedText": "“别叠成一摞，压花了字。一张一张摊开。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-a5f04ab0fd0c-1",
+      "nodeId": "day1.conversation.a5f04ab0fd0c.1",
+      "speakerId": "taki",
+      "expectedText": "“哪两行打架，指出来我看。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-58495083c236-1",
+      "nodeId": "day1.conversation.58495083c236.1",
+      "speakerId": "taki",
+      "expectedText": "“行间这一小段，谁后来添上去的？”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-7a3a031dd2ed-1",
+      "nodeId": "day1.conversation.7a3a031dd2ed.1",
+      "speakerId": "taki",
+      "expectedText": "“那就空着。没见着本人点头，谁也没资格替她落笔。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-48cfada9d653-1",
+      "nodeId": "day1.conversation.48cfada9d653.1",
+      "speakerId": "taki",
+      "expectedText": "“我头一回见你，怎么知道。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-7abb4f7e25e8-1",
+      "nodeId": "day1.conversation.7abb4f7e25e8.1",
+      "speakerId": "taki",
+      "expectedText": "“你平时大概……”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-12ab103b1749-1",
+      "nodeId": "day1.conversation.12ab103b1749.1",
+      "speakerId": "taki",
+      "expectedText": "“坐炉边，还是坐窗边？”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-5b601447d798-1",
+      "nodeId": "day1.conversation.5b601447d798.1",
+      "speakerId": "taki",
+      "expectedText": "“窗缝漏山风。这两张椅子，你自己挑。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-d48b60dffab7-1",
+      "nodeId": "day1.conversation.d48b60dffab7.1",
+      "speakerId": "taki",
+      "expectedText": "“地方宽敞，我绕得开。”"
+    },
+    {
+      "id": "voice-v20-day1-pre-brew-1f2c84b57dcb-1",
+      "nodeId": "day1.pre-brew.1f2c84b57dcb.1",
+      "speakerId": "taki",
+      "expectedText": "“先闻闻这味行不行。”"
+    },
+    {
+      "id": "voice-v20-day1-pre-brew-985de01dd983-1",
+      "nodeId": "day1.pre-brew.985de01dd983.1",
+      "speakerId": "taki",
+      "expectedText": "“你方才那句话……”"
+    },
+    {
+      "id": "voice-v20-day1-departure-c08588345b93-1",
+      "nodeId": "day1.departure.c08588345b93.1",
+      "speakerId": "taki",
+      "expectedText": "“嗯，收好吧。”"
+    },
+    {
+      "id": "voice-v20-day1-departure-13f0c1c665a9-1",
+      "nodeId": "day1.departure.13f0c1c665a9.1",
+      "speakerId": "taki",
+      "expectedText": "“靠左走半步，右前头雨水冲了个暗坑。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-4d46ce998178-1",
+      "nodeId": "day1.post-tea.4d46ce998178.1",
+      "speakerId": "taki",
+      "expectedText": "“糖罐就在你手边，随你放。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-28ec4f22ade4-1",
+      "nodeId": "day1.post-tea.28ec4f22ade4.1",
+      "speakerId": "taki",
+      "expectedText": "“字太多，嫌长。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-8905aca9bef5-1",
+      "nodeId": "day1.post-tea.8905aca9bef5.1",
+      "speakerId": "taki",
+      "expectedText": "“我想认识她。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-cc8cf8612838-1",
+      "nodeId": "day1.post-tea.cc8cf8612838.1",
+      "speakerId": "taki",
+      "expectedText": "“想喝茶就推门进来，炉子一直烧着。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-ffa055300908-1",
+      "nodeId": "day2.opening.ffa055300908.1",
+      "speakerId": "taki",
+      "expectedText": "“左边多出一指。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-be4f1744e938-1",
+      "nodeId": "day2.opening.be4f1744e938.1",
+      "speakerId": "taki",
+      "expectedText": "“杯底放得稳，水也没漾出去。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-ec25c388ca50-1",
+      "nodeId": "day2.opening.ec25c388ca50.1",
+      "speakerId": "taki",
+      "expectedText": "“拆了重缝，今儿傍晚赶得及拿来？”"
+    },
+    {
+      "id": "voice-v20-day2-opening-821c2b61104e-1",
+      "nodeId": "day2.opening.821c2b61104e.1",
+      "speakerId": "taki",
+      "expectedText": "“今天正缺垫子，将就能用。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-e4a9eade1b06-1",
+      "nodeId": "day2.opening.e4a9eade1b06.1",
+      "speakerId": "taki",
+      "expectedText": "“杯子都压上了，还改什么。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-3695a1c47fcf-1",
+      "nodeId": "day2.opening.3695a1c47fcf.1",
+      "speakerId": "taki",
+      "expectedText": "“今儿还是老位子？”"
+    },
+    {
+      "id": "voice-v20-day2-opening-b3115d6abf3b-1",
+      "nodeId": "day2.opening.b3115d6abf3b.1",
+      "speakerId": "taki",
+      "expectedText": "“那边有空凳，先歇脚。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-2c2d85fea9e0-1",
+      "nodeId": "day2.opening.2c2d85fea9e0.1",
+      "speakerId": "taki",
+      "expectedText": "“人不在店里。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-66d3a151e070-1",
+      "nodeId": "day2.opening.66d3a151e070.1",
+      "speakerId": "taki",
+      "expectedText": "“说不准。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-5e813b240451-1",
+      "nodeId": "day2.opening.5e813b240451.1",
+      "speakerId": "taki",
+      "expectedText": "“我也在找她下落。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-cbbe0cef1313-1",
+      "nodeId": "day2.opening.cbbe0cef1313.1",
+      "speakerId": "taki",
+      "expectedText": "“……椎名立希。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-547b3c156b87-1",
+      "nodeId": "day2.opening.547b3c156b87.1",
+      "speakerId": "taki",
+      "expectedText": "“名字还认得。别的旧事，我记不清了。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-b68a50b129ae-1",
+      "nodeId": "day2.conversation.b68a50b129ae.1",
+      "speakerId": "taki",
+      "expectedText": "“底下那份旧抄本，也是要送的件？”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-58bd144f4449-1",
+      "nodeId": "day2.conversation.58bd144f4449.1",
+      "speakerId": "taki",
+      "expectedText": "“这岔口不能钻。再往里走全是维护槽，积水深，卡腿。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-828068370957-1",
+      "nodeId": "day2.conversation.828068370957.1",
+      "speakerId": "taki",
+      "expectedText": "“怎么，我说岔了？”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-c9edd1013b56-1",
+      "nodeId": "day2.conversation.c9edd1013b56.1",
+      "speakerId": "taki",
+      "expectedText": "“当初怎么会找上你带路？”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-6fb99be8bc57-1",
+      "nodeId": "day2.conversation.6fb99be8bc57.1",
+      "speakerId": "taki",
+      "expectedText": "“那她的旧事，后来全记起来了？”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-983b7df29394-1",
+      "nodeId": "day2.conversation.983b7df29394.1",
+      "speakerId": "taki",
+      "expectedText": "“长安暗道再多，追兵压在后头还肯领人走，这就已经够难了。”"
+    },
+    {
+      "id": "voice-v20-day2-pre-brew-eb3546f172cc-1",
+      "nodeId": "day2.pre-brew.eb3546f172cc.1",
+      "speakerId": "taki",
+      "expectedText": "“箱子卸地上。义足压麻了待会儿怎么下山。”"
+    },
+    {
+      "id": "voice-v20-day2-pre-brew-e518be259e4b-1",
+      "nodeId": "day2.pre-brew.e518be259e4b.1",
+      "speakerId": "taki",
+      "expectedText": "“喝口热的再走，不差这点时间。想喝什么味？”"
+    },
+    {
+      "id": "voice-v20-day2-pre-brew-3b98c69c7d5e-1",
+      "nodeId": "day2.pre-brew.3b98c69c7d5e.1",
+      "speakerId": "taki",
+      "expectedText": "“就按你头一句说的来。”"
+    },
+    {
+      "id": "voice-v20-day2-departure-ff6101410c7a-1",
+      "nodeId": "day2.departure.ff6101410c7a.1",
+      "speakerId": "taki",
+      "expectedText": "“行。你也少一个人摸黑去趟塌路。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-07faf35aa6cb-1",
+      "nodeId": "day3.opening.07faf35aa6cb.1",
+      "speakerId": "taki",
+      "expectedText": "“外头有什么动静？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-959c1068f278-1",
+      "nodeId": "day3.opening.959c1068f278.1",
+      "speakerId": "taki",
+      "expectedText": "“行，坐里头。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-0a154c38be03-1",
+      "nodeId": "day3.opening.0a154c38be03.1",
+      "speakerId": "taki",
+      "expectedText": "“手里那轴线，够用么？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-6cab686dd28a-1",
+      "nodeId": "day3.opening.6cab686dd28a.1",
+      "speakerId": "taki",
+      "expectedText": "“说不准。茶舍旧盒子多得很。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-d5b4e21faf82-1",
+      "nodeId": "day3.opening.d5b4e21faf82.1",
+      "speakerId": "taki",
+      "expectedText": "“你自己留下的？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-23f2e962cf3b-1",
+      "nodeId": "day3.opening.23f2e962cf3b.1",
+      "speakerId": "taki",
+      "expectedText": "“我知道。可我又拿不准。”"
+    },
+    {
+      "id": "voice-v20-day3-pre-brew-ea4bf438f9d1-1",
+      "nodeId": "day3.pre-brew.ea4bf438f9d1.1",
+      "speakerId": "taki",
+      "expectedText": "“火候急了，茶味就毁了。”"
+    },
+    {
+      "id": "voice-v20-day3-pre-brew-79189dd50f38-1",
+      "nodeId": "day3.pre-brew.79189dd50f38.1",
+      "speakerId": "taki",
+      "expectedText": "“不急着卡表。先等水气落稳，陈皮舒开再说。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-8e1f51908d7a-1",
+      "nodeId": "day4.opening.8e1f51908d7a.1",
+      "speakerId": "taki",
+      "expectedText": "“今晚还等人？”"
+    },
+    {
+      "id": "voice-v20-day4-opening-f3f97c1bd55d-1",
+      "nodeId": "day4.opening.f3f97c1bd55d.1",
+      "speakerId": "taki",
+      "expectedText": "“檐口高，得搬木梯。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-176c0c3fc6e6-1",
+      "nodeId": "day4.opening.176c0c3fc6e6.1",
+      "speakerId": "taki",
+      "expectedText": "“丹凤门那道闸，是你开的。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-95a8d241c9c0-1",
+      "nodeId": "day4.observation.95a8d241c9c0.1",
+      "speakerId": "taki",
+      "expectedText": "“这串外部通道号，当晚在门下也跳过。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-844250f40052-1",
+      "nodeId": "day4.observation.844250f40052.1",
+      "speakerId": "taki",
+      "expectedText": "“权限源头，清清楚楚标着你的名字。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-ec8a004272f6-1",
+      "nodeId": "day4.observation.ec8a004272f6.1",
+      "speakerId": "taki",
+      "expectedText": "“可你名字后头，紧跟着另一条外接通道。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-b54d50f81353-1",
+      "nodeId": "day4.observation.b54d50f81353.1",
+      "speakerId": "taki",
+      "expectedText": "“两码事。香积寺和丹凤门隔着半座城。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-1ba974e157f8-1",
+      "nodeId": "day4.observation.1ba974e157f8.1",
+      "speakerId": "taki",
+      "expectedText": "“你亲眼看见她被推下去了？”"
+    },
+    {
+      "id": "voice-v20-day4-observation-8bcfa159363c-1",
+      "nodeId": "day4.observation.8bcfa159363c.1",
+      "speakerId": "taki",
+      "expectedText": "“你恢复意识以后，场子里站着谁？”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-fb5a68e773ba-1",
+      "nodeId": "day4.conversation.fb5a68e773ba.1",
+      "speakerId": "taki",
+      "expectedText": "“你打算核到哪一行才肯收场？”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-ebe68f38e8a3-1",
+      "nodeId": "day4.conversation.ebe68f38e8a3.1",
+      "speakerId": "taki",
+      "expectedText": "“往后退半步。”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-17bd26fff4ad-1",
+      "nodeId": "day4.conversation.17bd26fff4ad.1",
+      "speakerId": "taki",
+      "expectedText": "“哪条指令先下，你哪一秒恢复意识。拆成两笔说。”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-a567d842abd5-1",
+      "nodeId": "day4.conversation.a567d842abd5.1",
+      "speakerId": "taki",
+      "expectedText": "“你当时躲开眼神低下头。别急着拿系统日志把这茬盖过去。”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-ca0bbcf3e9df-1",
+      "nodeId": "day4.conversation.ca0bbcf3e9df.1",
+      "speakerId": "taki",
+      "expectedText": "“行了。现在翻出来，看你那段外接指令。”"
+    },
+    {
+      "id": "voice-v20-day4-pre-brew-24e1149c722d-1",
+      "nodeId": "day4.pre-brew.24e1149c722d.1",
+      "speakerId": "taki",
+      "expectedText": "“喝不喝茶？”"
+    },
+    {
+      "id": "voice-v20-day1-opening-58e15774255d-1",
+      "nodeId": "day1.opening.58e15774255d.1",
+      "speakerId": "suyo",
+      "expectedText": "“打扰了……这个时辰，还能讨杯茶喝么？”"
+    },
+    {
+      "id": "voice-v20-day1-opening-c224a2858edb-1",
+      "nodeId": "day1.opening.c224a2858edb.1",
+      "speakerId": "suyo",
+      "expectedText": "“要温热些、带点清甜的。香气不必太烈，淡淡散着就好。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-960c44a4e75e-1",
+      "nodeId": "day1.opening.960c44a4e75e.1",
+      "speakerId": "suyo",
+      "expectedText": "“从前过来时……总有人替我定好茶底。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-f7d3a15a64a8-1",
+      "nodeId": "day1.opening.f7d3a15a64a8.1",
+      "speakerId": "suyo",
+      "expectedText": "“不必劳烦。老身近日戒甜。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-7256d60c9f27-1",
+      "nodeId": "day1.opening.7256d60c9f27.1",
+      "speakerId": "suyo",
+      "expectedText": "“……抱歉，失态了。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-f861ce617b97-1",
+      "nodeId": "day1.opening.f861ce617b97.1",
+      "speakerId": "suyo",
+      "expectedText": "“那只是废边，没什么用。”"
+    },
+    {
+      "id": "voice-v20-day1-opening-5bf5455121ba-1",
+      "nodeId": "day1.opening.5bf5455121ba.1",
+      "speakerId": "suyo",
+      "expectedText": "“光靠指腹……你竟摸得出来？”"
+    },
+    {
+      "id": "voice-v20-day1-observation-f116a615f3d8-1",
+      "nodeId": "day1.observation.f116a615f3d8.1",
+      "speakerId": "suyo",
+      "expectedText": "“大慈恩寺藏本院催着要校定稿。异文能归离线库存档，展台上却只准留一份定本。”"
+    },
+    {
+      "id": "voice-v20-day1-observation-d2564eb7cb76-1",
+      "nodeId": "day1.observation.d2564eb7cb76.1",
+      "speakerId": "suyo",
+      "expectedText": "“那天登上雁塔的人，各自都真切看见了。”"
+    },
+    {
+      "id": "voice-v20-day1-observation-cd30e9bfc8e5-1",
+      "nodeId": "day1.observation.cd30e9bfc8e5.1",
+      "speakerId": "suyo",
+      "expectedText": "“我记得那日塔顶风大得吹乱衣袖。可我也记得万里无风，连云都不动。两种记法……全在我脑子里。”"
+    },
+    {
+      "id": "voice-v20-day1-observation-e016de8f1d34-1",
+      "nodeId": "day1.observation.e016de8f1d34.1",
+      "speakerId": "suyo",
+      "expectedText": "“今早我在藏本院里，替一位早已不在的故人握了大半日笔。等放下狼毫，落款时连长崎素世四个字都写歪了。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-e72e3e5f5729-1",
+      "nodeId": "day1.conversation.e72e3e5f5729.1",
+      "speakerId": "suyo",
+      "expectedText": "“要是前后对不上呢？”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-4099e8569193-1",
+      "nodeId": "day1.conversation.4099e8569193.1",
+      "speakerId": "suyo",
+      "expectedText": "“这一行异文……我想替它留着。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-a9aeabe28450-1",
+      "nodeId": "day1.conversation.a9aeabe28450.1",
+      "speakerId": "suyo",
+      "expectedText": "“查不出来。批注写得急，没留落款。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-646ccb777791-1",
+      "nodeId": "day1.conversation.646ccb777791.1",
+      "speakerId": "suyo",
+      "expectedText": "“明早我回院里商量一下，看这份留白的本子能不能先照样交上去。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-e1b60a316c80-1",
+      "nodeId": "day1.conversation.e1b60a316c80.1",
+      "speakerId": "suyo",
+      "expectedText": "“……在你眼里，我原本该是什么样的人？”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-09f439cfa0d2-1",
+      "nodeId": "day1.conversation.09f439cfa0d2.1",
+      "speakerId": "suyo",
+      "expectedText": "“没关系，你可以猜一猜。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-2cc63a654798-1",
+      "nodeId": "day1.conversation.2cc63a654798.1",
+      "speakerId": "suyo",
+      "expectedText": "“……你说什么？”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-196ec77143a1-1",
+      "nodeId": "day1.conversation.196ec77143a1.1",
+      "speakerId": "suyo",
+      "expectedText": "“坐炉边吧。”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-75f7146b25b4-1",
+      "nodeId": "day1.conversation.75f7146b25b4.1",
+      "speakerId": "suyo",
+      "expectedText": "“坐这头……不会挡你添炭倒水么？”"
+    },
+    {
+      "id": "voice-v20-day1-conversation-abef2c4abfac-1",
+      "nodeId": "day1.conversation.abef2c4abfac.1",
+      "speakerId": "suyo",
+      "expectedText": "“这是从前替人修手账时换下来的废边，不算什么古籍，就是寻常本子。内衬特意留得绵薄，因为用本子的人总爱随手对折塞进衣袋。”"
+    },
+    {
+      "id": "voice-v20-day1-pre-brew-3a3bf3c80855-1",
+      "nodeId": "day1.pre-brew.3a3bf3c80855.1",
+      "speakerId": "suyo",
+      "expectedText": "“……这个香气刚好。”"
+    },
+    {
+      "id": "voice-v20-day1-pre-brew-b3d958c97b01-1",
+      "nodeId": "day1.pre-brew.b3d958c97b01.1",
+      "speakerId": "suyo",
+      "expectedText": "“慢点呀，杯子都要被你敲醒啦。”"
+    },
+    {
+      "id": "voice-v20-day1-pre-brew-5811d06f61f8-1",
+      "nodeId": "day1.pre-brew.5811d06f61f8.1",
+      "speakerId": "suyo",
+      "expectedText": "“实在抱歉……脑子里太杂，有时会忍不住带出旁人的腔调。”"
+    },
+    {
+      "id": "voice-v20-day1-departure-926ef4f6c480-1",
+      "nodeId": "day1.departure.926ef4f6c480.1",
+      "speakerId": "suyo",
+      "expectedText": "“这把小剪趁手，明天院里修书还要用。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-4064d9bc536a-1",
+      "nodeId": "day1.post-tea.4064d9bc536a.1",
+      "speakerId": "suyo",
+      "expectedText": "“这一盏……我想自己加一点糖。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-c7dcf2a68a14-1",
+      "nodeId": "day1.post-tea.c7dcf2a68a14.1",
+      "speakerId": "suyo",
+      "expectedText": "“嗯……这样就很好。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-0d3fa8decec5-1",
+      "nodeId": "day1.post-tea.0d3fa8decec5.1",
+      "speakerId": "suyo",
+      "expectedText": "“从前那位姑娘……也常说还差一点。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-ea5f4b0c2962-1",
+      "nodeId": "day1.post-tea.ea5f4b0c2962.1",
+      "speakerId": "suyo",
+      "expectedText": "“对不住，我实在辨不清了……今日入口的每一味，都像是替旁人喝过的。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-92051fc27e81-1",
+      "nodeId": "day1.post-tea.92051fc27e81.1",
+      "speakerId": "suyo",
+      "expectedText": "“叫千早爱音。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-cb29e1e73750-1",
+      "nodeId": "day1.post-tea.cb29e1e73750.1",
+      "speakerId": "suyo",
+      "expectedText": "“听你的神色……你认识她么？”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-2c6b4eb2271d-1",
+      "nodeId": "day1.post-tea.2c6b4eb2271d.1",
+      "speakerId": "suyo",
+      "expectedText": "“是她的护卫。也是她喜欢的人。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-dfefeed89437-1",
+      "nodeId": "day1.post-tea.dfefeed89437.1",
+      "speakerId": "suyo",
+      "expectedText": "“若是不嫌打扰，明天我还能再来么？”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-119fadebf637-1",
+      "nodeId": "day1.post-tea.119fadebf637.1",
+      "speakerId": "suyo",
+      "expectedText": "“那明儿我织块新杯垫带过来。这块边角磨得厉害……实在太旧了。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-827c1aa67096-1",
+      "nodeId": "day2.opening.827c1aa67096.1",
+      "speakerId": "suyo",
+      "expectedText": "“手边只剩两股杂色余线。按旧规矩，早该拆净一股重起针的。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-b26eb46fd43b-1",
+      "nodeId": "day2.opening.b26eb46fd43b.1",
+      "speakerId": "suyo",
+      "expectedText": "“那怕是要等到明晚了。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-3334be4557dc-1",
+      "nodeId": "day2.opening.3334be4557dc.1",
+      "speakerId": "suyo",
+      "expectedText": "“你若嫌针脚杂乱，我现在带回去拆改，不强留。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-abf098a0bf9e-1",
+      "nodeId": "day2.opening.abf098a0bf9e.1",
+      "speakerId": "suyo",
+      "expectedText": "“借你窗边一角。旧纸都收进油布包了，不占台面。”"
+    },
+    {
+      "id": "voice-v20-day2-departure-3dcdb4c618c6-1",
+      "nodeId": "day2.departure.3dcdb4c618c6.1",
+      "speakerId": "suyo",
+      "expectedText": "“她以前反复念过很多遍这个名字。我糊涂，从前总记不牢。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-ae81327f69c1-1",
+      "nodeId": "day3.opening.ae81327f69c1.1",
+      "speakerId": "suyo",
+      "expectedText": "“……窗外飘进来一点味儿。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-5bfd2a0f6830-1",
+      "nodeId": "day3.opening.5bfd2a0f6830.1",
+      "speakerId": "suyo",
+      "expectedText": "“今夜……我能挪去里侧坐么？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-722b4700f663-1",
+      "nodeId": "day3.opening.722b4700f663.1",
+      "speakerId": "suyo",
+      "expectedText": "“不是嫌山风凉。我只是……受不住那个味。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-9247ed098e26-1",
+      "nodeId": "day3.opening.9247ed098e26.1",
+      "speakerId": "suyo",
+      "expectedText": "“够收完最后一圈针脚。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-15ff14a0a876-1",
+      "nodeId": "day4.opening.15ff14a0a876.1",
+      "speakerId": "suyo",
+      "expectedText": "“没等谁。今天顺手，想多摆一只。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-7530cb019a0f-1",
+      "nodeId": "day4.opening.7530cb019a0f.1",
+      "speakerId": "suyo",
+      "expectedText": "“这处针脚松了。明儿雨歇了，我踩上去重新缝紧。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-fc267f2589d9-1",
+      "nodeId": "day4.opening.fc267f2589d9.1",
+      "speakerId": "suyo",
+      "expectedText": "“你在底下替我扶稳就好。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-6d14e28fef1e-1",
+      "nodeId": "day1.post-tea.6d14e28fef1e.1",
+      "speakerId": "anon",
+      "expectedText": "“喂，你连念都没念过一遍好不好！”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-6e45ac3de4ae-1",
+      "nodeId": "day1.post-tea.6e45ac3de4ae.1",
+      "speakerId": "anon",
+      "expectedText": "“怎么样怎么样，够香吧？”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-b66d95d4ed19-1",
+      "nodeId": "day1.post-tea.b66d95d4ed19.1",
+      "speakerId": "anon",
+      "expectedText": "“不行，我辛辛苦苦起的好名字，可不能配这么苦的汤！”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-3a923934ae73-1",
+      "nodeId": "day1.post-tea.3a923934ae73.1",
+      "speakerId": "anon",
+      "expectedText": "“某人背城南十几个坊门换班表的时候，可没嫌字多。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-e5ec2ec4c36f-1",
+      "nodeId": "day1.post-tea.e5ec2ec4c36f.1",
+      "speakerId": "anon",
+      "expectedText": "“慢点呀，杯子都要被你敲醒啦。”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-1a0acd8bde9d-1",
+      "nodeId": "day1.post-tea.1a0acd8bde9d.1",
+      "speakerId": "anon",
+      "expectedText": "“……好吧，两小撮。就两小撮！”"
+    },
+    {
+      "id": "voice-v20-day1-post-tea-92960c558335-1",
+      "nodeId": "day1.post-tea.92960c558335.1",
+      "speakerId": "anon",
+      "expectedText": "“立希，你说以后真开张了，客人喝完只来这一回怎么办？”"
+    },
+    {
+      "id": "voice-v20-day2-opening-50932a40babc-1",
+      "nodeId": "day2.opening.50932a40babc.1",
+      "speakerId": "eri",
+      "expectedText": "“借过一下……别搭手，我自己搬得动。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-6f63b93b0ae0-1",
+      "nodeId": "day2.opening.6f63b93b0ae0.1",
+      "speakerId": "eri",
+      "expectedText": "“不坐了，赶着交件。千早爱音在不在？”"
+    },
+    {
+      "id": "voice-v20-day2-opening-e28412374351-1",
+      "nodeId": "day2.opening.e28412374351.1",
+      "speakerId": "eri",
+      "expectedText": "“西市发过来的急件，单子上写死本人亲收。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-fe2d9ff5e972-1",
+      "nodeId": "day2.opening.fe2d9ff5e972.1",
+      "speakerId": "eri",
+      "expectedText": "“那她几时回来？单子快逾期了。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-03555aa88e1c-1",
+      "nodeId": "day2.opening.03555aa88e1c.1",
+      "speakerId": "eri",
+      "expectedText": "“我上回跑这条线，看店的不是你。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-90aa1710d45f-1",
+      "nodeId": "day2.opening.90aa1710d45f.1",
+      "speakerId": "eri",
+      "expectedText": "“行，那你先替我捎句话。就说西市神行客驿的乐奈来过，旧件一直没退驿。她一听就懂。”"
+    },
+    {
+      "id": "voice-v20-day2-opening-4a67251595ff-1",
+      "nodeId": "day2.opening.4a67251595ff.1",
+      "speakerId": "eri",
+      "expectedText": "“我躲着城南巡检绕了三条暗道上来，连一句口信都不肯代传？”"
+    },
+    {
+      "id": "voice-v20-day2-opening-74e6762e6cd6-1",
+      "nodeId": "day2.opening.74e6762e6cd6.1",
+      "speakerId": "eri",
+      "expectedText": "“……你叫什么名字？”"
+    },
+    {
+      "id": "voice-v20-day2-opening-9532eb73ed3c-1",
+      "nodeId": "day2.opening.9532eb73ed3c.1",
+      "speakerId": "eri",
+      "expectedText": "“你再念一遍。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-d954b20ede84-1",
+      "nodeId": "day2.conversation.d954b20ede84.1",
+      "speakerId": "eri",
+      "expectedText": "“西市有人塞我的急件，从体验馆夹出来的。756 年那会儿的旧家书，写信的人没等来回音，展馆导览倒省事，三句话就翻篇成‘秩序恢复’。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-c3c2602c23a2-1",
+      "nodeId": "day2.conversation.c3c2602c23a2.1",
+      "speakerId": "eri",
+      "expectedText": "“先搁外侧，别跟我要交的那封混串了。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-7bccdfc8674e-1",
+      "nodeId": "day2.conversation.7bccdfc8674e.1",
+      "speakerId": "eri",
+      "expectedText": "“现在早铺平能走车了。槽顶没封死、只能趟水钻进去那是几年前的旧路况，你倒记得比驿站老图还细。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-56b0ff208044-1",
+      "nodeId": "day2.conversation.56b0ff208044.1",
+      "speakerId": "eri",
+      "expectedText": "“最早出城那截我没赶上，只听她提过一嘴。图上画的是后来那回，你们在西市外围又遭人咬尾，是我贴着暗渠领的路。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-c778b0ab2a98-1",
+      "nodeId": "day2.conversation.c778b0ab2a98.1",
+      "speakerId": "eri",
+      "expectedText": "“我娘早年撞见过常辉暗里押人。没过两天他们就摸上门，嘴上说替她稳神治病。等‘治’完，她连自家坊门都不认得，半夜光着脚总往外闯。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-cad171565653-1",
+      "nodeId": "day2.conversation.cad171565653.1",
+      "speakerId": "eri",
+      "expectedText": "“我扛着她连夜跑出西市。撞见你们那晚，她连冷热都分不清。爱音没嫌烦，按着她坐下，冷茶热水一样样试，后来我娘居然能安稳睡整宿了。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-13b72dd5eb1e-1",
+      "nodeId": "day2.conversation.13b72dd5eb1e.1",
+      "speakerId": "eri",
+      "expectedText": "“没。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-00efbbd0ef8f-1",
+      "nodeId": "day2.conversation.00efbbd0ef8f.1",
+      "speakerId": "eri",
+      "expectedText": "“缺掉的那截，怎么复述都像在讲外人的事。不过她如今能捏针缝活了。这枚护身结拆了重编三回，才收得这么紧实。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-30234ff68eb9-1",
+      "nodeId": "day2.conversation.30234ff68eb9.1",
+      "speakerId": "eri",
+      "expectedText": "“后来替你们领道，纯粹是西市往南那些破沟我跑熟了，刚好顺脚。哪有外头传得那么玄乎。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-b2d682d38819-1",
+      "nodeId": "day2.conversation.b2d682d38819.1",
+      "speakerId": "eri",
+      "expectedText": "“少夸人……那晚涵洞塌了两段，我只是提前自己趟过一趟。”"
+    },
+    {
+      "id": "voice-v20-day2-conversation-c9db947e9c36-1",
+      "nodeId": "day2.conversation.c9db947e9c36.1",
+      "speakerId": "eri",
+      "expectedText": "“心里有底，才敢领你们钻。”"
+    },
+    {
+      "id": "voice-v20-day2-pre-brew-51464eda8831-1",
+      "nodeId": "day2.pre-brew.51464eda8831.1",
+      "speakerId": "eri",
+      "expectedText": "“不用麻烦，歇两口我就得赶路。”"
+    },
+    {
+      "id": "voice-v20-day2-pre-brew-efae2d5185b8-1",
+      "nodeId": "day2.pre-brew.efae2d5185b8.1",
+      "speakerId": "eri",
+      "expectedText": "“甜一点的。”"
+    },
+    {
+      "id": "voice-v20-day2-pre-brew-c74dc2aa8572-1",
+      "nodeId": "day2.pre-brew.c74dc2aa8572.1",
+      "speakerId": "eri",
+      "expectedText": "“其实随便泡点什么都行，能暖胃就行。”"
+    },
+    {
+      "id": "voice-v20-day2-pre-brew-96b2592e9ea6-1",
+      "nodeId": "day2.pre-brew.96b2592e9ea6.1",
+      "speakerId": "eri",
+      "expectedText": "“……那就甜一点。别泡太烫，我赶着喝。”"
+    },
+    {
+      "id": "voice-v20-day2-departure-79942a03c507-1",
+      "nodeId": "day2.departure.79942a03c507.1",
+      "speakerId": "eri",
+      "expectedText": "“……谢了。别看我，就是卡扣泡水发涩。”"
+    },
+    {
+      "id": "voice-v20-day2-departure-540c45f7b5f2-1",
+      "nodeId": "day2.departure.540c45f7b5f2.1",
+      "speakerId": "eri",
+      "expectedText": "“这盒子先放你这儿。有纸信就压去旧驿，认准暗记。碰上急事切单向频道听口讯，山里只听不回，不用报位置。”"
+    },
+    {
+      "id": "voice-v20-day2-departure-bd8fc41307a7-1",
+      "nodeId": "day2.departure.bd8fc41307a7.1",
+      "speakerId": "eri",
+      "expectedText": "“所以耳朵听见的先打个折，别急着全信。真假去旧驿核手写回执，寻常联络还是托纸信稳妥。”"
+    },
+    {
+      "id": "voice-v20-day2-departure-065d16a14890-1",
+      "nodeId": "day2.departure.065d16a14890.1",
+      "speakerId": "eri",
+      "expectedText": "“……椎名立希。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-9893190519b4-1",
+      "nodeId": "day3.opening.9893190519b4.1",
+      "speakerId": "tomori",
+      "expectedText": "“打扰。请问现在方便入内吗？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-b0c2f9dfda9b-1",
+      "nodeId": "day3.opening.b0c2f9dfda9b.1",
+      "speakerId": "tomori",
+      "expectedText": "“冒昧请教，您见过这种形制的茶盒吗？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-5c20b3bef743-1",
+      "nodeId": "day3.opening.5c20b3bef743.1",
+      "speakerId": "tomori",
+      "expectedText": "“我需要核实几项记录。核对过日期，我的记忆缺失了整整十九天。恢复清醒时，手边只有这只空盒。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-2cc8b1c32331-1",
+      "nodeId": "day3.opening.2cc8b1c32331.1",
+      "speakerId": "tomori",
+      "expectedText": "“布底下还刻着一行字。说那里不是医院，叫我立刻离开。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-171aead35b10-1",
+      "nodeId": "day3.opening.171aead35b10.1",
+      "speakerId": "tomori",
+      "expectedText": "“笔顺与顿笔习惯与我本人一致。但我无法确认写下时是否清醒。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-b4eb3f52ce5e-1",
+      "nodeId": "day3.opening.b4eb3f52ce5e.1",
+      "speakerId": "tomori",
+      "expectedText": "“我在福仙制药任校忆师。最后一段记忆是术后有人向我注药。批准书和术前指标都在这儿，我全程按合规流程施治，现在他们却在追查我。”"
+    },
+    {
+      "id": "voice-v20-day3-opening-09b9e1896527-1",
+      "nodeId": "day3.opening.09b9e1896527.1",
+      "speakerId": "tomori",
+      "expectedText": "“您呼吸急促，出现应激反应了？”"
+    },
+    {
+      "id": "voice-v20-day3-opening-03caec182463-1",
+      "nodeId": "day3.opening.03caec182463.1",
+      "speakerId": "tomori",
+      "expectedText": "“我的记录里从未接触过您。”"
+    },
+    {
+      "id": "voice-v20-day3-pre-brew-458e5e57a434-1",
+      "nodeId": "day3.pre-brew.458e5e57a434.1",
+      "speakerId": "tomori",
+      "expectedText": "“提高水温可以加快析出，缩短等待耗时。”"
+    },
+    {
+      "id": "voice-v20-day3-pre-brew-9844b3b31014-1",
+      "nodeId": "day3.pre-brew.9844b3b31014.1",
+      "speakerId": "tomori",
+      "expectedText": "“您需要照标准参数逐项核对吗？”"
+    },
+    {
+      "id": "voice-v20-day3-pre-brew-3f725f991514-1",
+      "nodeId": "day3.pre-brew.3f725f991514.1",
+      "speakerId": "tomori",
+      "expectedText": "“抱歉。……方便让我检查一下创口吗？”"
+    },
+    {
+      "id": "voice-v20-day4-opening-fdf6d76fc047-1",
+      "nodeId": "day4.opening.fdf6d76fc047.1",
+      "speakerId": "sakiko",
+      "expectedText": "“冒昧打扰。我想向店家打听一只旧茶盏的来历。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-677e4b379ac9-1",
+      "nodeId": "day4.opening.677e4b379ac9.1",
+      "speakerId": "sakiko",
+      "expectedText": "“这盏灯，还有这间茶舍，我找了许久。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-c7e76db16583-1",
+      "nodeId": "day4.opening.c7e76db16583.1",
+      "speakerId": "sakiko",
+      "expectedText": "“你……你是……”"
+    },
+    {
+      "id": "voice-v20-day4-opening-21dde207c83b-1",
+      "nodeId": "day4.opening.21dde207c83b.1",
+      "speakerId": "sakiko",
+      "expectedText": "“丹凤门外层节点确以我的身份开启。但落闸那一刻，我的意识已被外部接管。”"
+    },
+    {
+      "id": "voice-v20-day4-opening-5dd89b184d6e-1",
+      "nodeId": "day4.opening.5dd89b184d6e.1",
+      "speakerId": "sakiko",
+      "expectedText": "“后来我清醒了。我亲眼看着你们被带走，站在原地，没有阻拦。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-24cfbcd0d013-1",
+      "nodeId": "day4.observation.24cfbcd0d013.1",
+      "speakerId": "sakiko",
+      "expectedText": "“近卫战甲的本地诊断会截留残片。节点用我的身份放行，你目镜里最先跳出的就是我的签章。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-bcc7af44c870-1",
+      "nodeId": "day4.observation.bcc7af44c870.1",
+      "speakerId": "sakiko",
+      "expectedText": "“是。签章归我名下。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-8ba3b7efed39-1",
+      "nodeId": "day4.observation.8ba3b7efed39.1",
+      "speakerId": "sakiko",
+      "expectedText": "“757 年那场收复战在城南香积寺，旧朱雀大街原也不通丹凤门。常辉把后来的权限记录拼进同一场展陈，翻过页去，只剩一句‘长安复归如常’。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-b3cb049671a1-1",
+      "nodeId": "day4.observation.b3cb049671a1.1",
+      "speakerId": "sakiko",
+      "expectedText": "“至于那晚的人丢在何处，展馆一字未提。”"
+    },
+    {
+      "id": "voice-v20-day4-observation-5caf7aaf9375-1",
+      "nodeId": "day4.observation.5caf7aaf9375.1",
+      "speakerId": "sakiko",
+      "expectedText": "“我亲眼见到的只有扣押与拆散。这张转接单是我后来另寻的档案，经手过谁、有没有遭人删改，我不敢替它作保。”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-a4692b0092b6-1",
+      "nodeId": "day4.conversation.a4692b0092b6.1",
+      "speakerId": "sakiko",
+      "expectedText": "“刀不必急着入鞘。丹凤门节点的权限日志全在这里，请你一页一页核对。”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-b997a1a87c06-1",
+      "nodeId": "day4.conversation.b997a1a87c06.1",
+      "speakerId": "sakiko",
+      "expectedText": "“我恢复意识以后、站着没动的那几分钟，也一并留着。一页没少。”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-9c88a4185a3b-1",
+      "nodeId": "day4.conversation.9c88a4185a3b.1",
+      "speakerId": "sakiko",
+      "expectedText": "“前半段密钥由外部通道强行写入，与我意识断连。往后第三行，才是我恢复自主感知的时间戳。”"
+    },
+    {
+      "id": "voice-v20-day4-conversation-0879b9adedb1-1",
+      "nodeId": "day4.conversation.0879b9adedb1.1",
+      "speakerId": "sakiko",
+      "expectedText": "“我记得。她当时还在看着我，是我先挪开了眼。我怕多看一秒，就再没法假装自己动弹不得。”"
+    },
+    {
+      "id": "voice-v20-day4-pre-brew-f674df8c9c8b-1",
+      "nodeId": "day4.pre-brew.f674df8c9c8b.1",
+      "speakerId": "sakiko",
+      "expectedText": "“要。劳烦你……若你还愿意为我沏上一盏。”"
+    },
+    {
+      "id": "voice-v20-day4-pre-brew-ae4e58fcbeef-1",
+      "nodeId": "day4.pre-brew.ae4e58fcbeef.1",
+      "speakerId": "sakiko",
+      "expectedText": "“我恢复意识时，死源在场主导清剿，霓克斯负责接管我们的意识。除这两个代号外，更上层的调令我未曾见过，不敢妄加揣测。”"
+    },
+    {
+      "id": "voice-v20-day4-pre-brew-c604255d2d6d-1",
+      "nodeId": "day4.pre-brew.c604255d2d6d.1",
+      "speakerId": "sakiko",
+      "expectedText": "“那时你还在死撑，她的咒光已断断续续接不上了。我其实……已经能迈开步子。”"
     }
   ]
 }

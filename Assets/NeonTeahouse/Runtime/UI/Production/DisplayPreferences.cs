@@ -27,6 +27,14 @@ namespace NeonTeahouse.UI.Production
         public bool fillScreen;
         public int textSpeed = (int)TextSpeedPreset.Normal;
         public int windowMode = -1;
+        // 0 = SkipAll (default for fresh installs & legacy prefs), 1 = ReadOnly
+        public int skipMode = 0;
+
+        public bool SkipUnreadDialogue
+        {
+            get => skipMode == 0;
+            set => skipMode = value ? 0 : 1;
+        }
 
         public TextSpeedPreset Preset
         {
@@ -62,6 +70,11 @@ namespace NeonTeahouse.UI.Production
             if (windowMode < -1 || windowMode > (int)DisplayWindowMode.ExclusiveFullScreen)
             {
                 error = "Unsupported display window mode.";
+                return false;
+            }
+            if (skipMode < 0 || skipMode > 1)
+            {
+                error = "Unsupported dialogue skip mode.";
                 return false;
             }
             error = null;

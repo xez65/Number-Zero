@@ -342,33 +342,36 @@ MonoBehaviour:
     title: "\u6CA1\u6709\u628A\u540D\u5B57\u4EA4\u51FA\u53BB"
     sequenceId: day3.post-tea
     startNodeId: day3.post-tea.ce5716f1b359.1
-    endNodeId: day3.post-tea.ce5716f1b359.1
+    endNodeId: day3.post-tea.58498c5cd277.1
     grade: A
     outcome: 
-    illustration: {fileID: 0}
+    illustration: {fileID: 21300000, guid: a03cd573f440c854a805a7c2bf521fe2, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
     video: {fileID: 32900000, guid: f1c5425369306a746ac7398764c1cd69, type: 3}
-    productionNotes: "\u6E05\u9664\u7247\u6BB5A\u7EA7\u89C6\u9891\u3002\u64AD\u540E\u56DE\u5230\u539F\u8282\u70B9\u6587\u5B57\uFF0C\u4F4E\u7B49\u7EA7\u4E0D\u914D\u5B8C\u6574\u8336\u65B9\u3002"
-    boundaryMode: 
-    fallbackCaptions: []
+    productionNotes: "\u6E05\u9664\u7247\u6BB5A\u7EA7\u89C6\u9891\u3002\u64AD\u540E\u6216\u8DF3\u8FC7\u76F4\u63A5\u8FDB\u5165\u8336\u820D\u6696\u5F71\uFF0C\u4E0D\u91CD\u8BFB\u5DF2\u6F14\u51FA\u7684\u6E05\u9664\u8BBE\u65BD\u56DE\u5FC6\uFF0C\u4F4E\u7B49\u7EA7\u4E0D\u914D\u5B8C\u6574\u8336\u65B9\u3002"
+    boundaryMode: replace
+    fallbackCaptions:
+    - "\u51B7\u767D\u65E0\u5F71\u706F\u538B\u5728\u773C\u524D\u3002\u675F\u7F1A\u5E26\u4E0B\uFF0C\u7ACB\u5E0C\u53CD\u590D\u9ED8\u5FF5\u9F99\u4E95\u914D\u6842\u82B1\u4E0E\u4E03\u5341\u5EA6\u4E09\u5341\u79D2\u7684\u8336\u65B9\uFF0C\u501F\u7231\u97F3\u9012\u8336\u7684\u8BB0\u5FC6\u6491\u4F4F\u795E\u667A\uFF0C\u6700\u7EC8\u6323\u5F00\u8155\u5E26\u51B2\u51FA\u8BBE\u65BD\u3002"
     fallbackBackgroundIds: []
   - id: film-03-A
     title: "\u95E8\u5F00\u4EE5\u540E"
     sequenceId: day4.post-tea
     startNodeId: day4.post-tea.64b06d297136.1
-    endNodeId: day4.post-tea.64b06d297136.1
+    endNodeId: day4.post-tea.928067db3078.1
     grade: A
     outcome: 
-    illustration: {fileID: 0}
+    illustration: {fileID: 21300000, guid: 316459ba890627541b8956844896b6f7, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
     video: {fileID: 32900000, guid: f39f735a7dee97d4eb43cee0b1103405, type: 3}
-    productionNotes: "\u4F0F\u51FB\u3001\u5206\u79BB\u3001\u88C2\u9699\u5206\u6BB5\u526A\u8F91\u7684A\u7EA7\u7248\u672C\uFF1B\u4E0D\u8DDF\u968F\u955C\u5934\u7A7F\u5165\u88C2\u9699\u3002"
-    boundaryMode: 
-    fallbackCaptions: []
+    productionNotes: "\u4F0F\u51FB\u3001\u5206\u79BB\u3001\u88C2\u9699\u5206\u6BB5\u526A\u8F91\u7684A\u7EA7\u7248\u672C\u3002\u64AD\u540E\u6216\u8DF3\u8FC7\u76F4\u8FBE\u5BF9\u5E94\u8336\u820D\u56DE\u795E/\u6838\u67E5\u8282\u70B9\uFF0C\u4E0D\u91CD\u8BFB\u5DF2\u6F14\u51FA\u7684\u95EA\u56DE\u3002"
+    boundaryMode: replace
+    fallbackCaptions:
+    - "\u4E34\u884C\u524D\u7231\u97F3\u66FF\u7ACB\u5E0C\u6396\u597D\u8896\u53E3\u677E\u7EBF\u3002\u4E39\u51E4\u95E8\u6743\u9650\u7FFB\u7EFF\u540E\u4F0F\u5175\u9AA4\u51FA\uFF0C\u7231\u97F3\u4EE5\u5492\u5149\u6491\u4F4F\u95F8\u95E8\uFF0C\u9AD8\u53F0\u51B7\u5149\u4E0B\u7684\u7965\u5B50\u5374\u79FB\u5F00\u89C6\u7EBF\u7F13\u7F13\u4F4E\u5934\u3002"
+    - "\u4E24\u4EBA\u88AB\u5F3A\u884C\u62C6\u5411\u76F8\u53CD\u901A\u9053\uFF0C\u6307\u5C16\u582A\u582A\u64E6\u8FC7\u677E\u7EBF\u53C8\u88AB\u8FEB\u5206\u5F00\u3002\u5927\u660E\u5BAB\u6DF1\u5904\u88C2\u9699\u51B7\u5149\u524D\uFF0C\u7231\u97F3\u62FC\u547D\u4F38\u51FA\u7684\u624B\u6700\u7EC8\u6CA1\u5165\u7A7A\u5904\u3002"
     fallbackBackgroundIds: []
   - id: cg-04-A
     title: "\u5DEE\u4E00\u70B9\u63E1\u4F4F\u7684\u624B"
@@ -393,30 +396,32 @@ MonoBehaviour:
     endNodeId: day3.post-tea.741fdfa1abad.1
     grade: B
     outcome: 
-    illustration: {fileID: 0}
+    illustration: {fileID: 21300000, guid: a03cd573f440c854a805a7c2bf521fe2, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
     video: {fileID: 32900000, guid: 968dcc7139a540b49af0493b437c7892, type: 3}
-    productionNotes: "\u6E05\u9664\u7247\u6BB5B\u7EA7\u89C6\u9891\u3002\u64AD\u540E\u56DE\u5230\u539F\u8282\u70B9\u6587\u5B57\uFF0C\u4F4E\u7B49\u7EA7\u4E0D\u914D\u5B8C\u6574\u8336\u65B9\u3002"
-    boundaryMode: 
-    fallbackCaptions: []
+    productionNotes: "\u6E05\u9664\u7247\u6BB5B\u7EA7\u89C6\u9891\u3002\u64AD\u540E\u6216\u8DF3\u8FC7\u76F4\u63A5\u8FDB\u5165\u8336\u820D\u6696\u5F71\uFF0C\u4E0D\u91CD\u8BFB\u5DF2\u6F14\u51FA\u7684\u6E05\u9664\u8BBE\u65BD\u56DE\u5FC6\uFF0C\u4F4E\u7B49\u7EA7\u4E0D\u914D\u5B8C\u6574\u8336\u65B9\u3002"
+    boundaryMode: replace
+    fallbackCaptions:
+    - "\u51B7\u5149\u91CC\u53EA\u5269\u675F\u7F1A\u5E26\u53CD\u5149\u7684\u94DC\u6263\u4E0E\u96F6\u661F\u8336\u676F\u788E\u7247\u3002\u7ACB\u5E0C\u5728\u7D27\u7EF7\u76AE\u5E26\u4E0B\u6525\u7D27\u62F3\u5934\uFF0C\u6323\u8131\u62D8\u675F\u63A8\u95E8\u51B2\u8FDB\u591C\u8272\u3002"
     fallbackBackgroundIds: []
   - id: film-03-B
     title: "\u95E8\u5F00\u4EE5\u540E"
     sequenceId: day4.post-tea
     startNodeId: day4.post-tea.79a3aca48983.1
-    endNodeId: day4.post-tea.79a3aca48983.1
+    endNodeId: day4.post-tea.84be29f4b701.1
     grade: B
     outcome: 
-    illustration: {fileID: 0}
+    illustration: {fileID: 21300000, guid: 316459ba890627541b8956844896b6f7, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
     video: {fileID: 32900000, guid: fc6b02b5781805a41ab9494f7d8e64f3, type: 3}
-    productionNotes: "\u4F0F\u51FB\u3001\u5206\u79BB\u3001\u88C2\u9699\u5206\u6BB5\u526A\u8F91\u7684B\u7EA7\u7248\u672C\uFF1B\u4E0D\u8DDF\u968F\u955C\u5934\u7A7F\u5165\u88C2\u9699\u3002"
-    boundaryMode: 
-    fallbackCaptions: []
+    productionNotes: "\u4F0F\u51FB\u3001\u5206\u79BB\u3001\u88C2\u9699\u5206\u6BB5\u526A\u8F91\u7684B\u7EA7\u7248\u672C\u3002\u64AD\u540E\u6216\u8DF3\u8FC7\u76F4\u8FBE\u5BF9\u5E94\u8336\u820D\u56DE\u795E/\u6838\u67E5\u8282\u70B9\uFF0C\u4E0D\u91CD\u8BFB\u5DF2\u6F14\u51FA\u7684\u95EA\u56DE\u3002"
+    boundaryMode: replace
+    fallbackCaptions:
+    - "\u6743\u9650\u95E8\u4EAE\u706F\u65CB\u5373\u843D\u9501\uFF0C\u7231\u97F3\u7D27\u62C9\u4F4F\u5979\u7684\u624B\u8155\uFF0C\u9AD8\u53F0\u4E0A\u7684\u7965\u5B50\u5374\u4F4E\u4E0B\u4E86\u5934\u3002\u8BB0\u5FC6\u65AD\u5728\u88AB\u62C6\u6563\u7684\u8896\u53E3\u4E0E\u51B7\u5149\u524D\u6E10\u9690\u7684\u624B\u3002"
     fallbackBackgroundIds: []
   - id: cg-04-B
     title: "\u5DEE\u4E00\u70B9\u63E1\u4F4F\u7684\u624B"
@@ -441,14 +446,15 @@ MonoBehaviour:
     endNodeId: day3.post-tea.031c1a063fb6.1
     grade: C
     outcome: 
-    illustration: {fileID: 0}
+    illustration: {fileID: 21300000, guid: a03cd573f440c854a805a7c2bf521fe2, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
     video: {fileID: 32900000, guid: ba032610e24402044858fa1ec2ee042e, type: 3}
-    productionNotes: "\u6E05\u9664\u7247\u6BB5C\u7EA7\u89C6\u9891\u3002\u64AD\u540E\u56DE\u5230\u539F\u8282\u70B9\u6587\u5B57\uFF0C\u4F4E\u7B49\u7EA7\u4E0D\u914D\u5B8C\u6574\u8336\u65B9\u3002"
-    boundaryMode: 
-    fallbackCaptions: []
+    productionNotes: "\u6E05\u9664\u7247\u6BB5C\u7EA7\u89C6\u9891\u3002\u64AD\u540E\u6216\u8DF3\u8FC7\u76F4\u63A5\u8FDB\u5165\u8336\u820D\u6696\u5F71\uFF0C\u4E0D\u91CD\u8BFB\u5DF2\u6F14\u51FA\u7684\u6E05\u9664\u8BBE\u65BD\u56DE\u5FC6\uFF0C\u4F4E\u7B49\u7EA7\u4E0D\u914D\u5B8C\u6574\u8336\u65B9\u3002"
+    boundaryMode: replace
+    fallbackCaptions:
+    - "\u9888\u540E\u51B7\u73AF\u9AA4\u7136\u6536\u7D27\u3002\u5979\u6B7B\u6D3B\u4E0D\u80AF\u62AC\u5934\u987A\u4ECE\uFF0C\u6525\u6B7B\u53CC\u62F3\u6323\u5F00\u675F\u7F1A\uFF0C\u4ED3\u4FC3\u79BB\u5F00\u60E8\u767D\u8BBE\u65BD\u3002"
     fallbackBackgroundIds: []
   - id: film-03-C
     title: "\u95E8\u5F00\u4EE5\u540E"
@@ -457,14 +463,15 @@ MonoBehaviour:
     endNodeId: day4.post-tea.47dfc0f62dfd.1
     grade: C
     outcome: 
-    illustration: {fileID: 0}
+    illustration: {fileID: 21300000, guid: 316459ba890627541b8956844896b6f7, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
     video: {fileID: 32900000, guid: d2d358b0d1ee7c04597f9849b0febfcf, type: 3}
-    productionNotes: "\u4F0F\u51FB\u3001\u5206\u79BB\u3001\u88C2\u9699\u5206\u6BB5\u526A\u8F91\u7684C\u7EA7\u7248\u672C\uFF1B\u4E0D\u8DDF\u968F\u955C\u5934\u7A7F\u5165\u88C2\u9699\u3002"
-    boundaryMode: 
-    fallbackCaptions: []
+    productionNotes: "\u4F0F\u51FB\u3001\u5206\u79BB\u3001\u88C2\u9699\u5206\u6BB5\u526A\u8F91\u7684C\u7EA7\u7248\u672C\u3002\u64AD\u540E\u6216\u8DF3\u8FC7\u76F4\u8FBE\u5BF9\u5E94\u8336\u820D\u56DE\u795E/\u6838\u67E5\u8282\u70B9\uFF0C\u4E0D\u91CD\u8BFB\u5DF2\u6F14\u51FA\u7684\u95EA\u56DE\u3002"
+    boundaryMode: replace
+    fallbackCaptions:
+    - "\u6C89\u91CD\u6218\u7532\u7D27\u538B\u80A9\u9AA8\uFF0C\u6BCF\u95EA\u8FC7\u4E00\u9053\u51B7\u5149\uFF0C\u8155\u4E0A\u94DC\u6263\u4FBF\u6536\u7D27\u4E00\u683C\uFF0C\u5979\u62FC\u547D\u63A2\u51FA\u7684\u4E94\u6307\u7EC8\u7A76\u8131\u529B\u5782\u843D\u3002"
     fallbackBackgroundIds: []
   - id: cg-04-C
     title: "\u5DEE\u4E00\u70B9\u63E1\u4F4F\u7684\u624B"
@@ -486,17 +493,18 @@ MonoBehaviour:
     title: "\u706B\u8D77\u6765\u4EE5\u524D"
     sequenceId: epilogue.common
     startNodeId: epilogue.common.110d7722d31a.1
-    endNodeId: epilogue.common.110d7722d31a.1
+    endNodeId: epilogue.common.6f3ed2aa38f0.1
     grade: 
     outcome: 
-    illustration: {fileID: 0}
+    illustration: {fileID: 21300000, guid: 652c719e89ef8ec4a89b4003d1a4515c, type: 3}
     illustrationVariants: []
     transitionBeforeDialogue: 0
     presentationContext: 
     video: {fileID: 32900000, guid: ed94ff4dc40c53a4c8bc3b83e762a89c, type: 3}
-    productionNotes: "\u5171\u901A\u52A8\u4F5C\u77ED\u89C6\u9891\uFF0C\u957F\u5BF9\u767D\u7EE7\u7EED\u5728\u539F\u6587\u5B57\u8282\u70B9\u8BFB\uFF1B\u5DF2\u7ECF\u5B8C\u6210\u8F6C\u79FB\u548C\u6C34\u7CFB\u9694\u79BB\u7684\u987A\u5E8F\u4E0D\u53EF\u98A0\u5012\u3002"
-    boundaryMode: 
-    fallbackCaptions: []
+    productionNotes: "\u65E7\u6863\u5171\u901A\u5C3E\u58F0\u52A8\u6001\u6F2B\u753B\uFF0C\u66FF\u6362\u65E7epilogue.common\u6574\u6BB5\u7EAF\u6587\u672C\uFF1B\u65B0\u7248epilogue.fire\u4FDD\u6301transition\u4EE5\u4FDD\u7559\u8336\u9986\u540E\u5BA4\u63A5\u8B66\u5267\u60C5\u3002"
+    boundaryMode: replace
+    fallbackCaptions:
+    - "\u9AD8\u677E\u706F\u6CBF\u66F2\u6C5F\u51B7\u5374\u5C42\u9010\u6247\u6253\u5F00\u94C1\u95E8\u534F\u52A9\u64A4\u79BB\uFF0C\u5B89\u629A\u62B1\u7740\u65E7\u5E03\u7684\u5C0F\u5996\u72D0\u6838\u5BF9\u56DE\u6267\u4E0E\u6C34\u7CFB\u9694\u79BB\uFF0C\u6700\u540E\u6307\u5411\u51FA\u53E3\u6697\u706F\u8BA9\u5C0F\u72D0\u72F8\u79BB\u5F00\uFF0C\u72EC\u81EA\u7559\u5728\u95E8\u6846\u8FB9\u3002"
     fallbackBackgroundIds: []
   - id: cg-05-rescued
     title: "\u6218\u540E\u5F52\u6765"
@@ -823,3 +831,949 @@ MonoBehaviour:
     speakerId: taki
     expectedText: "\u201C\u6211\u60F3\u79BB\u5F00\u8FD9\u95F4\u8336\u820D\u4F4F\u4E0A\u4E00\u9635\u3002\u5E97\u91CC\u7684\u6D3B\u8BA1\u548C\u5916\u5934\u7684\u8054\u7EDC\uFF0C\u90FD\u4EA4\u4EE3\u59A5\u5E16\u4E86\u518D\u8D70\u3002\u201D"
     audio: {fileID: 8300000, guid: eadafffaf188a444a9c8436e3282f795, type: 3}
+  - id: voice-v20-day1-opening-92f20d4ffa01-1
+    nodeId: day1.opening.92f20d4ffa01.1
+    speakerId: taki
+    expectedText: "\u201C\u2026\u2026\u8D70\u5C94\u4E86\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 34d53b48c145dbe42ae2208252337689, type: 3}
+  - id: voice-v20-day1-opening-335dc0203343-1
+    nodeId: day1.opening.335dc0203343.1
+    speakerId: taki
+    expectedText: "\u201C\u2026\u2026\u8C01\u5728\u90A3\u513F\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: e90843ad460a1f94f9a40c8a5a4f64f5, type: 3}
+  - id: voice-v20-day3-opening-4ec0bf928ea4-1
+    nodeId: day3.opening.4ec0bf928ea4.1
+    speakerId: taki
+    expectedText: "\u201C\u624B\u62FF\u5F00\uFF0C\u522B\u78B0\u6211\u3002\u201D"
+    audio: {fileID: 8300000, guid: 3b5287411f2616446b5d39c92c8aeca5, type: 3}
+  - id: voice-v20-day4-opening-fc4b2fff9c80-1
+    nodeId: day4.opening.fc4b2fff9c80.1
+    speakerId: taki
+    expectedText: "\u201C\u522B\u770B\u5200\u3002\u770B\u7740\u6211\u3002\u201D"
+    audio: {fileID: 8300000, guid: 826a5aca69cb895499d07923a21135a4, type: 3}
+  - id: voice-v20-day1-opening-7811cfd18b84-1
+    nodeId: day1.opening.7811cfd18b84.1
+    speakerId: taki
+    expectedText: "\u201C\u690E\u540D\u2026\u2026\u7ACB\u5E0C\u4E48\u3002\u201D"
+    audio: {fileID: 8300000, guid: dd3851ea59148434d93def7576614937, type: 3}
+  - id: voice-v20-day1-opening-a6f339f04ada-1
+    nodeId: day1.opening.a6f339f04ada.1
+    speakerId: taki
+    expectedText: "\u201C\u2026\u2026\u7B49\u5929\u4EAE\u518D\u8BF4\u3002\u201D"
+    audio: {fileID: 8300000, guid: 7da78af7767dd79499f35c559ced1da2, type: 3}
+  - id: voice-v20-day1-opening-44804770531e-1
+    nodeId: day1.opening.44804770531e.1
+    speakerId: taki
+    expectedText: "\u201C\u540E\u5934\u8FD8\u6709\u6761\u9000\u8DEF\u3002\u201D"
+    audio: {fileID: 8300000, guid: 4032236cb6d7eeb45917f457033af143, type: 3}
+  - id: voice-v20-day1-opening-1c9e0831e055-1
+    nodeId: day1.opening.1c9e0831e055.1
+    speakerId: taki
+    expectedText: "\u201C\u8FD9\u70AD\u2026\u2026\u8C01\u85CF\u8FD9\u513F\u7684\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 71c901522624bf545a054e2896855068, type: 3}
+  - id: voice-v20-day1-opening-b1b88d391afb-1
+    nodeId: day1.opening.b1b88d391afb.1
+    speakerId: taki
+    expectedText: "\u201C\u7089\u706B\u6B63\u65FA\u3002\u5148\u8FDB\u5C4B\u907F\u907F\u98CE\u5427\u3002\u201D"
+    audio: {fileID: 8300000, guid: be46c8de22e254142838d8bb36bb774a, type: 3}
+  - id: voice-v20-day1-opening-604e8f956eb0-1
+    nodeId: day1.opening.604e8f956eb0.1
+    speakerId: taki
+    expectedText: "\u201C\u968F\u4FBF\u6311\u4E00\u5F20\u5750\u5427\u3002\u201D"
+    audio: {fileID: 8300000, guid: 1bfadf7c3a498b44ba1f01321ba9bcae, type: 3}
+  - id: voice-v20-day1-opening-7e6d9d4cf557-1
+    nodeId: day1.opening.7e6d9d4cf557.1
+    speakerId: taki
+    expectedText: "\u201C\u60F3\u7528\u4EC0\u4E48\u8336\u5E95\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 36f7634a89e7b1e44b2434103a6e9d7d, type: 3}
+  - id: voice-v20-day1-opening-69f730a4037d-1
+    nodeId: day1.opening.69f730a4037d.1
+    speakerId: taki
+    expectedText: "\u201C\u8FD9\u94FA\u5B50\u4ECA\u5929\u624D\u91CD\u65B0\u5F00\u5F20\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6d264ca279b65594ba8f47a9104399f6, type: 3}
+  - id: voice-v20-day1-opening-252b802a3abf-1
+    nodeId: day1.opening.252b802a3abf.1
+    speakerId: taki
+    expectedText: "\u201C\u52A0\u4E0D\u52A0\u7CD6\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 7f5aa5c6eb5bf244296769da129f4fe5, type: 3}
+  - id: voice-v20-day1-opening-35fe912d18c4-1
+    nodeId: day1.opening.35fe912d18c4.1
+    speakerId: taki
+    expectedText: "\u201C\u7F50\u5B50\u5148\u7559\u4F60\u624B\u8FB9\u3002\u60F3\u653E\u7684\u65F6\u5019\u81EA\u5DF1\u653E\u3002\u201D"
+    audio: {fileID: 8300000, guid: 2ad662a5f34c76143bbb41d05dc57de4, type: 3}
+  - id: voice-v20-day1-opening-b96c219bf204-1
+    nodeId: day1.opening.b96c219bf204.1
+    speakerId: taki
+    expectedText: "\u201C\u771F\u6CA1\u7528\uFF0C\u4F60\u6309\u5F97\u6307\u8282\u53D1\u767D\u5E72\u4EC0\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 4e09cf562047c8143b70f77fd0ddf560, type: 3}
+  - id: voice-v20-day1-opening-9a8637ea61b9-1
+    nodeId: day1.opening.9a8637ea61b9.1
+    speakerId: taki
+    expectedText: "\u201C\u8FD9\u5757\u539F\u672C\u2026\u2026\u8981\u66F4\u539A\u5B9E\u4E9B\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 00d748cb49e3f3141a8ac8586bb8100f, type: 3}
+  - id: voice-v20-day1-observation-0783d1e0342a-1
+    nodeId: day1.observation.0783d1e0342a.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u4E0B\u4E0D\u53BB\u624B\u5220\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 85381d396599f594b999c5f904d12dbc, type: 3}
+  - id: voice-v20-day1-observation-5d356d539d03-1
+    nodeId: day1.observation.5d356d539d03.1
+    speakerId: taki
+    expectedText: "\u201C\u5343\u628A\u5E74\u524D\u7684\u4E8B\uFF0C\u4F60\u600E\u4E48\u65AD\u5B9A\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: c19bedeeaa6d7874c809341ec0796525, type: 3}
+  - id: voice-v20-day1-conversation-67e6ca9cf774-1
+    nodeId: day1.conversation.67e6ca9cf774.1
+    speakerId: taki
+    expectedText: "\u201C\u522B\u53E0\u6210\u4E00\u645E\uFF0C\u538B\u82B1\u4E86\u5B57\u3002\u4E00\u5F20\u4E00\u5F20\u644A\u5F00\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6666f488174a17544b951f7a535fdee4, type: 3}
+  - id: voice-v20-day1-conversation-a5f04ab0fd0c-1
+    nodeId: day1.conversation.a5f04ab0fd0c.1
+    speakerId: taki
+    expectedText: "\u201C\u54EA\u4E24\u884C\u6253\u67B6\uFF0C\u6307\u51FA\u6765\u6211\u770B\u3002\u201D"
+    audio: {fileID: 8300000, guid: 959008f7b7e6e284aa089fdd4dde2a7b, type: 3}
+  - id: voice-v20-day1-conversation-58495083c236-1
+    nodeId: day1.conversation.58495083c236.1
+    speakerId: taki
+    expectedText: "\u201C\u884C\u95F4\u8FD9\u4E00\u5C0F\u6BB5\uFF0C\u8C01\u540E\u6765\u6DFB\u4E0A\u53BB\u7684\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 8ade385d7048a0f4887aa9efba33798e, type: 3}
+  - id: voice-v20-day1-conversation-7a3a031dd2ed-1
+    nodeId: day1.conversation.7a3a031dd2ed.1
+    speakerId: taki
+    expectedText: "\u201C\u90A3\u5C31\u7A7A\u7740\u3002\u6CA1\u89C1\u7740\u672C\u4EBA\u70B9\u5934\uFF0C\u8C01\u4E5F\u6CA1\u8D44\u683C\u66FF\u5979\u843D\u7B14\u3002\u201D"
+    audio: {fileID: 8300000, guid: 4570a4d725e4a5f41bdc26617e3ef2af, type: 3}
+  - id: voice-v20-day1-conversation-48cfada9d653-1
+    nodeId: day1.conversation.48cfada9d653.1
+    speakerId: taki
+    expectedText: "\u201C\u6211\u5934\u4E00\u56DE\u89C1\u4F60\uFF0C\u600E\u4E48\u77E5\u9053\u3002\u201D"
+    audio: {fileID: 8300000, guid: e7338b059e143cd4792a8f83788541c1, type: 3}
+  - id: voice-v20-day1-conversation-7abb4f7e25e8-1
+    nodeId: day1.conversation.7abb4f7e25e8.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u5E73\u65F6\u5927\u6982\u2026\u2026\u201D"
+    audio: {fileID: 8300000, guid: 3a64e397104ff2c4099024121a832515, type: 3}
+  - id: voice-v20-day1-conversation-12ab103b1749-1
+    nodeId: day1.conversation.12ab103b1749.1
+    speakerId: taki
+    expectedText: "\u201C\u5750\u7089\u8FB9\uFF0C\u8FD8\u662F\u5750\u7A97\u8FB9\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: bd95fd5e6ae92a84e94e72080f033339, type: 3}
+  - id: voice-v20-day1-conversation-5b601447d798-1
+    nodeId: day1.conversation.5b601447d798.1
+    speakerId: taki
+    expectedText: "\u201C\u7A97\u7F1D\u6F0F\u5C71\u98CE\u3002\u8FD9\u4E24\u5F20\u6905\u5B50\uFF0C\u4F60\u81EA\u5DF1\u6311\u3002\u201D"
+    audio: {fileID: 8300000, guid: a42449d870ae05e44a89348eb57e3d44, type: 3}
+  - id: voice-v20-day1-conversation-d48b60dffab7-1
+    nodeId: day1.conversation.d48b60dffab7.1
+    speakerId: taki
+    expectedText: "\u201C\u5730\u65B9\u5BBD\u655E\uFF0C\u6211\u7ED5\u5F97\u5F00\u3002\u201D"
+    audio: {fileID: 8300000, guid: e3b95f4507e2bce48ae47a3d9f000e92, type: 3}
+  - id: voice-v20-day1-pre-brew-1f2c84b57dcb-1
+    nodeId: day1.pre-brew.1f2c84b57dcb.1
+    speakerId: taki
+    expectedText: "\u201C\u5148\u95FB\u95FB\u8FD9\u5473\u884C\u4E0D\u884C\u3002\u201D"
+    audio: {fileID: 8300000, guid: fc59904b09af90b418e37b07e8415cba, type: 3}
+  - id: voice-v20-day1-pre-brew-985de01dd983-1
+    nodeId: day1.pre-brew.985de01dd983.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u65B9\u624D\u90A3\u53E5\u8BDD\u2026\u2026\u201D"
+    audio: {fileID: 8300000, guid: d5fce955772fb38469b9f660ed7a77de, type: 3}
+  - id: voice-v20-day1-departure-c08588345b93-1
+    nodeId: day1.departure.c08588345b93.1
+    speakerId: taki
+    expectedText: "\u201C\u55EF\uFF0C\u6536\u597D\u5427\u3002\u201D"
+    audio: {fileID: 8300000, guid: 08ecdfe443e8051419bfb3bc9c02a1dc, type: 3}
+  - id: voice-v20-day1-departure-13f0c1c665a9-1
+    nodeId: day1.departure.13f0c1c665a9.1
+    speakerId: taki
+    expectedText: "\u201C\u9760\u5DE6\u8D70\u534A\u6B65\uFF0C\u53F3\u524D\u5934\u96E8\u6C34\u51B2\u4E86\u4E2A\u6697\u5751\u3002\u201D"
+    audio: {fileID: 8300000, guid: ba94a858a0ff7754b84fd45234747248, type: 3}
+  - id: voice-v20-day1-post-tea-4d46ce998178-1
+    nodeId: day1.post-tea.4d46ce998178.1
+    speakerId: taki
+    expectedText: "\u201C\u7CD6\u7F50\u5C31\u5728\u4F60\u624B\u8FB9\uFF0C\u968F\u4F60\u653E\u3002\u201D"
+    audio: {fileID: 8300000, guid: e32c2ae5b4e5ab840b86cc51bc481e8f, type: 3}
+  - id: voice-v20-day1-post-tea-28ec4f22ade4-1
+    nodeId: day1.post-tea.28ec4f22ade4.1
+    speakerId: taki
+    expectedText: "\u201C\u5B57\u592A\u591A\uFF0C\u5ACC\u957F\u3002\u201D"
+    audio: {fileID: 8300000, guid: 1ccc49bb50492bc4b99f694cf8b70a88, type: 3}
+  - id: voice-v20-day1-post-tea-8905aca9bef5-1
+    nodeId: day1.post-tea.8905aca9bef5.1
+    speakerId: taki
+    expectedText: "\u201C\u6211\u60F3\u8BA4\u8BC6\u5979\u3002\u201D"
+    audio: {fileID: 8300000, guid: 5bab0d61baf69b746802b6a1db4e0e44, type: 3}
+  - id: voice-v20-day1-post-tea-cc8cf8612838-1
+    nodeId: day1.post-tea.cc8cf8612838.1
+    speakerId: taki
+    expectedText: "\u201C\u60F3\u559D\u8336\u5C31\u63A8\u95E8\u8FDB\u6765\uFF0C\u7089\u5B50\u4E00\u76F4\u70E7\u7740\u3002\u201D"
+    audio: {fileID: 8300000, guid: 51712702838fb044b97bab916b5c3262, type: 3}
+  - id: voice-v20-day2-opening-ffa055300908-1
+    nodeId: day2.opening.ffa055300908.1
+    speakerId: taki
+    expectedText: "\u201C\u5DE6\u8FB9\u591A\u51FA\u4E00\u6307\u3002\u201D"
+    audio: {fileID: 8300000, guid: 28c8c5aaf706b5046bc0825c97b800ed, type: 3}
+  - id: voice-v20-day2-opening-be4f1744e938-1
+    nodeId: day2.opening.be4f1744e938.1
+    speakerId: taki
+    expectedText: "\u201C\u676F\u5E95\u653E\u5F97\u7A33\uFF0C\u6C34\u4E5F\u6CA1\u6F3E\u51FA\u53BB\u3002\u201D"
+    audio: {fileID: 8300000, guid: b774e6d7ac5beba4582092d0da87bb8c, type: 3}
+  - id: voice-v20-day2-opening-ec25c388ca50-1
+    nodeId: day2.opening.ec25c388ca50.1
+    speakerId: taki
+    expectedText: "\u201C\u62C6\u4E86\u91CD\u7F1D\uFF0C\u4ECA\u513F\u508D\u665A\u8D76\u5F97\u53CA\u62FF\u6765\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 2d2159d053b46c248a5d00faf9cc2b6f, type: 3}
+  - id: voice-v20-day2-opening-821c2b61104e-1
+    nodeId: day2.opening.821c2b61104e.1
+    speakerId: taki
+    expectedText: "\u201C\u4ECA\u5929\u6B63\u7F3A\u57AB\u5B50\uFF0C\u5C06\u5C31\u80FD\u7528\u3002\u201D"
+    audio: {fileID: 8300000, guid: 90eea592c95a95a449c74c450695a985, type: 3}
+  - id: voice-v20-day2-opening-e4a9eade1b06-1
+    nodeId: day2.opening.e4a9eade1b06.1
+    speakerId: taki
+    expectedText: "\u201C\u676F\u5B50\u90FD\u538B\u4E0A\u4E86\uFF0C\u8FD8\u6539\u4EC0\u4E48\u3002\u201D"
+    audio: {fileID: 8300000, guid: 13c610cc12db8634985c47768d1d8f82, type: 3}
+  - id: voice-v20-day2-opening-3695a1c47fcf-1
+    nodeId: day2.opening.3695a1c47fcf.1
+    speakerId: taki
+    expectedText: "\u201C\u4ECA\u513F\u8FD8\u662F\u8001\u4F4D\u5B50\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 29cd54ab505400e4fbc616ea63560093, type: 3}
+  - id: voice-v20-day2-opening-b3115d6abf3b-1
+    nodeId: day2.opening.b3115d6abf3b.1
+    speakerId: taki
+    expectedText: "\u201C\u90A3\u8FB9\u6709\u7A7A\u51F3\uFF0C\u5148\u6B47\u811A\u3002\u201D"
+    audio: {fileID: 8300000, guid: 10eb708b7acd66b47a4f4df3485e26e8, type: 3}
+  - id: voice-v20-day2-opening-2c2d85fea9e0-1
+    nodeId: day2.opening.2c2d85fea9e0.1
+    speakerId: taki
+    expectedText: "\u201C\u4EBA\u4E0D\u5728\u5E97\u91CC\u3002\u201D"
+    audio: {fileID: 8300000, guid: 7fa8665fff2803042b5f10201ef21ce7, type: 3}
+  - id: voice-v20-day2-opening-66d3a151e070-1
+    nodeId: day2.opening.66d3a151e070.1
+    speakerId: taki
+    expectedText: "\u201C\u8BF4\u4E0D\u51C6\u3002\u201D"
+    audio: {fileID: 8300000, guid: 57fc21245f80aed41ac2eed280ee0b09, type: 3}
+  - id: voice-v20-day2-opening-5e813b240451-1
+    nodeId: day2.opening.5e813b240451.1
+    speakerId: taki
+    expectedText: "\u201C\u6211\u4E5F\u5728\u627E\u5979\u4E0B\u843D\u3002\u201D"
+    audio: {fileID: 8300000, guid: 098b13402c4d36e449dea391ff4c58fc, type: 3}
+  - id: voice-v20-day2-opening-cbbe0cef1313-1
+    nodeId: day2.opening.cbbe0cef1313.1
+    speakerId: taki
+    expectedText: "\u201C\u2026\u2026\u690E\u540D\u7ACB\u5E0C\u3002\u201D"
+    audio: {fileID: 8300000, guid: 45ff369cbbc91f84e9831cec2350674b, type: 3}
+  - id: voice-v20-day2-opening-547b3c156b87-1
+    nodeId: day2.opening.547b3c156b87.1
+    speakerId: taki
+    expectedText: "\u201C\u540D\u5B57\u8FD8\u8BA4\u5F97\u3002\u522B\u7684\u65E7\u4E8B\uFF0C\u6211\u8BB0\u4E0D\u6E05\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: 7961e27dac0aaa643afe1be151e6ca61, type: 3}
+  - id: voice-v20-day2-conversation-b68a50b129ae-1
+    nodeId: day2.conversation.b68a50b129ae.1
+    speakerId: taki
+    expectedText: "\u201C\u5E95\u4E0B\u90A3\u4EFD\u65E7\u6284\u672C\uFF0C\u4E5F\u662F\u8981\u9001\u7684\u4EF6\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: d6fa85887fc263645806426b5d1d949c, type: 3}
+  - id: voice-v20-day2-conversation-58bd144f4449-1
+    nodeId: day2.conversation.58bd144f4449.1
+    speakerId: taki
+    expectedText: "\u201C\u8FD9\u5C94\u53E3\u4E0D\u80FD\u94BB\u3002\u518D\u5F80\u91CC\u8D70\u5168\u662F\u7EF4\u62A4\u69FD\uFF0C\u79EF\u6C34\u6DF1\uFF0C\u5361\u817F\u3002\u201D"
+    audio: {fileID: 8300000, guid: ac9b310ccf9482b4aac9923d67be57e9, type: 3}
+  - id: voice-v20-day2-conversation-828068370957-1
+    nodeId: day2.conversation.828068370957.1
+    speakerId: taki
+    expectedText: "\u201C\u600E\u4E48\uFF0C\u6211\u8BF4\u5C94\u4E86\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: f8cba5c48785fa042990ef17efd37d49, type: 3}
+  - id: voice-v20-day2-conversation-c9edd1013b56-1
+    nodeId: day2.conversation.c9edd1013b56.1
+    speakerId: taki
+    expectedText: "\u201C\u5F53\u521D\u600E\u4E48\u4F1A\u627E\u4E0A\u4F60\u5E26\u8DEF\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 342427a6f30a05a4f9147e987f7965eb, type: 3}
+  - id: voice-v20-day2-conversation-6fb99be8bc57-1
+    nodeId: day2.conversation.6fb99be8bc57.1
+    speakerId: taki
+    expectedText: "\u201C\u90A3\u5979\u7684\u65E7\u4E8B\uFF0C\u540E\u6765\u5168\u8BB0\u8D77\u6765\u4E86\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 8cb0edc67745c9b41a82bc8e4de434bc, type: 3}
+  - id: voice-v20-day2-conversation-983b7df29394-1
+    nodeId: day2.conversation.983b7df29394.1
+    speakerId: taki
+    expectedText: "\u201C\u957F\u5B89\u6697\u9053\u518D\u591A\uFF0C\u8FFD\u5175\u538B\u5728\u540E\u5934\u8FD8\u80AF\u9886\u4EBA\u8D70\uFF0C\u8FD9\u5C31\u5DF2\u7ECF\u591F\u96BE\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: a6834384f3b96034c9bec6530ead17da, type: 3}
+  - id: voice-v20-day2-pre-brew-eb3546f172cc-1
+    nodeId: day2.pre-brew.eb3546f172cc.1
+    speakerId: taki
+    expectedText: "\u201C\u7BB1\u5B50\u5378\u5730\u4E0A\u3002\u4E49\u8DB3\u538B\u9EBB\u4E86\u5F85\u4F1A\u513F\u600E\u4E48\u4E0B\u5C71\u3002\u201D"
+    audio: {fileID: 8300000, guid: 71f80e8a30bfc164bbebcfef2dd793bd, type: 3}
+  - id: voice-v20-day2-pre-brew-e518be259e4b-1
+    nodeId: day2.pre-brew.e518be259e4b.1
+    speakerId: taki
+    expectedText: "\u201C\u559D\u53E3\u70ED\u7684\u518D\u8D70\uFF0C\u4E0D\u5DEE\u8FD9\u70B9\u65F6\u95F4\u3002\u60F3\u559D\u4EC0\u4E48\u5473\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: d9243052c953c3e41b2457fc8982228c, type: 3}
+  - id: voice-v20-day2-pre-brew-3b98c69c7d5e-1
+    nodeId: day2.pre-brew.3b98c69c7d5e.1
+    speakerId: taki
+    expectedText: "\u201C\u5C31\u6309\u4F60\u5934\u4E00\u53E5\u8BF4\u7684\u6765\u3002\u201D"
+    audio: {fileID: 8300000, guid: c0e7e7b815626934b9be40ea842f8cd8, type: 3}
+  - id: voice-v20-day2-departure-ff6101410c7a-1
+    nodeId: day2.departure.ff6101410c7a.1
+    speakerId: taki
+    expectedText: "\u201C\u884C\u3002\u4F60\u4E5F\u5C11\u4E00\u4E2A\u4EBA\u6478\u9ED1\u53BB\u8D9F\u584C\u8DEF\u3002\u201D"
+    audio: {fileID: 8300000, guid: 86de70f0526eddb4cb4d4b456685f1e1, type: 3}
+  - id: voice-v20-day3-opening-07faf35aa6cb-1
+    nodeId: day3.opening.07faf35aa6cb.1
+    speakerId: taki
+    expectedText: "\u201C\u5916\u5934\u6709\u4EC0\u4E48\u52A8\u9759\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: ee3556f8ecb3c3940a7b512392eba88a, type: 3}
+  - id: voice-v20-day3-opening-959c1068f278-1
+    nodeId: day3.opening.959c1068f278.1
+    speakerId: taki
+    expectedText: "\u201C\u884C\uFF0C\u5750\u91CC\u5934\u3002\u201D"
+    audio: {fileID: 8300000, guid: 5d3876ca2454dfe41ae5ef12a038d388, type: 3}
+  - id: voice-v20-day3-opening-0a154c38be03-1
+    nodeId: day3.opening.0a154c38be03.1
+    speakerId: taki
+    expectedText: "\u201C\u624B\u91CC\u90A3\u8F74\u7EBF\uFF0C\u591F\u7528\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: f3304ffdda1008a4ea8c7041826a2be5, type: 3}
+  - id: voice-v20-day3-opening-6cab686dd28a-1
+    nodeId: day3.opening.6cab686dd28a.1
+    speakerId: taki
+    expectedText: "\u201C\u8BF4\u4E0D\u51C6\u3002\u8336\u820D\u65E7\u76D2\u5B50\u591A\u5F97\u5F88\u3002\u201D"
+    audio: {fileID: 8300000, guid: b47cc9c5a53407c40886fe956a857e7f, type: 3}
+  - id: voice-v20-day3-opening-d5b4e21faf82-1
+    nodeId: day3.opening.d5b4e21faf82.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u81EA\u5DF1\u7559\u4E0B\u7684\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: eb22992d5ce9f424398f6827840d66b6, type: 3}
+  - id: voice-v20-day3-opening-23f2e962cf3b-1
+    nodeId: day3.opening.23f2e962cf3b.1
+    speakerId: taki
+    expectedText: "\u201C\u6211\u77E5\u9053\u3002\u53EF\u6211\u53C8\u62FF\u4E0D\u51C6\u3002\u201D"
+    audio: {fileID: 8300000, guid: 08b31afa7c26f034da99522c74ba2a50, type: 3}
+  - id: voice-v20-day3-pre-brew-ea4bf438f9d1-1
+    nodeId: day3.pre-brew.ea4bf438f9d1.1
+    speakerId: taki
+    expectedText: "\u201C\u706B\u5019\u6025\u4E86\uFF0C\u8336\u5473\u5C31\u6BC1\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: 20d6a0d2c5c8a384e941277626396a60, type: 3}
+  - id: voice-v20-day3-pre-brew-79189dd50f38-1
+    nodeId: day3.pre-brew.79189dd50f38.1
+    speakerId: taki
+    expectedText: "\u201C\u4E0D\u6025\u7740\u5361\u8868\u3002\u5148\u7B49\u6C34\u6C14\u843D\u7A33\uFF0C\u9648\u76AE\u8212\u5F00\u518D\u8BF4\u3002\u201D"
+    audio: {fileID: 8300000, guid: 451f7a7aa4c93844a8300c65eb84b5c6, type: 3}
+  - id: voice-v20-day4-opening-8e1f51908d7a-1
+    nodeId: day4.opening.8e1f51908d7a.1
+    speakerId: taki
+    expectedText: "\u201C\u4ECA\u665A\u8FD8\u7B49\u4EBA\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 4868babb47e063d4fa7993292baa8c56, type: 3}
+  - id: voice-v20-day4-opening-f3f97c1bd55d-1
+    nodeId: day4.opening.f3f97c1bd55d.1
+    speakerId: taki
+    expectedText: "\u201C\u6A90\u53E3\u9AD8\uFF0C\u5F97\u642C\u6728\u68AF\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6dc23c92c9255d94ca6ade4696233cd0, type: 3}
+  - id: voice-v20-day4-opening-176c0c3fc6e6-1
+    nodeId: day4.opening.176c0c3fc6e6.1
+    speakerId: taki
+    expectedText: "\u201C\u4E39\u51E4\u95E8\u90A3\u9053\u95F8\uFF0C\u662F\u4F60\u5F00\u7684\u3002\u201D"
+    audio: {fileID: 8300000, guid: eaf3f24959d07b6438237048adaaa87d, type: 3}
+  - id: voice-v20-day4-observation-95a8d241c9c0-1
+    nodeId: day4.observation.95a8d241c9c0.1
+    speakerId: taki
+    expectedText: "\u201C\u8FD9\u4E32\u5916\u90E8\u901A\u9053\u53F7\uFF0C\u5F53\u665A\u5728\u95E8\u4E0B\u4E5F\u8DF3\u8FC7\u3002\u201D"
+    audio: {fileID: 8300000, guid: aa34a54c8a55816478621b05b8c7bb70, type: 3}
+  - id: voice-v20-day4-observation-844250f40052-1
+    nodeId: day4.observation.844250f40052.1
+    speakerId: taki
+    expectedText: "\u201C\u6743\u9650\u6E90\u5934\uFF0C\u6E05\u6E05\u695A\u695A\u6807\u7740\u4F60\u7684\u540D\u5B57\u3002\u201D"
+    audio: {fileID: 8300000, guid: a1d29282aa045ed4d90e7bebfd10112c, type: 3}
+  - id: voice-v20-day4-observation-ec8a004272f6-1
+    nodeId: day4.observation.ec8a004272f6.1
+    speakerId: taki
+    expectedText: "\u201C\u53EF\u4F60\u540D\u5B57\u540E\u5934\uFF0C\u7D27\u8DDF\u7740\u53E6\u4E00\u6761\u5916\u63A5\u901A\u9053\u3002\u201D"
+    audio: {fileID: 8300000, guid: 51ac7e4b1e622ec4989ae3fbb03f4d70, type: 3}
+  - id: voice-v20-day4-observation-b54d50f81353-1
+    nodeId: day4.observation.b54d50f81353.1
+    speakerId: taki
+    expectedText: "\u201C\u4E24\u7801\u4E8B\u3002\u9999\u79EF\u5BFA\u548C\u4E39\u51E4\u95E8\u9694\u7740\u534A\u5EA7\u57CE\u3002\u201D"
+    audio: {fileID: 8300000, guid: ede15bd6d9f98d84db29a6dfc7e59073, type: 3}
+  - id: voice-v20-day4-observation-1ba974e157f8-1
+    nodeId: day4.observation.1ba974e157f8.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u4EB2\u773C\u770B\u89C1\u5979\u88AB\u63A8\u4E0B\u53BB\u4E86\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: cf2e577453637204a962f8f60764fb54, type: 3}
+  - id: voice-v20-day4-observation-8bcfa159363c-1
+    nodeId: day4.observation.8bcfa159363c.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u6062\u590D\u610F\u8BC6\u4EE5\u540E\uFF0C\u573A\u5B50\u91CC\u7AD9\u7740\u8C01\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 32f10d79ccbea4b40b3780473c574782, type: 3}
+  - id: voice-v20-day4-conversation-fb5a68e773ba-1
+    nodeId: day4.conversation.fb5a68e773ba.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u6253\u7B97\u6838\u5230\u54EA\u4E00\u884C\u624D\u80AF\u6536\u573A\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 177e9cc86d9354841a7387a5526268fc, type: 3}
+  - id: voice-v20-day4-conversation-ebe68f38e8a3-1
+    nodeId: day4.conversation.ebe68f38e8a3.1
+    speakerId: taki
+    expectedText: "\u201C\u5F80\u540E\u9000\u534A\u6B65\u3002\u201D"
+    audio: {fileID: 8300000, guid: 76275fdaef4be954cae9fc0f7b74dbbf, type: 3}
+  - id: voice-v20-day4-conversation-17bd26fff4ad-1
+    nodeId: day4.conversation.17bd26fff4ad.1
+    speakerId: taki
+    expectedText: "\u201C\u54EA\u6761\u6307\u4EE4\u5148\u4E0B\uFF0C\u4F60\u54EA\u4E00\u79D2\u6062\u590D\u610F\u8BC6\u3002\u62C6\u6210\u4E24\u7B14\u8BF4\u3002\u201D"
+    audio: {fileID: 8300000, guid: 58801328324371148ac67fae8889b26d, type: 3}
+  - id: voice-v20-day4-conversation-a567d842abd5-1
+    nodeId: day4.conversation.a567d842abd5.1
+    speakerId: taki
+    expectedText: "\u201C\u4F60\u5F53\u65F6\u8EB2\u5F00\u773C\u795E\u4F4E\u4E0B\u5934\u3002\u522B\u6025\u7740\u62FF\u7CFB\u7EDF\u65E5\u5FD7\u628A\u8FD9\u832C\u76D6\u8FC7\u53BB\u3002\u201D"
+    audio: {fileID: 8300000, guid: 8e2657411dcd841498c31095b245d54b, type: 3}
+  - id: voice-v20-day4-conversation-ca0bbcf3e9df-1
+    nodeId: day4.conversation.ca0bbcf3e9df.1
+    speakerId: taki
+    expectedText: "\u201C\u884C\u4E86\u3002\u73B0\u5728\u7FFB\u51FA\u6765\uFF0C\u770B\u4F60\u90A3\u6BB5\u5916\u63A5\u6307\u4EE4\u3002\u201D"
+    audio: {fileID: 8300000, guid: 4a633e66a91243144ad9b7adc5f76a41, type: 3}
+  - id: voice-v20-day4-pre-brew-24e1149c722d-1
+    nodeId: day4.pre-brew.24e1149c722d.1
+    speakerId: taki
+    expectedText: "\u201C\u559D\u4E0D\u559D\u8336\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 9e8ebb314070aa748aeaacf85fb3d07f, type: 3}
+  - id: voice-v20-day1-opening-58e15774255d-1
+    nodeId: day1.opening.58e15774255d.1
+    speakerId: suyo
+    expectedText: "\u201C\u6253\u6270\u4E86\u2026\u2026\u8FD9\u4E2A\u65F6\u8FB0\uFF0C\u8FD8\u80FD\u8BA8\u676F\u8336\u559D\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 7e7ee0ad2b0f05943af514d0d9e10a12, type: 3}
+  - id: voice-v20-day1-opening-c224a2858edb-1
+    nodeId: day1.opening.c224a2858edb.1
+    speakerId: suyo
+    expectedText: "\u201C\u8981\u6E29\u70ED\u4E9B\u3001\u5E26\u70B9\u6E05\u751C\u7684\u3002\u9999\u6C14\u4E0D\u5FC5\u592A\u70C8\uFF0C\u6DE1\u6DE1\u6563\u7740\u5C31\u597D\u3002\u201D"
+    audio: {fileID: 8300000, guid: e359957b174469c40bf6e601c9eff259, type: 3}
+  - id: voice-v20-day1-opening-960c44a4e75e-1
+    nodeId: day1.opening.960c44a4e75e.1
+    speakerId: suyo
+    expectedText: "\u201C\u4ECE\u524D\u8FC7\u6765\u65F6\u2026\u2026\u603B\u6709\u4EBA\u66FF\u6211\u5B9A\u597D\u8336\u5E95\u3002\u201D"
+    audio: {fileID: 8300000, guid: 516e047a55c8d1d4da5b0316537fb9c2, type: 3}
+  - id: voice-v20-day1-opening-f7d3a15a64a8-1
+    nodeId: day1.opening.f7d3a15a64a8.1
+    speakerId: suyo
+    expectedText: "\u201C\u4E0D\u5FC5\u52B3\u70E6\u3002\u8001\u8EAB\u8FD1\u65E5\u6212\u751C\u3002\u201D"
+    audio: {fileID: 8300000, guid: 7b0d9740b399c1849bf12f48f9902a01, type: 3}
+  - id: voice-v20-day1-opening-7256d60c9f27-1
+    nodeId: day1.opening.7256d60c9f27.1
+    speakerId: suyo
+    expectedText: "\u201C\u2026\u2026\u62B1\u6B49\uFF0C\u5931\u6001\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: ba02569f48c8b8a499d7e7000c38e8cd, type: 3}
+  - id: voice-v20-day1-opening-f861ce617b97-1
+    nodeId: day1.opening.f861ce617b97.1
+    speakerId: suyo
+    expectedText: "\u201C\u90A3\u53EA\u662F\u5E9F\u8FB9\uFF0C\u6CA1\u4EC0\u4E48\u7528\u3002\u201D"
+    audio: {fileID: 8300000, guid: 3359b5c66a6e8d14eb244e9e946c218c, type: 3}
+  - id: voice-v20-day1-opening-5bf5455121ba-1
+    nodeId: day1.opening.5bf5455121ba.1
+    speakerId: suyo
+    expectedText: "\u201C\u5149\u9760\u6307\u8179\u2026\u2026\u4F60\u7ADF\u6478\u5F97\u51FA\u6765\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: fe50246fbb31c74418bbb08fcd45ba7a, type: 3}
+  - id: voice-v20-day1-observation-f116a615f3d8-1
+    nodeId: day1.observation.f116a615f3d8.1
+    speakerId: suyo
+    expectedText: "\u201C\u5927\u6148\u6069\u5BFA\u85CF\u672C\u9662\u50AC\u7740\u8981\u6821\u5B9A\u7A3F\u3002\u5F02\u6587\u80FD\u5F52\u79BB\u7EBF\u5E93\u5B58\u6863\uFF0C\u5C55\u53F0\u4E0A\u5374\u53EA\u51C6\u7559\u4E00\u4EFD\u5B9A\u672C\u3002\u201D"
+    audio: {fileID: 8300000, guid: a303ae5791a04b94d9e6d6d45270d0b3, type: 3}
+  - id: voice-v20-day1-observation-d2564eb7cb76-1
+    nodeId: day1.observation.d2564eb7cb76.1
+    speakerId: suyo
+    expectedText: "\u201C\u90A3\u5929\u767B\u4E0A\u96C1\u5854\u7684\u4EBA\uFF0C\u5404\u81EA\u90FD\u771F\u5207\u770B\u89C1\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: 597597607d26eb9478231e89cf7b231b, type: 3}
+  - id: voice-v20-day1-observation-cd30e9bfc8e5-1
+    nodeId: day1.observation.cd30e9bfc8e5.1
+    speakerId: suyo
+    expectedText: "\u201C\u6211\u8BB0\u5F97\u90A3\u65E5\u5854\u9876\u98CE\u5927\u5F97\u5439\u4E71\u8863\u8896\u3002\u53EF\u6211\u4E5F\u8BB0\u5F97\u4E07\u91CC\u65E0\u98CE\uFF0C\u8FDE\u4E91\u90FD\u4E0D\u52A8\u3002\u4E24\u79CD\u8BB0\u6CD5\u2026\u2026\u5168\u5728\u6211\u8111\u5B50\u91CC\u3002\u201D"
+    audio: {fileID: 8300000, guid: 43f9512207e7c6c4d8d9bb6e0d35ceea, type: 3}
+  - id: voice-v20-day1-observation-e016de8f1d34-1
+    nodeId: day1.observation.e016de8f1d34.1
+    speakerId: suyo
+    expectedText: "\u201C\u4ECA\u65E9\u6211\u5728\u85CF\u672C\u9662\u91CC\uFF0C\u66FF\u4E00\u4F4D\u65E9\u5DF2\u4E0D\u5728\u7684\u6545\u4EBA\u63E1\u4E86\u5927\u534A\u65E5\u7B14\u3002\u7B49\u653E\u4E0B\u72FC\u6BEB\uFF0C\u843D\u6B3E\u65F6\u8FDE\u957F\u5D0E\u7D20\u4E16\u56DB\u4E2A\u5B57\u90FD\u5199\u6B6A\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: 282b37578df8b6d4fa33ebe31623569f, type: 3}
+  - id: voice-v20-day1-conversation-e72e3e5f5729-1
+    nodeId: day1.conversation.e72e3e5f5729.1
+    speakerId: suyo
+    expectedText: "\u201C\u8981\u662F\u524D\u540E\u5BF9\u4E0D\u4E0A\u5462\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 61b2ce94ff4535448b21db5347be9e23, type: 3}
+  - id: voice-v20-day1-conversation-4099e8569193-1
+    nodeId: day1.conversation.4099e8569193.1
+    speakerId: suyo
+    expectedText: "\u201C\u8FD9\u4E00\u884C\u5F02\u6587\u2026\u2026\u6211\u60F3\u66FF\u5B83\u7559\u7740\u3002\u201D"
+    audio: {fileID: 8300000, guid: ceb2e6fe496edc14f80d2c571a24ca5b, type: 3}
+  - id: voice-v20-day1-conversation-a9aeabe28450-1
+    nodeId: day1.conversation.a9aeabe28450.1
+    speakerId: suyo
+    expectedText: "\u201C\u67E5\u4E0D\u51FA\u6765\u3002\u6279\u6CE8\u5199\u5F97\u6025\uFF0C\u6CA1\u7559\u843D\u6B3E\u3002\u201D"
+    audio: {fileID: 8300000, guid: beadb6508e761c04ba994375f3f631c7, type: 3}
+  - id: voice-v20-day1-conversation-646ccb777791-1
+    nodeId: day1.conversation.646ccb777791.1
+    speakerId: suyo
+    expectedText: "\u201C\u660E\u65E9\u6211\u56DE\u9662\u91CC\u5546\u91CF\u4E00\u4E0B\uFF0C\u770B\u8FD9\u4EFD\u7559\u767D\u7684\u672C\u5B50\u80FD\u4E0D\u80FD\u5148\u7167\u6837\u4EA4\u4E0A\u53BB\u3002\u201D"
+    audio: {fileID: 8300000, guid: 88e92dd03d75f554f902ea5f9e907444, type: 3}
+  - id: voice-v20-day1-conversation-e1b60a316c80-1
+    nodeId: day1.conversation.e1b60a316c80.1
+    speakerId: suyo
+    expectedText: "\u201C\u2026\u2026\u5728\u4F60\u773C\u91CC\uFF0C\u6211\u539F\u672C\u8BE5\u662F\u4EC0\u4E48\u6837\u7684\u4EBA\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 32b02b794f57d9c40bb40863e8dcdb1c, type: 3}
+  - id: voice-v20-day1-conversation-09f439cfa0d2-1
+    nodeId: day1.conversation.09f439cfa0d2.1
+    speakerId: suyo
+    expectedText: "\u201C\u6CA1\u5173\u7CFB\uFF0C\u4F60\u53EF\u4EE5\u731C\u4E00\u731C\u3002\u201D"
+    audio: {fileID: 8300000, guid: 53f09afe80202644a9a490625aae0d42, type: 3}
+  - id: voice-v20-day1-conversation-2cc63a654798-1
+    nodeId: day1.conversation.2cc63a654798.1
+    speakerId: suyo
+    expectedText: "\u201C\u2026\u2026\u4F60\u8BF4\u4EC0\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 8b879b22a93bf304b84719800fbcc682, type: 3}
+  - id: voice-v20-day1-conversation-196ec77143a1-1
+    nodeId: day1.conversation.196ec77143a1.1
+    speakerId: suyo
+    expectedText: "\u201C\u5750\u7089\u8FB9\u5427\u3002\u201D"
+    audio: {fileID: 8300000, guid: 00274d771650e6c41b07ea1fcd1e53af, type: 3}
+  - id: voice-v20-day1-conversation-75f7146b25b4-1
+    nodeId: day1.conversation.75f7146b25b4.1
+    speakerId: suyo
+    expectedText: "\u201C\u5750\u8FD9\u5934\u2026\u2026\u4E0D\u4F1A\u6321\u4F60\u6DFB\u70AD\u5012\u6C34\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: d94d0d6962839d84f97ee7f371164dde, type: 3}
+  - id: voice-v20-day1-conversation-abef2c4abfac-1
+    nodeId: day1.conversation.abef2c4abfac.1
+    speakerId: suyo
+    expectedText: "\u201C\u8FD9\u662F\u4ECE\u524D\u66FF\u4EBA\u4FEE\u624B\u8D26\u65F6\u6362\u4E0B\u6765\u7684\u5E9F\u8FB9\uFF0C\u4E0D\u7B97\u4EC0\u4E48\u53E4\u7C4D\uFF0C\u5C31\u662F\u5BFB\u5E38\u672C\u5B50\u3002\u5185\u886C\u7279\u610F\u7559\u5F97\u7EF5\u8584\uFF0C\u56E0\u4E3A\u7528\u672C\u5B50\u7684\u4EBA\u603B\u7231\u968F\u624B\u5BF9\u6298\u585E\u8FDB\u8863\u888B\u3002\u201D"
+    audio: {fileID: 8300000, guid: 07a1e9255cba9044bb2d5608922ffb38, type: 3}
+  - id: voice-v20-day1-pre-brew-3a3bf3c80855-1
+    nodeId: day1.pre-brew.3a3bf3c80855.1
+    speakerId: suyo
+    expectedText: "\u201C\u2026\u2026\u8FD9\u4E2A\u9999\u6C14\u521A\u597D\u3002\u201D"
+    audio: {fileID: 8300000, guid: dc8ba333f35c4c94f84d7db4c0a857a8, type: 3}
+  - id: voice-v20-day1-pre-brew-b3d958c97b01-1
+    nodeId: day1.pre-brew.b3d958c97b01.1
+    speakerId: suyo
+    expectedText: "\u201C\u6162\u70B9\u5440\uFF0C\u676F\u5B50\u90FD\u8981\u88AB\u4F60\u6572\u9192\u5566\u3002\u201D"
+    audio: {fileID: 8300000, guid: 007d994802427844d93ebb5be3d5d465, type: 3}
+  - id: voice-v20-day1-pre-brew-5811d06f61f8-1
+    nodeId: day1.pre-brew.5811d06f61f8.1
+    speakerId: suyo
+    expectedText: "\u201C\u5B9E\u5728\u62B1\u6B49\u2026\u2026\u8111\u5B50\u91CC\u592A\u6742\uFF0C\u6709\u65F6\u4F1A\u5FCD\u4E0D\u4F4F\u5E26\u51FA\u65C1\u4EBA\u7684\u8154\u8C03\u3002\u201D"
+    audio: {fileID: 8300000, guid: 59f0c81d29c50984b97485f2a889f1d2, type: 3}
+  - id: voice-v20-day1-departure-926ef4f6c480-1
+    nodeId: day1.departure.926ef4f6c480.1
+    speakerId: suyo
+    expectedText: "\u201C\u8FD9\u628A\u5C0F\u526A\u8D81\u624B\uFF0C\u660E\u5929\u9662\u91CC\u4FEE\u4E66\u8FD8\u8981\u7528\u3002\u201D"
+    audio: {fileID: 8300000, guid: 5f33151cbe61b544cb8ae51b80947601, type: 3}
+  - id: voice-v20-day1-post-tea-4064d9bc536a-1
+    nodeId: day1.post-tea.4064d9bc536a.1
+    speakerId: suyo
+    expectedText: "\u201C\u8FD9\u4E00\u76CF\u2026\u2026\u6211\u60F3\u81EA\u5DF1\u52A0\u4E00\u70B9\u7CD6\u3002\u201D"
+    audio: {fileID: 8300000, guid: 15fbb9172fbce3f4db31ed702aa1277a, type: 3}
+  - id: voice-v20-day1-post-tea-c7dcf2a68a14-1
+    nodeId: day1.post-tea.c7dcf2a68a14.1
+    speakerId: suyo
+    expectedText: "\u201C\u55EF\u2026\u2026\u8FD9\u6837\u5C31\u5F88\u597D\u3002\u201D"
+    audio: {fileID: 8300000, guid: 3c25fe46600172142b85259c3506a60f, type: 3}
+  - id: voice-v20-day1-post-tea-0d3fa8decec5-1
+    nodeId: day1.post-tea.0d3fa8decec5.1
+    speakerId: suyo
+    expectedText: "\u201C\u4ECE\u524D\u90A3\u4F4D\u59D1\u5A18\u2026\u2026\u4E5F\u5E38\u8BF4\u8FD8\u5DEE\u4E00\u70B9\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6f5d3e633b9d3764091d2f5d31265849, type: 3}
+  - id: voice-v20-day1-post-tea-ea5f4b0c2962-1
+    nodeId: day1.post-tea.ea5f4b0c2962.1
+    speakerId: suyo
+    expectedText: "\u201C\u5BF9\u4E0D\u4F4F\uFF0C\u6211\u5B9E\u5728\u8FA8\u4E0D\u6E05\u4E86\u2026\u2026\u4ECA\u65E5\u5165\u53E3\u7684\u6BCF\u4E00\u5473\uFF0C\u90FD\u50CF\u662F\u66FF\u65C1\u4EBA\u559D\u8FC7\u7684\u3002\u201D"
+    audio: {fileID: 8300000, guid: bc9c253f2ce34f34eb111977e8550bef, type: 3}
+  - id: voice-v20-day1-post-tea-92051fc27e81-1
+    nodeId: day1.post-tea.92051fc27e81.1
+    speakerId: suyo
+    expectedText: "\u201C\u53EB\u5343\u65E9\u7231\u97F3\u3002\u201D"
+    audio: {fileID: 8300000, guid: 7a146a077d5900e468ee6608a21977ce, type: 3}
+  - id: voice-v20-day1-post-tea-cb29e1e73750-1
+    nodeId: day1.post-tea.cb29e1e73750.1
+    speakerId: suyo
+    expectedText: "\u201C\u542C\u4F60\u7684\u795E\u8272\u2026\u2026\u4F60\u8BA4\u8BC6\u5979\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 392a1677a2ad077489e67b868e5604c5, type: 3}
+  - id: voice-v20-day1-post-tea-2c6b4eb2271d-1
+    nodeId: day1.post-tea.2c6b4eb2271d.1
+    speakerId: suyo
+    expectedText: "\u201C\u662F\u5979\u7684\u62A4\u536B\u3002\u4E5F\u662F\u5979\u559C\u6B22\u7684\u4EBA\u3002\u201D"
+    audio: {fileID: 8300000, guid: ebd10b88b1c9bf448bf237df91c0bcee, type: 3}
+  - id: voice-v20-day1-post-tea-dfefeed89437-1
+    nodeId: day1.post-tea.dfefeed89437.1
+    speakerId: suyo
+    expectedText: "\u201C\u82E5\u662F\u4E0D\u5ACC\u6253\u6270\uFF0C\u660E\u5929\u6211\u8FD8\u80FD\u518D\u6765\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: ce86664ad74c28a45ab38c6dd817a04b, type: 3}
+  - id: voice-v20-day1-post-tea-119fadebf637-1
+    nodeId: day1.post-tea.119fadebf637.1
+    speakerId: suyo
+    expectedText: "\u201C\u90A3\u660E\u513F\u6211\u7EC7\u5757\u65B0\u676F\u57AB\u5E26\u8FC7\u6765\u3002\u8FD9\u5757\u8FB9\u89D2\u78E8\u5F97\u5389\u5BB3\u2026\u2026\u5B9E\u5728\u592A\u65E7\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: ffa5e1a97da3bf84fbaad301825b17a4, type: 3}
+  - id: voice-v20-day2-opening-827c1aa67096-1
+    nodeId: day2.opening.827c1aa67096.1
+    speakerId: suyo
+    expectedText: "\u201C\u624B\u8FB9\u53EA\u5269\u4E24\u80A1\u6742\u8272\u4F59\u7EBF\u3002\u6309\u65E7\u89C4\u77E9\uFF0C\u65E9\u8BE5\u62C6\u51C0\u4E00\u80A1\u91CD\u8D77\u9488\u7684\u3002\u201D"
+    audio: {fileID: 8300000, guid: 5949a3ee97f5b074b9802b63e25b0ec0, type: 3}
+  - id: voice-v20-day2-opening-b26eb46fd43b-1
+    nodeId: day2.opening.b26eb46fd43b.1
+    speakerId: suyo
+    expectedText: "\u201C\u90A3\u6015\u662F\u8981\u7B49\u5230\u660E\u665A\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: d16800cd69cbb1447becf8d647240dbb, type: 3}
+  - id: voice-v20-day2-opening-3334be4557dc-1
+    nodeId: day2.opening.3334be4557dc.1
+    speakerId: suyo
+    expectedText: "\u201C\u4F60\u82E5\u5ACC\u9488\u811A\u6742\u4E71\uFF0C\u6211\u73B0\u5728\u5E26\u56DE\u53BB\u62C6\u6539\uFF0C\u4E0D\u5F3A\u7559\u3002\u201D"
+    audio: {fileID: 8300000, guid: 75863fdb2f7356b4c90cc6a56f749316, type: 3}
+  - id: voice-v20-day2-opening-abf098a0bf9e-1
+    nodeId: day2.opening.abf098a0bf9e.1
+    speakerId: suyo
+    expectedText: "\u201C\u501F\u4F60\u7A97\u8FB9\u4E00\u89D2\u3002\u65E7\u7EB8\u90FD\u6536\u8FDB\u6CB9\u5E03\u5305\u4E86\uFF0C\u4E0D\u5360\u53F0\u9762\u3002\u201D"
+    audio: {fileID: 8300000, guid: 0ea4d46829ff06446bb475d279d62527, type: 3}
+  - id: voice-v20-day2-departure-3dcdb4c618c6-1
+    nodeId: day2.departure.3dcdb4c618c6.1
+    speakerId: suyo
+    expectedText: "\u201C\u5979\u4EE5\u524D\u53CD\u590D\u5FF5\u8FC7\u5F88\u591A\u904D\u8FD9\u4E2A\u540D\u5B57\u3002\u6211\u7CCA\u6D82\uFF0C\u4ECE\u524D\u603B\u8BB0\u4E0D\u7262\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6540dc832ba07954d929b2b6dcff84ee, type: 3}
+  - id: voice-v20-day3-opening-ae81327f69c1-1
+    nodeId: day3.opening.ae81327f69c1.1
+    speakerId: suyo
+    expectedText: "\u201C\u2026\u2026\u7A97\u5916\u98D8\u8FDB\u6765\u4E00\u70B9\u5473\u513F\u3002\u201D"
+    audio: {fileID: 8300000, guid: efedbd58b1893184489e6be774c5eeb1, type: 3}
+  - id: voice-v20-day3-opening-5bfd2a0f6830-1
+    nodeId: day3.opening.5bfd2a0f6830.1
+    speakerId: suyo
+    expectedText: "\u201C\u4ECA\u591C\u2026\u2026\u6211\u80FD\u632A\u53BB\u91CC\u4FA7\u5750\u4E48\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 36d8743a26cd5794bbb0820ec50f5b20, type: 3}
+  - id: voice-v20-day3-opening-722b4700f663-1
+    nodeId: day3.opening.722b4700f663.1
+    speakerId: suyo
+    expectedText: "\u201C\u4E0D\u662F\u5ACC\u5C71\u98CE\u51C9\u3002\u6211\u53EA\u662F\u2026\u2026\u53D7\u4E0D\u4F4F\u90A3\u4E2A\u5473\u3002\u201D"
+    audio: {fileID: 8300000, guid: cf7747bb2de62124191e6d0bb8ec9a98, type: 3}
+  - id: voice-v20-day3-opening-9247ed098e26-1
+    nodeId: day3.opening.9247ed098e26.1
+    speakerId: suyo
+    expectedText: "\u201C\u591F\u6536\u5B8C\u6700\u540E\u4E00\u5708\u9488\u811A\u3002\u201D"
+    audio: {fileID: 8300000, guid: 44210787e72b94a46b1e9541a200c002, type: 3}
+  - id: voice-v20-day4-opening-15ff14a0a876-1
+    nodeId: day4.opening.15ff14a0a876.1
+    speakerId: suyo
+    expectedText: "\u201C\u6CA1\u7B49\u8C01\u3002\u4ECA\u5929\u987A\u624B\uFF0C\u60F3\u591A\u6446\u4E00\u53EA\u3002\u201D"
+    audio: {fileID: 8300000, guid: 2e613ca2a67fe5047b18ec3c0fac52d6, type: 3}
+  - id: voice-v20-day4-opening-7530cb019a0f-1
+    nodeId: day4.opening.7530cb019a0f.1
+    speakerId: suyo
+    expectedText: "\u201C\u8FD9\u5904\u9488\u811A\u677E\u4E86\u3002\u660E\u513F\u96E8\u6B47\u4E86\uFF0C\u6211\u8E29\u4E0A\u53BB\u91CD\u65B0\u7F1D\u7D27\u3002\u201D"
+    audio: {fileID: 8300000, guid: 46cf6068f36020a44840c2d11701993e, type: 3}
+  - id: voice-v20-day4-opening-fc267f2589d9-1
+    nodeId: day4.opening.fc267f2589d9.1
+    speakerId: suyo
+    expectedText: "\u201C\u4F60\u5728\u5E95\u4E0B\u66FF\u6211\u6276\u7A33\u5C31\u597D\u3002\u201D"
+    audio: {fileID: 8300000, guid: 2ab86b36a0c58344589a5fe3217edb7b, type: 3}
+  - id: voice-v20-day1-post-tea-6d14e28fef1e-1
+    nodeId: day1.post-tea.6d14e28fef1e.1
+    speakerId: anon
+    expectedText: "\u201C\u5582\uFF0C\u4F60\u8FDE\u5FF5\u90FD\u6CA1\u5FF5\u8FC7\u4E00\u904D\u597D\u4E0D\u597D\uFF01\u201D"
+    audio: {fileID: 8300000, guid: b4767812c7d446545a7ceedc7d7545bb, type: 3}
+  - id: voice-v20-day1-post-tea-6e45ac3de4ae-1
+    nodeId: day1.post-tea.6e45ac3de4ae.1
+    speakerId: anon
+    expectedText: "\u201C\u600E\u4E48\u6837\u600E\u4E48\u6837\uFF0C\u591F\u9999\u5427\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 3ac1f1a9ebbdc73448dc2ea1d84bc68f, type: 3}
+  - id: voice-v20-day1-post-tea-b66d95d4ed19-1
+    nodeId: day1.post-tea.b66d95d4ed19.1
+    speakerId: anon
+    expectedText: "\u201C\u4E0D\u884C\uFF0C\u6211\u8F9B\u8F9B\u82E6\u82E6\u8D77\u7684\u597D\u540D\u5B57\uFF0C\u53EF\u4E0D\u80FD\u914D\u8FD9\u4E48\u82E6\u7684\u6C64\uFF01\u201D"
+    audio: {fileID: 8300000, guid: 22b3865ec1e8d92499d31b73464198b8, type: 3}
+  - id: voice-v20-day1-post-tea-3a923934ae73-1
+    nodeId: day1.post-tea.3a923934ae73.1
+    speakerId: anon
+    expectedText: "\u201C\u67D0\u4EBA\u80CC\u57CE\u5357\u5341\u51E0\u4E2A\u574A\u95E8\u6362\u73ED\u8868\u7684\u65F6\u5019\uFF0C\u53EF\u6CA1\u5ACC\u5B57\u591A\u3002\u201D"
+    audio: {fileID: 8300000, guid: e3af49ba564208847a8184d45c4568f8, type: 3}
+  - id: voice-v20-day1-post-tea-e5ec2ec4c36f-1
+    nodeId: day1.post-tea.e5ec2ec4c36f.1
+    speakerId: anon
+    expectedText: "\u201C\u6162\u70B9\u5440\uFF0C\u676F\u5B50\u90FD\u8981\u88AB\u4F60\u6572\u9192\u5566\u3002\u201D"
+    audio: {fileID: 8300000, guid: 940b7e8ae798af1469347ed7e91f9666, type: 3}
+  - id: voice-v20-day1-post-tea-1a0acd8bde9d-1
+    nodeId: day1.post-tea.1a0acd8bde9d.1
+    speakerId: anon
+    expectedText: "\u201C\u2026\u2026\u597D\u5427\uFF0C\u4E24\u5C0F\u64AE\u3002\u5C31\u4E24\u5C0F\u64AE\uFF01\u201D"
+    audio: {fileID: 8300000, guid: 6093e7855f9eddd408347fd98f5e2018, type: 3}
+  - id: voice-v20-day1-post-tea-92960c558335-1
+    nodeId: day1.post-tea.92960c558335.1
+    speakerId: anon
+    expectedText: "\u201C\u7ACB\u5E0C\uFF0C\u4F60\u8BF4\u4EE5\u540E\u771F\u5F00\u5F20\u4E86\uFF0C\u5BA2\u4EBA\u559D\u5B8C\u53EA\u6765\u8FD9\u4E00\u56DE\u600E\u4E48\u529E\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 1efc45f34605fc04d86c1aaf20072255, type: 3}
+  - id: voice-v20-day2-opening-50932a40babc-1
+    nodeId: day2.opening.50932a40babc.1
+    speakerId: eri
+    expectedText: "\u201C\u501F\u8FC7\u4E00\u4E0B\u2026\u2026\u522B\u642D\u624B\uFF0C\u6211\u81EA\u5DF1\u642C\u5F97\u52A8\u3002\u201D"
+    audio: {fileID: 8300000, guid: 930ac975c4e573f4fb97dbf26dc9a604, type: 3}
+  - id: voice-v20-day2-opening-6f63b93b0ae0-1
+    nodeId: day2.opening.6f63b93b0ae0.1
+    speakerId: eri
+    expectedText: "\u201C\u4E0D\u5750\u4E86\uFF0C\u8D76\u7740\u4EA4\u4EF6\u3002\u5343\u65E9\u7231\u97F3\u5728\u4E0D\u5728\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 030ee6eef4516e048a995a6ec4147654, type: 3}
+  - id: voice-v20-day2-opening-e28412374351-1
+    nodeId: day2.opening.e28412374351.1
+    speakerId: eri
+    expectedText: "\u201C\u897F\u5E02\u53D1\u8FC7\u6765\u7684\u6025\u4EF6\uFF0C\u5355\u5B50\u4E0A\u5199\u6B7B\u672C\u4EBA\u4EB2\u6536\u3002\u201D"
+    audio: {fileID: 8300000, guid: 725f7f5cbf7f8d343a9d53086d76b13b, type: 3}
+  - id: voice-v20-day2-opening-fe2d9ff5e972-1
+    nodeId: day2.opening.fe2d9ff5e972.1
+    speakerId: eri
+    expectedText: "\u201C\u90A3\u5979\u51E0\u65F6\u56DE\u6765\uFF1F\u5355\u5B50\u5FEB\u903E\u671F\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: 80a7850f45ad6ea428dc3fdb229b4f0d, type: 3}
+  - id: voice-v20-day2-opening-03555aa88e1c-1
+    nodeId: day2.opening.03555aa88e1c.1
+    speakerId: eri
+    expectedText: "\u201C\u6211\u4E0A\u56DE\u8DD1\u8FD9\u6761\u7EBF\uFF0C\u770B\u5E97\u7684\u4E0D\u662F\u4F60\u3002\u201D"
+    audio: {fileID: 8300000, guid: d69b1428ffe367747890789f5ab9717d, type: 3}
+  - id: voice-v20-day2-opening-90aa1710d45f-1
+    nodeId: day2.opening.90aa1710d45f.1
+    speakerId: eri
+    expectedText: "\u201C\u884C\uFF0C\u90A3\u4F60\u5148\u66FF\u6211\u634E\u53E5\u8BDD\u3002\u5C31\u8BF4\u897F\u5E02\u795E\u884C\u5BA2\u9A7F\u7684\u4E50\u5948\u6765\u8FC7\uFF0C\u65E7\u4EF6\u4E00\u76F4\u6CA1\u9000\u9A7F\u3002\u5979\u4E00\u542C\u5C31\u61C2\u3002\u201D"
+    audio: {fileID: 8300000, guid: 9c66e20016bea7947aaef0c12829923f, type: 3}
+  - id: voice-v20-day2-opening-4a67251595ff-1
+    nodeId: day2.opening.4a67251595ff.1
+    speakerId: eri
+    expectedText: "\u201C\u6211\u8EB2\u7740\u57CE\u5357\u5DE1\u68C0\u7ED5\u4E86\u4E09\u6761\u6697\u9053\u4E0A\u6765\uFF0C\u8FDE\u4E00\u53E5\u53E3\u4FE1\u90FD\u4E0D\u80AF\u4EE3\u4F20\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 60803c8b2b6886944a038b3fa6b4b400, type: 3}
+  - id: voice-v20-day2-opening-74e6762e6cd6-1
+    nodeId: day2.opening.74e6762e6cd6.1
+    speakerId: eri
+    expectedText: "\u201C\u2026\u2026\u4F60\u53EB\u4EC0\u4E48\u540D\u5B57\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 5b2d5e9185475e4418e9f0d8a552d2e1, type: 3}
+  - id: voice-v20-day2-opening-9532eb73ed3c-1
+    nodeId: day2.opening.9532eb73ed3c.1
+    speakerId: eri
+    expectedText: "\u201C\u4F60\u518D\u5FF5\u4E00\u904D\u3002\u201D"
+    audio: {fileID: 8300000, guid: defc87e37b5ed634fb550c12e4f81260, type: 3}
+  - id: voice-v20-day2-conversation-d954b20ede84-1
+    nodeId: day2.conversation.d954b20ede84.1
+    speakerId: eri
+    expectedText: "\u201C\u897F\u5E02\u6709\u4EBA\u585E\u6211\u7684\u6025\u4EF6\uFF0C\u4ECE\u4F53\u9A8C\u9986\u5939\u51FA\u6765\u7684\u3002756
+      \u5E74\u90A3\u4F1A\u513F\u7684\u65E7\u5BB6\u4E66\uFF0C\u5199\u4FE1\u7684\u4EBA\u6CA1\u7B49\u6765\u56DE\u97F3\uFF0C\u5C55\u9986\u5BFC\u89C8\u5012\u7701\u4E8B\uFF0C\u4E09\u53E5\u8BDD\u5C31\u7FFB\u7BC7\u6210\u2018\u79E9\u5E8F\u6062\u590D\u2019\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6dae1505f3a5dd14393b43acee98261b, type: 3}
+  - id: voice-v20-day2-conversation-c3c2602c23a2-1
+    nodeId: day2.conversation.c3c2602c23a2.1
+    speakerId: eri
+    expectedText: "\u201C\u5148\u6401\u5916\u4FA7\uFF0C\u522B\u8DDF\u6211\u8981\u4EA4\u7684\u90A3\u5C01\u6DF7\u4E32\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: 8ed5c8b42f6b8d3459b00e03c9391ef9, type: 3}
+  - id: voice-v20-day2-conversation-7bccdfc8674e-1
+    nodeId: day2.conversation.7bccdfc8674e.1
+    speakerId: eri
+    expectedText: "\u201C\u73B0\u5728\u65E9\u94FA\u5E73\u80FD\u8D70\u8F66\u4E86\u3002\u69FD\u9876\u6CA1\u5C01\u6B7B\u3001\u53EA\u80FD\u8D9F\u6C34\u94BB\u8FDB\u53BB\u90A3\u662F\u51E0\u5E74\u524D\u7684\u65E7\u8DEF\u51B5\uFF0C\u4F60\u5012\u8BB0\u5F97\u6BD4\u9A7F\u7AD9\u8001\u56FE\u8FD8\u7EC6\u3002\u201D"
+    audio: {fileID: 8300000, guid: d75a1c2dc93bc334c8150dc048e44875, type: 3}
+  - id: voice-v20-day2-conversation-56b0ff208044-1
+    nodeId: day2.conversation.56b0ff208044.1
+    speakerId: eri
+    expectedText: "\u201C\u6700\u65E9\u51FA\u57CE\u90A3\u622A\u6211\u6CA1\u8D76\u4E0A\uFF0C\u53EA\u542C\u5979\u63D0\u8FC7\u4E00\u5634\u3002\u56FE\u4E0A\u753B\u7684\u662F\u540E\u6765\u90A3\u56DE\uFF0C\u4F60\u4EEC\u5728\u897F\u5E02\u5916\u56F4\u53C8\u906D\u4EBA\u54AC\u5C3E\uFF0C\u662F\u6211\u8D34\u7740\u6697\u6E20\u9886\u7684\u8DEF\u3002\u201D"
+    audio: {fileID: 8300000, guid: 33dfefa4d9bd1504f936271929ffed3b, type: 3}
+  - id: voice-v20-day2-conversation-c778b0ab2a98-1
+    nodeId: day2.conversation.c778b0ab2a98.1
+    speakerId: eri
+    expectedText: "\u201C\u6211\u5A18\u65E9\u5E74\u649E\u89C1\u8FC7\u5E38\u8F89\u6697\u91CC\u62BC\u4EBA\u3002\u6CA1\u8FC7\u4E24\u5929\u4ED6\u4EEC\u5C31\u6478\u4E0A\u95E8\uFF0C\u5634\u4E0A\u8BF4\u66FF\u5979\u7A33\u795E\u6CBB\u75C5\u3002\u7B49\u2018\u6CBB\u2019\u5B8C\uFF0C\u5979\u8FDE\u81EA\u5BB6\u574A\u95E8\u90FD\u4E0D\u8BA4\u5F97\uFF0C\u534A\u591C\u5149\u7740\u811A\u603B\u5F80\u5916\u95EF\u3002\u201D"
+    audio: {fileID: 8300000, guid: 8b8364e275ce7f948b77c1b3bc1ebe81, type: 3}
+  - id: voice-v20-day2-conversation-cad171565653-1
+    nodeId: day2.conversation.cad171565653.1
+    speakerId: eri
+    expectedText: "\u201C\u6211\u625B\u7740\u5979\u8FDE\u591C\u8DD1\u51FA\u897F\u5E02\u3002\u649E\u89C1\u4F60\u4EEC\u90A3\u665A\uFF0C\u5979\u8FDE\u51B7\u70ED\u90FD\u5206\u4E0D\u6E05\u3002\u7231\u97F3\u6CA1\u5ACC\u70E6\uFF0C\u6309\u7740\u5979\u5750\u4E0B\uFF0C\u51B7\u8336\u70ED\u6C34\u4E00\u6837\u6837\u8BD5\uFF0C\u540E\u6765\u6211\u5A18\u5C45\u7136\u80FD\u5B89\u7A33\u7761\u6574\u5BBF\u4E86\u3002\u201D"
+    audio: {fileID: 8300000, guid: fcdc99a16ebce9a4d9635e603618b860, type: 3}
+  - id: voice-v20-day2-conversation-13b72dd5eb1e-1
+    nodeId: day2.conversation.13b72dd5eb1e.1
+    speakerId: eri
+    expectedText: "\u201C\u6CA1\u3002\u201D"
+    audio: {fileID: 8300000, guid: db9c14b4b8cbcc446a82ece96cb2f3ee, type: 3}
+  - id: voice-v20-day2-conversation-00efbbd0ef8f-1
+    nodeId: day2.conversation.00efbbd0ef8f.1
+    speakerId: eri
+    expectedText: "\u201C\u7F3A\u6389\u7684\u90A3\u622A\uFF0C\u600E\u4E48\u590D\u8FF0\u90FD\u50CF\u5728\u8BB2\u5916\u4EBA\u7684\u4E8B\u3002\u4E0D\u8FC7\u5979\u5982\u4ECA\u80FD\u634F\u9488\u7F1D\u6D3B\u4E86\u3002\u8FD9\u679A\u62A4\u8EAB\u7ED3\u62C6\u4E86\u91CD\u7F16\u4E09\u56DE\uFF0C\u624D\u6536\u5F97\u8FD9\u4E48\u7D27\u5B9E\u3002\u201D"
+    audio: {fileID: 8300000, guid: f282035f4dfc5b649af9fc40993bb73c, type: 3}
+  - id: voice-v20-day2-conversation-30234ff68eb9-1
+    nodeId: day2.conversation.30234ff68eb9.1
+    speakerId: eri
+    expectedText: "\u201C\u540E\u6765\u66FF\u4F60\u4EEC\u9886\u9053\uFF0C\u7EAF\u7CB9\u662F\u897F\u5E02\u5F80\u5357\u90A3\u4E9B\u7834\u6C9F\u6211\u8DD1\u719F\u4E86\uFF0C\u521A\u597D\u987A\u811A\u3002\u54EA\u6709\u5916\u5934\u4F20\u5F97\u90A3\u4E48\u7384\u4E4E\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6663ec7704417fe41aa1dc216f9bc8af, type: 3}
+  - id: voice-v20-day2-conversation-b2d682d38819-1
+    nodeId: day2.conversation.b2d682d38819.1
+    speakerId: eri
+    expectedText: "\u201C\u5C11\u5938\u4EBA\u2026\u2026\u90A3\u665A\u6DB5\u6D1E\u584C\u4E86\u4E24\u6BB5\uFF0C\u6211\u53EA\u662F\u63D0\u524D\u81EA\u5DF1\u8D9F\u8FC7\u4E00\u8D9F\u3002\u201D"
+    audio: {fileID: 8300000, guid: c7c3817c7718ee74681c076a778fdd66, type: 3}
+  - id: voice-v20-day2-conversation-c9db947e9c36-1
+    nodeId: day2.conversation.c9db947e9c36.1
+    speakerId: eri
+    expectedText: "\u201C\u5FC3\u91CC\u6709\u5E95\uFF0C\u624D\u6562\u9886\u4F60\u4EEC\u94BB\u3002\u201D"
+    audio: {fileID: 8300000, guid: ed46234da67019e40b1d7db75a981312, type: 3}
+  - id: voice-v20-day2-pre-brew-51464eda8831-1
+    nodeId: day2.pre-brew.51464eda8831.1
+    speakerId: eri
+    expectedText: "\u201C\u4E0D\u7528\u9EBB\u70E6\uFF0C\u6B47\u4E24\u53E3\u6211\u5C31\u5F97\u8D76\u8DEF\u3002\u201D"
+    audio: {fileID: 8300000, guid: f1bd982c6374d39409db8147aa2acbd4, type: 3}
+  - id: voice-v20-day2-pre-brew-efae2d5185b8-1
+    nodeId: day2.pre-brew.efae2d5185b8.1
+    speakerId: eri
+    expectedText: "\u201C\u751C\u4E00\u70B9\u7684\u3002\u201D"
+    audio: {fileID: 8300000, guid: da3c671e13088f54e93f37cc3b43dd30, type: 3}
+  - id: voice-v20-day2-pre-brew-c74dc2aa8572-1
+    nodeId: day2.pre-brew.c74dc2aa8572.1
+    speakerId: eri
+    expectedText: "\u201C\u5176\u5B9E\u968F\u4FBF\u6CE1\u70B9\u4EC0\u4E48\u90FD\u884C\uFF0C\u80FD\u6696\u80C3\u5C31\u884C\u3002\u201D"
+    audio: {fileID: 8300000, guid: 3d1d62294196114469b607a84a950993, type: 3}
+  - id: voice-v20-day2-pre-brew-96b2592e9ea6-1
+    nodeId: day2.pre-brew.96b2592e9ea6.1
+    speakerId: eri
+    expectedText: "\u201C\u2026\u2026\u90A3\u5C31\u751C\u4E00\u70B9\u3002\u522B\u6CE1\u592A\u70EB\uFF0C\u6211\u8D76\u7740\u559D\u3002\u201D"
+    audio: {fileID: 8300000, guid: 28c46f9d3b187204d874419eae985f7c, type: 3}
+  - id: voice-v20-day2-departure-79942a03c507-1
+    nodeId: day2.departure.79942a03c507.1
+    speakerId: eri
+    expectedText: "\u201C\u2026\u2026\u8C22\u4E86\u3002\u522B\u770B\u6211\uFF0C\u5C31\u662F\u5361\u6263\u6CE1\u6C34\u53D1\u6DA9\u3002\u201D"
+    audio: {fileID: 8300000, guid: 30e9528cf80d92c4fb084d7c1b3272dc, type: 3}
+  - id: voice-v20-day2-departure-540c45f7b5f2-1
+    nodeId: day2.departure.540c45f7b5f2.1
+    speakerId: eri
+    expectedText: "\u201C\u8FD9\u76D2\u5B50\u5148\u653E\u4F60\u8FD9\u513F\u3002\u6709\u7EB8\u4FE1\u5C31\u538B\u53BB\u65E7\u9A7F\uFF0C\u8BA4\u51C6\u6697\u8BB0\u3002\u78B0\u4E0A\u6025\u4E8B\u5207\u5355\u5411\u9891\u9053\u542C\u53E3\u8BAF\uFF0C\u5C71\u91CC\u53EA\u542C\u4E0D\u56DE\uFF0C\u4E0D\u7528\u62A5\u4F4D\u7F6E\u3002\u201D"
+    audio: {fileID: 8300000, guid: 7e51e27a5510d034185d8c2769fc5494, type: 3}
+  - id: voice-v20-day2-departure-bd8fc41307a7-1
+    nodeId: day2.departure.bd8fc41307a7.1
+    speakerId: eri
+    expectedText: "\u201C\u6240\u4EE5\u8033\u6735\u542C\u89C1\u7684\u5148\u6253\u4E2A\u6298\uFF0C\u522B\u6025\u7740\u5168\u4FE1\u3002\u771F\u5047\u53BB\u65E7\u9A7F\u6838\u624B\u5199\u56DE\u6267\uFF0C\u5BFB\u5E38\u8054\u7EDC\u8FD8\u662F\u6258\u7EB8\u4FE1\u7A33\u59A5\u3002\u201D"
+    audio: {fileID: 8300000, guid: cd0a513158687794288d91a0d5d9ee1b, type: 3}
+  - id: voice-v20-day2-departure-065d16a14890-1
+    nodeId: day2.departure.065d16a14890.1
+    speakerId: eri
+    expectedText: "\u201C\u2026\u2026\u690E\u540D\u7ACB\u5E0C\u3002\u201D"
+    audio: {fileID: 8300000, guid: 47740376f49e3c24a8bb3c2d302c829e, type: 3}
+  - id: voice-v20-day3-opening-9893190519b4-1
+    nodeId: day3.opening.9893190519b4.1
+    speakerId: tomori
+    expectedText: "\u201C\u6253\u6270\u3002\u8BF7\u95EE\u73B0\u5728\u65B9\u4FBF\u5165\u5185\u5417\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 3101f1902cac2f64db2448e7e5351e2d, type: 3}
+  - id: voice-v20-day3-opening-b0c2f9dfda9b-1
+    nodeId: day3.opening.b0c2f9dfda9b.1
+    speakerId: tomori
+    expectedText: "\u201C\u5192\u6627\u8BF7\u6559\uFF0C\u60A8\u89C1\u8FC7\u8FD9\u79CD\u5F62\u5236\u7684\u8336\u76D2\u5417\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 477d3b68d41ab504e9fd163f97673f79, type: 3}
+  - id: voice-v20-day3-opening-5c20b3bef743-1
+    nodeId: day3.opening.5c20b3bef743.1
+    speakerId: tomori
+    expectedText: "\u201C\u6211\u9700\u8981\u6838\u5B9E\u51E0\u9879\u8BB0\u5F55\u3002\u6838\u5BF9\u8FC7\u65E5\u671F\uFF0C\u6211\u7684\u8BB0\u5FC6\u7F3A\u5931\u4E86\u6574\u6574\u5341\u4E5D\u5929\u3002\u6062\u590D\u6E05\u9192\u65F6\uFF0C\u624B\u8FB9\u53EA\u6709\u8FD9\u53EA\u7A7A\u76D2\u3002\u201D"
+    audio: {fileID: 8300000, guid: 975b60aa71036de4eb71ac19eed56f02, type: 3}
+  - id: voice-v20-day3-opening-2cc8b1c32331-1
+    nodeId: day3.opening.2cc8b1c32331.1
+    speakerId: tomori
+    expectedText: "\u201C\u5E03\u5E95\u4E0B\u8FD8\u523B\u7740\u4E00\u884C\u5B57\u3002\u8BF4\u90A3\u91CC\u4E0D\u662F\u533B\u9662\uFF0C\u53EB\u6211\u7ACB\u523B\u79BB\u5F00\u3002\u201D"
+    audio: {fileID: 8300000, guid: 9bf3171f06af59b498fbfd2d452878ec, type: 3}
+  - id: voice-v20-day3-opening-171aead35b10-1
+    nodeId: day3.opening.171aead35b10.1
+    speakerId: tomori
+    expectedText: "\u201C\u7B14\u987A\u4E0E\u987F\u7B14\u4E60\u60EF\u4E0E\u6211\u672C\u4EBA\u4E00\u81F4\u3002\u4F46\u6211\u65E0\u6CD5\u786E\u8BA4\u5199\u4E0B\u65F6\u662F\u5426\u6E05\u9192\u3002\u201D"
+    audio: {fileID: 8300000, guid: a6f1e8135de174f418a0de0b3f946d4e, type: 3}
+  - id: voice-v20-day3-opening-b4eb3f52ce5e-1
+    nodeId: day3.opening.b4eb3f52ce5e.1
+    speakerId: tomori
+    expectedText: "\u201C\u6211\u5728\u798F\u4ED9\u5236\u836F\u4EFB\u6821\u5FC6\u5E08\u3002\u6700\u540E\u4E00\u6BB5\u8BB0\u5FC6\u662F\u672F\u540E\u6709\u4EBA\u5411\u6211\u6CE8\u836F\u3002\u6279\u51C6\u4E66\u548C\u672F\u524D\u6307\u6807\u90FD\u5728\u8FD9\u513F\uFF0C\u6211\u5168\u7A0B\u6309\u5408\u89C4\u6D41\u7A0B\u65BD\u6CBB\uFF0C\u73B0\u5728\u4ED6\u4EEC\u5374\u5728\u8FFD\u67E5\u6211\u3002\u201D"
+    audio: {fileID: 8300000, guid: 6a3a353c65485ce4e8631595f566a06c, type: 3}
+  - id: voice-v20-day3-opening-09b9e1896527-1
+    nodeId: day3.opening.09b9e1896527.1
+    speakerId: tomori
+    expectedText: "\u201C\u60A8\u547C\u5438\u6025\u4FC3\uFF0C\u51FA\u73B0\u5E94\u6FC0\u53CD\u5E94\u4E86\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: 150454428256d4347bdd51e7206085cf, type: 3}
+  - id: voice-v20-day3-opening-03caec182463-1
+    nodeId: day3.opening.03caec182463.1
+    speakerId: tomori
+    expectedText: "\u201C\u6211\u7684\u8BB0\u5F55\u91CC\u4ECE\u672A\u63A5\u89E6\u8FC7\u60A8\u3002\u201D"
+    audio: {fileID: 8300000, guid: 93cf5e7145798164c9a44e33097b7b4d, type: 3}
+  - id: voice-v20-day3-pre-brew-458e5e57a434-1
+    nodeId: day3.pre-brew.458e5e57a434.1
+    speakerId: tomori
+    expectedText: "\u201C\u63D0\u9AD8\u6C34\u6E29\u53EF\u4EE5\u52A0\u5FEB\u6790\u51FA\uFF0C\u7F29\u77ED\u7B49\u5F85\u8017\u65F6\u3002\u201D"
+    audio: {fileID: 8300000, guid: 89fd151323dee2a40a74f5a30897055d, type: 3}
+  - id: voice-v20-day3-pre-brew-9844b3b31014-1
+    nodeId: day3.pre-brew.9844b3b31014.1
+    speakerId: tomori
+    expectedText: "\u201C\u60A8\u9700\u8981\u7167\u6807\u51C6\u53C2\u6570\u9010\u9879\u6838\u5BF9\u5417\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: fbb0ecb43538f164eaf9f7120c0272b2, type: 3}
+  - id: voice-v20-day3-pre-brew-3f725f991514-1
+    nodeId: day3.pre-brew.3f725f991514.1
+    speakerId: tomori
+    expectedText: "\u201C\u62B1\u6B49\u3002\u2026\u2026\u65B9\u4FBF\u8BA9\u6211\u68C0\u67E5\u4E00\u4E0B\u521B\u53E3\u5417\uFF1F\u201D"
+    audio: {fileID: 8300000, guid: f9f62070844949d429b42f8ea0c7307f, type: 3}
+  - id: voice-v20-day4-opening-fdf6d76fc047-1
+    nodeId: day4.opening.fdf6d76fc047.1
+    speakerId: sakiko
+    expectedText: "\u201C\u5192\u6627\u6253\u6270\u3002\u6211\u60F3\u5411\u5E97\u5BB6\u6253\u542C\u4E00\u53EA\u65E7\u8336\u76CF\u7684\u6765\u5386\u3002\u201D"
+    audio: {fileID: 8300000, guid: 61a8be7800ff4c043a488ee0dfc86824, type: 3}
+  - id: voice-v20-day4-opening-677e4b379ac9-1
+    nodeId: day4.opening.677e4b379ac9.1
+    speakerId: sakiko
+    expectedText: "\u201C\u8FD9\u76CF\u706F\uFF0C\u8FD8\u6709\u8FD9\u95F4\u8336\u820D\uFF0C\u6211\u627E\u4E86\u8BB8\u4E45\u3002\u201D"
+    audio: {fileID: 8300000, guid: a71b5de661798724db287aff3117e2b4, type: 3}
+  - id: voice-v20-day4-opening-c7e76db16583-1
+    nodeId: day4.opening.c7e76db16583.1
+    speakerId: sakiko
+    expectedText: "\u201C\u4F60\u2026\u2026\u4F60\u662F\u2026\u2026\u201D"
+    audio: {fileID: 8300000, guid: f9616371d0ca15f42a7253258dbe1861, type: 3}
+  - id: voice-v20-day4-opening-21dde207c83b-1
+    nodeId: day4.opening.21dde207c83b.1
+    speakerId: sakiko
+    expectedText: "\u201C\u4E39\u51E4\u95E8\u5916\u5C42\u8282\u70B9\u786E\u4EE5\u6211\u7684\u8EAB\u4EFD\u5F00\u542F\u3002\u4F46\u843D\u95F8\u90A3\u4E00\u523B\uFF0C\u6211\u7684\u610F\u8BC6\u5DF2\u88AB\u5916\u90E8\u63A5\u7BA1\u3002\u201D"
+    audio: {fileID: 8300000, guid: 0be629437fd4fd341a99a02a76975090, type: 3}
+  - id: voice-v20-day4-opening-5dd89b184d6e-1
+    nodeId: day4.opening.5dd89b184d6e.1
+    speakerId: sakiko
+    expectedText: "\u201C\u540E\u6765\u6211\u6E05\u9192\u4E86\u3002\u6211\u4EB2\u773C\u770B\u7740\u4F60\u4EEC\u88AB\u5E26\u8D70\uFF0C\u7AD9\u5728\u539F\u5730\uFF0C\u6CA1\u6709\u963B\u62E6\u3002\u201D"
+    audio: {fileID: 8300000, guid: 51731048db823b4468b3a8fe43b264b8, type: 3}
+  - id: voice-v20-day4-observation-24cfbcd0d013-1
+    nodeId: day4.observation.24cfbcd0d013.1
+    speakerId: sakiko
+    expectedText: "\u201C\u8FD1\u536B\u6218\u7532\u7684\u672C\u5730\u8BCA\u65AD\u4F1A\u622A\u7559\u6B8B\u7247\u3002\u8282\u70B9\u7528\u6211\u7684\u8EAB\u4EFD\u653E\u884C\uFF0C\u4F60\u76EE\u955C\u91CC\u6700\u5148\u8DF3\u51FA\u7684\u5C31\u662F\u6211\u7684\u7B7E\u7AE0\u3002\u201D"
+    audio: {fileID: 8300000, guid: 80f540930414b3942aef089166937dc3, type: 3}
+  - id: voice-v20-day4-observation-bcc7af44c870-1
+    nodeId: day4.observation.bcc7af44c870.1
+    speakerId: sakiko
+    expectedText: "\u201C\u662F\u3002\u7B7E\u7AE0\u5F52\u6211\u540D\u4E0B\u3002\u201D"
+    audio: {fileID: 8300000, guid: 4535faa623ea89449a69171376b5f3e1, type: 3}
+  - id: voice-v20-day4-observation-8ba3b7efed39-1
+    nodeId: day4.observation.8ba3b7efed39.1
+    speakerId: sakiko
+    expectedText: "\u201C757 \u5E74\u90A3\u573A\u6536\u590D\u6218\u5728\u57CE\u5357\u9999\u79EF\u5BFA\uFF0C\u65E7\u6731\u96C0\u5927\u8857\u539F\u4E5F\u4E0D\u901A\u4E39\u51E4\u95E8\u3002\u5E38\u8F89\u628A\u540E\u6765\u7684\u6743\u9650\u8BB0\u5F55\u62FC\u8FDB\u540C\u4E00\u573A\u5C55\u9648\uFF0C\u7FFB\u8FC7\u9875\u53BB\uFF0C\u53EA\u5269\u4E00\u53E5\u2018\u957F\u5B89\u590D\u5F52\u5982\u5E38\u2019\u3002\u201D"
+    audio: {fileID: 8300000, guid: 20f9998fadf26524086369f6799b9ec5, type: 3}
+  - id: voice-v20-day4-observation-b3cb049671a1-1
+    nodeId: day4.observation.b3cb049671a1.1
+    speakerId: sakiko
+    expectedText: "\u201C\u81F3\u4E8E\u90A3\u665A\u7684\u4EBA\u4E22\u5728\u4F55\u5904\uFF0C\u5C55\u9986\u4E00\u5B57\u672A\u63D0\u3002\u201D"
+    audio: {fileID: 8300000, guid: 8740d9717b58d814ea7066a8632eb131, type: 3}
+  - id: voice-v20-day4-observation-5caf7aaf9375-1
+    nodeId: day4.observation.5caf7aaf9375.1
+    speakerId: sakiko
+    expectedText: "\u201C\u6211\u4EB2\u773C\u89C1\u5230\u7684\u53EA\u6709\u6263\u62BC\u4E0E\u62C6\u6563\u3002\u8FD9\u5F20\u8F6C\u63A5\u5355\u662F\u6211\u540E\u6765\u53E6\u5BFB\u7684\u6863\u6848\uFF0C\u7ECF\u624B\u8FC7\u8C01\u3001\u6709\u6CA1\u6709\u906D\u4EBA\u5220\u6539\uFF0C\u6211\u4E0D\u6562\u66FF\u5B83\u4F5C\u4FDD\u3002\u201D"
+    audio: {fileID: 8300000, guid: 879199e3e47acdd43af8a337183c5021, type: 3}
+  - id: voice-v20-day4-conversation-a4692b0092b6-1
+    nodeId: day4.conversation.a4692b0092b6.1
+    speakerId: sakiko
+    expectedText: "\u201C\u5200\u4E0D\u5FC5\u6025\u7740\u5165\u9798\u3002\u4E39\u51E4\u95E8\u8282\u70B9\u7684\u6743\u9650\u65E5\u5FD7\u5168\u5728\u8FD9\u91CC\uFF0C\u8BF7\u4F60\u4E00\u9875\u4E00\u9875\u6838\u5BF9\u3002\u201D"
+    audio: {fileID: 8300000, guid: acd5cf221f5fd9d4abc23c65fc02a553, type: 3}
+  - id: voice-v20-day4-conversation-b997a1a87c06-1
+    nodeId: day4.conversation.b997a1a87c06.1
+    speakerId: sakiko
+    expectedText: "\u201C\u6211\u6062\u590D\u610F\u8BC6\u4EE5\u540E\u3001\u7AD9\u7740\u6CA1\u52A8\u7684\u90A3\u51E0\u5206\u949F\uFF0C\u4E5F\u4E00\u5E76\u7559\u7740\u3002\u4E00\u9875\u6CA1\u5C11\u3002\u201D"
+    audio: {fileID: 8300000, guid: 4b9a83d419757ed419dbed3b5f255f1a, type: 3}
+  - id: voice-v20-day4-conversation-9c88a4185a3b-1
+    nodeId: day4.conversation.9c88a4185a3b.1
+    speakerId: sakiko
+    expectedText: "\u201C\u524D\u534A\u6BB5\u5BC6\u94A5\u7531\u5916\u90E8\u901A\u9053\u5F3A\u884C\u5199\u5165\uFF0C\u4E0E\u6211\u610F\u8BC6\u65AD\u8FDE\u3002\u5F80\u540E\u7B2C\u4E09\u884C\uFF0C\u624D\u662F\u6211\u6062\u590D\u81EA\u4E3B\u611F\u77E5\u7684\u65F6\u95F4\u6233\u3002\u201D"
+    audio: {fileID: 8300000, guid: 3277789e42e519c41acbf2c56658654d, type: 3}
+  - id: voice-v20-day4-conversation-0879b9adedb1-1
+    nodeId: day4.conversation.0879b9adedb1.1
+    speakerId: sakiko
+    expectedText: "\u201C\u6211\u8BB0\u5F97\u3002\u5979\u5F53\u65F6\u8FD8\u5728\u770B\u7740\u6211\uFF0C\u662F\u6211\u5148\u632A\u5F00\u4E86\u773C\u3002\u6211\u6015\u591A\u770B\u4E00\u79D2\uFF0C\u5C31\u518D\u6CA1\u6CD5\u5047\u88C5\u81EA\u5DF1\u52A8\u5F39\u4E0D\u5F97\u3002\u201D"
+    audio: {fileID: 8300000, guid: 21675570b9437ea4ab1f931612e71629, type: 3}
+  - id: voice-v20-day4-pre-brew-f674df8c9c8b-1
+    nodeId: day4.pre-brew.f674df8c9c8b.1
+    speakerId: sakiko
+    expectedText: "\u201C\u8981\u3002\u52B3\u70E6\u4F60\u2026\u2026\u82E5\u4F60\u8FD8\u613F\u610F\u4E3A\u6211\u6C8F\u4E0A\u4E00\u76CF\u3002\u201D"
+    audio: {fileID: 8300000, guid: 26c74b1f6d5a82c469030f1a86930e57, type: 3}
+  - id: voice-v20-day4-pre-brew-ae4e58fcbeef-1
+    nodeId: day4.pre-brew.ae4e58fcbeef.1
+    speakerId: sakiko
+    expectedText: "\u201C\u6211\u6062\u590D\u610F\u8BC6\u65F6\uFF0C\u6B7B\u6E90\u5728\u573A\u4E3B\u5BFC\u6E05\u527F\uFF0C\u9713\u514B\u65AF\u8D1F\u8D23\u63A5\u7BA1\u6211\u4EEC\u7684\u610F\u8BC6\u3002\u9664\u8FD9\u4E24\u4E2A\u4EE3\u53F7\u5916\uFF0C\u66F4\u4E0A\u5C42\u7684\u8C03\u4EE4\u6211\u672A\u66FE\u89C1\u8FC7\uFF0C\u4E0D\u6562\u5984\u52A0\u63E3\u6D4B\u3002\u201D"
+    audio: {fileID: 8300000, guid: a650562b1ce17ad4ba23575a7cd0d9b9, type: 3}
+  - id: voice-v20-day4-pre-brew-c604255d2d6d-1
+    nodeId: day4.pre-brew.c604255d2d6d.1
+    speakerId: sakiko
+    expectedText: "\u201C\u90A3\u65F6\u4F60\u8FD8\u5728\u6B7B\u6491\uFF0C\u5979\u7684\u5492\u5149\u5DF2\u65AD\u65AD\u7EED\u7EED\u63A5\u4E0D\u4E0A\u4E86\u3002\u6211\u5176\u5B9E\u2026\u2026\u5DF2\u7ECF\u80FD\u8FC8\u5F00\u6B65\u5B50\u3002\u201D"
+    audio: {fileID: 8300000, guid: 67a5839779cace9408fca432497b1c1d, type: 3}

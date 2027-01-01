@@ -144,6 +144,7 @@ namespace NeonTeahouse.Tests
 
         [UnityTest] public IEnumerator RevisitedReadLineCanSkipButStopsAtFirstUnreadLine()
         {
+            view.ConfigureSkipUnread(false);
             var earlier = flow.Snapshot;
             view.EnableDialogueReveal(false);
             view.AdvanceButton.onClick.Invoke();
@@ -164,6 +165,21 @@ namespace NeonTeahouse.Tests
             flow = new Day1Flow(content, tea);
             view.Render(flow.Snapshot, content);
             Assert.That(view.ReadingControls.readSkip.IsInteractable(), Is.False, "A new game cannot inherit another campaign's reading record.");
+        }
+
+        [UnityTest] public IEnumerator FirstRunSkipUnreadAndAutoCountdownBarWorkByDefault()
+        {
+            Assert.That(view.AllowSkipUnread, Is.True);
+            Assert.That(view.ReadingControls.readSkip.IsInteractable(), Is.True);
+            view.ReadingControls.automatic.onClick.Invoke();
+            yield return new WaitForSecondsRealtime(.65f);
+            Assert.That(view.ReadingControls.AutoProgress01, Is.GreaterThan(0.05f));
+            view.ReadingControls.automatic.onClick.Invoke();
+            Assert.That(view.ReadingMode, Is.EqualTo(DialogueReadingMode.Manual));
+            commands = 0;
+            view.ReadingControls.readSkip.onClick.Invoke();
+            yield return WaitForCommand();
+            Assert.That(view.CurrentDialogueLineKey, Is.EqualTo("reading.fixture.2"));
         }
 
         [UnityTest] public IEnumerator FormalControlsKeepTheirAuthoredBandAndDoNotCoverTheTextOrAdvanceButton()

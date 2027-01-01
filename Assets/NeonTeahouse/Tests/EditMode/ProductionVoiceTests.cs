@@ -71,14 +71,14 @@ namespace NeonTeahouse.Tests
         public void AllThirtySixVoiceSlotsAreBoundWithExactTextAndValidClips()
         {
             Assert.That(media.Validate(narrative), Is.Empty);
-            Assert.That(media.voices.Length, Is.EqualTo(36));
+            Assert.That(media.voices.Length, Is.EqualTo(225));
 
             var nodeMap = narrative.sequences.SelectMany(s => s.nodes).ToDictionary(n => n.id, n => n);
             foreach (var slot in media.voices)
             {
                 Assert.That(slot.audio, Is.Not.Null, slot.id);
                 Assert.That(slot.audio.channels, Is.EqualTo(1), slot.id);
-                Assert.That(slot.audio.frequency, Is.EqualTo(48000), slot.id);
+                Assert.That(slot.audio.frequency, Is.EqualTo(slot.id.StartsWith("voice-v20-", StringComparison.Ordinal) ? 44100 : 48000), slot.id);
                 Assert.That(slot.audio.length, Is.GreaterThanOrEqualTo(0.4f), slot.id);
                 Assert.That(nodeMap.ContainsKey(slot.nodeId), Is.True, slot.id);
                 Assert.That(slot.expectedText, Is.EqualTo(nodeMap[slot.nodeId].text), slot.id);
@@ -88,7 +88,7 @@ namespace NeonTeahouse.Tests
             try
             {
                 Assert.That(rejected, Is.Empty);
-                Assert.That(copy.voices.Count(x => x != null && x.audio != null), Is.EqualTo(36));
+                Assert.That(copy.voices.Count(x => x != null && x.audio != null), Is.EqualTo(225));
             }
             finally
             {

@@ -96,5 +96,25 @@ namespace NeonTeahouse.UI
         }
         private static void PauseNativeTeaSlot(Slot slot,bool paused)
         {if(slot?.Pixel==null||!slot.Shown)return;slot.Pixel.SetPaused(paused);if(slot.Pixel.MouthOpen)slot.Pixel.CloseMouth();}
+
+        public void ApplyTeaPreparationMicroReaction(NeonTeahouse.UI.Production.TeaAromaZone zone, int temperature)
+        {
+            if (suspended || snapshot == null || snapshot.Phase != Day1Phase.Brewing) return;
+            var slot = guest != null && guest.Shown ? guest : protagonist;
+            if (slot == null) return;
+            string tag = null;
+            if (zone == NeonTeahouse.UI.Production.TeaAromaZone.Golden) tag = "tea-grade-a";
+            else if (zone == NeonTeahouse.UI.Production.TeaAromaZone.OverSteeped) tag = "tea-grade-c";
+            else if (zone == NeonTeahouse.UI.Production.TeaAromaZone.Early) tag = temperature >= 88 ? "tea-grade-b" : "neutral";
+            if (string.IsNullOrEmpty(tag)) return;
+            if (slot.StaticPortrait != null)
+            {
+                slot.StaticPortrait.ApplyCue(null, tag, Day1ExpressionCue.ForPhase(snapshot.Phase, snapshot.Grade));
+            }
+            else if (slot.Pixel != null && slot.Pixel.Ready)
+            {
+                slot.Pixel.SetExpression(tag);
+            }
+        }
     }
 }

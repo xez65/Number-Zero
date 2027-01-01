@@ -15,8 +15,12 @@ namespace NeonTeahouse.Flow
             var sequence = content.narrative.Find(cue.sequenceId);
             var first = Array.FindIndex(sequence.nodes, x => x.id == cue.startNodeId);
             var last = Array.FindIndex(sequence.nodes, x => x.id == cue.endNodeId);
-            if ((cue.boundaryMode == "replace" && (cue.sequenceId != "day1.opening" || first != 0 ||
-                sequence.nodes.Take(last + 1).Any(n => n.kind == "choice" && n.options.Any(o => o.scope != "local")))) ||
+            var rangeNodes = sequence.nodes.Skip(first).Take(last - first + 1);
+            var isProloguePrefix = cue.sequenceId == "day1.opening" && first == 0;
+            var hasForbiddenChoice = isProloguePrefix
+                ? rangeNodes.Any(n => n.kind == "choice" && n.options.Any(o => o.scope != "local"))
+                : rangeNodes.Any(n => n.kind != "line");
+            if ((cue.boundaryMode == "replace" && hasForbiddenChoice) ||
                 (cue.boundaryMode == "transition" && first != last)) return false;
             RecordCinematicEnd(cue.id, skipped, false);
             if (cue.boundaryMode == "replace")

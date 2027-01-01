@@ -38,6 +38,11 @@ namespace NeonTeahouse.Tests
             Assert.That(boot.Cinematics.IsBlocking, Is.False);
             yield return WaitSettled();
             Press(boot.View.NewGameButton); yield return WaitSettled();
+            if (boot.View.OpeningRitualActive)
+            {
+                boot.View.OpeningRitual.Skip();
+                yield return WaitSettled();
+            }
             var before = boot.Flow.Snapshot;
             var sequence = boot.Content.narrative.Find(before.narrativeCursor.sequenceId);
             var node = NarrativeSequencePlayer.Current(boot.Content, before);

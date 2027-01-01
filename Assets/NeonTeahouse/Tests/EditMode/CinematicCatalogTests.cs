@@ -24,7 +24,8 @@ namespace NeonTeahouse.Tests
         {
             Assert.That(media.Validate(narrative), Is.Empty);
             Assert.That(media.cues.Length, Is.EqualTo(38));
-            Assert.That(media.voices.Length, Is.EqualTo(36));
+            Assert.That(media.voices.Length, Is.EqualTo(225));
+            Assert.That(media.voices.All(v => v != null && v.audio != null), Is.True, "All 225 bound voice cues must carry an AudioClip.");
             var pages = AssetDatabase.LoadAssetAtPath<UI.PageArtCatalog>(PageArtInstaller.CatalogPath);
             Assert.That(pages.cinematics, Is.Not.Null);
             Assert.That(AssetDatabase.GetAssetPath(pages.cinematics), Is.EqualTo(CinematicCatalogInstaller.CatalogPath));

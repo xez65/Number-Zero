@@ -16,7 +16,10 @@ namespace NeonTeahouse.UI
         private GameObject lastIneligibleReadingPanel;
         private CinematicCatalog readingMedia;
         private Func<bool> readingVoicePlaying;
+        private NeonTeahouse.UI.Production.VoiceLipSyncEnvelope voiceLipSyncEnvelope;
+        private NeonTeahouse.UI.Production.VoiceWaveformGraphic serviceWaveformGraphic, narrativeWaveformGraphic;
         private bool readingFocused = true, dispatchingAutomaticAdvance, readingPrefabChecked;
+        private bool allowSkipUnread = true;
         private UnityEngine.UI.Text measuredReadingText;
         private UnityEngine.UI.ScrollRect measuredReadingScroll;
         private string measuredReadingBody, legacyReadingKey;
@@ -24,6 +27,61 @@ namespace NeonTeahouse.UI
         private Day1Phase legacyReadingPhase;
         public DialogueReadingMode ReadingMode => readingSession.Mode;
         public DialogueReadingControlsBar ReadingControls => activeReadingBar;
+        public bool AllowSkipUnread => allowSkipUnread;
+        public DialogueReadingSession ReadingSession => readingSession;
+        public NeonTeahouse.UI.Production.VoiceLipSyncEnvelope VoiceLipSyncEnvelope => voiceLipSyncEnvelope;
+
+        public void ConfigureVoiceLipSync(NeonTeahouse.UI.Production.VoiceLipSyncEnvelope envelope)
+        {
+            voiceLipSyncEnvelope = envelope;
+            EnsureWaveformGraphics();
+        }
+
+        private void EnsureWaveformGraphics()
+        {
+            if (formalServicePage != null && formalServicePage.nameplate != null && serviceWaveformGraphic == null)
+            {
+                serviceWaveformGraphic = AttachWaveform(formalServicePage.nameplate.transform, "ServiceVoiceWaveform");
+            }
+            if (formalNarrativePage != null)
+            {
+                var slot = formalNarrativePage.Find("nameplate");
+                if (slot != null && slot.rect != null && narrativeWaveformGraphic == null)
+                {
+                    var target = slot.rect.GetComponentInChildren<UnityEngine.UI.Image>(true);
+                    narrativeWaveformGraphic = AttachWaveform(target != null ? target.transform : slot.rect, "NarrativeVoiceWaveform");
+                }
+            }
+            if (serviceWaveformGraphic != null) serviceWaveformGraphic.Bind(voiceLipSyncEnvelope);
+            if (narrativeWaveformGraphic != null) narrativeWaveformGraphic.Bind(voiceLipSyncEnvelope);
+        }
+
+        private static NeonTeahouse.UI.Production.VoiceWaveformGraphic AttachWaveform(Transform parent, string name)
+        {
+            var existing = parent.Find(name);
+            GameObject go;
+            if (existing != null) go = existing.gameObject;
+            else
+            {
+                go = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(NeonTeahouse.UI.Production.VoiceWaveformGraphic));
+                go.transform.SetParent(parent, false);
+                var rect = (RectTransform)go.transform;
+                rect.anchorMin = new Vector2(1f, 0f);
+                rect.anchorMax = new Vector2(1f, 1f);
+                rect.pivot = new Vector2(1f, 0.5f);
+                rect.anchoredPosition = new Vector2(-2f, 0f);
+                rect.sizeDelta = new Vector2(26f, 0f);
+            }
+            var graphic = go.GetComponent<NeonTeahouse.UI.Production.VoiceWaveformGraphic>();
+            graphic.raycastTarget = false;
+            return graphic;
+        }
+
+        public void ConfigureSkipUnread(bool allow)
+        {
+            allowSkipUnread = allow;
+            readingSession.AllowSkipUnread = allow;
+        }
 
         public void ConfigureReadingMedia(CinematicCatalog media, Func<bool> voicePlaying = null)
         {
@@ -55,6 +113,7 @@ namespace NeonTeahouse.UI
                     Mathf.Max(1, dialogueText.fontSize * dialogueText.lineSpacing)));
                 count = Mathf.Min(count, columns * rows);
             }
+            readingSession.AllowSkipUnread = allowSkipUnread;
             readingSession.Present(backroomSnapshot.CampaignId, id, text, eligible,
                 readingHistory.Contains(id), count, dialogueCharactersPerSecond);
             if (!eligible || ReadingBlocked()) readingSession.Stop();
@@ -70,7 +129,8 @@ namespace NeonTeahouse.UI
             foreach (var entry in readingBars)
                 if (entry.Value != null) entry.Value.gameObject.SetActive(eligible && entry.Key == dialoguePanel);
             if (activeReadingBar != null)
-                activeReadingBar.Render(readingSession.Mode, eligible && !ReadingBlocked(), readingSession.WasReadBeforeVisit);
+                activeReadingBar.Render(readingSession.Mode, eligible && !ReadingBlocked(), readingSession.CanSkip,
+                    allowSkipUnread, readingSession.CountdownProgress01, readingSession.HoldFastForward);
         }
 
         private bool ReadingLineEligible()
@@ -149,22 +209,30 @@ namespace NeonTeahouse.UI
                 !CanInteract(source.transform) || ReadingBlocked()) return;
             RefreshReadingControls(false);
             if (skip) readingSession.ToggleReadSkip(); else readingSession.ToggleAutomatic();
-            source.Render(readingSession.Mode, readingSession.CanRead, readingSession.WasReadBeforeVisit);
+            source.Render(readingSession.Mode, readingSession.CanRead, readingSession.CanSkip,
+                allowSkipUnread, readingSession.CountdownProgress01, readingSession.HoldFastForward);
         }
 
         private void TickReadingControls()
         {
+            if (voiceLipSyncEnvelope != null && (serviceWaveformGraphic == null || narrativeWaveformGraphic == null))
+                EnsureWaveformGraphics();
             RefreshReadingControls(false);
             var complete = !revealDialogue || dialogueReveal.State.IsComplete && !dialogueReveal.State.WasCancelled;
             var more = ReadingHasMoreTextBelow();
             var blocked = ReadingBlocked();
+            var holdingCtrl = !blocked && (Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl));
+            readingSession.HoldFastForward = holdingCtrl;
             if (readingSession.CanRead && !blocked && complete && !more)
                 readingHistory.ObserveComplete(backroomSnapshot.CampaignId, ReadingLineId());
             // A normal voiced line can play without a CG overlay. Automatic reading must not
-            // cut that voice off; deliberate read-skip keeps its usual fast-forward semantics.
-            var readyToWait = complete && !(readingSession.Mode == DialogueReadingMode.Automatic && readingVoicePlaying?.Invoke() == true);
+            // cut that voice off; deliberate read-skip / Ctrl fast-forward keeps its fast-forward semantics.
+            var readyToWait = complete && !(readingSession.Mode == DialogueReadingMode.Automatic && !holdingCtrl && readingVoicePlaying?.Invoke() == true);
             var action = readingSession.Tick(Time.unscaledDeltaTime, Time.frameCount, readyToWait, blocked,
                 more, GuiMotionPreferences.ReducedMotion);
+            if (activeReadingBar != null && activeReadingBar.gameObject.activeInHierarchy)
+                activeReadingBar.Render(readingSession.Mode, readingSession.CanRead && !blocked, readingSession.CanSkip,
+                    allowSkipUnread, readingSession.CountdownProgress01, readingSession.HoldFastForward);
             switch (action)
             {
                 case DialogueReadingAction.RevealLine:

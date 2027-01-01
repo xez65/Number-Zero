@@ -325,6 +325,7 @@ namespace NeonTeahouse.UI
         {
             if (suspended) return;
             UpdateNativeTeaFeedbackPause();
+            UpdateVoiceLipSyncMouth();
             RefreshLayout();
             RefreshReadiness(protagonist);
             RefreshReadiness(guest);

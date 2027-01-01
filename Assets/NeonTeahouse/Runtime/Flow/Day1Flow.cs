@@ -59,6 +59,54 @@ namespace NeonTeahouse.Flow
 
         public void MarkPlayerStarted() => snapshot.playerStarted = true;
 
+        public bool MarkOpeningRitualCompleted()
+        {
+            if (snapshot.openingRitualCompleted) return false;
+            snapshot.openingRitualCompleted = true;
+            PresentationRevision++;
+            return true;
+        }
+
+        public bool RecordHotspotClue(string clueId)
+        {
+            if (string.IsNullOrWhiteSpace(clueId)) return false;
+            if (snapshot.discoveredHotspotClues == null) snapshot.discoveredHotspotClues = new List<string>();
+            if (snapshot.discoveredHotspotClues.Contains(clueId)) return false;
+            snapshot.discoveredHotspotClues.Add(clueId);
+            PresentationRevision++;
+            return true;
+        }
+
+        public bool RecordRadioDecoded(int day)
+        {
+            if (day < Day1Nights.FirstNight || day > Day1Nights.LastNight) return false;
+            if (snapshot.decodedRadioDays == null) snapshot.decodedRadioDays = new List<int>();
+            if (snapshot.decodedRadioDays.Contains(day)) return false;
+            snapshot.decodedRadioDays.Add(day);
+            PresentationRevision++;
+            return true;
+        }
+
+        public bool RecordDeductionSolved(int day)
+        {
+            if (day < Day1Nights.FirstNight || day > Day1Nights.LastNight) return false;
+            if (snapshot.solvedDeductionDays == null) snapshot.solvedDeductionDays = new List<int>();
+            if (snapshot.solvedDeductionDays.Contains(day)) return false;
+            snapshot.solvedDeductionDays.Add(day);
+            PresentationRevision++;
+            return true;
+        }
+
+        public bool RecordModuleIntroSeen(string moduleId)
+        {
+            if (string.IsNullOrWhiteSpace(moduleId)) return false;
+            if (snapshot.seenModuleIntros == null) snapshot.seenModuleIntros = new List<string>();
+            if (snapshot.seenModuleIntros.Contains(moduleId)) return false;
+            snapshot.seenModuleIntros.Add(moduleId);
+            PresentationRevision++;
+            return true;
+        }
+
         public Day1Flow(Day1Content content, TeaCatalog catalog)
         {
             this.content = content ?? throw new ArgumentNullException(nameof(content));

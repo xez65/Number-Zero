@@ -15,7 +15,7 @@ namespace NeonTeahouse.UI
         public event Action<DialogueRevealState> DialogueRevealChanged;
         public DialogueRevealState DialogueRevealState => dialogueReveal.State;
         internal bool IsDialogueRevealSettled => !revealDialogue || dialogueReveal.State.IsComplete;
-        public bool DialoguePaused => ScreenTransitionBlocked || VisibleModal != null || CinematicInputBlocked ||
+        public bool DialoguePaused => ScreenTransitionBlocked || VisibleModal != null || CinematicInputBlocked || IsV2WorkshopOpen ||
             dialoguePanel == null || !dialoguePanel.activeInHierarchy || !isActiveAndEnabled;
 
         public void ConfigureTextSpeed(NeonTeahouse.UI.Production.TextSpeedPreset preset)

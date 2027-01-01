@@ -164,6 +164,7 @@ namespace NeonTeahouse.UI
             HubText("phoneStatus").text = "第 " + backroomSnapshot.Day + " 夜";
             backroomNextButton.interactable = CanConcludeNight;
             SetButtonLabel(backroomNextButton, NightConclusionLabel);
+            RefreshBackroomWorkshopButtons();
             if ((!wasVisible && BackroomHubVisible) || (!wasFrontVisible && nightTeahouseOpen))
             { focusAnchorPhase = null; ApplyStoryFocus(); }
         }
@@ -249,6 +250,7 @@ namespace NeonTeahouse.UI
             backroomNodes["phoneFeed"].gameObject.SetActive(phoneOpen && !home);
             SetButtonLabel(HubButton("phoneEntry"), phoneOpen ? "收起手机" : "打开手机");
             HubText("phoneTitle").text = home ? "今夜掌中信" : phoneApp == "messages" ? "对话记录" : phoneApp == "notes" ? "茶舍便笺" : "街巷论坛";
+            RefreshBackroomWorkshopButtons();
             if (phoneOpen && !home) RefreshPhoneFeed();
             else FocusPhoneSurface();
         }

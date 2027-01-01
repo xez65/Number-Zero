@@ -27,6 +27,20 @@ namespace NeonTeahouse.UI
         public bool AnimationEnabled => animationEnabled;
         private int mouthState;
         private PixelCharacterExpression expression;
+        private Vector2 eyeGazeOffset;
+        public Vector2 EyeGazeOffset => eyeGazeOffset;
+
+        public void SetEyeGazeOffset(Vector2 pixelOffset)
+        {
+            var snapped = new Vector2(Mathf.Round(pixelOffset.x), Mathf.Round(pixelOffset.y));
+            if (snapped == eyeGazeOffset) return;
+            eyeGazeOffset = snapped;
+            if (eyes != null)
+            {
+                var rt = (RectTransform)eyes.transform;
+                rt.anchoredPosition = eyeGazeOffset;
+            }
+        }
         public string Outfit => outfit;
         public string CharacterId => catalog?.characterId;
         public string CurrentAction => clip?.action;

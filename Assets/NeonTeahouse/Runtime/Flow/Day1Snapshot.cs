@@ -105,6 +105,13 @@ namespace NeonTeahouse.Flow
         public string nightSummary;
         public bool playerStarted;
 
+        // Append-only v2.0 interactive gameplay fields.
+        public bool openingRitualCompleted;
+        public List<string> discoveredHotspotClues = new List<string>();
+        public List<int> decodedRadioDays = new List<int>();
+        public List<int> solvedDeductionDays = new List<int>();
+        public List<string> seenModuleIntros = new List<string>();
+
         public string CampaignId => campaignId;
         public bool NightClosed => Day1JournalState.IsClosed(this);
         public string NightSummary => nightSummary ?? string.Empty;
@@ -199,6 +206,10 @@ namespace NeonTeahouse.Flow
             copy.unlockedCinematics = unlockedCinematics == null ? new List<string>() : new List<string>(unlockedCinematics);
             copy.completedCinematics = completedCinematics == null ? new List<string>() : new List<string>(completedCinematics);
             copy.skippedCinematics = skippedCinematics == null ? new List<string>() : new List<string>(skippedCinematics);
+            copy.discoveredHotspotClues = discoveredHotspotClues == null ? new List<string>() : new List<string>(discoveredHotspotClues);
+            copy.decodedRadioDays = decodedRadioDays == null ? new List<int>() : new List<int>(decodedRadioDays);
+            copy.solvedDeductionDays = solvedDeductionDays == null ? new List<int>() : new List<int>(solvedDeductionDays);
+            copy.seenModuleIntros = seenModuleIntros == null ? new List<string>() : new List<string>(seenModuleIntros);
 
             // Element-wise, not just a new list: Day1Cabinet and the recap hand these records
             // straight to the view, and a snapshot that shared its items with the flow's copy

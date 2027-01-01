@@ -11,8 +11,10 @@ namespace NeonTeahouse
     {
         private CinematicPlayer cinematicPlayer;
         private CinematicCatalog cinematicCatalog;
+        private NeonTeahouse.UI.Production.VoiceLipSyncEnvelope voiceLipSync;
         private bool cinematicAdvanceInProgress, cinematicsInitialized;
         public CinematicPlayer Cinematics => cinematicPlayer;
+        public NeonTeahouse.UI.Production.VoiceLipSyncEnvelope VoiceLipSync => voiceLipSync;
 
         public void ConfigureCinematics(CinematicCatalog media)
         {
@@ -35,7 +37,33 @@ namespace NeonTeahouse
                 };
                 cinematicPlayer.BoundaryFinished += (cue, skipped) => {
                     if (!flow.CompleteBoundaryCinematic(cue, skipped)) return;
-                    if (cue != null) RecordGalleryUnlock(cue.id);
+                    if (cue != null)
+                    {
+                        RecordGalleryUnlock(cue.id);
+                        if (cue.boundaryMode == "replace" && cinematicCatalog != null)
+                        {
+                            var sequence = content.narrative?.Find(cue.sequenceId);
+                            if (sequence != null)
+                            {
+                                var first = Array.FindIndex(sequence.nodes, x => x.id == cue.startNodeId);
+                                var last = Array.FindIndex(sequence.nodes, x => x.id == cue.endNodeId);
+                                if (first >= 0 && last >= first)
+                                {
+                                    foreach (var other in cinematicCatalog.cues)
+                                    {
+                                        if (other == null || !other.id.StartsWith("cg-", StringComparison.Ordinal)) continue;
+                                        if (other.sequenceId != cue.sequenceId) continue;
+                                        if (!string.IsNullOrEmpty(other.grade) && other.grade != cue.grade) continue;
+                                        if (!string.IsNullOrEmpty(other.outcome) && other.outcome != cue.outcome) continue;
+                                        var otherFirst = Array.FindIndex(sequence.nodes, x => x.id == other.startNodeId);
+                                        var otherLast = Array.FindIndex(sequence.nodes, x => x.id == other.endNodeId);
+                                        if (otherFirst >= first && otherLast <= last)
+                                            RecordGalleryUnlock(other.id);
+                                    }
+                                }
+                            }
+                        }
+                    }
                     // Completion and its destination are persisted together, so loading or
                     // skipping cannot replay a day commit or silently choose a prologue option.
                     PersistCinematicCheckpoint();
@@ -55,6 +83,11 @@ namespace NeonTeahouse
             if (cinematicCatalog != null) Destroy(cinematicCatalog);
             cinematicCatalog = playable; cinematicsInitialized = true;
             cinematicPlayer.Configure(view, playable);
+            if (voiceLipSync == null)
+                voiceLipSync = gameObject.AddComponent<NeonTeahouse.UI.Production.VoiceLipSyncEnvelope>();
+            voiceLipSync.Bind(cinematicPlayer.VoiceAudioSource, () => cinematicPlayer != null ? cinematicPlayer.ActiveVoiceSpeakerId : null);
+            if (characterStage != null) characterStage.SetVoiceLipSync(voiceLipSync);
+            view.ConfigureVoiceLipSync(voiceLipSync);
             view.ConfigureReadingMedia(playable, () => cinematicPlayer != null && cinematicPlayer.IsPlayingVoice);
             cinematicPlayer.BindAudioDirector(audioDirector);
             RefreshCinematicPresentation();

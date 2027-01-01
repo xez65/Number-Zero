@@ -66,8 +66,12 @@ namespace NeonTeahouse.Editor
                     cue.id == "film-epilogue-missing" ? "cg-05-missing" : null;
                 if (path != null) cue.illustration = AssetDatabase.LoadAssetAtPath<Sprite>(
                     "Assets/NeonTeahouse/Cinematics/ProductionCG20261024/" + path + ".png");
-                else if (cue.id == "film-epilogue-fire")
+                else if (cue.id == "film-epilogue-fire" || cue.id == "film-04")
                     cue.illustration = Background("bg-qujiang-rain-missing");
+                else if (cue.id.StartsWith("film-02-", StringComparison.Ordinal))
+                    cue.illustration = Background("bg-memory-clearing-limited-view");
+                else if (cue.id.StartsWith("film-03-", StringComparison.Ordinal))
+                    cue.illustration = Background("bg-danfeng-outer-passage");
                 else if (cue.id == "film-epilogue-partner")
                     cue.illustration = Background("bg-qujiang-cooling-fire");
                 else if (cue.id == "film-epilogue-sheltered" ||

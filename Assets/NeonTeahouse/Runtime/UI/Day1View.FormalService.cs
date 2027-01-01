@@ -59,6 +59,7 @@ namespace NeonTeahouse.UI
                 EnsureWorkspaceNameplate();
                 if (legacyServiceBindings == null) legacyServiceBindings = new ServicePageBindings(this);
                 BindFormalServiceControls();
+                EnsureGameplayV2Attached();
                 formalServiceBound = true;
                 formalServicePage.ApplyTheme();
             }
