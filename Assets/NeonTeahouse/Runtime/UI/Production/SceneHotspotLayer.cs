@@ -32,6 +32,9 @@ namespace NeonTeahouse.UI.Production
             new HotspotDef { Id = "teaware",  Label = "茶席器皿",     X = 96f,  Y = 214f, W = 74f, H = 30f, Gaze = new Vector2(-0.45f, -0.85f) },
         };
 
+        private const float ClickRippleDuration = 0.55f;
+        private const float PhaseStagger = 1.17f;
+
         private sealed class HotspotItem
         {
             public HotspotDef Def;
@@ -39,6 +42,7 @@ namespace NeonTeahouse.UI.Production
             public SceneHotspotReticleGraphic Reticle;
             public Text Label;
             public bool Hovered;
+            public float ClickRippleTimer;
         }
 
         private readonly List<HotspotItem> items = new List<HotspotItem>();
@@ -70,6 +74,13 @@ namespace NeonTeahouse.UI.Production
         {
             for (var i = 0; i < items.Count; i++)
                 if (items[i].Def.Id == id) return items[i].Button;
+            return null;
+        }
+
+        public SceneHotspotReticleGraphic GetHotspotReticle(string id)
+        {
+            for (var i = 0; i < items.Count; i++)
+                if (items[i].Def.Id == id) return items[i].Reticle;
             return null;
         }
 
@@ -235,6 +246,19 @@ namespace NeonTeahouse.UI.Production
                 introTipRoot.SetActive(false);
                 introTipTimer = 0f;
             }
+            var reduced = GuiMotionPreferences.ReducedMotion;
+            HotspotItem clickedItem = null;
+            var clickedIndex = -1;
+            for (var i = 0; i < items.Count; i++)
+            {
+                if (items[i].Def.Id == def.Id)
+                {
+                    clickedItem = items[i];
+                    clickedIndex = i;
+                    clickedItem.ClickRippleTimer = reduced ? 0f : ClickRippleDuration;
+                    break;
+                }
+            }
             var day = dayProvider != null ? dayProvider() : 1;
             var clueId = "day" + day + "." + def.Id;
             var text = BanterFor(day, def.Id);
@@ -248,6 +272,20 @@ namespace NeonTeahouse.UI.Production
             bubbleTimer = 4.2f;
             if (gazeTracker != null) gazeTracker.LookAtNormalized(def.Gaze, 2.8f);
             clueClickedCallback?.Invoke(clueId, text);
+
+            if (clickedItem != null && clickedItem.Reticle != null)
+            {
+                var discovered = isDiscoveredProvider != null && isDiscoveredProvider(clueId);
+                var pulse = reduced ? 0.65f : 0.5f + 0.5f * Mathf.Sin(pulseClock * 3.0f);
+                var ripple01 = reduced ? 0f : Mathf.Clamp01(clickedItem.ClickRippleTimer / ClickRippleDuration);
+                clickedItem.Reticle.SetVisual(
+                    clickedItem.Hovered,
+                    discovered,
+                    pulse,
+                    reduced ? 0f : pulseClock,
+                    ripple01,
+                    clickedIndex * PhaseStagger);
+            }
         }
 
         private void Update()
@@ -261,6 +299,7 @@ namespace NeonTeahouse.UI.Production
                 {
                     DismissBubble();
                     if (introTipRoot != null) introTipRoot.SetActive(false);
+                    for (var i = 0; i < items.Count; i++) items[i].ClickRippleTimer = 0f;
                 }
                 else if (shouldShowIntroProvider != null && shouldShowIntroProvider())
                 {
@@ -276,28 +315,49 @@ namespace NeonTeahouse.UI.Production
             }
             if (!visible) return;
 
+            var reduced = GuiMotionPreferences.ReducedMotion;
             var dt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
-            pulseClock += dt;
-            if (introSweepTimer > 0f) introSweepTimer = Mathf.Max(0f, introSweepTimer - dt);
+            if (!reduced) pulseClock += dt;
+            if (introSweepTimer > 0f) introSweepTimer = reduced ? 0f : Mathf.Max(0f, introSweepTimer - dt);
             if (introTipTimer > 0f)
             {
                 introTipTimer -= dt;
                 if (introTipTimer <= 0f && introTipRoot != null) introTipRoot.SetActive(false);
             }
-            var pulse = GuiMotionPreferences.ReducedMotion ? 0.65f : 0.5f + 0.5f * Mathf.Sin(pulseClock * 3.0f);
+            var pulse = reduced ? 0.65f : 0.5f + 0.5f * Mathf.Sin(pulseClock * 3.0f);
             var day = dayProvider != null ? dayProvider() : 1;
+            var reticleTime = reduced ? 0f : pulseClock;
             for (var i = 0; i < items.Count; i++)
             {
                 var item = items[i];
+                if (reduced)
+                {
+                    item.ClickRippleTimer = 0f;
+                }
+                else if (item.ClickRippleTimer > 0f)
+                {
+                    item.ClickRippleTimer = Mathf.Max(0f, item.ClickRippleTimer - dt);
+                }
+
                 var clueId = "day" + day + "." + item.Def.Id;
                 var discovered = isDiscoveredProvider != null && isDiscoveredProvider(clueId);
                 var sweepBoost = false;
-                if (introSweepTimer > 0f)
+                if (!reduced && introSweepTimer > 0f)
                 {
                     var progress = 1f - introSweepTimer / 1.4f;
                     sweepBoost = Mathf.Abs(progress - (i / (float)items.Count)) < 0.18f;
                 }
-                item.Reticle.SetVisual(item.Hovered || sweepBoost, discovered, pulse);
+                var clickRipple01 = reduced ? 0f : Mathf.Clamp01(item.ClickRippleTimer / ClickRippleDuration);
+                if (item.Reticle != null)
+                {
+                    item.Reticle.SetVisual(
+                        item.Hovered || sweepBoost,
+                        discovered,
+                        pulse,
+                        reticleTime,
+                        clickRipple01,
+                        i * PhaseStagger);
+                }
             }
 
             if (bubbleTimer > 0f)

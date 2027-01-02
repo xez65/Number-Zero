@@ -30,6 +30,8 @@ namespace NeonTeahouse.UI.Production
         private int currentDay = 1;
         private float targetFreqNorm = 0.62f;
         private float targetPhaseNorm = 0.36f;
+        private float liveTargetFreq = 0.62f;
+        private float liveTargetPhase = 0.36f;
         private bool active;
         private bool decoded;
         private float lockTimer;
@@ -47,6 +49,8 @@ namespace NeonTeahouse.UI.Production
         public float MatchRatio => match01;
         public float TargetFreqNorm => targetFreqNorm;
         public float TargetPhaseNorm => targetPhaseNorm;
+        public float LiveTargetFreqNorm => liveTargetFreq;
+        public float LiveTargetPhaseNorm => liveTargetPhase;
         public RadioOscilloscopeGraphic Scope => scope;
         public Slider FreqSlider => freqSlider;
         public Slider PhaseSlider => phaseSlider;
@@ -100,7 +104,10 @@ namespace NeonTeahouse.UI.Production
             introDismissedCallback = onIntroDismissed;
             BuildIfNeeded();
             GetTargetsForDay(currentDay, out targetFreqNorm, out targetPhaseNorm, out _, out var msg);
+            liveTargetFreq = targetFreqNorm;
+            liveTargetPhase = targetPhaseNorm;
             active = true;
+            timeSec = 0f;
             lockTimer = decoded ? LockDurationSeconds : 0f;
             openAnimTimer = GuiMotionPreferences.ReducedMotion ? 0.7f : 0f;
             if (sourceLabel != null) sourceLabel.text = SourceDescriptionForDay(currentDay);
@@ -127,7 +134,7 @@ namespace NeonTeahouse.UI.Production
             if (introCard == null || !introCard.activeSelf) return;
             introCard.SetActive(false);
             if (scope != null && scope.transform.parent != null) scope.transform.parent.gameObject.SetActive(true);
-            openAnimTimer = 0f;
+            openAnimTimer = GuiMotionPreferences.ReducedMotion ? 0.7f : 0f;
             if (synthSource != null && active && !decoded && !synthSource.isPlaying) synthSource.Play();
             var cb = introDismissedCallback;
             introDismissedCallback = null;
@@ -176,14 +183,28 @@ namespace NeonTeahouse.UI.Production
         private void UpdateSignal(float dt)
         {
             timeSec += dt;
+            var reduced = GuiMotionPreferences.ReducedMotion;
             if (!IntroVisible)
                 openAnimTimer = Mathf.Min(0.7f, openAnimTimer + dt);
-            var open01 = GuiMotionPreferences.ReducedMotion ? 1f : Mathf.Clamp01(openAnimTimer / 0.7f);
+            var open01 = reduced ? 1f : Mathf.Clamp01(openAnimTimer / 0.7f);
             var cf = freqSlider != null ? freqSlider.value : 0.5f;
             var cp = phaseSlider != null ? phaseSlider.value : 0.5f;
 
-            var df = Mathf.Abs(cf - targetFreqNorm);
-            var dp = Mathf.Abs(cp - targetPhaseNorm);
+            // Gentle shortwave carrier drift while hunting; decays smoothly toward canonical target as lock engages.
+            // Max drift offset (0.014 * 1.45 + 0.040 * 0.95 = 0.0583) guarantees match01 >= 0.9417 >= 0.92 when centered.
+            var preLock01 = decoded ? 1f : Mathf.Clamp01(lockTimer / LockDurationSeconds);
+            var driftFactor = (active && !decoded && !IntroVisible && !reduced)
+                ? (1f - Mathf.SmoothStep(0f, 1f, preLock01))
+                : 0f;
+            liveTargetFreq = Mathf.Clamp(
+                targetFreqNorm + Mathf.Sin(timeSec * 0.55f) * 0.014f * driftFactor,
+                0.04f, 0.96f);
+            liveTargetPhase = Mathf.Clamp(
+                targetPhaseNorm + Mathf.Sin(timeSec * 0.85f) * 0.040f * driftFactor,
+                0.04f, 0.96f);
+
+            var df = Mathf.Abs(cf - liveTargetFreq);
+            var dp = Mathf.Abs(cp - liveTargetPhase);
             var rawDist = Mathf.Clamp01(df * 1.45f + dp * 0.95f);
             match01 = Mathf.Clamp01(1f - rawDist);
 
@@ -197,12 +218,16 @@ namespace NeonTeahouse.UI.Production
                 if (lockTimer >= LockDurationSeconds)
                 {
                     decoded = true;
+                    liveTargetFreq = targetFreqNorm;
+                    liveTargetPhase = targetPhaseNorm;
                     GetTargetsForDay(currentDay, out _, out _, out _, out var msg);
                     if (decodedText != null) decodedText.text = msg;
                     if (synthSource != null) synthSource.Stop();
                     decodedCallback?.Invoke(currentDay);
                 }
             }
+
+            var effectiveLock01 = decoded ? 1f : Mathf.Clamp01(lockTimer / LockDurationSeconds);
 
             if (synthSource != null && synthSource.isPlaying)
             {
@@ -220,11 +245,21 @@ namespace NeonTeahouse.UI.Production
                     : new Color32(99, 199, 193, 255);
             }
             if (lockBarFill != null)
-                lockBarFill.rectTransform.anchorMax = new Vector2(Mathf.Clamp01(lockTimer / LockDurationSeconds), 1f);
+            {
+                lockBarFill.rectTransform.anchorMax = new Vector2(effectiveLock01, 1f);
+                lockBarFill.color = decoded || match01 >= LockThreshold
+                    ? Color32.Lerp(new Color32(230, 168, 86, 255), new Color32(255, 232, 132, 255), effectiveLock01)
+                    : new Color32(230, 168, 86, 255);
+            }
             if (statusText != null)
+            {
                 statusText.text = decoded ? "暗频已破译 · 证物已写入推理板" : (match01 >= LockThreshold ? "保持锁定…" : "寻频监听中");
+                statusText.color = decoded || match01 >= LockThreshold
+                    ? new Color32(255, 232, 132, 255)
+                    : new Color32(99, 199, 193, 255);
+            }
             if (scope != null)
-                scope.SetSignalState(targetFreqNorm, targetPhaseNorm, cf, cp, match01, lockTimer / LockDurationSeconds, timeSec, open01);
+                scope.SetSignalState(liveTargetFreq, liveTargetPhase, cf, cp, match01, effectiveLock01, timeSec, open01);
         }
 
         private void EnsureSynthAudio()

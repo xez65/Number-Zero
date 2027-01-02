@@ -35,3 +35,9 @@ sysinfo.txt
 Packages/packages-lock.json
 __pycache__/
 *.pyc
+deliverables/
+*.keystore
+*.jks
+signing.json
+InitTestScene*
+McpHttpServerAutoStart.cs*

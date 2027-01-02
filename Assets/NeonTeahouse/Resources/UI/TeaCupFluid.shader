@@ -101,36 +101,61 @@ Shader "NeonTeahouse/UI/TeaCupFluid"
             float4 frag(v2f i) : SV_Target
             {
                 float2 uv = i.texcoord;
-                // Quantize gently to keep fluid crisp inside the 16-bit pixel teacup
-                float2 puv = floor(uv * float2(36.0, 26.0)) / float2(36.0, 26.0);
+                // Quantize 1:1 to the 32x10 logical pixel grid aligned with the teacup mouth opening
+                float2 puv = (floor(uv * float2(32.0, 10.0)) + 0.5) / float2(32.0, 10.0);
 
-                // Teacup bowl mask (wider near rim, tapered near base)
-                float bowlHalfWidth = lerp(0.28, 0.48, saturate(puv.y));
-                float insideBowl = step(abs(puv.x - 0.5), bowlHalfWidth) * step(0.04, puv.y) * step(puv.y, 0.96);
+                // Strictly clip to the dark elliptical mouth opening inside the opaque porcelain rim
+                // (zero bleed onto the gold rim or front ceramic body)
+                float2 d = (puv - float2(0.5, 0.5)) / float2(0.435, 0.395);
+                float ellipseR2 = dot(d, d);
+                float insideMouth = step(ellipseR2, 1.0);
 
-                // Meniscus sinusoidal wave on liquid surface
-                float wave1 = sin(puv.x * 12.0 + _WavePhase * 3.8) * _WaveAmp;
-                float wave2 = cos(puv.x * 21.0 - _WavePhase * 2.3) * (_WaveAmp * 0.45);
-                float surfaceY = clamp(_FillLevel, 0.0, 0.94) + wave1 + wave2;
-
+                // Progressive rising water level looking obliquely down into an opaque ceramic cup:
+                // starts tucked behind the front rim (low puv.y) and climbs up the dark back inner wall
                 float hasFill = step(0.01, _FillLevel);
-                float belowSurface = step(puv.y, surfaceY) * hasFill * insideBowl;
+                float fillNorm = saturate(_FillLevel / 0.72);
+                float riseY = lerp(0.155, 0.80, fillNorm);
 
-                // Diffusion gradient: darker at bottom near leaves, clearer near meniscus
-                float depthMix = saturate(_BrewProgress * (1.25 - puv.y * 0.55));
+                // Capillary curve gently lifting at left/right inner walls + subtle surface ripples
+                float xEdge = (puv.x - 0.5) * 2.0;
+                float capillary = 0.045 * xEdge * xEdge;
+                float wave1 = sin(puv.x * 16.0 + _WavePhase * 4.2) * (_WaveAmp * 0.45);
+                float wave2 = cos(puv.x * 27.0 - _WavePhase * 2.9) * (_WaveAmp * 0.22);
+                float surfaceY = clamp(riseY + capillary + wave1 + wave2, 0.10, 0.88);
+
+                float belowSurface = step(puv.y, surfaceY) * insideMouth * hasFill;
+
+                // Tea liquor diffusion from hot clear water toward steeped tea color
+                // Higher floor preserves rich dark tea pigment across the entire mouth opening
+                float depthMix = saturate(_BrewProgress * (1.34 - puv.y * 0.26));
                 float4 fluid = lerp(_WaterColor, _LiquorColor, depthMix);
 
-                // Swirling tea leaf specks rising during brew
-                float swirlA = sin(puv.x * 18.0 + _WavePhase * 1.6 + puv.y * 9.0);
-                float swirlB = cos(puv.y * 16.0 - _WavePhase * 1.2 - puv.x * 7.0);
-                float leafSpeck = step(0.86, swirlA * swirlB) * step(0.05, _BrewProgress) * step(puv.y, surfaceY - 0.06);
-                fluid.rgb = lerp(fluid.rgb, fluid.rgb * float3(0.32, 0.42, 0.24), leafSpeck * 0.72);
+                // Subtle recessed depth shading near the front inner ceramic rim
+                float frontShadow = lerp(0.84, 1.04, saturate((puv.y - 0.12) / 0.68));
+                fluid.rgb *= frontShadow;
 
-                // Crisp bright surface meniscus highlight
+                // Concentric elliptical impact ripple rings (liquor-tinted specular so dark tea stays rich)
+                float pourImpact = saturate((_WaveAmp - 0.026) / 0.038);
+                float2 rippleOrigin = float2(0.5, lerp(0.16, riseY, 0.62));
+                float2 rippleDelta = (puv - rippleOrigin) * float2(1.0, 2.5);
+                float rippleDist = length(rippleDelta);
+                float rippleWave = sin(rippleDist * 26.0 - _WavePhase * 11.5);
+                float rippleRing = step(0.58, rippleWave) * step(rippleDist, 0.44) * pourImpact * belowSurface;
+                float3 rippleCol = saturate(fluid.rgb * 1.44 + float3(0.055, 0.042, 0.028));
+                fluid.rgb = lerp(fluid.rgb, rippleCol, rippleRing * 0.42);
+
+                // Swirling tea leaf specks visible during steep diffusion
+                float swirlA = sin(puv.x * 19.0 + _WavePhase * 1.6 + puv.y * 10.0);
+                float swirlB = cos(puv.y * 17.0 - _WavePhase * 1.2 - puv.x * 8.0);
+                float leafSpeck = step(0.86, swirlA * swirlB) * step(0.05, _BrewProgress) * step(puv.y, surfaceY - 0.09);
+                fluid.rgb = lerp(fluid.rgb, fluid.rgb * float3(0.32, 0.42, 0.24), leafSpeck * 0.68);
+
+                // Crisp curved surface meniscus highlight (liquor-tinted specular so dark tea never washes out)
                 float distToSurface = abs(puv.y - surfaceY);
-                float meniscus = step(distToSurface, 0.055) * hasFill * insideBowl;
-                float3 meniscusCol = lerp(float3(0.95, 0.98, 0.98), float3(1.0, 0.88, 0.52), _GoldenGlow);
-                fluid.rgb = lerp(fluid.rgb, meniscusCol, meniscus * 0.78);
+                float meniscus = step(distToSurface, 0.095) * belowSurface;
+                float3 meniscusBase = saturate(fluid.rgb * 1.50 + float3(0.060, 0.042, 0.025));
+                float3 meniscusCol = lerp(meniscusBase, float3(1.0, 0.88, 0.48), _GoldenGlow * 0.62);
+                fluid.rgb = lerp(fluid.rgb, meniscusCol, meniscus * 0.46);
 
                 // Golden sweet-spot shimmer band
                 float shimmer = (0.5 + 0.5 * sin(puv.x * 14.0 - _WavePhase * 5.0)) * _GoldenGlow * 0.28;

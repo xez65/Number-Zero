@@ -27,6 +27,16 @@ namespace NeonTeahouse.UI.Production
         }
 
         private const string ThemeResource = "UI/Production/GameUITheme";
+        private const float BoardW = 500f;
+        private const float BoardH = 194f;
+        private const float CardDropDuration = 0.45f;
+
+        private struct EdgePair
+        {
+            public ClueCard A;
+            public ClueCard B;
+            public bool Solved;
+        }
 
         private GameObject root;
         private GameObject introCard;
@@ -38,11 +48,14 @@ namespace NeonTeahouse.UI.Production
 
         private readonly List<ClueCard> cards = new List<ClueCard>();
         private readonly List<Vector2> cardBasePositions = new List<Vector2>();
+        private readonly List<EdgePair> edgePairs = new List<EdgePair>();
         private readonly List<DeductionWireGraphic.WireEdge> edges = new List<DeductionWireGraphic.WireEdge>();
+        private readonly List<Vector2> unlockedPinBuffer = new List<Vector2>(8);
         private int currentDay = 1;
         private bool active;
         private bool solved;
         private float cardDropTimer;
+        private float animTime;
         private string selectedCardId;
         private string targetPairA, targetPairB, solutionInsight;
 
@@ -83,9 +96,11 @@ namespace NeonTeahouse.UI.Production
             closedCallback = onClosed;
             introDismissedCallback = onIntroDismissed;
             selectedCardId = null;
+            edgePairs.Clear();
             edges.Clear();
             active = true;
-            cardDropTimer = GuiMotionPreferences.ReducedMotion ? 0.5f : 0f;
+            animTime = 0f;
+            cardDropTimer = GuiMotionPreferences.ReducedMotion ? CardDropDuration : 0f;
             BuildIfNeeded();
             if (mysteryQuestionText != null) mysteryQuestionText.text = MysteryQuestionForDay(currentDay);
             PopulateCards(currentDay, snapshot);
@@ -117,7 +132,9 @@ namespace NeonTeahouse.UI.Production
             if (introCard == null || !introCard.activeSelf) return;
             introCard.SetActive(false);
             if (boardArea != null) boardArea.gameObject.SetActive(true);
-            cardDropTimer = 0f;
+            animTime = 0f;
+            cardDropTimer = GuiMotionPreferences.ReducedMotion ? CardDropDuration : 0f;
+            RefreshWires();
             var cb = introDismissedCallback;
             introDismissedCallback = null;
             cb?.Invoke();
@@ -196,7 +213,8 @@ namespace NeonTeahouse.UI.Production
         {
             var a = cards.Find(c => c.Id == idA);
             var b = cards.Find(c => c.Id == idB);
-            if (a == null || b == null) return;
+            if (a == null || b == null || a.Rect == null || b.Rect == null) return;
+            edgePairs.Add(new EdgePair { A = a, B = b, Solved = isSolved });
             edges.Add(new DeductionWireGraphic.WireEdge
             {
                 A = CardPinLocal(a.Rect),
@@ -207,17 +225,118 @@ namespace NeonTeahouse.UI.Production
 
         private Vector2 CardPinLocal(RectTransform cardRect)
         {
-            const float BoardW = 500f;
-            const float BoardH = 194f;
             var center = cardRect.anchoredPosition + new Vector2(cardRect.sizeDelta.x * 0.5f, -6f);
             // Use explicit BoardArea dimensions so wire coordinates are exact even before first layout pass.
             return new Vector2(-BoardW * 0.5f + center.x, BoardH * 0.5f + center.y);
         }
 
+        private void SyncEdgePositionsFromCards()
+        {
+            edges.Clear();
+            for (var i = 0; i < edgePairs.Count; i++)
+            {
+                var pair = edgePairs[i];
+                if (pair.A == null || pair.B == null || pair.A.Rect == null || pair.B.Rect == null) continue;
+                edges.Add(new DeductionWireGraphic.WireEdge
+                {
+                    A = CardPinLocal(pair.A.Rect),
+                    B = CardPinLocal(pair.B.Rect),
+                    Solved = pair.Solved,
+                });
+            }
+        }
+
         private void RefreshWires()
         {
             if (wireGraphic == null) return;
-            wireGraphic.SetEdges(edges, false);
+            var reduced = GuiMotionPreferences.ReducedMotion;
+            CollectPinAndSelectionState(out var hasSelectedPin, out var selectedPin);
+            var showPreview = ComputeLivePreview(hasSelectedPin, selectedPin, reduced, out var pA, out var pB);
+            wireGraphic.SetEdges(edges, showPreview, pA, pB);
+            wireGraphic.SetAnimationState(reduced ? 0f : animTime, unlockedPinBuffer, hasSelectedPin, selectedPin, solved);
+        }
+
+        private void PushWireAnimationFrame(bool edgesMoved)
+        {
+            if (wireGraphic == null) return;
+            var reduced = GuiMotionPreferences.ReducedMotion;
+            CollectPinAndSelectionState(out var hasSelectedPin, out var selectedPin);
+            var showPreview = ComputeLivePreview(hasSelectedPin, selectedPin, reduced, out var pA, out var pB);
+            if (edgesMoved)
+            {
+                SyncEdgePositionsFromCards();
+                wireGraphic.SetEdges(edges, showPreview, pA, pB);
+            }
+            else
+            {
+                wireGraphic.SetPreview(showPreview, pA, pB);
+            }
+            wireGraphic.SetAnimationState(reduced ? 0f : animTime, unlockedPinBuffer, hasSelectedPin, selectedPin, solved);
+        }
+
+        private void CollectPinAndSelectionState(out bool hasSelectedPin, out Vector2 selectedPin)
+        {
+            unlockedPinBuffer.Clear();
+            hasSelectedPin = false;
+            selectedPin = Vector2.zero;
+            for (var i = 0; i < cards.Count; i++)
+            {
+                var c = cards[i];
+                if (!c.Unlocked || c.Rect == null) continue;
+                var pin = CardPinLocal(c.Rect);
+                unlockedPinBuffer.Add(pin);
+                if (!solved && !string.IsNullOrEmpty(selectedCardId) && c.Id == selectedCardId)
+                {
+                    hasSelectedPin = true;
+                    selectedPin = pin;
+                }
+            }
+        }
+
+        private bool ComputeLivePreview(bool hasSelectedPin, Vector2 selectedPin, bool reduced, out Vector2 pA, out Vector2 pB)
+        {
+            pA = selectedPin;
+            pB = selectedPin;
+            if (!hasSelectedPin || solved) return false;
+
+            const float margin = 6f;
+            var minX = -BoardW * 0.5f + margin;
+            var maxX = BoardW * 0.5f - margin;
+            var minY = -BoardH * 0.5f + margin;
+            var maxY = BoardH * 0.5f - margin;
+
+            var boardRect = boardArea as RectTransform;
+            if (boardRect != null)
+            {
+                var canvas = boardRect.GetComponentInParent<Canvas>();
+                if (canvas != null && canvas.rootCanvas != null) canvas = canvas.rootCanvas;
+                Camera cam = null;
+                if (canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay)
+                    cam = canvas.worldCamera;
+                if (RectTransformUtility.ScreenPointToLocalPointInRectangle(boardRect, (Vector2)Input.mousePosition, cam, out var boardLocal))
+                {
+                    var r = boardRect.rect;
+                    if (r.width > 1f && r.height > 1f && r.Contains(boardLocal))
+                    {
+                        var wireLocal = new Vector2(
+                            Mathf.Clamp(-BoardW * 0.5f + boardLocal.x, minX, maxX),
+                            Mathf.Clamp(BoardH * 0.5f + boardLocal.y, minY, maxY));
+                        if (Vector2.Distance(selectedPin, wireLocal) < 5f)
+                            return false;
+                        pB = wireLocal;
+                        return true;
+                    }
+                }
+            }
+
+            // Pointer is outside the board: show a short gentle beckoning dashed stub into open header/gap space.
+            var inwardDir = selectedPin.x <= 1f ? 1f : -1f;
+            var stubLen = reduced ? 24f : (26f + Mathf.Sin(animTime * 2.5f) * 3.5f);
+            var stubDip = reduced ? -1.5f : (-1.5f + Mathf.Sin(animTime * 1.85f) * 2.2f);
+            pB = new Vector2(
+                Mathf.Clamp(selectedPin.x + inwardDir * stubLen, minX, maxX),
+                Mathf.Clamp(selectedPin.y + stubDip, minY, maxY));
+            return true;
         }
 
         private void HighlightSelection()
@@ -437,16 +556,41 @@ namespace NeonTeahouse.UI.Production
                 DismissIntro();
                 return;
             }
-            if (!IntroVisible && !GuiMotionPreferences.ReducedMotion && cardDropTimer < 0.45f)
+            if (IntroVisible) return;
+
+            var dt = Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f);
+            var reduced = GuiMotionPreferences.ReducedMotion;
+            var cardsMoved = false;
+
+            if (cardDropTimer < CardDropDuration)
             {
-                cardDropTimer = Mathf.Min(0.45f, cardDropTimer + Mathf.Clamp(Time.unscaledDeltaTime, 0f, 0.1f));
-                for (var i = 0; i < cards.Count && i < cardBasePositions.Count; i++)
+                if (reduced)
                 {
-                    var localT = Mathf.Clamp01((cardDropTimer - i * 0.04f) / 0.25f);
-                    var eased = 1f - (1f - localT) * (1f - localT);
-                    cards[i].Rect.anchoredPosition = cardBasePositions[i] + new Vector2(0f, (1f - eased) * 8f);
+                    cardDropTimer = CardDropDuration;
+                    for (var i = 0; i < cards.Count && i < cardBasePositions.Count; i++)
+                    {
+                        if (cards[i].Rect != null) cards[i].Rect.anchoredPosition = cardBasePositions[i];
+                    }
+                    cardsMoved = true;
+                }
+                else
+                {
+                    cardDropTimer = Mathf.Min(CardDropDuration, cardDropTimer + dt);
+                    for (var i = 0; i < cards.Count && i < cardBasePositions.Count; i++)
+                    {
+                        if (cards[i].Rect == null) continue;
+                        var localT = Mathf.Clamp01((cardDropTimer - i * 0.04f) / 0.25f);
+                        var eased = 1f - (1f - localT) * (1f - localT);
+                        cards[i].Rect.anchoredPosition = cardBasePositions[i] + new Vector2(0f, (1f - eased) * 8f);
+                    }
+                    cardsMoved = true;
                 }
             }
+
+            if (!reduced)
+                animTime += dt;
+
+            PushWireAnimationFrame(cardsMoved && edgePairs.Count > 0);
         }
 
         private Button CreateButton(string name, Transform parent, Font font, string text, float x, float y, float w, float h)
